@@ -10,10 +10,44 @@
         "Beauty",
         "Electronics",
         "Home & Kitchen",
-        "Gold Box Deal",
-        "Other"
+        "Gold Box Deal"
       ],
       "byCategory": {
+        "Beauty": [
+          {
+            "asin": "B0B2RM68G2",
+            "slug": "biodance-bio-collagen-real-deep-mask-for-hydrating-plumping",
+            "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gifts for Women, Travel Essentials, Stocking Stuffers, Korean Skin Care : Beauty & Personal Care",
+            "price": "$13.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/51ubxqzNGIL.jpg",
+            "url": "https://www.amazon.com/dp/B0B2RM68G2?tag=noya0b-20"
+          },
+          {
+            "asin": "B0B89P16MC",
+            "slug": "shark-flexstyle-air-multi-styler-hair-drying-system-stone-hd",
+            "title": "Shark FlexStyle, Air Multi-Styler & Hair Drying System, Stone, HD430 | No Heat Damage, One Twist between Dryer & Styler, Coanda Curlers, 4 Heat/3 Airflow Settings, Cool Shot : Beauty & Personal Care",
+            "price": "$199.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/71XnLIh6Q1L.jpg",
+            "url": "https://www.amazon.com/dp/B0B89P16MC?tag=noya0b-20"
+          },
+          {
+            "asin": "B0F3DR5YWF",
+            "slug": "yankee-candle-sugared-cinnamon-apple-scented-candle-22oz-lar",
+            "title": "Yankee Candle Sugared Cinnamon Apple Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Giftable : Home & Kitchen",
+            "price": "$14.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/71bef2-4l4L.jpg",
+            "url": "https://www.amazon.com/dp/B0F3DR5YWF?tag=noya0b-20"
+          }
+        ],
         "Electronics": [
           {
             "asin": "B07N3WYLKZ",
@@ -38,30 +72,6 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/51vb7O-HbWL.jpg",
             "url": "https://www.amazon.com/dp/B0D2YG51KB?tag=noya0b-20"
-          }
-        ],
-        "Beauty": [
-          {
-            "asin": "B0B89P16MC",
-            "slug": "shark-flexstyle-air-multi-styler-hair-drying-system-stone-hd",
-            "title": "Shark FlexStyle, Air Multi-Styler & Hair Drying System, Stone, HD430 | No Heat Damage, One Twist between Dryer & Styler, Coanda Curlers, 4 Heat/3 Airflow Settings, Cool Shot : Beauty & Personal Care",
-            "price": "$199.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/71XnLIh6Q1L.jpg",
-            "url": "https://www.amazon.com/dp/B0B89P16MC?tag=noya0b-20"
-          },
-          {
-            "asin": "B0F3DR5YWF",
-            "slug": "yankee-candle-sugared-cinnamon-apple-scented-candle-22oz-lar",
-            "title": "Yankee Candle Sugared Cinnamon Apple Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Giftable : Home & Kitchen",
-            "price": "$14.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/71bef2-4l4L.jpg",
-            "url": "https://www.amazon.com/dp/B0F3DR5YWF?tag=noya0b-20"
           }
         ],
         "Fashion": [
@@ -122,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/61nQGukkRFL.jpg",
             "url": "https://www.amazon.com/dp/B0CJSY6961?tag=noya0b-20"
           }
-        ],
-        "Other": [
-          {
-            "asin": "B0BC1F9B6V",
-            "slug": "bedsure-boho-tufted-white-comforter-set-farmhouse-style-bedd",
-            "title": "\udecd️Bedsure Boho Tufted White Comforter Set, Farmhouse-style Bedding Queen | Distressed Vintage, Ultra-Soft Cloud-Like Flu",
-            "price": "$63.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/81n8krUMpSL.jpg",
-            "url": "https://www.amazon.com/dp/B0BC1F9B6V/ref=cmswrasglapiglidl_1X4NMBZNTNR98HGYT0HF?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0B2RM68G2",
+          "slug": "biodance-bio-collagen-real-deep-mask-for-hydrating-plumping",
+          "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gifts for Women, Travel Essentials, Stocking Stuffers, Korean Skin Care : Beauty & Personal Care",
+          "price": "$13.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Beauty",
+          "imageUrl": "https://m.media-amazon.com/images/I/51ubxqzNGIL.jpg",
+          "url": "https://www.amazon.com/dp/B0B2RM68G2?tag=noya0b-20"
+        },
         {
           "asin": "B07N3WYLKZ",
           "slug": "vinyl-record-player-turntable-with-built-in-bluetooth-receiv",
@@ -236,23 +244,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/61+fnrUWaQL.jpg",
           "url": "https://www.amazon.com/dp/B0CCSPHWYG/ref=cmswrasglapiglidl_V7P58NJWN2QDE6Y3N325?tag=noya0b-20"
-        },
-        {
-          "asin": "B0BC1F9B6V",
-          "slug": "bedsure-boho-tufted-white-comforter-set-farmhouse-style-bedd",
-          "title": "\udecd️Bedsure Boho Tufted White Comforter Set, Farmhouse-style Bedding Queen | Distressed Vintage, Ultra-Soft Cloud-Like Flu",
-          "price": "$63.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/81n8krUMpSL.jpg",
-          "url": "https://www.amazon.com/dp/B0BC1F9B6V/ref=cmswrasglapiglidl_1X4NMBZNTNR98HGYT0HF?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on November 28, 2026?",
-          "a": "The best deals today include \"Vinyl Record Player Turntable with Built-in Bluetooth Receiv...\" and 9 other hand-picked discounts. Deals span Fashion, Beauty, Electronics and are updated daily."
+          "a": "The best deals today include \"BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumpin...\" and 9 other hand-picked discounts. Deals span Fashion, Beauty, Electronics and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-11-28T18:00:02.654Z",
-      "updatedAt": "2026-11-28T18:00:02.654Z"
+      "generatedAt": "2026-11-28T18:10:02.658Z",
+      "updatedAt": "2026-11-28T18:10:02.658Z"
     },
     {
       "date": "2026-11-27",
@@ -16387,5 +16384,5 @@
       "updatedAt": "2026-10-01T03:50:02.824Z"
     }
   ],
-  "generatedAt": "2026-11-28T18:00:02.659Z"
+  "generatedAt": "2026-11-28T18:10:02.663Z"
 }
