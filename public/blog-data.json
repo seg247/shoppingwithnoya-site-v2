@@ -9,10 +9,23 @@
         "Home & Kitchen",
         "Fashion",
         "Beauty",
-        "Electronics",
-        "Gold Box Deal"
+        "Other",
+        "Electronics"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B0GC7GBXGH",
+            "slug": "heydude-mens-wally-funk-craft-mesh-slip-on-loafer-navy-size",
+            "title": "HEYDUDE Men's Wally Funk Craft Mesh Slip On Loafer, Navy Size 8 | Breathable Cotton Upper, Elastic Laces, Rounded Toe, Flex And Fold Outsole, Memory Foam Insole, Odor Guard, Machine Washable | Loafers & Slip-Ons",
+            "price": "$36.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71-dEyY8YxL.jpg",
+            "url": "https://www.amazon.com/dp/B0GC7GBXGH?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0H9RBCNW2",
@@ -119,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71ntqXVSmKL.jpg",
             "url": "https://www.amazon.com/dp/B07N3WYLKZ?tag=noya0b-20"
           }
-        ],
-        "Gold Box Deal": [
-          {
-            "asin": "B0CJSY6961",
-            "slug": "playstation-dualsense-wireless-controller-cobalt-blue",
-            "title": "PlayStation DualSense Wireless Controller - Cobalt Blue",
-            "price": "$79.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/61nQGukkRFL.jpg",
-            "url": "https://www.amazon.com/dp/B0CJSY6961?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0GC7GBXGH",
+          "slug": "heydude-mens-wally-funk-craft-mesh-slip-on-loafer-navy-size",
+          "title": "HEYDUDE Men's Wally Funk Craft Mesh Slip On Loafer, Navy Size 8 | Breathable Cotton Upper, Elastic Laces, Rounded Toe, Flex And Fold Outsole, Memory Foam Insole, Odor Guard, Machine Washable | Loafers & Slip-Ons",
+          "price": "$36.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/71-dEyY8YxL.jpg",
+          "url": "https://www.amazon.com/dp/B0GC7GBXGH?tag=noya0b-20"
+        },
         {
           "asin": "B0H9RBCNW2",
           "slug": "first-ride-on-wagon-stroller-for-2-kids-all-terrain-stroller",
@@ -233,23 +244,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/71MYHWI1P4L.jpg",
           "url": "https://www.amazon.com/dp/B08MVFKGJM?tag=noya0b-20"
-        },
-        {
-          "asin": "B0CJSY6961",
-          "slug": "playstation-dualsense-wireless-controller-cobalt-blue",
-          "title": "PlayStation DualSense Wireless Controller - Cobalt Blue",
-          "price": "$79.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Gold Box Deal",
-          "imageUrl": "https://m.media-amazon.com/images/I/61nQGukkRFL.jpg",
-          "url": "https://www.amazon.com/dp/B0CJSY6961?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on November 28, 2026?",
-          "a": "The best deals today include \"\udecd️First Ride On Wagon Stroller for 2 Kids, All-Terrain Strol...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Fashion, Beauty and are updated daily."
+          "a": "The best deals today include \"HEYDUDE Men's Wally Funk Craft Mesh Slip On Loafer, Navy Siz...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Fashion, Beauty and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-11-28T19:40:02.794Z",
-      "updatedAt": "2026-11-28T19:40:02.794Z"
+      "generatedAt": "2026-11-28T19:50:02.286Z",
+      "updatedAt": "2026-11-28T19:50:02.286Z"
     },
     {
       "date": "2026-11-27",
@@ -16384,5 +16384,5 @@
       "updatedAt": "2026-10-01T03:50:02.824Z"
     }
   ],
-  "generatedAt": "2026-11-28T19:40:02.800Z"
+  "generatedAt": "2026-11-28T19:50:02.292Z"
 }
