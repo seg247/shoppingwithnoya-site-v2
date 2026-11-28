@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-28T21:20:02.290Z",
+  "generatedAt": "2026-11-28T21:30:01.462Z",
   "total": 500,
   "activeTotal": 499,
   "posts": [
@@ -52,6 +52,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0ggrtd2zy-amazon-com-roborock-2026-new-qrevo-s-pro-robot-vacuum-and-mo",
+      "asin": "B0GGRTD2ZY",
+      "title": "Amazon.com - roborock 2026 New Qrevo S Pro Robot Vacuum and Mop, 18,500Pa Suction | Multifunctional Dock with 167℉ Mop Self-Cleaning, Smart Obstacle Avoidance, Anti-Tangle Brush, Liftable Spinning Mop, White",
+      "url": "https://www.amazon.com/dp/B0GGRTD2ZY?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-28T21:20:50.112Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61OehZlaL6L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -387,11 +407,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61+fnrUWaQL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8109,22 +8125,6 @@
       "ts": "2026-11-18T17:40:27.340Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51xM2KcM9XL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gtbn7cs2-chefman-air-fryer-6-in-1-xl-14-quart-multifunctional-airfrye",
-      "asin": "B0GTBN7CS2",
-      "title": "\udecd️Chefman Air Fryer 6-in-1, XL 14-Quart Multifunctional Airfryer with Touchscreen Controls, Rotisserie, Food Dehydrator,",
-      "url": "https://www.amazon.com/dp/B0GTBN7CS2/ref=cmswrasglapiglidl_MJNGNERRKCFPYZ6WQP53?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-18T17:20:27.301Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81lRxtBNtVL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -27730,6 +27730,16 @@
       "category": "Electronics",
       "ts": "2026-11-18T17:00:44.474Z",
       "archivedAt": "2026-11-28T19:50:01.712Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gtbn7cs2-chefman-air-fryer-6-in-1-xl-14-quart-multifunctional-airfrye",
+      "asin": "B0GTBN7CS2",
+      "title": "\udecd️Chefman Air Fryer 6-in-1, XL 14-Quart Multifunctional Airfryer with Touchscreen Controls, Rotisserie, Food Dehydrator,",
+      "url": "https://www.amazon.com/dp/B0GTBN7CS2/ref=cmswrasglapiglidl_MJNGNERRKCFPYZ6WQP53?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-18T17:20:27.301Z",
+      "archivedAt": "2026-11-28T21:30:01.462Z",
       "status": "archived"
     }
   ]
