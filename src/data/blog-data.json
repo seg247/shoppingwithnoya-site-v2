@@ -14,33 +14,18 @@
         "Personal Care"
       ],
       "byCategory": {
-        "Home & Kitchen": [
-          {
-            "asin": "B0H6NCFH8J",
-            "slug": "hydrojug-traveler-32oz-insulated-water-bottle-with-handle-ca",
-            "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Cascade | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
-            "price": "$27.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/511smtmn6HL.jpg",
-            "url": "https://www.amazon.com/dp/B0H6NCFH8J?tag=noya0b-20"
-          }
-        ],
-        "Fashion": [
-          {
-            "asin": "B0G3M6CCDG",
-            "slug": "ugg-womens-classic-micro-moonlight-06-ankle-bootie",
-            "title": "UGG Women's Classic Micro, Moonlight, 06 | Ankle & Bootie",
-            "price": "$97.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/81PijUuP83L.jpg",
-            "url": "https://www.amazon.com/dp/B0G3M6CCDG?tag=noya0b-20"
-          }
-        ],
         "Electronics": [
+          {
+            "asin": "B0FVXLPWHM",
+            "slug": "samsung-galaxy-tab-a11-8gb-ram-256gb-storage-large-display-s",
+            "title": "Samsung Galaxy Tab A11+ 8GB RAM, 256GB Storage, Large Display, Silver | Optimized Performance Long Lasting Battery, Expandable Storage, Dolby Atmos Speakers, AI Assist, Slim, Light, 2 Year Warranty",
+            "price": "$279.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61Bv03XCIIL.jpg",
+            "url": "https://www.amazon.com/dp/B0FVXLPWHM?tag=noya0b-20"
+          },
           {
             "asin": "B0DKLSDY5L",
             "slug": "beats-studio-pro-bluetooth-noise-cancelling-headphones-with",
@@ -73,17 +58,32 @@
             "category": "Electronics",
             "imageUrl": "https://m.media-amazon.com/images/I/61bE1sq3FzL.jpg",
             "url": "https://www.amazon.com/dp/B0GRD1SLN8?tag=noya0b-20"
-          },
+          }
+        ],
+        "Home & Kitchen": [
           {
-            "asin": "B0GR6F79MT",
-            "slug": "apple-2026-macbook-neo-13-inch-laptop-with-a18-pro-chip-buil",
-            "title": "\udecd️Apple 2026 MacBook Neo 13-inch Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8",
-            "price": "$699.00",
+            "asin": "B0H6NCFH8J",
+            "slug": "hydrojug-traveler-32oz-insulated-water-bottle-with-handle-ca",
+            "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Cascade | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+            "price": "$27.99",
             "discount": 0,
             "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61Jgoj4Sc+L.jpg",
-            "url": "https://www.amazon.com/dp/B0GR6F79MT/ref=cmswrasglapiglidl_CRWAA0K8CSNBQYAHPTD4?tag=noya0b-20"
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/511smtmn6HL.jpg",
+            "url": "https://www.amazon.com/dp/B0H6NCFH8J?tag=noya0b-20"
+          }
+        ],
+        "Fashion": [
+          {
+            "asin": "B0G3M6CCDG",
+            "slug": "ugg-womens-classic-micro-moonlight-06-ankle-bootie",
+            "title": "UGG Women's Classic Micro, Moonlight, 06 | Ankle & Bootie",
+            "price": "$97.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/81PijUuP83L.jpg",
+            "url": "https://www.amazon.com/dp/B0G3M6CCDG?tag=noya0b-20"
           }
         ],
         "Other": [
@@ -138,6 +138,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0FVXLPWHM",
+          "slug": "samsung-galaxy-tab-a11-8gb-ram-256gb-storage-large-display-s",
+          "title": "Samsung Galaxy Tab A11+ 8GB RAM, 256GB Storage, Large Display, Silver | Optimized Performance Long Lasting Battery, Expandable Storage, Dolby Atmos Speakers, AI Assist, Slim, Light, 2 Year Warranty",
+          "price": "$279.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/61Bv03XCIIL.jpg",
+          "url": "https://www.amazon.com/dp/B0FVXLPWHM?tag=noya0b-20"
+        },
         {
           "asin": "B0H6NCFH8J",
           "slug": "hydrojug-traveler-32oz-insulated-water-bottle-with-handle-ca",
@@ -236,23 +247,12 @@
           "category": "Electronics",
           "imageUrl": "https://m.media-amazon.com/images/I/61bE1sq3FzL.jpg",
           "url": "https://www.amazon.com/dp/B0GRD1SLN8?tag=noya0b-20"
-        },
-        {
-          "asin": "B0GR6F79MT",
-          "slug": "apple-2026-macbook-neo-13-inch-laptop-with-a18-pro-chip-buil",
-          "title": "\udecd️Apple 2026 MacBook Neo 13-inch Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8",
-          "price": "$699.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/61Jgoj4Sc+L.jpg",
-          "url": "https://www.amazon.com/dp/B0GR6F79MT/ref=cmswrasglapiglidl_CRWAA0K8CSNBQYAHPTD4?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on November 28, 2026?",
-          "a": "The best deals today include \"HydroJug Traveler 32oz, Insulated Water Bottle with Handle, ...\" and 9 other hand-picked discounts. Deals span Electronics, Other, Home & Kitchen and are updated daily."
+          "a": "The best deals today include \"Samsung Galaxy Tab A11+ 8GB RAM, 256GB Storage, Large Displa...\" and 9 other hand-picked discounts. Deals span Electronics, Other, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-11-29T03:00:02.150Z",
-      "updatedAt": "2026-11-29T03:00:02.150Z"
+      "generatedAt": "2026-11-29T03:10:01.025Z",
+      "updatedAt": "2026-11-29T03:10:01.025Z"
     },
     {
       "date": "2026-11-27",
@@ -16387,5 +16387,5 @@
       "updatedAt": "2026-10-01T03:50:02.824Z"
     }
   ],
-  "generatedAt": "2026-11-29T03:00:02.156Z"
+  "generatedAt": "2026-11-29T03:10:01.030Z"
 }
