@@ -11,35 +11,21 @@
         "Gold Box Deal",
         "Personal Care",
         "Cleaning Supplies",
-        "Beauty",
-        "Home & Kitchen"
+        "Beauty"
       ],
       "byCategory": {
-        "Other": [
-          {
-            "asin": "B0D2JGYX3F",
-            "slug": "nex-playground-the-active-play-system-for-kids-families-wher",
-            "title": "Nex Playground - The Active Play System for Kids & Families Where Indoor Physical Activity Meets Interactive Family Fun and is Great for Gaming Nights, Parties and Playdates : Everything Else",
-            "price": "$209.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/61Pg7ofgYHL.jpg",
-            "url": "https://www.amazon.com/dp/B0D2JGYX3F?tag=noya0b-20"
-          },
-          {
-            "asin": "B0HGXSNMSZ",
-            "slug": "christmas-dinnerware-set-holiday-dishes-melamine-plates-and",
-            "title": "\udecd️Christmas Dinnerware Set, Holiday Dishes Melamine Plates and Bowl Set for 4 | 12 Pieces Reindeer Dishes Set for 4, Lig",
-            "price": "$49.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/91DvFriJJaL.jpg",
-            "url": "https://www.amazon.com/dp/B0HGXSNMSZ?tag=noya0b-20"
-          }
-        ],
         "Electronics": [
+          {
+            "asin": "B0DKLSDY5L",
+            "slug": "beats-studio-pro-bluetooth-noise-cancelling-headphones-with",
+            "title": "Beats Studio Pro Bluetooth Noise Cancelling Headphones with Apple 20W USB-C Power Adapter - Black",
+            "price": "$163.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61Xb9Dk0F1L.jpg",
+            "url": "https://www.amazon.com/dp/B0DKLSDY5L?tag=noya0b-20"
+          },
           {
             "asin": "B0H7Z164PJ",
             "slug": "beats-studio-pro-premium-wireless-over-ear-headphones-up-to",
@@ -72,6 +58,30 @@
             "category": "Electronics",
             "imageUrl": "https://m.media-amazon.com/images/I/61Jgoj4Sc+L.jpg",
             "url": "https://www.amazon.com/dp/B0GR6F79MT/ref=cmswrasglapiglidl_CRWAA0K8CSNBQYAHPTD4?tag=noya0b-20"
+          }
+        ],
+        "Other": [
+          {
+            "asin": "B0D2JGYX3F",
+            "slug": "nex-playground-the-active-play-system-for-kids-families-wher",
+            "title": "Nex Playground - The Active Play System for Kids & Families Where Indoor Physical Activity Meets Interactive Family Fun and is Great for Gaming Nights, Parties and Playdates : Everything Else",
+            "price": "$209.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/61Pg7ofgYHL.jpg",
+            "url": "https://www.amazon.com/dp/B0D2JGYX3F?tag=noya0b-20"
+          },
+          {
+            "asin": "B0HGXSNMSZ",
+            "slug": "christmas-dinnerware-set-holiday-dishes-melamine-plates-and",
+            "title": "\udecd️Christmas Dinnerware Set, Holiday Dishes Melamine Plates and Bowl Set for 4 | 12 Pieces Reindeer Dishes Set for 4, Lig",
+            "price": "$49.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/91DvFriJJaL.jpg",
+            "url": "https://www.amazon.com/dp/B0HGXSNMSZ?tag=noya0b-20"
           }
         ],
         "Gold Box Deal": [
@@ -125,22 +135,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/61nHrsCJT1L.jpg",
             "url": "https://www.amazon.com/dp/B0BN2PX8V3/ref=cmswrasglapiglidl_4GBR7DQ34128JWSXBB0Q?tag=noya0b-20"
           }
-        ],
-        "Home & Kitchen": [
-          {
-            "asin": "B0GVPBSXXF",
-            "slug": "cuisinart-air-fryer-glass-basket-clearview-window-5-function",
-            "title": "\udecd️Cuisinart Air Fryer, Glass Basket & ClearView Window, 5 Functions, 4 Qt | Basket style air fryer with crisper plate, 5",
-            "price": "$139.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/81bgmNWLMBL.jpg",
-            "url": "https://www.amazon.com/dp/B0GVPBSXXF/ref=cmswrasglapiglidl_X62NW0XWKJBTAYRVGSVE?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0DKLSDY5L",
+          "slug": "beats-studio-pro-bluetooth-noise-cancelling-headphones-with",
+          "title": "Beats Studio Pro Bluetooth Noise Cancelling Headphones with Apple 20W USB-C Power Adapter - Black",
+          "price": "$163.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/61Xb9Dk0F1L.jpg",
+          "url": "https://www.amazon.com/dp/B0DKLSDY5L?tag=noya0b-20"
+        },
         {
           "asin": "B0D2JGYX3F",
           "slug": "nex-playground-the-active-play-system-for-kids-families-wher",
@@ -239,23 +247,12 @@
           "category": "Beauty",
           "imageUrl": "https://m.media-amazon.com/images/I/61nHrsCJT1L.jpg",
           "url": "https://www.amazon.com/dp/B0BN2PX8V3/ref=cmswrasglapiglidl_4GBR7DQ34128JWSXBB0Q?tag=noya0b-20"
-        },
-        {
-          "asin": "B0GVPBSXXF",
-          "slug": "cuisinart-air-fryer-glass-basket-clearview-window-5-function",
-          "title": "\udecd️Cuisinart Air Fryer, Glass Basket & ClearView Window, 5 Functions, 4 Qt | Basket style air fryer with crisper plate, 5",
-          "price": "$139.95",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/81bgmNWLMBL.jpg",
-          "url": "https://www.amazon.com/dp/B0GVPBSXXF/ref=cmswrasglapiglidl_X62NW0XWKJBTAYRVGSVE?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on November 28, 2026?",
-          "a": "The best deals today include \"Nex Playground - The Active Play System for Kids & Families ...\" and 9 other hand-picked discounts. Deals span Electronics, Other, Gold Box Deal and are updated daily."
+          "a": "The best deals today include \"Beats Studio Pro Bluetooth Noise Cancelling Headphones with ...\" and 9 other hand-picked discounts. Deals span Electronics, Other, Gold Box Deal and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -274,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-11-29T02:00:02.637Z",
-      "updatedAt": "2026-11-29T02:00:02.638Z"
+      "generatedAt": "2026-11-29T02:10:02.664Z",
+      "updatedAt": "2026-11-29T02:10:02.664Z"
     },
     {
       "date": "2026-11-27",
@@ -16390,5 +16387,5 @@
       "updatedAt": "2026-10-01T03:50:02.824Z"
     }
   ],
-  "generatedAt": "2026-11-29T02:00:02.643Z"
+  "generatedAt": "2026-11-29T02:10:02.669Z"
 }
