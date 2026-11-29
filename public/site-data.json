@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T23:20:01.405Z",
+  "generatedAt": "2026-11-29T23:30:01.735Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -52,6 +52,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0djgdc3bd-fire-tv-stick-hd-thin-portable-amazon",
+      "asin": "B0DJGDC3BD",
+      "title": "Fire TV Stick HD | Thin & Portable | Amazon",
+      "url": "https://www.amazon.com/dp/B0DJGDC3BD?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Gold Box Deal",
+      "ts": "2026-11-29T23:20:58.806Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61LP1QmRroL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -287,11 +307,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61jgxdGYgEL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8082,22 +8098,6 @@
       "ts": "2026-11-19T13:00:22.627Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71KghKarh2L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fvy18bpy-ecowish-women-floral-cropped-cardigan-fall-2026-long-sleeve-",
-      "asin": "B0FVY18BPY",
-      "title": "\udecd️ECOWISH Women Floral Cropped Cardigan: Fall 2026 Long Sleeve Open Front Fuzzy Daisy Print Knit Sweaters Casual Outerwe",
-      "url": "https://www.amazon.com/dp/B0FVY18BPY?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-19T12:40:22.070Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81fZScI842L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28083,6 +28083,16 @@
       "category": "Other",
       "ts": "2026-11-19T12:20:36.349Z",
       "archivedAt": "2026-11-29T22:30:01.617Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fvy18bpy-ecowish-women-floral-cropped-cardigan-fall-2026-long-sleeve-",
+      "asin": "B0FVY18BPY",
+      "title": "\udecd️ECOWISH Women Floral Cropped Cardigan: Fall 2026 Long Sleeve Open Front Fuzzy Daisy Print Knit Sweaters Casual Outerwe",
+      "url": "https://www.amazon.com/dp/B0FVY18BPY?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-19T12:40:22.070Z",
+      "archivedAt": "2026-11-29T23:30:01.735Z",
       "status": "archived"
     }
   ]
