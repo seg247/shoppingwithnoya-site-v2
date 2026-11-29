@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:40:02.167Z",
+  "generatedAt": "2026-11-29T09:50:00.863Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -52,6 +52,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gxgrszg3-carhartt-men-s-iconic-k288-logo-sweatshirt-homestead-red-x-s",
+      "asin": "B0GXGRSZG3",
+      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Homestead Red, X-Small at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B0GXGRSZG3?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-11-29T09:40:58.567Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51Wy3wxQVtL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -367,11 +387,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61u-OaDSfQL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8098,22 +8114,6 @@
       "ts": "2026-11-19T03:00:54.556Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51c2zME5--L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b00006f2ms-kitchenaid-ksm150pscl-artisan-series-5-qt-stand-mixer-with-p",
-      "asin": "B00006F2MS",
-      "title": "KitchenAid KSM150PSCL Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Crystal Blue: Electric Stand Mixers: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B00006F2MS?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-19T02:20:46.392Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/816Z7Cxa1pL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -27909,6 +27909,16 @@
       "category": "Garden & Outdoor",
       "ts": "2026-11-19T01:00:52.792Z",
       "archivedAt": "2026-11-29T06:30:01.325Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b00006f2ms-kitchenaid-ksm150pscl-artisan-series-5-qt-stand-mixer-with-p",
+      "asin": "B00006F2MS",
+      "title": "KitchenAid KSM150PSCL Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Crystal Blue: Electric Stand Mixers: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B00006F2MS?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-19T02:20:46.392Z",
+      "archivedAt": "2026-11-29T09:50:00.863Z",
       "status": "archived"
     }
   ]
