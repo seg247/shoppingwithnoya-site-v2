@@ -10,35 +10,21 @@
         "Gold Box Deal",
         "Other",
         "Home & Kitchen",
-        "Fashion",
-        "Personal Care"
+        "Fashion"
       ],
       "byCategory": {
-        "Gold Box Deal": [
-          {
-            "asin": "B0DXMSSDHX",
-            "slug": "ring-indoor-cam-plus-newest-model-black-amazon",
-            "title": "Ring Indoor Cam Plus (newest model) | Black | Amazon",
-            "price": "$24.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/71A+6jwYzAL.jpg",
-            "url": "https://www.amazon.com/dp/B0DXMSSDHX?tag=noya0b-20"
-          },
-          {
-            "asin": "B0HPVSFCL8",
-            "slug": "hydrojug-traveler-32oz-insulated-water-bottle-with-handle-pi",
-            "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Pink Lemonade | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe : Home & Kitchen",
-            "price": "$39.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/51tSqtvb52L.jpg",
-            "url": "https://www.amazon.com/dp/B0HPVSFCL8?tag=noya0b-20"
-          }
-        ],
         "Electronics": [
+          {
+            "asin": "B0C8PR4W22",
+            "slug": "beats-studio-pro-over-ear-headphones-40h-battery-anc-black-u",
+            "title": "Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC - Black | USB-C Lossless Audio, Fast Fuel Charging, Great for Travel & Commuting, Foldable Design, Apple & Android Compatible",
+            "price": "$149.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61u-OaDSfQL.jpg",
+            "url": "https://www.amazon.com/dp/B0C8PR4W22?tag=noya0b-20"
+          },
           {
             "asin": "B0FVXLPWHM",
             "slug": "samsung-galaxy-tab-a11-8gb-ram-256gb-storage-large-display-s",
@@ -71,6 +57,30 @@
             "category": "Electronics",
             "imageUrl": "https://m.media-amazon.com/images/I/51pggsQdaHL.jpg",
             "url": "https://www.amazon.com/dp/B0H7Z164PJ?tag=noya0b-20"
+          }
+        ],
+        "Gold Box Deal": [
+          {
+            "asin": "B0DXMSSDHX",
+            "slug": "ring-indoor-cam-plus-newest-model-black-amazon",
+            "title": "Ring Indoor Cam Plus (newest model) | Black | Amazon",
+            "price": "$24.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/71A+6jwYzAL.jpg",
+            "url": "https://www.amazon.com/dp/B0DXMSSDHX?tag=noya0b-20"
+          },
+          {
+            "asin": "B0HPVSFCL8",
+            "slug": "hydrojug-traveler-32oz-insulated-water-bottle-with-handle-pi",
+            "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Pink Lemonade | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe : Home & Kitchen",
+            "price": "$39.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/51tSqtvb52L.jpg",
+            "url": "https://www.amazon.com/dp/B0HPVSFCL8?tag=noya0b-20"
           }
         ],
         "Home & Kitchen": [
@@ -122,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/91DvFriJJaL.jpg",
             "url": "https://www.amazon.com/dp/B0HGXSNMSZ?tag=noya0b-20"
           }
-        ],
-        "Personal Care": [
-          {
-            "asin": "B0H83511WP",
-            "slug": "google-pixel-11-pro-unlocked-smartphone-gemini-512-gb-olive",
-            "title": "Google Pixel 11 Pro - Unlocked Smartphone, Gemini - 512 GB - Olive | Android, Gemini Intelligence, 30+ hour battery, 6.3\" Super Actua Display, Pixel HiLight, durable IP68 protection, 120x Zoom : Cell Phones & Accessories",
-            "price": "$869.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Personal Care",
-            "imageUrl": "https://m.media-amazon.com/images/I/714ml-6grWL.jpg",
-            "url": "https://www.amazon.com/dp/B0H83511WP?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0C8PR4W22",
+          "slug": "beats-studio-pro-over-ear-headphones-40h-battery-anc-black-u",
+          "title": "Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC - Black | USB-C Lossless Audio, Fast Fuel Charging, Great for Travel & Commuting, Foldable Design, Apple & Android Compatible",
+          "price": "$149.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/61u-OaDSfQL.jpg",
+          "url": "https://www.amazon.com/dp/B0C8PR4W22?tag=noya0b-20"
+        },
         {
           "asin": "B0DXMSSDHX",
           "slug": "ring-indoor-cam-plus-newest-model-black-amazon",
@@ -236,23 +244,12 @@
           "category": "Gold Box Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/51tSqtvb52L.jpg",
           "url": "https://www.amazon.com/dp/B0HPVSFCL8?tag=noya0b-20"
-        },
-        {
-          "asin": "B0H83511WP",
-          "slug": "google-pixel-11-pro-unlocked-smartphone-gemini-512-gb-olive",
-          "title": "Google Pixel 11 Pro - Unlocked Smartphone, Gemini - 512 GB - Olive | Android, Gemini Intelligence, 30+ hour battery, 6.3\" Super Actua Display, Pixel HiLight, durable IP68 protection, 120x Zoom : Cell Phones & Accessories",
-          "price": "$869.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Personal Care",
-          "imageUrl": "https://m.media-amazon.com/images/I/714ml-6grWL.jpg",
-          "url": "https://www.amazon.com/dp/B0H83511WP?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on November 28, 2026?",
-          "a": "The best deals today include \"Ring Indoor Cam Plus (newest model) | Black | Amazon...\" and 9 other hand-picked discounts. Deals span Electronics, Gold Box Deal, Other and are updated daily."
+          "a": "The best deals today include \"Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC - Bl...\" and 9 other hand-picked discounts. Deals span Electronics, Gold Box Deal, Other and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-11-29T03:40:02.676Z",
-      "updatedAt": "2026-11-29T03:40:02.676Z"
+      "generatedAt": "2026-11-29T03:50:02.712Z",
+      "updatedAt": "2026-11-29T03:50:02.712Z"
     },
     {
       "date": "2026-11-27",
@@ -16387,5 +16384,5 @@
       "updatedAt": "2026-10-01T03:50:02.824Z"
     }
   ],
-  "generatedAt": "2026-11-29T03:40:00.948Z"
+  "generatedAt": "2026-11-29T03:50:02.718Z"
 }
