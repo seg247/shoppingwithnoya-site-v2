@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:40:01.894Z",
+  "generatedAt": "2026-11-29T12:50:01.982Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -52,6 +52,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fw79vy4h-levi-s-women-s-318-seamed-wide-leg-jeans-new-is-it-denim-24-",
+      "asin": "B0FW79VY4H",
+      "title": "Levi's Women's 318 Seamed Wide Leg Jeans, (New) is It Denim, 24 Regular : Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B0FW79VY4H?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-11-29T12:40:54.346Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/518BMkPkewL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -367,11 +387,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51Xsm2DumwL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8098,22 +8114,6 @@
       "ts": "2026-11-19T07:00:46.483Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61IKCkJ4ZQL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b09mztp44l-instant-pot-6-qt-9-in-1-electric-pressure-cooker-whisperquie",
-      "asin": "B09MZTP44L",
-      "title": "Instant Pot 6 Qt 9-in-1 Electric Pressure Cooker, WhisperQuiet | Slow cooks, makes rice, steams, sautés, makes yogurt, keeps food warm and sterilizes, with an app featuring 800+ recipes.: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B09MZTP44L?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-19T06:00:45.007Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/617cdlhLjyL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -27979,6 +27979,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-19T05:40:54.612Z",
       "archivedAt": "2026-11-29T12:30:01.584Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b09mztp44l-instant-pot-6-qt-9-in-1-electric-pressure-cooker-whisperquie",
+      "asin": "B09MZTP44L",
+      "title": "Instant Pot 6 Qt 9-in-1 Electric Pressure Cooker, WhisperQuiet | Slow cooks, makes rice, steams, sautés, makes yogurt, keeps food warm and sterilizes, with an app featuring 800+ recipes.: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B09MZTP44L?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-19T06:00:45.007Z",
+      "archivedAt": "2026-11-29T12:50:01.982Z",
       "status": "archived"
     }
   ]
