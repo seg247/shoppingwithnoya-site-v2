@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:00:01.586Z",
+  "generatedAt": "2026-11-29T12:10:01.340Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -52,6 +52,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b077sk4swt-carhartt-men-s-iconic-k288-logo-sweatshirt-carbon-heather-x-",
+      "asin": "B077SK4SWT",
+      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Carbon Heather, X-Small at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B077SK4SWT?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-11-29T12:00:59.187Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51i1ynZqSyL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -367,11 +387,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81C6ld1g0rL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8098,22 +8114,6 @@
       "ts": "2026-11-19T05:40:54.612Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71kDcN-kUcS.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b08sl72g3p-vitamins-keratin-hair-treatment-kit-deep-conditioner-mask-an",
-      "asin": "B08SL72G3P",
-      "title": "Vitamins Keratin Hair Treatment Kit - Deep Conditioner Mask and Protein Shampoo for Fine, Dry, Damaged, Color-Treated Hair : Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B08SL72G3P?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-19T05:20:48.098Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/713nsilKbAL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -27959,6 +27959,16 @@
       "category": "Other",
       "ts": "2026-11-19T05:01:30.034Z",
       "archivedAt": "2026-11-29T11:30:02.025Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b08sl72g3p-vitamins-keratin-hair-treatment-kit-deep-conditioner-mask-an",
+      "asin": "B08SL72G3P",
+      "title": "Vitamins Keratin Hair Treatment Kit - Deep Conditioner Mask and Protein Shampoo for Fine, Dry, Damaged, Color-Treated Hair : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B08SL72G3P?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-19T05:20:48.098Z",
+      "archivedAt": "2026-11-29T12:10:01.340Z",
       "status": "archived"
     }
   ]
