@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:40:01.890Z",
+  "generatedAt": "2026-11-29T04:50:01.424Z",
   "total": 500,
   "activeTotal": 498,
   "posts": [
@@ -52,6 +52,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cgyjdtn7-philips-hue-indoor-outdoor-holiday-65-foot-festavia-string-l",
+      "asin": "B0CGYJDTN7",
+      "title": "Philips Hue Indoor/Outdoor Holiday 65-Foot Festavia String Lights - 250 Mini Color Changing Smart LEDs - Weatherproof - Control with Hue App - Works with Alexa, Google Assistant and Apple HomeKit",
+      "url": "https://www.amazon.com/dp/B0CGYJDTN7?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Garden & Outdoor",
+      "ts": "2026-11-29T04:40:59.125Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71uq6raLm3L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -407,11 +427,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81bgmNWLMBL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8113,22 +8129,6 @@
       "ts": "2026-11-19T00:40:48.128Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61LxItqjbXL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0czt58yg2-nadrqqe-multifunctional-car-dashboard-mobile-phone-holder-36",
-      "asin": "B0CZT58YG2",
-      "title": "NADRQQE Multifunctional Car Dashboard Mobile Phone Holder, 360 Degree Rotation Universal Dash Clip Cellphone Mount for 4-7 inch Smartphones (Black) : Cell Phones & Accessories",
-      "url": "https://www.amazon.com/dp/B0CZT58YG2?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-19T00:00:45.104Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71IHobcPM4L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -27894,6 +27894,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-18T23:20:27.436Z",
       "archivedAt": "2026-11-29T04:30:01.438Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0czt58yg2-nadrqqe-multifunctional-car-dashboard-mobile-phone-holder-36",
+      "asin": "B0CZT58YG2",
+      "title": "NADRQQE Multifunctional Car Dashboard Mobile Phone Holder, 360 Degree Rotation Universal Dash Clip Cellphone Mount for 4-7 inch Smartphones (Black) : Cell Phones & Accessories",
+      "url": "https://www.amazon.com/dp/B0CZT58YG2?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-19T00:00:45.104Z",
+      "archivedAt": "2026-11-29T04:50:01.424Z",
       "status": "archived"
     }
   ]
