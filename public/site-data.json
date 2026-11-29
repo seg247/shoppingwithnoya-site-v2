@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T12:20:01.353Z",
+  "generatedAt": "2026-11-29T12:30:01.584Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -52,6 +52,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b077yyqy8c-levi-s-501-original-black-33-32-at-amazon-men-s-clothing-sto",
+      "asin": "B077YYQY8C",
+      "title": "Levi's® 501® Original Black 33 32 at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B077YYQY8C?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-11-29T12:20:59.098Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61WroF-DWbL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -367,11 +387,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61VzzGPTaBL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8098,22 +8114,6 @@
       "ts": "2026-11-19T06:00:45.007Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/617cdlhLjyL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b06y2nm6y6-kitchenaid-artisan-stand-mixers-5-quart-pearl-metallic-home-",
-      "asin": "B06Y2NM6Y6",
-      "title": "KitchenAid Artisan Stand Mixers, 5 quart, Pearl Metallic: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B06Y2NM6Y6?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-19T05:40:54.612Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71kDcN-kUcS.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -27969,6 +27969,16 @@
       "category": "Beauty",
       "ts": "2026-11-19T05:20:48.098Z",
       "archivedAt": "2026-11-29T12:10:01.340Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b06y2nm6y6-kitchenaid-artisan-stand-mixers-5-quart-pearl-metallic-home-",
+      "asin": "B06Y2NM6Y6",
+      "title": "KitchenAid Artisan Stand Mixers, 5 quart, Pearl Metallic: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B06Y2NM6Y6?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-19T05:40:54.612Z",
+      "archivedAt": "2026-11-29T12:30:01.584Z",
       "status": "archived"
     }
   ]
