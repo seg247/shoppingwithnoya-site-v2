@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:20:01.473Z",
+  "generatedAt": "2026-11-29T11:30:02.025Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -52,6 +52,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0h4wddw98-hydrojug-traveler-32oz-insulated-water-bottle-with-handle-ra",
+      "asin": "B0H4WDDW98",
+      "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Razzle | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+      "url": "https://www.amazon.com/dp/B0H4WDDW98?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-11-29T11:21:02.541Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51p0Kc4S9bL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -367,11 +387,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61tRwDlxNrL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8098,22 +8114,6 @@
       "ts": "2026-11-19T05:20:48.098Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/713nsilKbAL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0hgnptsmt-amazon-com-dyson-v9-motorbar-cordless-vacuum",
-      "asin": "B0HGNPTSMT",
-      "title": "Amazon.com - Dyson V9 Motorbar™ Cordless Vacuum",
-      "url": "https://www.amazon.com/dp/B0HGNPTSMT?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-11-19T05:01:30.034Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/515niTkdgGL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -27949,6 +27949,16 @@
       "category": "Beauty",
       "ts": "2026-11-19T04:20:43.583Z",
       "archivedAt": "2026-11-29T11:10:01.265Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0hgnptsmt-amazon-com-dyson-v9-motorbar-cordless-vacuum",
+      "asin": "B0HGNPTSMT",
+      "title": "Amazon.com - Dyson V9 Motorbar™ Cordless Vacuum",
+      "url": "https://www.amazon.com/dp/B0HGNPTSMT?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-11-19T05:01:30.034Z",
+      "archivedAt": "2026-11-29T11:30:02.025Z",
       "status": "archived"
     }
   ]
