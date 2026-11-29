@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T04:50:01.424Z",
+  "generatedAt": "2026-11-29T05:00:00.470Z",
   "total": 500,
   "activeTotal": 498,
   "posts": [
@@ -1996,7 +1996,11 @@
       "imageUrl": "https://deals.shoppingwithnoya.com/images/BLM-6205722-716170303048-feed-black-friday-v2.png",
       "expiresAt": "2026-11-30",
       "promoCode": null,
-      "badge": null,
+      "badge": {
+        "key": "ending",
+        "label": "⏰ Ending soon",
+        "tone": "ending"
+      },
       "feedStatus": "active"
     },
     {
@@ -2433,7 +2437,11 @@
       "imageUrl": "https://images.bloomingdalesassets.com/is/image/BLM/products/2/optimized/16287572_fpx.tif?op_sharpen=1&wid=700&fit=fit,1&fmt=jpeg",
       "expiresAt": "2026-11-30",
       "promoCode": null,
-      "badge": null,
+      "badge": {
+        "key": "ending",
+        "label": "⏰ Ending soon",
+        "tone": "ending"
+      },
       "feedStatus": "active"
     },
     {
