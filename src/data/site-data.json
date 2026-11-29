@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T18:00:02.037Z",
+  "generatedAt": "2026-11-29T18:10:01.288Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -52,6 +52,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fwgcktyq-kate-spade-new-york-3d-faux-fur-sheep-keyfob-clothing-shoes-",
+      "asin": "B0FWGCKTYQ",
+      "title": "kate spade new york 3D Faux Fur Sheep Keyfob : Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B0FWGCKTYQ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-11-29T18:00:58.927Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/6172RhJ9g7L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -347,11 +367,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51i1ynZqSyL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8094,22 +8110,6 @@
       "ts": "2026-11-19T11:00:48.029Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51WitMPhZ5L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b08133hx34-breville-bes878bss-barista-pro-espresso-machine-brushed-stai",
-      "asin": "B08133HX34",
-      "title": "Breville BES878BSS Barista Pro Espresso Machine, Brushed Stainless Steel | Pull barista-quality espresso shots, lattes and cappuccinos at home with this manual coffee maker with built-in grinder: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B08133HX34?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-19T10:40:47.275Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71FBZj9tisL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28045,6 +28045,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-19T10:21:16.958Z",
       "archivedAt": "2026-11-29T17:50:02.071Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b08133hx34-breville-bes878bss-barista-pro-espresso-machine-brushed-stai",
+      "asin": "B08133HX34",
+      "title": "Breville BES878BSS Barista Pro Espresso Machine, Brushed Stainless Steel | Pull barista-quality espresso shots, lattes and cappuccinos at home with this manual coffee maker with built-in grinder: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B08133HX34?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-19T10:40:47.275Z",
+      "archivedAt": "2026-11-29T18:10:01.288Z",
       "status": "archived"
     }
   ]
