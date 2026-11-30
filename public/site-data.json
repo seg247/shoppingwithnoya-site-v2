@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:00:02.276Z",
+  "generatedAt": "2026-11-30T13:10:00.468Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -68,11 +68,7 @@
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0FKGJYFC8-feed-black-friday.png",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -108,6 +104,26 @@
       "ts": "2026-11-30T07:38:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0DL7ZJ8PF-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b09wng8rfy-kitchenaid-ksmsia-shave-ice-attachment-for-kitchenaid-stand-",
+      "asin": "B09WNG8RFY",
+      "title": "\udecd️KitchenAid KSMSIA Shave Ice Attachment for KitchenAid Stand Mixers | Fits all Household KitchenAid Stand Mixers, Creat",
+      "url": "https://www.amazon.com/dp/B09WNG8RFY?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-30T13:00:17.119Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71DMM3PxURL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8089,22 +8105,6 @@
       "ts": "2026-11-19T23:40:29.307Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81onPJSOveL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b009capyr8-play-doh-modeling-compound-24-pack-case-of-colors-non-toxic-",
-      "asin": "B009CAPYR8",
-      "title": "\udecd️Play-Doh Modeling Compound 24-Pack Case of Colors, Non-Toxic, 3 Oz Cans of Assort. Colors, Back to School Classroom Su",
-      "url": "https://www.amazon.com/dp/B009CAPYR8?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Toys & Kids",
-      "ts": "2026-11-19T23:20:31.324Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81Ki3Z1FL-L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28280,6 +28280,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-19T23:00:29.565Z",
       "archivedAt": "2026-11-30T12:50:01.510Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b009capyr8-play-doh-modeling-compound-24-pack-case-of-colors-non-toxic-",
+      "asin": "B009CAPYR8",
+      "title": "\udecd️Play-Doh Modeling Compound 24-Pack Case of Colors, Non-Toxic, 3 Oz Cans of Assort. Colors, Back to School Classroom Su",
+      "url": "https://www.amazon.com/dp/B009CAPYR8?tag=noya0b-20",
+      "category": "Toys & Kids",
+      "ts": "2026-11-19T23:20:31.324Z",
+      "archivedAt": "2026-11-30T13:10:00.468Z",
       "status": "archived"
     }
   ]
