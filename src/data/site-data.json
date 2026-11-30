@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T17:20:02.095Z",
+  "generatedAt": "2026-11-30T17:30:00.396Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -117,6 +117,26 @@
       "ts": "2026-11-30T15:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0B6JSFPLN-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b00trlvkw0-ancestrydna-genetic-test-kit-personalized-results-ethnicity-",
+      "asin": "B00TRLVKW0",
+      "title": "\udecd️AncestryDNA Genetic Test Kit: Personalized Results, Ethnicity Test, Find Relatives, 4800+ Regions & Journeys, Most Acc",
+      "url": "https://www.amazon.com/AncestryDNA-Genetic-Ethnicity-Test/dp/B00TRLVKW0?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Other",
+      "ts": "2026-11-30T17:20:15.603Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51BjY7rY1+L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8098,22 +8118,6 @@
       "ts": "2026-11-20T07:01:03.710Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/815rqazNc9L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dr9pl7y8-stanley-quencher-h2-0-flow-state-tumbler-30-oz-hydrangea-han",
-      "asin": "B0DR9PL7Y8",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Hydrangea | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DR9PL7Y8?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-20T06:40:50.914Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51LJXeeaiVL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28379,6 +28383,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-20T06:20:56.458Z",
       "archivedAt": "2026-11-30T16:50:00.940Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dr9pl7y8-stanley-quencher-h2-0-flow-state-tumbler-30-oz-hydrangea-han",
+      "asin": "B0DR9PL7Y8",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Hydrangea | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DR9PL7Y8?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-20T06:40:50.914Z",
+      "archivedAt": "2026-11-30T17:30:00.396Z",
       "status": "archived"
     }
   ]
