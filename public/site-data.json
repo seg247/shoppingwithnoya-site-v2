@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:40:01.404Z",
+  "generatedAt": "2026-11-30T20:50:01.956Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -117,6 +117,26 @@
       "ts": "2026-11-30T15:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0B6JSFPLN-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fjzybcpz-owala-freesip-tumbler-stainless-steel-water-bottle-40-oz-ice",
+      "asin": "B0FJZYBCPZ",
+      "title": "Owala FreeSip Tumbler Stainless Steel Water Bottle 40 oz Iced Breeze | 2-in-1 Sip or Swig Spout | Leakproof | Cup Holder Friendly | Push-Button Lid | Side Handle | Triple-Wall Insulated : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0FJZYBCPZ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-11-30T20:40:49.529Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61h3ZvZvnlL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -399,11 +419,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61prnm43fBL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8098,22 +8114,6 @@
       "ts": "2026-11-20T11:00:44.330Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61eSEaiDTsL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0f3drvvvy-yankee-candle-silver-birch-scented-candle-22oz-large-jar-up-",
-      "asin": "B0F3DRVVVY",
-      "title": "Yankee Candle Silver Birch Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Giftable : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0F3DRVVVY?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-20T10:40:51.138Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71FtvYE75VL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28439,6 +28439,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-20T10:20:48.891Z",
       "archivedAt": "2026-11-30T20:10:02.047Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0f3drvvvy-yankee-candle-silver-birch-scented-candle-22oz-large-jar-up-",
+      "asin": "B0F3DRVVVY",
+      "title": "Yankee Candle Silver Birch Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Giftable : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0F3DRVVVY?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-20T10:40:51.138Z",
+      "archivedAt": "2026-11-30T20:50:01.956Z",
       "status": "archived"
     }
   ]
