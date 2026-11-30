@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T09:40:00.605Z",
+  "generatedAt": "2026-11-30T09:50:00.654Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -108,6 +108,26 @@
       "ts": "2026-11-30T07:38:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0DL7ZJ8PF-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0d9pd4s1c-hydro-flask-24-oz-wide-flex-straw-lid-stainless-steel-lime-h",
+      "asin": "B0D9PD4S1C",
+      "title": "Hydro Flask 24 Oz Wide Flex Straw Lid Stainless Steel Lime : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0D9PD4S1C?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-30T09:40:45.374Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51qhO8ILXIL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -370,11 +390,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81y0P92PBEL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8101,22 +8117,6 @@
       "ts": "2026-11-19T22:20:45.693Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81YzeftX3iL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0h41pldjm-sipaya-two-piece-sets-for-women-fall-2026-matching-lounge-se",
-      "asin": "B0H41PLDJM",
-      "title": "\udecd️Sipaya Two Piece Sets for Women Fall 2026 Matching Lounge Set Black L | Womens lounge set, long sleeve crewneck top, d",
-      "url": "https://www.amazon.com/dp/B0H41PLDJM?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-19T22:00:44.642Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71PEFPKE59L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28252,6 +28252,16 @@
       "category": "Fashion",
       "ts": "2026-11-19T21:40:38.457Z",
       "archivedAt": "2026-11-30T08:30:00.603Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0h41pldjm-sipaya-two-piece-sets-for-women-fall-2026-matching-lounge-se",
+      "asin": "B0H41PLDJM",
+      "title": "\udecd️Sipaya Two Piece Sets for Women Fall 2026 Matching Lounge Set Black L | Womens lounge set, long sleeve crewneck top, d",
+      "url": "https://www.amazon.com/dp/B0H41PLDJM?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-19T22:00:44.642Z",
+      "archivedAt": "2026-11-30T09:50:00.654Z",
       "status": "archived"
     }
   ]
