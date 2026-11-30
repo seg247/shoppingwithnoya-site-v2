@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:00:00.328Z",
+  "generatedAt": "2026-11-30T20:10:02.047Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -117,6 +117,26 @@
       "ts": "2026-11-30T15:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0B6JSFPLN-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0f3drh1hg-yankee-candle-macintosh-scented-candle-22oz-large-jar-up-to-",
+      "asin": "B0F3DRH1HG",
+      "title": "Yankee Candle Macintosh Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Giftable : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0F3DRH1HG?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-11-30T20:00:48.189Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71GmDqRrnzL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -399,11 +419,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51Rt3jfQdaL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8098,22 +8114,6 @@
       "ts": "2026-11-20T10:40:51.138Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71FtvYE75VL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0g77185jn-stanley-quencher-h2-0-flow-state-tumbler-14-oz-daffodil-hand",
-      "asin": "B0G77185JN",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Daffodil | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0G77185JN?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-20T10:20:48.891Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/518trdZjvbL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28429,6 +28429,16 @@
       "category": "Beauty",
       "ts": "2026-11-20T08:40:42.915Z",
       "archivedAt": "2026-11-30T19:10:02.143Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0g77185jn-stanley-quencher-h2-0-flow-state-tumbler-14-oz-daffodil-hand",
+      "asin": "B0G77185JN",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Daffodil | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0G77185JN?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-20T10:20:48.891Z",
+      "archivedAt": "2026-11-30T20:10:02.047Z",
       "status": "archived"
     }
   ]
