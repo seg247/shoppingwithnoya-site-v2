@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:40:01.696Z",
+  "generatedAt": "2026-11-30T12:50:01.510Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -108,6 +108,26 @@
       "ts": "2026-11-30T07:38:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0DL7ZJ8PF-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fhkpmh8z-women-s-kitten-heels-flip-flops-square-open-toe-2-inch-low-h",
+      "asin": "B0FHKPMH8Z",
+      "title": "\udecd️Women's Kitten Heels Flip Flops Square Open Toe 2 Inch Low Heels | kitten heel flatters legs Cross thong straps reliev",
+      "url": "https://www.amazon.com/dp/B0FHKPMH8Z?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-11-30T12:40:12.816Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71G4uuafq6L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -310,11 +330,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81ZANDtok+L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8089,22 +8105,6 @@
       "ts": "2026-11-19T23:20:31.324Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81Ki3Z1FL-L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0bbpj9trx-ferrero-collection-holiday-advent-calendar-2025-premium-asso",
-      "asin": "B0BBPJ9TRX",
-      "title": "\udecd️Ferrero Collection Holiday Advent Calendar 2025, Premium Assorted Christmas Chocolate Gift Box, 24 Piece, 9.1 oz",
-      "url": "https://www.amazon.com/dp/B0BBPJ9TRX?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-19T23:00:29.565Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81H2UWBPX8L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28270,6 +28270,16 @@
       "category": "Fashion",
       "ts": "2026-11-19T22:40:29.316Z",
       "archivedAt": "2026-11-30T12:30:01.831Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0bbpj9trx-ferrero-collection-holiday-advent-calendar-2025-premium-asso",
+      "asin": "B0BBPJ9TRX",
+      "title": "\udecd️Ferrero Collection Holiday Advent Calendar 2025, Premium Assorted Christmas Chocolate Gift Box, 24 Piece, 9.1 oz",
+      "url": "https://www.amazon.com/dp/B0BBPJ9TRX?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-19T23:00:29.565Z",
+      "archivedAt": "2026-11-30T12:50:01.510Z",
       "status": "archived"
     }
   ]
