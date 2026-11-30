@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T07:20:00.848Z",
+  "generatedAt": "2026-11-30T07:30:00.784Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -66,6 +66,47 @@
       "ts": "2026-11-30T07:03:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0FKGJYFC8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "manual-tula-24-7-moisture-hydrating-day-night-cream-classic-1-5-oz",
+      "asin": null,
+      "title": "TULA 24-7 Moisture Hydrating Day & Night Cream — Classic, 1.5 oz.",
+      "description": "BLACK FRIDAY FINDS — TULA 24-7 Moisture Hydrating Day & Night Cream, Classic 1.5 oz. jar. Lightweight face cream with prebiotics and hyaluronic acid. No code or subscription needed. Contains fragrance.",
+      "url": "https://mavely.app.link/oGXAeEdbr8b",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-11-30T07:27:00.000Z",
+      "type": "deal",
+      "imageUrl": "https://deals.shoppingwithnoya.com/images/tula-24-7-classic-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gpzqznv9-hydrojug-traveler-32oz-insulated-water-bottle-with-handle-ma",
+      "asin": "B0GPZQZNV9",
+      "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Marigold : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0GPZQZNV9?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-11-30T07:20:46.747Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/515IoEuGmLL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -368,11 +409,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61vH4zx4P9L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8083,38 +8120,6 @@
       "ts": "2026-11-19T20:40:18.228Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71fm7+WAt4L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dy2swv16-whoop-5-0-mg-screenless-fitness-health-sleep-wearable-12-mon",
-      "asin": "B0DY2SWV16",
-      "title": "\udecd️WHOOP 5.0/MG Screenless Fitness, Health, Sleep Wearable-12 Month Membership | Fitness Tracker, Sleep Tracker, Activity",
-      "url": "https://www.amazon.com/dp/B0DY2SWV16/ref=cmswrasglapiglidl_D7MA19PPNEQDRSXTT97N?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Sports & Fitness",
-      "ts": "2026-11-19T20:36:26.257Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71-Bc3KaY3L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dl72pk1p-apple-magic-mouse-white-multi-touch-surface",
-      "asin": "B0DL72PK1P",
-      "title": "\udecd️Apple Magic Mouse - White Multi-Touch Surface ​​​​​​​",
-      "url": "https://www.amazon.com/dp/B0DL72PK1P?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-19T18:40:46.619Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/516a630bNQL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28200,6 +28205,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-19T18:20:24.307Z",
       "archivedAt": "2026-11-30T07:10:02.051Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dy2swv16-whoop-5-0-mg-screenless-fitness-health-sleep-wearable-12-mon",
+      "asin": "B0DY2SWV16",
+      "title": "\udecd️WHOOP 5.0/MG Screenless Fitness, Health, Sleep Wearable-12 Month Membership | Fitness Tracker, Sleep Tracker, Activity",
+      "url": "https://www.amazon.com/dp/B0DY2SWV16/ref=cmswrasglapiglidl_D7MA19PPNEQDRSXTT97N?tag=noya0b-20",
+      "category": "Sports & Fitness",
+      "ts": "2026-11-19T20:36:26.257Z",
+      "archivedAt": "2026-11-30T07:30:00.784Z",
       "status": "archived"
     }
   ]
