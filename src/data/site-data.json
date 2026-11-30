@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T12:20:00.652Z",
+  "generatedAt": "2026-11-30T12:30:01.831Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -108,6 +108,26 @@
       "ts": "2026-11-30T07:38:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0DL7ZJ8PF-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0clhj6lc1-melissa-doug-wooden-pizza-food-truck-activity-center-53-pcs-",
+      "asin": "B0CLHJ6LC1",
+      "title": "\udecd️Melissa & Doug Wooden Pizza Food Truck Activity Center | 53 Pcs, Wooden Food Truck with Oven, Slicable Pretend Play Fo",
+      "url": "https://www.amazon.com/dp/B0CLHJ6LC1?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-30T12:20:17.702Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71XJKDmBC2L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -310,11 +330,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/718kGgYT5gL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8089,22 +8105,6 @@
       "ts": "2026-11-19T23:00:29.565Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81H2UWBPX8L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b09bdybmz1-herobiker-mens-thermal-underwear-set-skiing-winter-warm-base",
-      "asin": "B09BDYBMZ1",
-      "title": "\udecd️HEROBIKER Mens Thermal Underwear Set Skiing Winter Warm Base Layers Tight Long Johns Top and Bottom Set with Fleece Li",
-      "url": "https://www.amazon.com/dp/B09BDYBMZ1?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-19T22:40:29.316Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61OASYce0cL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28260,6 +28260,16 @@
       "category": "Fashion",
       "ts": "2026-11-19T22:20:45.693Z",
       "archivedAt": "2026-11-30T11:50:01.935Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b09bdybmz1-herobiker-mens-thermal-underwear-set-skiing-winter-warm-base",
+      "asin": "B09BDYBMZ1",
+      "title": "\udecd️HEROBIKER Mens Thermal Underwear Set Skiing Winter Warm Base Layers Tight Long Johns Top and Bottom Set with Fleece Li",
+      "url": "https://www.amazon.com/dp/B09BDYBMZ1?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-19T22:40:29.316Z",
+      "archivedAt": "2026-11-30T12:30:01.831Z",
       "status": "archived"
     }
   ]
