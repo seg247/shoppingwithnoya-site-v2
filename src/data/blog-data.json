@@ -4,15 +4,50 @@
       "date": "2026-11-30",
       "slug": "2026-11-30",
       "title": "🔥 Best Deals Today — November 30, 2026",
-      "intro": "Today's best online deals for Monday, November 30, 2026 — 10 hand-picked discounts across Beauty, Other, Electronics and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Monday, November 30, 2026 — 10 hand-picked discounts across Electronics, Other, Beauty and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
-        "Beauty",
-        "Other",
         "Electronics",
+        "Other",
+        "Beauty",
         "Gaming",
         "Home & Kitchen"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B0GR6BVYS5",
+            "slug": "apple-2026-macbook-neo-13-inch-laptop-with-a18-pro-chip-buil",
+            "title": "\udecd️Apple 2026 MacBook Neo 13-inch Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8",
+            "price": "$699.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61yHzuw8VBL.jpg",
+            "url": "https://www.amazon.com/dp/B0GR6BVYS5?tag=noya0b-20"
+          },
+          {
+            "asin": "B0GQJXR9MB",
+            "slug": "samsung-galaxy-tab-a11-kids-edition-128-gb-android-tablet-la",
+            "title": "Samsung Galaxy Tab A11+ Kids Edition, 128 GB Android Tablet, Large Display, Durable, Slim, Light, Long Battery Life, US Version, Red",
+            "price": "$249.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/712RO3PmRUL.jpg",
+            "url": "https://www.amazon.com/dp/B0GQJXR9MB?tag=noya0b-20"
+          },
+          {
+            "asin": "B0GRCK6PRL",
+            "slug": "apple-2026-macbook-neo-13-inch-laptop-with-a18-pro-chip-buil",
+            "title": "Apple 2026 MacBook Neo 13-inch Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB Unified Memory, 256GB SSD Storage; Silver with AppleCare+ (3 years)",
+            "price": "$754.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61kC6uWLjgL.jpg",
+            "url": "https://www.amazon.com/dp/B0GRCK6PRL?tag=noya0b-20"
+          }
+        ],
         "Gaming": [
           {
             "asin": "B0CJSY6961",
@@ -39,30 +74,6 @@
             "url": "https://www.amazon.com/dp/B0FJZYBCPZ?tag=noya0b-20"
           }
         ],
-        "Electronics": [
-          {
-            "asin": "B0GQJXR9MB",
-            "slug": "samsung-galaxy-tab-a11-kids-edition-128-gb-android-tablet-la",
-            "title": "Samsung Galaxy Tab A11+ Kids Edition, 128 GB Android Tablet, Large Display, Durable, Slim, Light, Long Battery Life, US Version, Red",
-            "price": "$249.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/712RO3PmRUL.jpg",
-            "url": "https://www.amazon.com/dp/B0GQJXR9MB?tag=noya0b-20"
-          },
-          {
-            "asin": "B0GRCK6PRL",
-            "slug": "apple-2026-macbook-neo-13-inch-laptop-with-a18-pro-chip-buil",
-            "title": "Apple 2026 MacBook Neo 13-inch Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB Unified Memory, 256GB SSD Storage; Silver with AppleCare+ (3 years)",
-            "price": "$754.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61kC6uWLjgL.jpg",
-            "url": "https://www.amazon.com/dp/B0GRCK6PRL?tag=noya0b-20"
-          }
-        ],
         "Beauty": [
           {
             "asin": "B0F3DRH1HG",
@@ -85,17 +96,6 @@
             "category": "Beauty",
             "imageUrl": "https://m.media-amazon.com/images/I/61uHYhyZWLL.jpg",
             "url": "https://www.amazon.com/dp/B0CTC25796/ref=cmswrasglapiglidl_ZCYW2FNK50Y0Y92FXZK1?tag=noya0b-20"
-          },
-          {
-            "asin": "B0DM3MQ1MH",
-            "slug": "lancme-gnifique-ultimate-recovery-serum-anti-aging-serum-169",
-            "title": "\udecd️Lancôme Génifique Ultimate Recovery Serum - Anti Aging Serum, 1.69 Fl Oz | Refillable Face Serum - Hyaluronic Acid & B",
-            "price": "$135.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/61VMPPvMDZL.jpg",
-            "url": "https://www.amazon.com/Lanc%C3%B4me-G%C3%A9nifique-Ultimate-Recovery-Serum/dp/B0DM3MQ1MH?tag=noya0b-20"
           }
         ],
         "Other": [
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0GR6BVYS5",
+          "slug": "apple-2026-macbook-neo-13-inch-laptop-with-a18-pro-chip-buil",
+          "title": "\udecd️Apple 2026 MacBook Neo 13-inch Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8",
+          "price": "$699.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/61yHzuw8VBL.jpg",
+          "url": "https://www.amazon.com/dp/B0GR6BVYS5?tag=noya0b-20"
+        },
         {
           "asin": "B0CJSY6961",
           "slug": "playstation-dualsense-wireless-controller-cobalt-blue",
@@ -233,27 +244,16 @@
           "category": "Electronics",
           "imageUrl": "https://m.media-amazon.com/images/I/61kC6uWLjgL.jpg",
           "url": "https://www.amazon.com/dp/B0GRCK6PRL?tag=noya0b-20"
-        },
-        {
-          "asin": "B0DM3MQ1MH",
-          "slug": "lancme-gnifique-ultimate-recovery-serum-anti-aging-serum-169",
-          "title": "\udecd️Lancôme Génifique Ultimate Recovery Serum - Anti Aging Serum, 1.69 Fl Oz | Refillable Face Serum - Hyaluronic Acid & B",
-          "price": "$135.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Beauty",
-          "imageUrl": "https://m.media-amazon.com/images/I/61VMPPvMDZL.jpg",
-          "url": "https://www.amazon.com/Lanc%C3%B4me-G%C3%A9nifique-Ultimate-Recovery-Serum/dp/B0DM3MQ1MH?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on November 30, 2026?",
-          "a": "The best deals today include \"PlayStation DualSense Wireless Controller - Cobalt Blue...\" and 9 other hand-picked discounts. Deals span Beauty, Other, Electronics and are updated daily."
+          "a": "The best deals today include \"\udecd️Apple 2026 MacBook Neo 13-inch Laptop with A18 Pro chip: B...\" and 9 other hand-picked discounts. Deals span Electronics, Other, Beauty and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
-          "a": "Today's deals include special prices across Beauty and more categories. All deals are hand-curated and updated daily."
+          "a": "Today's deals include special prices across Electronics and more categories. All deals are hand-curated and updated daily."
         },
         {
           "q": "Where can I find the best daily deals online?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-11-30T21:20:02.333Z",
-      "updatedAt": "2026-11-30T21:20:02.334Z"
+      "generatedAt": "2026-11-30T21:30:02.801Z",
+      "updatedAt": "2026-11-30T21:30:02.801Z"
     },
     {
       "date": "2026-11-29",
@@ -16402,5 +16402,5 @@
       "updatedAt": "2026-10-03T03:50:02.622Z"
     }
   ],
-  "generatedAt": "2026-11-30T21:20:02.339Z"
+  "generatedAt": "2026-11-30T21:30:02.807Z"
 }

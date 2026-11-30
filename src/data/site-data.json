@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T21:20:01.724Z",
+  "generatedAt": "2026-11-30T21:30:02.228Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -117,6 +117,26 @@
       "ts": "2026-11-30T15:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0B6JSFPLN-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gr6bvys5-apple-2026-macbook-neo-13-inch-laptop-with-a18-pro-chip-buil",
+      "asin": "B0GR6BVYS5",
+      "title": "\udecd️Apple 2026 MacBook Neo 13-inch Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8",
+      "url": "https://www.amazon.com/dp/B0GR6BVYS5?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-11-30T21:20:12.979Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61yHzuw8VBL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8102,22 +8122,6 @@
       "ts": "2026-11-20T11:20:46.837Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61WVDzMyTWL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0f1dgynh2-routine-wellness-hydrating-conditioning-hair-mask-8oz-unscen",
-      "asin": "B0F1DGYNH2",
-      "title": "Routine Wellness Hydrating & Conditioning Hair Mask, 8oz, Unscented | Repair Treatment for Dry, Damaged Hair, Moisturizes, Strengthens & Adds Volume, Color-Safe, All Hair Types : Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B0F1DGYNH2?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-20T11:00:44.330Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61eSEaiDTsL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28453,6 +28457,16 @@
       "category": "Beauty",
       "ts": "2026-11-20T10:40:51.138Z",
       "archivedAt": "2026-11-30T20:50:01.956Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0f1dgynh2-routine-wellness-hydrating-conditioning-hair-mask-8oz-unscen",
+      "asin": "B0F1DGYNH2",
+      "title": "Routine Wellness Hydrating & Conditioning Hair Mask, 8oz, Unscented | Repair Treatment for Dry, Damaged Hair, Moisturizes, Strengthens & Adds Volume, Color-Safe, All Hair Types : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B0F1DGYNH2?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-20T11:00:44.330Z",
+      "archivedAt": "2026-11-30T21:30:02.228Z",
       "status": "archived"
     }
   ]
