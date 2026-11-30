@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:20:01.865Z",
+  "generatedAt": "2026-11-30T16:30:01.955Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -117,6 +117,26 @@
       "ts": "2026-11-30T15:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0B6JSFPLN-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fj2trcwl-miele-guard-l1-cat-dog-bagged-canister-vacuum-for-hard-floor",
+      "asin": "B0FJ2TRCWL",
+      "title": "\udecd️Miele Guard L1 Cat & Dog Bagged Canister Vacuum for Hard Floors & Low-Med Carpet",
+      "url": "https://www.amazon.com/dp/B0FJ2TRCWL/ref=cmswrasglapigliNQ48S1YEE9EEDZ3QWA6G?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-30T16:20:15.965Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/619zMhYjyfL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -379,11 +399,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71YbDVLu+IL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8094,22 +8110,6 @@
       "ts": "2026-11-20T06:20:56.458Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61Sj4pDUruL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b09bf64j55-kvidio-bluetooth-headphones-wireless-over-ear-headsets-65h-p",
-      "asin": "B09BF64J55",
-      "title": "KVIDIO Bluetooth Headphones Wireless Over Ear Headsets 65H Playtime | Deep Bass, HiFi Stereo, Bluetooth 6.0, Microphone, Comfortable Fit, Foldable, Lightweight, Low Latency for Travel Home Office",
-      "url": "https://www.amazon.com/dp/B09BF64J55?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-20T05:41:02.122Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71Hx8b6HGbL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28355,6 +28355,16 @@
       "category": "Electronics",
       "ts": "2026-11-20T05:20:53.329Z",
       "archivedAt": "2026-11-30T16:09:59.704Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b09bf64j55-kvidio-bluetooth-headphones-wireless-over-ear-headsets-65h-p",
+      "asin": "B09BF64J55",
+      "title": "KVIDIO Bluetooth Headphones Wireless Over Ear Headsets 65H Playtime | Deep Bass, HiFi Stereo, Bluetooth 6.0, Microphone, Comfortable Fit, Foldable, Lightweight, Low Latency for Travel Home Office",
+      "url": "https://www.amazon.com/dp/B09BF64J55?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-20T05:41:02.122Z",
+      "archivedAt": "2026-11-30T16:30:01.955Z",
       "status": "archived"
     }
   ]
