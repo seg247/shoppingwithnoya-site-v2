@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T18:00:02.155Z",
+  "generatedAt": "2026-11-30T18:10:02.053Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -117,6 +117,26 @@
       "ts": "2026-11-30T15:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0B6JSFPLN-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0grck6prl-apple-2026-macbook-neo-13-inch-laptop-with-a18-pro-chip-buil",
+      "asin": "B0GRCK6PRL",
+      "title": "Apple 2026 MacBook Neo 13-inch Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB Unified Memory, 256GB SSD Storage; Silver with AppleCare+ (3 years)",
+      "url": "https://www.amazon.com/dp/B0GRCK6PRL?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-11-30T18:00:34.473Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61kC6uWLjgL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -419,11 +439,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/910OcKeMw1L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8102,22 +8118,6 @@
       "ts": "2026-11-20T08:00:52.751Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51YCAmWOwYL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0h832wgf9-google-pixel-11-pro-unlocked-smartphone-gemini-512-gb-obsidi",
-      "asin": "B0H832WGF9",
-      "title": "Google Pixel 11 Pro - Unlocked Smartphone, Gemini - 512 GB - Obsidian | Android, Gemini Intelligence, 30+ hour battery, 6.3\" Super Actua Display, Pixel HiLight, durable IP68 protection, 120x Zoom : Cell Phones & Accessories",
-      "url": "https://www.amazon.com/dp/B0H832WGF9?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-11-20T07:40:47.105Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71JsJOCSuTL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28393,6 +28393,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-20T06:40:50.914Z",
       "archivedAt": "2026-11-30T17:30:00.396Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0h832wgf9-google-pixel-11-pro-unlocked-smartphone-gemini-512-gb-obsidi",
+      "asin": "B0H832WGF9",
+      "title": "Google Pixel 11 Pro - Unlocked Smartphone, Gemini - 512 GB - Obsidian | Android, Gemini Intelligence, 30+ hour battery, 6.3\" Super Actua Display, Pixel HiLight, durable IP68 protection, 120x Zoom : Cell Phones & Accessories",
+      "url": "https://www.amazon.com/dp/B0H832WGF9?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-11-20T07:40:47.105Z",
+      "archivedAt": "2026-11-30T18:10:02.053Z",
       "status": "archived"
     }
   ]
