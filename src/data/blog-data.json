@@ -4,15 +4,50 @@
       "date": "2026-11-30",
       "slug": "2026-11-30",
       "title": "🔥 Best Deals Today — November 30, 2026",
-      "intro": "Today's best online deals for Monday, November 30, 2026 — 10 hand-picked discounts across Home & Kitchen, Other, Fashion and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Monday, November 30, 2026 — 10 hand-picked discounts across Other, Home & Kitchen, Fashion and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
-        "Home & Kitchen",
         "Other",
+        "Home & Kitchen",
         "Fashion",
         "Pet Supplies",
         "Electronics"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B0CCSXH5PV",
+            "slug": "dynacraft-cocomelon-clock-ride-on",
+            "title": "\udecd️Dynacraft Cocomelon Clock Ride-On",
+            "price": "$69.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/81lrq+NZyuL.jpg",
+            "url": "https://www.amazon.com/dp/B0CCSXH5PV?tag=noya0b-20"
+          },
+          {
+            "asin": "B0CLHJ6LC1",
+            "slug": "melissa-doug-wooden-pizza-food-truck-activity-center-53-pcs",
+            "title": "\udecd️Melissa & Doug Wooden Pizza Food Truck Activity Center | 53 Pcs, Wooden Food Truck with Oven, Slicable Pretend Play Fo",
+            "price": "$197.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71XJKDmBC2L.jpg",
+            "url": "https://www.amazon.com/dp/B0CLHJ6LC1?tag=noya0b-20"
+          },
+          {
+            "asin": "B0DWTD2D4M",
+            "slug": "jbl-tour-one-m3-smart-tx-wireless-over-ear-mocha-adaptive-no",
+            "title": "JBL Tour One M3 Smart Tx - Wireless over-ear (Mocha) | Adaptive Noise Cancelling, 70 hours (40hrs with ANC on), Hi-Res Audio (3.5mm or USB-C), Spatial 360 sound with Head Tracking",
+            "price": "$129.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71TpbBQozzL.jpg",
+            "url": "https://www.amazon.com/dp/B0DWTD2D4M?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B09WNG8RFY",
@@ -61,41 +96,6 @@
             "url": "https://www.amazon.com/dp/B0FHKPMH8Z?tag=noya0b-20"
           }
         ],
-        "Other": [
-          {
-            "asin": "B0CLHJ6LC1",
-            "slug": "melissa-doug-wooden-pizza-food-truck-activity-center-53-pcs",
-            "title": "\udecd️Melissa & Doug Wooden Pizza Food Truck Activity Center | 53 Pcs, Wooden Food Truck with Oven, Slicable Pretend Play Fo",
-            "price": "$197.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71XJKDmBC2L.jpg",
-            "url": "https://www.amazon.com/dp/B0CLHJ6LC1?tag=noya0b-20"
-          },
-          {
-            "asin": "B0DWTD2D4M",
-            "slug": "jbl-tour-one-m3-smart-tx-wireless-over-ear-mocha-adaptive-no",
-            "title": "JBL Tour One M3 Smart Tx - Wireless over-ear (Mocha) | Adaptive Noise Cancelling, 70 hours (40hrs with ANC on), Hi-Res Audio (3.5mm or USB-C), Spatial 360 sound with Head Tracking",
-            "price": "$129.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71TpbBQozzL.jpg",
-            "url": "https://www.amazon.com/dp/B0DWTD2D4M?tag=noya0b-20"
-          },
-          {
-            "asin": "B0F2K27LJ8",
-            "slug": "heydude-mens-wally-canvas-slip-on-loafer-canvas-black-oyster",
-            "title": "HEYDUDE Men's Wally Canvas Slip On Loafer, Canvas Black Oyster Size 8 | Breathable Textile Upper, Elastic Laces, Cushioned Ankle Collar, Removable Foam Insole, Flexible EVA Outsole, Travel Ready | Loafers & Slip-Ons",
-            "price": "$42.74",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71+yPxZfZwL.jpg",
-            "url": "https://www.amazon.com/dp/B0F2K27LJ8?tag=noya0b-20"
-          }
-        ],
         "Electronics": [
           {
             "asin": "B0BBYF2SXX",
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0CCSXH5PV",
+          "slug": "dynacraft-cocomelon-clock-ride-on",
+          "title": "\udecd️Dynacraft Cocomelon Clock Ride-On",
+          "price": "$69.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/81lrq+NZyuL.jpg",
+          "url": "https://www.amazon.com/dp/B0CCSXH5PV?tag=noya0b-20"
+        },
         {
           "asin": "B09WNG8RFY",
           "slug": "kitchenaid-ksmsia-shave-ice-attachment-for-kitchenaid-stand",
@@ -233,27 +244,16 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/61hv26Li8nL.jpg",
           "url": "https://www.amazon.com/dp/B0DRJXS24J?tag=noya0b-20"
-        },
-        {
-          "asin": "B0F2K27LJ8",
-          "slug": "heydude-mens-wally-canvas-slip-on-loafer-canvas-black-oyster",
-          "title": "HEYDUDE Men's Wally Canvas Slip On Loafer, Canvas Black Oyster Size 8 | Breathable Textile Upper, Elastic Laces, Cushioned Ankle Collar, Removable Foam Insole, Flexible EVA Outsole, Travel Ready | Loafers & Slip-Ons",
-          "price": "$42.74",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/71+yPxZfZwL.jpg",
-          "url": "https://www.amazon.com/dp/B0F2K27LJ8?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on November 30, 2026?",
-          "a": "The best deals today include \"\udecd️KitchenAid KSMSIA Shave Ice Attachment for KitchenAid Stan...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Fashion and are updated daily."
+          "a": "The best deals today include \"\udecd️Dynacraft Cocomelon Clock Ride-On...\" and 9 other hand-picked discounts. Deals span Other, Home & Kitchen, Fashion and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
-          "a": "Today's deals include special prices across Home & Kitchen and more categories. All deals are hand-curated and updated daily."
+          "a": "Today's deals include special prices across Other and more categories. All deals are hand-curated and updated daily."
         },
         {
           "q": "Where can I find the best daily deals online?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-11-30T13:20:00.971Z",
-      "updatedAt": "2026-11-30T13:20:00.971Z"
+      "generatedAt": "2026-11-30T13:30:01.309Z",
+      "updatedAt": "2026-11-30T13:30:01.309Z"
     },
     {
       "date": "2026-11-29",
@@ -16402,5 +16402,5 @@
       "updatedAt": "2026-10-03T03:50:02.622Z"
     }
   ],
-  "generatedAt": "2026-11-30T13:20:00.976Z"
+  "generatedAt": "2026-11-30T13:30:01.315Z"
 }

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T13:20:00.409Z",
+  "generatedAt": "2026-11-30T13:30:01.467Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -85,11 +85,7 @@
       "imageUrl": "https://deals.shoppingwithnoya.com/images/tula-24-7-classic-feed-black-friday.png",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -104,6 +100,26 @@
       "ts": "2026-11-30T07:38:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0DL7ZJ8PF-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0ccsxh5pv-dynacraft-cocomelon-clock-ride-on",
+      "asin": "B0CCSXH5PV",
+      "title": "\udecd️Dynacraft Cocomelon Clock Ride-On",
+      "url": "https://www.amazon.com/dp/B0CCSXH5PV?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-30T13:20:12.436Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81lrq+NZyuL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -326,11 +342,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/515IoEuGmLL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8089,22 +8101,6 @@
       "ts": "2026-11-20T00:01:25.572Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81TFE34Bk9L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0ghb4z9tr-play-doh-50-pack-refill-color-sticks-bulk-prizes-favors-asso",
-      "asin": "B0GHB4Z9TR",
-      "title": "\udecd️Play-Doh 50-Pack Refill Color Sticks, Bulk Prizes & Favors, Assorted Colors, 1 Ounce Each, Individually Wrapped",
-      "url": "https://www.amazon.com/dp/B0GHB4Z9TR?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Toys & Kids",
-      "ts": "2026-11-19T23:40:29.307Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81onPJSOveL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28290,6 +28286,16 @@
       "category": "Toys & Kids",
       "ts": "2026-11-19T23:20:31.324Z",
       "archivedAt": "2026-11-30T13:10:00.468Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0ghb4z9tr-play-doh-50-pack-refill-color-sticks-bulk-prizes-favors-asso",
+      "asin": "B0GHB4Z9TR",
+      "title": "\udecd️Play-Doh 50-Pack Refill Color Sticks, Bulk Prizes & Favors, Assorted Colors, 1 Ounce Each, Individually Wrapped",
+      "url": "https://www.amazon.com/dp/B0GHB4Z9TR?tag=noya0b-20",
+      "category": "Toys & Kids",
+      "ts": "2026-11-19T23:40:29.307Z",
+      "archivedAt": "2026-11-30T13:30:01.467Z",
       "status": "archived"
     }
   ]
