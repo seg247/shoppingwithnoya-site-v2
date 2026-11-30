@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:00:02.207Z",
+  "generatedAt": "2026-11-30T16:09:59.704Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -117,6 +117,26 @@
       "ts": "2026-11-30T15:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0B6JSFPLN-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b08c1djnr2-ninja-foodi-personal-blender-and-smoothie-maker-1200pw-ss101",
+      "asin": "B08C1DJNR2",
+      "title": "\udecd️Ninja Foodi Personal Blender and Smoothie Maker, 1200PW, SS101 | smartTORQUE motor, Smooth nutrient extractor, (2) 24-",
+      "url": "https://www.amazon.com/dp/B08C1DJNR2/ref=cmswrasglapaglidl_QGX4WGQ5WAH54BWXRF8R?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-30T16:00:13.449Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81OzoiHGV3S.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8090,22 +8110,6 @@
       "ts": "2026-11-20T05:41:02.122Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71Hx8b6HGbL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b09cmv7yvj-vanmass-car-phone-holder-2026-ultimate-true-military-grade-u",
-      "asin": "B09CMV7YVJ",
-      "title": "VANMASS Car Phone Holder 2026 Ultimate True Military-Grade【Upgraded Strongest Suction & Clip】 Truck Windshield Dashboard Vent Cell Phone Speaker Mounts for iPhone 18 Pro Max 17 16 15 14 Android : Cell Phones & Accessories",
-      "url": "https://www.amazon.com/dp/B09CMV7YVJ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-20T05:20:53.329Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/714EBVPFQwL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28341,6 +28345,16 @@
       "category": "Beauty",
       "ts": "2026-11-20T04:40:47.113Z",
       "archivedAt": "2026-11-30T15:40:00.443Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b09cmv7yvj-vanmass-car-phone-holder-2026-ultimate-true-military-grade-u",
+      "asin": "B09CMV7YVJ",
+      "title": "VANMASS Car Phone Holder 2026 Ultimate True Military-Grade【Upgraded Strongest Suction & Clip】 Truck Windshield Dashboard Vent Cell Phone Speaker Mounts for iPhone 18 Pro Max 17 16 15 14 Android : Cell Phones & Accessories",
+      "url": "https://www.amazon.com/dp/B09CMV7YVJ?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-20T05:20:53.329Z",
+      "archivedAt": "2026-11-30T16:09:59.704Z",
       "status": "archived"
     }
   ]
