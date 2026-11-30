@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T16:40:00.441Z",
+  "generatedAt": "2026-11-30T16:50:00.940Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -117,6 +117,26 @@
       "ts": "2026-11-30T15:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0B6JSFPLN-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cz5thl73-bounty-essentials-select-a-size-paper-towels-6-double-rolls-",
+      "asin": "B0CZ5THL73",
+      "title": "\udecd️Bounty Essentials Select-A-Size Paper Towels, 6 Double Rolls, White, 108 Sheets Per Roll",
+      "url": "https://www.amazon.com/dp/B0CZ5THL73/ref=cmswrasglapigliFTN1RCXQDX668X5BPXQW?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Cleaning Supplies",
+      "ts": "2026-11-30T16:40:16.328Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71T45lqe3zL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8094,22 +8114,6 @@
       "ts": "2026-11-20T06:40:50.914Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51LJXeeaiVL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dyrr79gj-stanley-quencher-h2-0-tumbler-with-handle-and-straw-30-oz-fl",
-      "asin": "B0DYRR79GJ",
-      "title": "STANLEY Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free | Fluted Wisteria Shine : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DYRR79GJ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-20T06:20:56.458Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61Sj4pDUruL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28365,6 +28369,16 @@
       "category": "Electronics",
       "ts": "2026-11-20T05:41:02.122Z",
       "archivedAt": "2026-11-30T16:30:01.955Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dyrr79gj-stanley-quencher-h2-0-tumbler-with-handle-and-straw-30-oz-fl",
+      "asin": "B0DYRR79GJ",
+      "title": "STANLEY Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free | Fluted Wisteria Shine : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DYRR79GJ?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-20T06:20:56.458Z",
+      "archivedAt": "2026-11-30T16:50:00.940Z",
       "status": "archived"
     }
   ]
