@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-30T20:20:02.151Z",
+  "generatedAt": "2026-11-30T20:30:01.530Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -117,6 +117,26 @@
       "ts": "2026-11-30T15:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0B6JSFPLN-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gqjxr9mb-samsung-galaxy-tab-a11-kids-edition-128-gb-android-tablet-la",
+      "asin": "B0GQJXR9MB",
+      "title": "Samsung Galaxy Tab A11+ Kids Edition, 128 GB Android Tablet, Large Display, Durable, Slim, Light, Long Battery Life, US Version, Red",
+      "url": "https://www.amazon.com/dp/B0GQJXR9MB?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-11-30T20:20:48.095Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/712RO3PmRUL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -399,11 +419,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71Vp-qsVmvL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -3920,22 +3936,6 @@
       "ts": "2026-11-26T07:20:53.757Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71Dh0X7uSQL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gqjxr9mb-samsung-galaxy-tab-a11-kids-edition-128-gb-android-tablet-la",
-      "asin": "B0GQJXR9MB",
-      "title": "Samsung Galaxy Tab A11+ Kids Edition, 128 GB Android Tablet, Large Display, Durable, Slim, Light, Long Battery Life, US Version, Red",
-      "url": "https://www.amazon.com/dp/B0GQJXR9MB?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-26T06:41:11.096Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/712RO3PmRUL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
