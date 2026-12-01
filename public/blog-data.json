@@ -4,16 +4,51 @@
       "date": "2026-12-01",
       "slug": "2026-12-01",
       "title": "🔥 Best Deals Today — December 1, 2026",
-      "intro": "Today's best online deals for Tuesday, December 1, 2026 — 10 hand-picked discounts across Fashion, Home & Kitchen, Electronics and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Tuesday, December 1, 2026 — 10 hand-picked discounts across Electronics, Fashion, Home & Kitchen and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
+        "Electronics",
         "Fashion",
         "Home & Kitchen",
-        "Electronics",
         "Men's Fashion",
         "Women's Fashion",
         "Grocery & Food"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B0CZPLV566",
+            "slug": "beats-solo-4-on-ear-headphones-50-hours-battery-life-matte-b",
+            "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
+            "price": "$99.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/515FE+S4yLL.jpg",
+            "url": "https://www.amazon.com/dp/B0CZPLV566?tag=noya0b-20"
+          },
+          {
+            "asin": "B0FNBPPB8W",
+            "slug": "beats-studio-pro-bluetooth-noise-cancelling-headphones-with",
+            "title": "Beats Studio Pro Bluetooth Noise Cancelling Headphones with Apple 20W USB-C Power Adapter - Sand Gray",
+            "price": "$164.94",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61OmzBO+KQL.jpg",
+            "url": "https://www.amazon.com/dp/B0FNBPPB8W?tag=noya0b-20"
+          },
+          {
+            "asin": "B0HGKXYKC5",
+            "slug": "assistrust-sound-bar-with-subwoofer-110w-sound-bar-for-smart",
+            "title": "\udecd️Assistrust Sound Bar with Subwoofer, 110W Sound Bar for Smart TV with Adjustable Deep Bass, Bluetooth Soundbar, Suppor",
+            "price": "$299.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/71OnG62-lyL.jpg",
+            "url": "https://www.amazon.com/dp/B0HGKXYKC5/ref=cmswrasglapiglidl_S0CE6VMMA43A43W8FW8Q?tag=noya0b-20"
+          }
+        ],
         "Men's Fashion": [
           {
             "asin": "B0DJ3KM8FD",
@@ -49,17 +84,6 @@
             "category": "Fashion",
             "imageUrl": "https://m.media-amazon.com/images/I/71rAIqpXjmL.jpg",
             "url": "https://www.amazon.com/dp/B0H4PDQHJZ/ref=cmswrasglapiglidl_N99YCB7Q6FPJN7CMPRZE?tag=noya0b-20"
-          },
-          {
-            "asin": "B0GXGPP5VC",
-            "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-night-fatigue-x-sm",
-            "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Night Fatigue, X-Small at Amazon Men’s Clothing store",
-            "price": "$44.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/71GhQg5CqyL.jpg",
-            "url": "https://www.amazon.com/dp/B0GXGPP5VC?tag=noya0b-20"
           }
         ],
         "Women's Fashion": [
@@ -99,30 +123,6 @@
             "url": "https://www.amazon.com/dp/B0BQD8X462?tag=noya0b-20"
           }
         ],
-        "Electronics": [
-          {
-            "asin": "B0FNBPPB8W",
-            "slug": "beats-studio-pro-bluetooth-noise-cancelling-headphones-with",
-            "title": "Beats Studio Pro Bluetooth Noise Cancelling Headphones with Apple 20W USB-C Power Adapter - Sand Gray",
-            "price": "$164.94",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61OmzBO+KQL.jpg",
-            "url": "https://www.amazon.com/dp/B0FNBPPB8W?tag=noya0b-20"
-          },
-          {
-            "asin": "B0HGKXYKC5",
-            "slug": "assistrust-sound-bar-with-subwoofer-110w-sound-bar-for-smart",
-            "title": "\udecd️Assistrust Sound Bar with Subwoofer, 110W Sound Bar for Smart TV with Adjustable Deep Bass, Bluetooth Soundbar, Suppor",
-            "price": "$299.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/71OnG62-lyL.jpg",
-            "url": "https://www.amazon.com/dp/B0HGKXYKC5/ref=cmswrasglapiglidl_S0CE6VMMA43A43W8FW8Q?tag=noya0b-20"
-          }
-        ],
         "Grocery & Food": [
           {
             "asin": "B0GJG3JFXF",
@@ -138,6 +138,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0CZPLV566",
+          "slug": "beats-solo-4-on-ear-headphones-50-hours-battery-life-matte-b",
+          "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
+          "price": "$99.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/515FE+S4yLL.jpg",
+          "url": "https://www.amazon.com/dp/B0CZPLV566?tag=noya0b-20"
+        },
         {
           "asin": "B0DJ3KM8FD",
           "slug": "shinola-detroit-mens-lightning-bolt-keeper-belt-deep-brown-b",
@@ -236,27 +247,16 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/71+Dl8KNQgL.jpg",
           "url": "https://www.amazon.com/dp/B0BQD8X462?tag=noya0b-20"
-        },
-        {
-          "asin": "B0GXGPP5VC",
-          "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-night-fatigue-x-sm",
-          "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Night Fatigue, X-Small at Amazon Men’s Clothing store",
-          "price": "$44.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/71GhQg5CqyL.jpg",
-          "url": "https://www.amazon.com/dp/B0GXGPP5VC?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 1, 2026?",
-          "a": "The best deals today include \"Shinola Detroit Men's Lightning Bolt Keeper Belt Deep Brown ...\" and 9 other hand-picked discounts. Deals span Fashion, Home & Kitchen, Electronics and are updated daily."
+          "a": "The best deals today include \"Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matt...\" and 9 other hand-picked discounts. Deals span Electronics, Fashion, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
-          "a": "Today's deals include special prices across Fashion and more categories. All deals are hand-curated and updated daily."
+          "a": "Today's deals include special prices across Electronics and more categories. All deals are hand-curated and updated daily."
         },
         {
           "q": "Where can I find the best daily deals online?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-01T23:40:04.892Z",
-      "updatedAt": "2026-12-01T23:40:04.892Z"
+      "generatedAt": "2026-12-01T23:50:03.719Z",
+      "updatedAt": "2026-12-01T23:50:03.719Z"
     },
     {
       "date": "2026-11-30",
@@ -16405,5 +16405,5 @@
       "updatedAt": "2026-10-04T03:50:01.978Z"
     }
   ],
-  "generatedAt": "2026-12-01T23:40:04.897Z"
+  "generatedAt": "2026-12-01T23:50:03.724Z"
 }
