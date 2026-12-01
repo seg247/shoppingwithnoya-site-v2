@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T06:40:04.970Z",
+  "generatedAt": "2026-12-01T06:50:03.747Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -120,6 +120,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b01l8jjllk-hanes-men-s-ecosmart-sweatshirt-navy-large-at-amazon-men-s-c",
+      "asin": "B01L8JJLLK",
+      "title": "Hanes Men's EcoSmart Sweatshirt, Navy, Large at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B01L8JJLLK?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Baby Products",
+      "ts": "2026-12-01T06:41:06.433Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71ukKld6F1L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -455,11 +475,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71Jcnl6q4PL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8094,22 +8110,6 @@
       "ts": "2026-11-20T18:20:37.737Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81bhcIHjdlL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0csh9blkf-sperry-women-s-torrent-lace-up-snow-boot-black-leather-9",
-      "asin": "B0CSH9BLKF",
-      "title": "\udecd️Sperry Women's Torrent Lace Up Snow Boot, Black Leather, 9",
-      "url": "https://www.amazon.com/dp/B0CSH9BLKF?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-20T18:00:47.693Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61o1R4dj7EL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28545,6 +28545,16 @@
       "category": "Cleaning Supplies",
       "ts": "2026-11-20T17:20:32.726Z",
       "archivedAt": "2026-12-01T06:30:04.709Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0csh9blkf-sperry-women-s-torrent-lace-up-snow-boot-black-leather-9",
+      "asin": "B0CSH9BLKF",
+      "title": "\udecd️Sperry Women's Torrent Lace Up Snow Boot, Black Leather, 9",
+      "url": "https://www.amazon.com/dp/B0CSH9BLKF?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-20T18:00:47.693Z",
+      "archivedAt": "2026-12-01T06:50:03.747Z",
       "status": "archived"
     }
   ]
