@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T12:00:04.412Z",
+  "generatedAt": "2026-12-01T12:10:04.499Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -120,6 +120,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gxh1sfz2-carhartt-men-s-paxton-logo-graphic-sweatshirt-malt-small-at-",
+      "asin": "B0GXH1SFZ2",
+      "title": "Carhartt Men's Paxton Logo Graphic Sweatshirt, Malt, Small at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B0GXH1SFZ2?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-01T12:01:18.283Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71Q6c7Z9XPL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -435,11 +455,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61Jgoj4Sc+L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-21T04:20:51.224Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61nyN4vPmZL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dzzwmb2l-asus-rog-strix-g16-2025-gaming-laptop-16-fhd-16-10-165hz-3ms",
-      "asin": "B0DZZWMB2L",
-      "title": "ASUS ROG Strix G16 (2025) Gaming Laptop, 16” FHD+ 16:10 165Hz/3ms, NVIDIA® GeForce RTX™ 5060, Intel® Core™ i7 Processor 14650HX, 16GB DDR5, 1TB Gen 4 SSD, Wi-Fi 7, Windows 11 Home, G615JMR-AS74",
-      "url": "https://www.amazon.com/dp/B0DZZWMB2L?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-21T04:00:44.984Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81n1T4CYfmL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28621,6 +28621,16 @@
       "category": "Fashion",
       "ts": "2026-11-21T03:20:29.842Z",
       "archivedAt": "2026-12-01T11:50:05.055Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dzzwmb2l-asus-rog-strix-g16-2025-gaming-laptop-16-fhd-16-10-165hz-3ms",
+      "asin": "B0DZZWMB2L",
+      "title": "ASUS ROG Strix G16 (2025) Gaming Laptop, 16” FHD+ 16:10 165Hz/3ms, NVIDIA® GeForce RTX™ 5060, Intel® Core™ i7 Processor 14650HX, 16GB DDR5, 1TB Gen 4 SSD, Wi-Fi 7, Windows 11 Home, G615JMR-AS74",
+      "url": "https://www.amazon.com/dp/B0DZZWMB2L?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-21T04:00:44.984Z",
+      "archivedAt": "2026-12-01T12:10:04.499Z",
       "status": "archived"
     }
   ]
