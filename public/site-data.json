@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T18:40:03.467Z",
+  "generatedAt": "2026-12-01T18:50:04.662Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -134,6 +134,26 @@
       "ts": "2026-12-01T14:50:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07CSKGLMM-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fxy6pgkp-raw-sugar-scalp-restore-bundle-shampoo-conditioner-hair-mask",
+      "asin": "B0FXY6PGKP",
+      "title": "Raw Sugar Scalp Restore Bundle, Shampoo, Conditioner, Hair Mask & Massager | Removes Build-Up, Hydrates & Softens, Hair Care with Jojoba Oil, Aloe & Niacinamide, Formulated without Sulfates & Parabens : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B0FXY6PGKP?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-01T18:40:52.231Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/710ruz2vbbL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -476,11 +496,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81MLnyi0-2L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8099,22 +8115,6 @@
       "ts": "2026-11-21T13:20:20.253Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81-hRjOqANL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b000von5js-tous-gold-eau-de-parfum-for-women-floral-fruity-fragrance-3-",
-      "asin": "B000VON5JS",
-      "title": "TOUS Gold Eau de Parfum for Women, Floral Fruity Fragrance, 3 Fl Oz | Luxurious & Feminine Fragrance Spray with Orange Blossom, Rose & White Musk, Elegant Scent for Everyday Wear, Gift for Women : Tous: Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B000VON5JS?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Luxury Beauty",
-      "ts": "2026-11-21T12:00:40.871Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61KCblioADL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28730,6 +28730,16 @@
       "category": "Beauty",
       "ts": "2026-11-21T12:00:39.063Z",
       "archivedAt": "2026-12-01T17:50:03.869Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b000von5js-tous-gold-eau-de-parfum-for-women-floral-fruity-fragrance-3-",
+      "asin": "B000VON5JS",
+      "title": "TOUS Gold Eau de Parfum for Women, Floral Fruity Fragrance, 3 Fl Oz | Luxurious & Feminine Fragrance Spray with Orange Blossom, Rose & White Musk, Elegant Scent for Everyday Wear, Gift for Women : Tous: Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B000VON5JS?tag=noya0b-20",
+      "category": "Luxury Beauty",
+      "ts": "2026-11-21T12:00:40.871Z",
+      "archivedAt": "2026-12-01T18:50:04.662Z",
       "status": "archived"
     }
   ]
