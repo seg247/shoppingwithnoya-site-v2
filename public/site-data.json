@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T17:40:03.781Z",
+  "generatedAt": "2026-12-01T17:50:03.869Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -134,6 +134,26 @@
       "ts": "2026-12-01T14:50:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07CSKGLMM-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dsgjcs47-shark-cryoglow-led-face-mask-red-light-therapy-under-eye-coo",
+      "asin": "B0DSGJCS47",
+      "title": "Shark CryoGlow LED Face Mask, Red Light Therapy, Under-Eye Cooling, FW312 | Red, Blue & Deep Infrared Light, Skincare Device for Fine Lines & Acne, Clinically Tested & FDA-Cleared, 4 Modes, Blue Frost​ : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B0DSGJCS47?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-01T17:41:03.272Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71JGSsBihcL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -496,11 +516,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81PijUuP83L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8103,22 +8119,6 @@
       "ts": "2026-11-21T12:00:40.871Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61KCblioADL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b00tx9hdhw-kollagen-intensiv-anti-aging-wrinkle-cream-daily-moisturizer",
-      "asin": "B00TX9HDHW",
-      "title": "kollagen intensiv Anti-Aging Wrinkle Cream/Daily Moisturizer, 2 Ounce : Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B00TX9HDHW?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-21T12:00:39.063Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/715V8dST4SL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28724,6 +28724,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-21T11:40:45.278Z",
       "archivedAt": "2026-12-01T17:30:03.444Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b00tx9hdhw-kollagen-intensiv-anti-aging-wrinkle-cream-daily-moisturizer",
+      "asin": "B00TX9HDHW",
+      "title": "kollagen intensiv Anti-Aging Wrinkle Cream/Daily Moisturizer, 2 Ounce : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B00TX9HDHW?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-21T12:00:39.063Z",
+      "archivedAt": "2026-12-01T17:50:03.869Z",
       "status": "archived"
     }
   ]
