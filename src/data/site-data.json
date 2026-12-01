@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:00:05.775Z",
+  "generatedAt": "2026-12-01T19:10:03.604Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -134,6 +134,26 @@
       "ts": "2026-12-01T14:50:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07CSKGLMM-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cwkfdpr7-xyiyi-black-vintage-washed-distressed-baseball-cap-adjustabl",
+      "asin": "B0CWKFDPR7",
+      "title": "\udecd️XYIYI Black Vintage Washed Distressed Baseball Cap Adjustable Cotton Dad Hat Fathers Day Birthday Gifts",
+      "url": "https://www.amazon.com/dp/B0CWKFDPR7/ref=cmswrasglapiglidl_FDAF4DWQCKSKXV8GBWDP?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Sports & Fitness",
+      "ts": "2026-12-01T19:00:17.193Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61UUw4pJf+L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -476,11 +496,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61WsHN56rAL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8099,22 +8115,6 @@
       "ts": "2026-11-21T13:40:41.502Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81VrmGXhZKL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b09zzshw1d-tommy-hilfiger-men-s-signature-baseball-cap-apple-red",
-      "asin": "B09ZZSHW1D",
-      "title": "\udecd️Tommy Hilfiger Men's Signature Baseball Cap Apple Red",
-      "url": "https://www.amazon.com/gp/product/B09ZZSHW1D?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Sports & Fitness",
-      "ts": "2026-11-21T13:20:20.253Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81-hRjOqANL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28740,6 +28740,16 @@
       "category": "Luxury Beauty",
       "ts": "2026-11-21T12:00:40.871Z",
       "archivedAt": "2026-12-01T18:50:04.662Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b09zzshw1d-tommy-hilfiger-men-s-signature-baseball-cap-apple-red",
+      "asin": "B09ZZSHW1D",
+      "title": "\udecd️Tommy Hilfiger Men's Signature Baseball Cap Apple Red",
+      "url": "https://www.amazon.com/gp/product/B09ZZSHW1D?tag=noya0b-20",
+      "category": "Sports & Fitness",
+      "ts": "2026-11-21T13:20:20.253Z",
+      "archivedAt": "2026-12-01T19:10:03.604Z",
       "status": "archived"
     }
   ]
