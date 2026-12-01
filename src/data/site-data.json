@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T08:00:04.678Z",
+  "generatedAt": "2026-12-01T08:10:04.928Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -120,6 +120,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b09743f8p6-elden-ring-playstation-5",
+      "asin": "B09743F8P6",
+      "title": "Elden Ring (PlayStation 5)",
+      "url": "https://www.amazon.com/dp/B09743F8P6?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Gaming",
+      "ts": "2026-12-01T08:01:17.295Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81h2WhI4dtL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -455,11 +475,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/618M3qVqQ6L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8094,22 +8110,6 @@
       "ts": "2026-11-20T20:20:44.032Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71vjCuLPVRL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fk1kgqfk-modern-moments-by-gerber-unisex-baby-4-pack-henley-top-and-p",
-      "asin": "B0FK1KGQFK",
-      "title": "\udecd️Modern Moments by Gerber Unisex Baby 4-Pack Henley Top and Pants Set, Gray, 0-3 Months",
-      "url": "https://www.amazon.com/dp/B0FK1KGQFK?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Toys & Kids",
-      "ts": "2026-11-20T19:40:30.535Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81AF+aupK8L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28565,6 +28565,16 @@
       "category": "Other",
       "ts": "2026-11-20T18:41:10.333Z",
       "archivedAt": "2026-12-01T07:50:03.902Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fk1kgqfk-modern-moments-by-gerber-unisex-baby-4-pack-henley-top-and-p",
+      "asin": "B0FK1KGQFK",
+      "title": "\udecd️Modern Moments by Gerber Unisex Baby 4-Pack Henley Top and Pants Set, Gray, 0-3 Months",
+      "url": "https://www.amazon.com/dp/B0FK1KGQFK?tag=noya0b-20",
+      "category": "Toys & Kids",
+      "ts": "2026-11-20T19:40:30.535Z",
+      "archivedAt": "2026-12-01T08:10:04.928Z",
       "status": "archived"
     }
   ]
