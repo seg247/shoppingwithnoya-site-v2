@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T04:00:02.288Z",
+  "generatedAt": "2026-12-01T04:10:01.430Z",
   "total": 500,
   "activeTotal": 495,
   "posts": [
@@ -120,6 +120,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0142t7250-dr-infrared-heater-dr-968h-indoor-portable-space-heater-with",
+      "asin": "B0142T7250",
+      "title": "Dr. Infrared Heater DR-968H Indoor Portable Space Heater with Humidifier, 1500-Watt, Cherry : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0142T7250?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-01T04:01:13.264Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81x+FF6Q6iL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -455,11 +475,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61hjxJ+kjrL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8110,22 +8126,6 @@
         "tone": "coupon"
       },
       "feedStatus": "expired"
-    },
-    {
-      "slug": "b0dgwwmxrf-tommy-hilfiger-men-s-chest-insert-tee-breezy-blue",
-      "asin": "B0DGWWMXRF",
-      "title": "\udecd️Tommy Hilfiger Men's Chest Insert Tee Breezy Blue",
-      "url": "https://www.amazon.com/dp/B0DGWWMXRF/ref=cmswrasglapaglidl_1K2K8R570G6YV9CPW2MD?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-11-20T14:40:29.181Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61qkgbGmdJL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
     }
   ],
   "archivedPosts": [
@@ -26020,16 +26020,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0142t7250-dr-infrared-heater-dr-968h-indoor-portable-space-heater-with",
-      "asin": "B0142T7250",
-      "title": "Dr. Infrared Heater DR-968H Indoor Portable Space Heater with Humidifier, 1500-Watt, Cherry : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0142T7250?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-13T10:20:30.509Z",
-      "archivedAt": "2026-11-24T02:30:00.517Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0fw7hb33w-levi-s-women-s-318-shaping-wide-leg-jeans-also-available-in-",
       "asin": "B0FW7HB33W",
       "title": "Levi's Women's 318 Shaping Wide-Leg Jeans | (Also Available in Plus), (New) Soft Clean White, 24 : Clothing, Shoes & Jewelry",
@@ -28547,6 +28537,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-20T14:20:29.125Z",
       "archivedAt": "2026-12-01T03:30:00.954Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dgwwmxrf-tommy-hilfiger-men-s-chest-insert-tee-breezy-blue",
+      "asin": "B0DGWWMXRF",
+      "title": "\udecd️Tommy Hilfiger Men's Chest Insert Tee Breezy Blue",
+      "url": "https://www.amazon.com/dp/B0DGWWMXRF/ref=cmswrasglapaglidl_1K2K8R570G6YV9CPW2MD?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-11-20T14:40:29.181Z",
+      "archivedAt": "2026-12-01T04:10:01.430Z",
       "status": "archived"
     }
   ]
