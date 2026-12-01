@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T15:00:04.382Z",
+  "generatedAt": "2026-12-01T15:10:04.470Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -134,6 +134,26 @@
       "ts": "2026-12-01T14:50:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07CSKGLMM-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b01h3df5ry-mason-natural-collagen-anti-aging-face-body-cream-pear-scent",
+      "asin": "B01H3DF5RY",
+      "title": "MASON NATURAL Collagen Anti-Aging Face & Body Cream, Pear Scent, 2 oz",
+      "url": "https://www.amazon.com/dp/B01H3DF5RY?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Health",
+      "ts": "2026-12-01T15:01:00.985Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61mYjhurXoL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8095,22 +8115,6 @@
       "ts": "2026-11-21T09:21:34.896Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51RFz7m69aL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dvf83fnk-stanley-quencher-h2-0-flow-state-tumbler-30-oz-cream-royal-h",
-      "asin": "B0DVF83FNK",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Cream Royal | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DVF83FNK?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-21T09:00:46.335Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51VtY80Yc4L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -25169,16 +25173,6 @@
       "status": "archived"
     },
     {
-      "slug": "b01h3df5ry-mason-natural-collagen-anti-aging-face-body-cream-pear-scent",
-      "asin": "B01H3DF5RY",
-      "title": "MASON NATURAL Collagen Anti-Aging Face & Body Cream, Pear Scent, 2 oz",
-      "url": "https://www.amazon.com/dp/B01H3DF5RY?tag=noya0b-20",
-      "category": "Health",
-      "ts": "2026-11-10T06:40:38.407Z",
-      "archivedAt": "2026-11-21T21:10:02.606Z",
-      "status": "archived"
-    },
-    {
       "slug": "b000elx3cm-kitchenaid-artisan-series-5-quart-tilt-head-stand-mixe-ksm15",
       "asin": "B000ELX3CM",
       "title": "KitchenAid Artisan Series 5 Quart Tilt-Head Stand Mixe, KSM150PS, Blue Willow",
@@ -28696,6 +28690,16 @@
       "category": "Pet Supplies",
       "ts": "2026-11-21T08:40:34.181Z",
       "archivedAt": "2026-12-01T15:00:04.382Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dvf83fnk-stanley-quencher-h2-0-flow-state-tumbler-30-oz-cream-royal-h",
+      "asin": "B0DVF83FNK",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Cream Royal | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DVF83FNK?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-21T09:00:46.335Z",
+      "archivedAt": "2026-12-01T15:10:04.470Z",
       "status": "archived"
     }
   ]
