@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T11:40:05.095Z",
+  "generatedAt": "2026-12-01T11:50:05.055Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -120,6 +120,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0g3m63zcm-ugg-women-s-classic-micro-moonlight-05-ankle-bootie",
+      "asin": "B0G3M63ZCM",
+      "title": "UGG Women's Classic Micro, Moonlight, 05 | Ankle & Bootie",
+      "url": "https://www.amazon.com/dp/B0G3M63ZCM?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Other",
+      "ts": "2026-12-01T11:41:10.154Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81PijUuP83L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -435,11 +455,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71j3n6CO1aL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-21T04:00:44.984Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81n1T4CYfmL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b07clvhb9v-womens-purses-and-handbags-shoulder-bags-top-handle-satchel-",
-      "asin": "B07CLVHB9V",
-      "title": "Womens Purses and Handbags Shoulder Bags Top Handle Satchel Tote Bag | Tassel Charm for Ladies Designer Crossbody Purse, Detachable Long Strap, PU Leather Tote Handbag for Women : Clothing, Shoes & Jewelry",
-      "url": "https://www.amazon.com/dp/B07CLVHB9V?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-21T03:20:29.842Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61GpT8+nFXL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28611,6 +28611,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-21T01:01:29.775Z",
       "archivedAt": "2026-12-01T11:30:05.472Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b07clvhb9v-womens-purses-and-handbags-shoulder-bags-top-handle-satchel-",
+      "asin": "B07CLVHB9V",
+      "title": "Womens Purses and Handbags Shoulder Bags Top Handle Satchel Tote Bag | Tassel Charm for Ladies Designer Crossbody Purse, Detachable Long Strap, PU Leather Tote Handbag for Women : Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B07CLVHB9V?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-21T03:20:29.842Z",
+      "archivedAt": "2026-12-01T11:50:05.055Z",
       "status": "archived"
     }
   ]
