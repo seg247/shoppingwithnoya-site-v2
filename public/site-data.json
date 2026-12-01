@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:20:02.233Z",
+  "generatedAt": "2026-12-01T19:30:03.237Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -134,6 +134,26 @@
       "ts": "2026-12-01T14:50:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07CSKGLMM-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b09jsmsf7x-carhartt-men-s-iconic-k288-logo-sweatshirt-port-x-small-at-a",
+      "asin": "B09JSMSF7X",
+      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Port, X-Small at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B09JSMSF7X?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-01T19:20:57.806Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71oEsK+zPnL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -476,11 +496,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51mROrCSPQL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8099,22 +8115,6 @@
       "ts": "2026-11-21T14:40:23.331Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81c+GM+y+fL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0ds2b3p2b-dji-osmo-action-4-essential-combo-waterproof-action-camera-v",
-      "asin": "B0DS2B3P2B",
-      "title": "\udecd️DJI Osmo Action 4 Essential Combo, Waterproof Action Camera Vlogging Camera | 1/1.3\" Sensor, 4K/120fps Video, Stunning",
-      "url": "https://www.amazon.com/dp/B0DS2B3P2B?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-21T13:40:41.502Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81VrmGXhZKL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28750,6 +28750,16 @@
       "category": "Sports & Fitness",
       "ts": "2026-11-21T13:20:20.253Z",
       "archivedAt": "2026-12-01T19:10:03.604Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0ds2b3p2b-dji-osmo-action-4-essential-combo-waterproof-action-camera-v",
+      "asin": "B0DS2B3P2B",
+      "title": "\udecd️DJI Osmo Action 4 Essential Combo, Waterproof Action Camera Vlogging Camera | 1/1.3\" Sensor, 4K/120fps Video, Stunning",
+      "url": "https://www.amazon.com/dp/B0DS2B3P2B?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-21T13:40:41.502Z",
+      "archivedAt": "2026-12-01T19:30:03.237Z",
       "status": "archived"
     }
   ]
