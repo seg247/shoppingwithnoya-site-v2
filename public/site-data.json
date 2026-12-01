@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T23:00:03.152Z",
+  "generatedAt": "2026-12-01T23:10:04.515Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -137,6 +137,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0g73ph3g3-kate-spade-new-york-duo-pebbled-leather-crossbody-bag-handba",
+      "asin": "B0G73PH3G3",
+      "title": "kate spade new york Duo Pebbled Leather Crossbody Bag: Handbags",
+      "url": "https://www.amazon.com/dp/B0G73PH3G3?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-01T23:01:05.781Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61QnQ4yY4eL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -472,11 +492,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71LK2tkaqBL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8080,22 +8096,6 @@
       "ts": "2026-11-21T19:00:33.837Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71oZ1-QYomL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gs3slvnv-tommy-hilfiger-men-s-6-panel-soft-cap-regatta-red-one-size",
-      "asin": "B0GS3SLVNV",
-      "title": "\udecd️Tommy Hilfiger Men's 6 Panel Soft Cap, Regatta RED One Size",
-      "url": "https://www.amazon.com/dp/B0GS3SLVNV/ref=cmswrasglapiglidl_BVA445P8TAVQ2EX6Y20N?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-11-21T18:40:24.509Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61zM0-W512L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28811,6 +28811,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-21T18:20:44.053Z",
       "archivedAt": "2026-12-01T22:50:04.034Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gs3slvnv-tommy-hilfiger-men-s-6-panel-soft-cap-regatta-red-one-size",
+      "asin": "B0GS3SLVNV",
+      "title": "\udecd️Tommy Hilfiger Men's 6 Panel Soft Cap, Regatta RED One Size",
+      "url": "https://www.amazon.com/dp/B0GS3SLVNV/ref=cmswrasglapiglidl_BVA445P8TAVQ2EX6Y20N?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-11-21T18:40:24.509Z",
+      "archivedAt": "2026-12-01T23:10:04.515Z",
       "status": "archived"
     }
   ]
