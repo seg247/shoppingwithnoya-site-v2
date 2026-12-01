@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T10:00:03.645Z",
+  "generatedAt": "2026-12-01T10:10:05.369Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -120,6 +120,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cs3v8m9h-ninja-air-fryer-xl-with-maxcrisp-6-5-qt-6-in-1-grey-af181-ma",
+      "asin": "B0CS3V8M9H",
+      "title": "Ninja Air Fryer XL with MaxCrisp, 6.5 Qt, 6-in-1, Grey, AF181 | Max crisp, air fry, roast, bake, reheat, dehydrate, 1750W, 450F max, Fits 9 lbs wings : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0CS3V8M9H?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-01T10:01:09.584Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61TH-Ig6i-L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -435,11 +455,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81x+FF6Q6iL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-20T23:41:18.771Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51XkxtJts9L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0grj49gkv-heydude-men-s-wally-funk-craft-mesh-slip-on-loafer-navy-size",
-      "asin": "B0GRJ49GKV",
-      "title": "HEYDUDE Men's Wally Funk Craft Mesh Slip On Loafer, Navy Size 7 | Breathable Cotton Upper, Elastic Laces, Rounded Toe, Flex And Fold Outsole, Memory Foam Insole, Odor Guard, Machine Washable | Loafers & Slip-Ons",
-      "url": "https://www.amazon.com/dp/B0GRJ49GKV?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Toys & Kids",
-      "ts": "2026-11-20T23:21:24.589Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71q257CGh-L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -24404,16 +24404,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0cs3v8m9h-ninja-air-fryer-xl-with-maxcrisp-6-5-qt-6-in-1-grey-af181-ma",
-      "asin": "B0CS3V8M9H",
-      "title": "Ninja Air Fryer XL with MaxCrisp, 6.5 Qt, 6-in-1, Grey, AF181 | Max crisp, air fry, roast, bake, reheat, dehydrate, 1750W, 450F max, Fits 9 lbs wings : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0CS3V8M9H?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-07T09:00:45.182Z",
-      "archivedAt": "2026-11-19T12:30:00.594Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0dwzxtvws-iuv-cowboy-boots-for-women-western-cowgirl-boots-mid-calf-sn",
       "asin": "B0DWZXTVWS",
       "title": "IUV Cowboy Boots For Women Western Cowgirl Boots Mid Calf Snip Toe | Chunky Heel Ideal for low insteps | Mid-Calf",
@@ -28591,6 +28581,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-20T21:41:06.496Z",
       "archivedAt": "2026-12-01T09:50:03.384Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0grj49gkv-heydude-men-s-wally-funk-craft-mesh-slip-on-loafer-navy-size",
+      "asin": "B0GRJ49GKV",
+      "title": "HEYDUDE Men's Wally Funk Craft Mesh Slip On Loafer, Navy Size 7 | Breathable Cotton Upper, Elastic Laces, Rounded Toe, Flex And Fold Outsole, Memory Foam Insole, Odor Guard, Machine Washable | Loafers & Slip-Ons",
+      "url": "https://www.amazon.com/dp/B0GRJ49GKV?tag=noya0b-20",
+      "category": "Toys & Kids",
+      "ts": "2026-11-20T23:21:24.589Z",
+      "archivedAt": "2026-12-01T10:10:05.369Z",
       "status": "archived"
     }
   ]
