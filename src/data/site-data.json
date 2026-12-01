@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:20:03.495Z",
+  "generatedAt": "2026-12-01T20:30:02.525Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -134,6 +134,26 @@
       "ts": "2026-12-01T14:50:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07CSKGLMM-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gxgpp5vc-carhartt-men-s-iconic-k288-logo-sweatshirt-night-fatigue-x-s",
+      "asin": "B0GXGPP5VC",
+      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Night Fatigue, X-Small at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B0GXGPP5VC?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-01T20:21:00.000Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71GhQg5CqyL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -476,11 +496,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71LgqGIRfSL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8085,37 +8101,6 @@
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71uHqSddEuL.jpg",
       "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "clinique-635906-blackhoney-bf20261121-clinique-almost-lipstick-in-black-honey-0-06-oz",
-      "campaign": {
-        "kind": "black-friday",
-        "productId": "54073304744131",
-        "productUrl": "https://www.clinique.com/products/almost-lipstick-in-black-honey-pink-honey-and-nude-honey?variant=54073304744131",
-        "sourceUrl": "https://www.clinique.com/pages/offers",
-        "recordUrl": "https://mavely.app.link/DH29qOVyf8b",
-        "recordId": "CLINIQUE-635906-BLACKHONEY-BF20261121",
-        "verifiedAt": "2026-11-26T05:33:45.599Z",
-        "validUntil": "2026-12-04T08:00:00.000Z",
-        "validityBasis": "retailer-end",
-        "evidenceText": "Black Friday Sale",
-        "offerVerified": true,
-        "retailerEndsAt": "2026-12-04T08:00:00.000Z"
-      },
-      "asin": "CLINIQUE-635906-BLACKHONEY-BF20261121",
-      "title": "Clinique Almost Lipstick in Black Honey, 0.06 oz",
-      "description": "Standard Black Honey Almost Lipstick, 0.06 oz, not the limited edition. Sale is priced as marked, with no further discounts, and ends December 4 at 3 a.m. Eastern. Standard shipping is $8 below eligible $50 after discounts; rewards shipping benefits require current account eligibility.",
-      "url": "https://mavely.app.link/DH29qOVyf8b",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-21T15:05:19.675Z",
-      "type": "deal",
-      "imageUrl": "https://www.clinique.com/cdn/shop/files/cl_sku_635906_3000x3000_0.png?v=1795637535&width=1200",
-      "expiresAt": "2026-12-04T03:00:00-05:00",
       "promoCode": null,
       "badge": null,
       "feedStatus": "active"
