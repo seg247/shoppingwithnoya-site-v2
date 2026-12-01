@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:40:02.256Z",
+  "generatedAt": "2026-12-01T22:50:04.034Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -137,6 +137,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dprhlwvb-ugg-women-s-classic-micro-boot-sand-8-ankle-bootie",
+      "asin": "B0DPRHLWVB",
+      "title": "UGG Women's Classic Micro Boot, Sand, 8 | Ankle & Bootie",
+      "url": "https://www.amazon.com/dp/B0DPRHLWVB?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Women's Fashion",
+      "ts": "2026-12-01T22:41:05.811Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51-aDY5-u7L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -472,11 +492,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81clL2HU-gL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8080,22 +8096,6 @@
       "ts": "2026-11-21T18:40:24.509Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61zM0-W512L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0f334dn9j-amazon-com-roborock-q7-l5-robot-vacuum-and-mop-combo-8-000pa",
-      "asin": "B0F334DN9J",
-      "title": "Amazon.com - Roborock Q7 L5 Robot Vacuum and Mop Combo, 8,000Pa Suction | Upgraded from Q5 Pro, Dual Anti-Tangle System, LiDAR Navigation, Multi-Level Mapping, Self-Charging Robotic Vacuum, Black",
-      "url": "https://www.amazon.com/dp/B0F334DN9J?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-21T18:20:44.053Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61T3QADwWuL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28801,6 +28801,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-21T18:00:36.219Z",
       "archivedAt": "2026-12-01T22:30:04.555Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0f334dn9j-amazon-com-roborock-q7-l5-robot-vacuum-and-mop-combo-8-000pa",
+      "asin": "B0F334DN9J",
+      "title": "Amazon.com - Roborock Q7 L5 Robot Vacuum and Mop Combo, 8,000Pa Suction | Upgraded from Q5 Pro, Dual Anti-Tangle System, LiDAR Navigation, Multi-Level Mapping, Self-Charging Robotic Vacuum, Black",
+      "url": "https://www.amazon.com/dp/B0F334DN9J?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-21T18:20:44.053Z",
+      "archivedAt": "2026-12-01T22:50:04.034Z",
       "status": "archived"
     }
   ]
