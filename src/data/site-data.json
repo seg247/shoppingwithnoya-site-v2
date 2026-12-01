@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:00:04.189Z",
+  "generatedAt": "2026-12-01T20:10:03.858Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -134,6 +134,26 @@
       "ts": "2026-12-01T14:50:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07CSKGLMM-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dhlr4m9z-graco-turn2me-3-in-1-rotating-convertible-car-seat-cambridge",
+      "asin": "B0DHLR4M9Z",
+      "title": "Graco Turn2Me 3-in-1 Rotating Convertible Car Seat, Cambridge | 180° Rotation in Rear-Facing Mode; 3 Modes of Use: Rear & Forward-Facing and Highback Booster; Easy SnugLock Installation",
+      "url": "https://www.amazon.com/dp/B0DHLR4M9Z?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Toys & Kids",
+      "ts": "2026-12-01T20:00:58.544Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/715dyGpBD6L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -476,11 +496,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61t6qSVZ+-L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8100,22 +8116,6 @@
       "type": "deal",
       "imageUrl": "https://www.clinique.com/cdn/shop/files/cl_sku_635906_3000x3000_0.png?v=1795637535&width=1200",
       "expiresAt": "2026-12-04T03:00:00-05:00",
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0b5p7z2sr-carhartt-men-s-iconic-k288-logo-sweatshirt-brite-orange-smal",
-      "asin": "B0B5P7Z2SR",
-      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Brite Orange, Small at Amazon Men’s Clothing store",
-      "url": "https://www.amazon.com/dp/B0B5P7Z2SR?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-21T15:00:37.169Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51PkC6XZZsL.jpg",
-      "expiresAt": null,
       "promoCode": null,
       "badge": null,
       "feedStatus": "active"
@@ -28770,6 +28770,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-21T14:40:23.331Z",
       "archivedAt": "2026-12-01T19:50:03.520Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0b5p7z2sr-carhartt-men-s-iconic-k288-logo-sweatshirt-brite-orange-smal",
+      "asin": "B0B5P7Z2SR",
+      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Brite Orange, Small at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B0B5P7Z2SR?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-21T15:00:37.169Z",
+      "archivedAt": "2026-12-01T20:10:03.858Z",
       "status": "archived"
     }
   ]
