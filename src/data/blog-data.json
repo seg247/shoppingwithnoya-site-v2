@@ -13,6 +13,52 @@
         "Fashion"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B0GRCK6PRL",
+            "slug": "apple-2026-macbook-neo-13-inch-laptop-with-a18-pro-chip-buil",
+            "title": "Apple 2026 MacBook Neo 13-inch Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB Unified Memory, 256GB SSD Storage; Silver with AppleCare+ (3 years)",
+            "price": "$754.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61kC6uWLjgL.jpg",
+            "url": "https://www.amazon.com/dp/B0GRCK6PRL?tag=noya0b-20"
+          },
+          {
+            "asin": "B0HMFLDWTT",
+            "slug": "blink-mini-2k-plug-in-home-pet-indoor-security-camera-with-2",
+            "title": "Blink Mini 2K+ – Plug-in Home & Pet Indoor Security Camera with 2K video resolution, night vision, enhanced audio, motion detection – 2 cameras (White) : Everything Else",
+            "price": "$19.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/618M3qVqQ6L.jpg",
+            "url": "https://www.amazon.com/dp/B0HMFLDWTT?tag=noya0b-20"
+          },
+          {
+            "asin": "B0FNBPPB8W",
+            "slug": "beats-studio-pro-bluetooth-noise-cancelling-headphones-with",
+            "title": "Beats Studio Pro Bluetooth Noise Cancelling Headphones with Apple 20W USB-C Power Adapter - Sand Gray",
+            "price": "$154.94",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61OmzBO+KQL.jpg",
+            "url": "https://www.amazon.com/dp/B0FNBPPB8W?tag=noya0b-20"
+          },
+          {
+            "asin": "B0GQJPWLDG",
+            "slug": "samsung-galaxy-tab-a11-kids-edition-amazon-exclusive-128-gb",
+            "title": "Samsung Galaxy Tab A11+ Kids Edition, Amazon Exclusive, 128 GB Android Tablet, Large Display, Durable, Slim, Light, Long Battery Life, US Version, Royal Blue",
+            "price": "$199.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/71Jcnl6q4PL.jpg",
+            "url": "https://www.amazon.com/dp/B0GQJPWLDG?tag=noya0b-20"
+          }
+        ],
         "Beauty": [
           {
             "asin": "B0GCC2JV65",
@@ -86,55 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/61mkAdhVeOL.jpg",
             "url": "https://www.amazon.com/dp/B085S7W87S?tag=noya0b-20"
           }
-        ],
-        "Electronics": [
-          {
-            "asin": "B0HMFLDWTT",
-            "slug": "blink-mini-2k-plug-in-home-pet-indoor-security-camera-with-2",
-            "title": "Blink Mini 2K+ – Plug-in Home & Pet Indoor Security Camera with 2K video resolution, night vision, enhanced audio, motion detection – 2 cameras (White) : Everything Else",
-            "price": "$19.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/618M3qVqQ6L.jpg",
-            "url": "https://www.amazon.com/dp/B0HMFLDWTT?tag=noya0b-20"
-          },
-          {
-            "asin": "B0FNBPPB8W",
-            "slug": "beats-studio-pro-bluetooth-noise-cancelling-headphones-with",
-            "title": "Beats Studio Pro Bluetooth Noise Cancelling Headphones with Apple 20W USB-C Power Adapter - Sand Gray",
-            "price": "$154.94",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61OmzBO+KQL.jpg",
-            "url": "https://www.amazon.com/dp/B0FNBPPB8W?tag=noya0b-20"
-          },
-          {
-            "asin": "B0GQJPWLDG",
-            "slug": "samsung-galaxy-tab-a11-kids-edition-amazon-exclusive-128-gb",
-            "title": "Samsung Galaxy Tab A11+ Kids Edition, Amazon Exclusive, 128 GB Android Tablet, Large Display, Durable, Slim, Light, Long Battery Life, US Version, Royal Blue",
-            "price": "$199.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/71Jcnl6q4PL.jpg",
-            "url": "https://www.amazon.com/dp/B0GQJPWLDG?tag=noya0b-20"
-          },
-          {
-            "asin": "B0GQJXR9MB",
-            "slug": "samsung-galaxy-tab-a11-kids-edition-128-gb-android-tablet-la",
-            "title": "Samsung Galaxy Tab A11+ Kids Edition, 128 GB Android Tablet, Large Display, Durable, Slim, Light, Long Battery Life, US Version, Red",
-            "price": "$349.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/712RO3PmRUL.jpg",
-            "url": "https://www.amazon.com/dp/B0GQJXR9MB?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0GRCK6PRL",
+          "slug": "apple-2026-macbook-neo-13-inch-laptop-with-a18-pro-chip-buil",
+          "title": "Apple 2026 MacBook Neo 13-inch Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB Unified Memory, 256GB SSD Storage; Silver with AppleCare+ (3 years)",
+          "price": "$754.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/61kC6uWLjgL.jpg",
+          "url": "https://www.amazon.com/dp/B0GRCK6PRL?tag=noya0b-20"
+        },
         {
           "asin": "B0GCC2JV65",
           "slug": "medicube-nad-egf-firming-serum-for-face-body-elasticity-anti",
@@ -233,23 +244,12 @@
           "category": "Electronics",
           "imageUrl": "https://m.media-amazon.com/images/I/71Jcnl6q4PL.jpg",
           "url": "https://www.amazon.com/dp/B0GQJPWLDG?tag=noya0b-20"
-        },
-        {
-          "asin": "B0GQJXR9MB",
-          "slug": "samsung-galaxy-tab-a11-kids-edition-128-gb-android-tablet-la",
-          "title": "Samsung Galaxy Tab A11+ Kids Edition, 128 GB Android Tablet, Large Display, Durable, Slim, Light, Long Battery Life, US Version, Red",
-          "price": "$349.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/712RO3PmRUL.jpg",
-          "url": "https://www.amazon.com/dp/B0GQJXR9MB?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on November 30, 2026?",
-          "a": "The best deals today include \"medicube NAD EGF Firming Serum for Face & Body, Elasticity &...\" and 9 other hand-picked discounts. Deals span Electronics, Beauty, Home & Kitchen and are updated daily."
+          "a": "The best deals today include \"Apple 2026 MacBook Neo 13-inch Laptop with A18 Pro chip: Bui...\" and 9 other hand-picked discounts. Deals span Electronics, Beauty, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-01T03:40:02.076Z",
-      "updatedAt": "2026-12-01T03:40:02.077Z"
+      "generatedAt": "2026-12-01T03:50:01.928Z",
+      "updatedAt": "2026-12-01T03:50:01.928Z"
     },
     {
       "date": "2026-11-29",
@@ -16402,5 +16402,5 @@
       "updatedAt": "2026-10-03T03:50:02.622Z"
     }
   ],
-  "generatedAt": "2026-12-01T03:40:02.083Z"
+  "generatedAt": "2026-12-01T03:50:01.934Z"
 }
