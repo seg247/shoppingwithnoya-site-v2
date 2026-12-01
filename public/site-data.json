@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T20:40:03.515Z",
+  "generatedAt": "2026-12-01T20:50:04.371Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -134,6 +134,22 @@
       "ts": "2026-12-01T14:50:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07CSKGLMM-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0bqd8x462-700w-blender-and-food-processor-combo-personal-blender-with-",
+      "asin": "B0BQD8X462",
+      "title": "700W Blender and Food Processor Combo, Personal Blender with Bottle for Shakes and Smoothies : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0BQD8X462?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-01T20:40:49.722Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71+Dl8KNQgL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -476,11 +492,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71tyqDhTBUL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -7972,22 +7984,6 @@
       "ts": "2026-11-21T19:40:33.164Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81F0mmxWKvL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0bqd8x462-blender-and-food-processor-combo-personal-blender-for-shakes",
-      "asin": "B0BQD8X462",
-      "title": "Blender and Food Processor Combo, Personal Blender for Shakes and Smoothies, Suitable for Kitchen, Home, 700W Electric Blender with Mixer Grinder/Chopper: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0BQD8X462?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-21T19:20:29.204Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71yOXbJumZL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28765,6 +28761,16 @@
       "category": "Fashion",
       "ts": "2026-11-21T15:00:37.169Z",
       "archivedAt": "2026-12-01T20:10:03.858Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0bqd8x462-blender-and-food-processor-combo-personal-blender-for-shakes",
+      "asin": "B0BQD8X462",
+      "title": "Blender and Food Processor Combo, Personal Blender for Shakes and Smoothies, Suitable for Kitchen, Home, 700W Electric Blender with Mixer Grinder/Chopper: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0BQD8X462?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-21T19:20:29.204Z",
+      "archivedAt": "2026-12-01T20:50:04.371Z",
       "status": "archived"
     }
   ]
