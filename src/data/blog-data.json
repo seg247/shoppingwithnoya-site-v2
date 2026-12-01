@@ -9,11 +9,24 @@
         "Fashion",
         "Health",
         "Beauty",
+        "Grocery & Food",
         "Gold Box Deal",
-        "Home & Kitchen",
-        "Other"
+        "Home & Kitchen"
       ],
       "byCategory": {
+        "Grocery & Food": [
+          {
+            "asin": "B0GFD84KKJ",
+            "slug": "starbucks-by-nespresso-vertuo-pike-place-medium-roast-coffee",
+            "title": "\udecd️Starbucks by Nespresso Vertuo, Pike Place, Medium Roast Coffee 30-count | Coffee Pods, Brews 7.8 oz.",
+            "price": "$48.69",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Grocery & Food",
+            "imageUrl": "https://m.media-amazon.com/images/I/81clL2HU-gL.jpg",
+            "url": "https://www.amazon.com/dp/B0GFD84KKJ/ref=cmswrasglapiglidl_EGG9H56ANSSHQTCSR1PT?tag=noya0b-20"
+          }
+        ],
         "Health": [
           {
             "asin": "B0032BH76O",
@@ -122,22 +135,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71LgqGIRfSL.jpg",
             "url": "https://www.amazon.com/dp/B08J8C322M?tag=noya0b-20"
           }
-        ],
-        "Other": [
-          {
-            "asin": "B0F9PZQDMG",
-            "slug": "bano-vita-genic-jelly-glowing-sheet-mask-korean-calming-face",
-            "title": "\udecd️Bano Vita Genic Jelly Glowing Sheet Mask | Korean Calming Face Mask | 20EA | Glow Face Mask for Sensitive Skin | Vitam",
-            "price": "$42.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/51mROrCSPQL.jpg",
-            "url": "https://www.amazon.com/dp/B0F9PZQDMG?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0GFD84KKJ",
+          "slug": "starbucks-by-nespresso-vertuo-pike-place-medium-roast-coffee",
+          "title": "\udecd️Starbucks by Nespresso Vertuo, Pike Place, Medium Roast Coffee 30-count | Coffee Pods, Brews 7.8 oz.",
+          "price": "$48.69",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Grocery & Food",
+          "imageUrl": "https://m.media-amazon.com/images/I/81clL2HU-gL.jpg",
+          "url": "https://www.amazon.com/dp/B0GFD84KKJ/ref=cmswrasglapiglidl_EGG9H56ANSSHQTCSR1PT?tag=noya0b-20"
+        },
         {
           "asin": "B0032BH76O",
           "slug": "now-supplements-vitamin-d-3-5000-iu-structural-support-240-s",
@@ -236,23 +247,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/719Y7yMt3bL.jpg",
           "url": "https://www.amazon.com/dp/B084R5GD2C?tag=noya0b-20"
-        },
-        {
-          "asin": "B0F9PZQDMG",
-          "slug": "bano-vita-genic-jelly-glowing-sheet-mask-korean-calming-face",
-          "title": "\udecd️Bano Vita Genic Jelly Glowing Sheet Mask | Korean Calming Face Mask | 20EA | Glow Face Mask for Sensitive Skin | Vitam",
-          "price": "$42.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/51mROrCSPQL.jpg",
-          "url": "https://www.amazon.com/dp/B0F9PZQDMG?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 1, 2026?",
-          "a": "The best deals today include \"\udecd️Now Supplements, Vitamin D-3 5,000 IU, Structural Support*...\" and 9 other hand-picked discounts. Deals span Fashion, Health, Beauty and are updated daily."
+          "a": "The best deals today include \"\udecd️Starbucks by Nespresso Vertuo, Pike Place, Medium Roast Co...\" and 9 other hand-picked discounts. Deals span Fashion, Health, Beauty and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-01T16:40:05.283Z",
-      "updatedAt": "2026-12-01T16:40:05.283Z"
+      "generatedAt": "2026-12-01T16:50:04.984Z",
+      "updatedAt": "2026-12-01T16:50:04.984Z"
     },
     {
       "date": "2026-11-30",
@@ -16405,5 +16405,5 @@
       "updatedAt": "2026-10-04T03:50:01.978Z"
     }
   ],
-  "generatedAt": "2026-12-01T16:40:05.288Z"
+  "generatedAt": "2026-12-01T16:50:04.989Z"
 }

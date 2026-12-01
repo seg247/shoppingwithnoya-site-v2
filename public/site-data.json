@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T16:40:04.704Z",
+  "generatedAt": "2026-12-01T16:50:04.459Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -134,6 +134,26 @@
       "ts": "2026-12-01T14:50:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07CSKGLMM-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gfd84kkj-starbucks-by-nespresso-vertuo-pike-place-medium-roast-coffee",
+      "asin": "B0GFD84KKJ",
+      "title": "\udecd️Starbucks by Nespresso Vertuo, Pike Place, Medium Roast Coffee 30-count | Coffee Pods, Brews 7.8 oz.",
+      "url": "https://www.amazon.com/dp/B0GFD84KKJ/ref=cmswrasglapiglidl_EGG9H56ANSSHQTCSR1PT?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-01T16:40:27.595Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81clL2HU-gL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -496,11 +516,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51XlzuVx3gL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8103,22 +8119,6 @@
       "ts": "2026-11-21T11:40:45.278Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61cYox6+2qL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0h1yr4xsz-muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
-      "asin": "B0H1YR4XSZ",
-      "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat, Indoor Mats for Entryway, Machine Washable Pet Rug, Black 2ft x 4ft",
-      "url": "https://www.amazon.com/dp/B0H1YR4XSZ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-21T11:00:47.140Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71a92FzLhML.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28704,6 +28704,16 @@
       "category": "Electronics",
       "ts": "2026-11-21T09:40:35.586Z",
       "archivedAt": "2026-12-01T15:50:03.780Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0h1yr4xsz-muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
+      "asin": "B0H1YR4XSZ",
+      "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat, Indoor Mats for Entryway, Machine Washable Pet Rug, Black 2ft x 4ft",
+      "url": "https://www.amazon.com/dp/B0H1YR4XSZ?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-21T11:00:47.140Z",
+      "archivedAt": "2026-12-01T16:50:04.459Z",
       "status": "archived"
     }
   ]
