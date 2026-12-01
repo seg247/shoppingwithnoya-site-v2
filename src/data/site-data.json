@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T14:20:02.782Z",
+  "generatedAt": "2026-12-01T14:30:04.568Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -120,6 +120,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b08j8c322m-kitchenaid-beacon-two-tone-non-slip-mini-oven-mitt-set-navy-",
+      "asin": "B08J8C322M",
+      "title": "\udecd️KitchenAid Beacon Two-Tone Non-Slip Mini Oven Mitt Set, Navy/Ink, 5.5\"x8\", 2 Piece",
+      "url": "https://www.amazon.com/dp/B08J8C322M?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-01T14:20:21.635Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71LgqGIRfSL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -435,11 +455,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61Xb9Dk0F1L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-21T07:44:19.654Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81m60EeA0fL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0cntdgffw-clostnature-2-person-lightweight-backpacking-tent-camping-te",
-      "asin": "B0CNTDGFFW",
-      "title": "Clostnature 2 Person Lightweight Backpacking Tent, Camping Tent | Aluminum Pole, Easy Setup 2 Man Tent, Ultralight, Waterproof, Compact, Freestanding, Two Doors, Hiking : Sports & Outdoors",
-      "url": "https://www.amazon.com/dp/B0CNTDGFFW?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Sports",
-      "ts": "2026-11-21T07:24:08.756Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71RitI5NYGL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28661,6 +28661,16 @@
       "category": "Sports",
       "ts": "2026-11-21T07:04:08.140Z",
       "archivedAt": "2026-12-01T14:10:04.075Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0cntdgffw-clostnature-2-person-lightweight-backpacking-tent-camping-te",
+      "asin": "B0CNTDGFFW",
+      "title": "Clostnature 2 Person Lightweight Backpacking Tent, Camping Tent | Aluminum Pole, Easy Setup 2 Man Tent, Ultralight, Waterproof, Compact, Freestanding, Two Doors, Hiking : Sports & Outdoors",
+      "url": "https://www.amazon.com/dp/B0CNTDGFFW?tag=noya0b-20",
+      "category": "Sports",
+      "ts": "2026-11-21T07:24:08.756Z",
+      "archivedAt": "2026-12-01T14:30:04.568Z",
       "status": "archived"
     }
   ]
