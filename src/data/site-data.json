@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T22:20:04.792Z",
+  "generatedAt": "2026-12-01T22:30:04.555Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -137,6 +137,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dxy4d8d9-cuisinart-advantage-knife-set-11-piece-ceramic-coated-with-c",
+      "asin": "B0DXY4D8D9",
+      "title": "Cuisinart Advantage Knife Set, 11-Piece, Ceramic-Coated with Cutting Board: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DXY4D8D9?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-01T22:21:06.806Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81oD9XMMy8L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -472,11 +492,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71Xsi+LdYzL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8080,22 +8096,6 @@
       "ts": "2026-11-21T18:20:44.053Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61T3QADwWuL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0b4pqdfcl-instant-pot-rio-6-qt-7-in-1-electric-pressure-cooker-black-s",
-      "asin": "B0B4PQDFCL",
-      "title": "Instant Pot Rio 6 Qt 7-in-1 Electric Pressure Cooker, Black | Slow cooks, makes rice, steams, sautés, makes yogurt and keeps food warm.: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0B4PQDFCL?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-21T18:00:36.219Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61WZ8UkkReL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28544,16 +28544,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0dxy4d8d9-cuisinart-advantage-knife-set-11-piece-ceramic-coated-with-c",
-      "asin": "B0DXY4D8D9",
-      "title": "Cuisinart Advantage Knife Set, 11-Piece, Ceramic-Coated with Cutting Board: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DXY4D8D9?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-20T21:41:06.496Z",
-      "archivedAt": "2026-12-01T09:50:03.384Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0grj49gkv-heydude-men-s-wally-funk-craft-mesh-slip-on-loafer-navy-size",
       "asin": "B0GRJ49GKV",
       "title": "HEYDUDE Men's Wally Funk Craft Mesh Slip On Loafer, Navy Size 7 | Breathable Cotton Upper, Elastic Laces, Rounded Toe, Flex And Fold Outsole, Memory Foam Insole, Odor Guard, Machine Washable | Loafers & Slip-Ons",
@@ -28801,6 +28791,16 @@
       "category": "Beauty",
       "ts": "2026-11-21T17:00:45.418Z",
       "archivedAt": "2026-12-01T21:50:02.660Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0b4pqdfcl-instant-pot-rio-6-qt-7-in-1-electric-pressure-cooker-black-s",
+      "asin": "B0B4PQDFCL",
+      "title": "Instant Pot Rio 6 Qt 7-in-1 Electric Pressure Cooker, Black | Slow cooks, makes rice, steams, sautés, makes yogurt and keeps food warm.: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0B4PQDFCL?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-21T18:00:36.219Z",
+      "archivedAt": "2026-12-01T22:30:04.555Z",
       "status": "archived"
     }
   ]
