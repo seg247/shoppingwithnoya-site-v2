@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T17:20:03.562Z",
+  "generatedAt": "2026-12-01T17:30:03.444Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -134,6 +134,26 @@
       "ts": "2026-12-01T14:50:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07CSKGLMM-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cgvy4cpl-technivorm-moccamaster-53932-kbgv-select-10-cup-coffee-maker",
+      "asin": "B0CGVY4CPL",
+      "title": "Technivorm Moccamaster 53932 KBGV Select 10-Cup Coffee Maker, Dutch Cocoa, 40 ounce, 1.25l: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0CGVY4CPL?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-01T17:21:06.210Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71ek6ypjDGL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -496,11 +516,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61VSwqzEbFL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8103,22 +8119,6 @@
       "ts": "2026-11-21T12:00:39.063Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/715V8dST4SL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dy7vssmm-g4free-wide-leg-casual-pants-for-women-with-pockets-dark-cof",
-      "asin": "B0DY7VSSMM",
-      "title": "G4Free Wide Leg Casual Pants for Women with Pockets Dark Coffee,M,Short | Moisture Wicking, Soft Comfortable Feel, 4-Way Stretch, Faux Fly, Faux Back Pockets, Yoga, Work & Casual Wear : Clothing, Shoes & Jewelry",
-      "url": "https://www.amazon.com/dp/B0DY7VSSMM?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-21T11:40:45.278Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61cYox6+2qL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28714,6 +28714,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-21T11:00:47.140Z",
       "archivedAt": "2026-12-01T16:50:04.459Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dy7vssmm-g4free-wide-leg-casual-pants-for-women-with-pockets-dark-cof",
+      "asin": "B0DY7VSSMM",
+      "title": "G4Free Wide Leg Casual Pants for Women with Pockets Dark Coffee,M,Short | Moisture Wicking, Soft Comfortable Feel, 4-Way Stretch, Faux Fly, Faux Back Pockets, Yoga, Work & Casual Wear : Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B0DY7VSSMM?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-21T11:40:45.278Z",
+      "archivedAt": "2026-12-01T17:30:03.444Z",
       "status": "archived"
     }
   ]
