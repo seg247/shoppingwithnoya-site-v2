@@ -4,16 +4,51 @@
       "date": "2026-12-01",
       "slug": "2026-12-01",
       "title": "🔥 Best Deals Today — December 1, 2026",
-      "intro": "Today's best online deals for Tuesday, December 1, 2026 — 10 hand-picked discounts across Beauty, Home & Kitchen, Fashion and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Tuesday, December 1, 2026 — 10 hand-picked discounts across Home & Kitchen, Beauty, Fashion and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
-        "Beauty",
         "Home & Kitchen",
+        "Beauty",
         "Fashion",
         "Sports & Fitness",
         "Grocery & Food",
         "Health"
       ],
       "byCategory": {
+        "Home & Kitchen": [
+          {
+            "asin": "B0GQRR1P7G",
+            "slug": "pizza-cutter-home-kitchen",
+            "title": "Pizza Cutter: Home & Kitchen",
+            "price": "$9.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/61qikDxyESL.jpg",
+            "url": "https://www.amazon.com/dp/B0GQRR1P7G?tag=noya0b-20"
+          },
+          {
+            "asin": "B0D4SKBG6Z",
+            "slug": "hydrojug-traveler-32oz-insulated-water-bottle-with-handle-cr",
+            "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Cream | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+            "price": "$23.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/41p2dpWPqZL.jpg",
+            "url": "https://www.amazon.com/dp/B0D4SKBG6Z?tag=noya0b-20"
+          },
+          {
+            "asin": "B0CGVY4CPL",
+            "slug": "technivorm-moccamaster-53932-kbgv-select-10-cup-coffee-maker",
+            "title": "Technivorm Moccamaster 53932 KBGV Select 10-Cup Coffee Maker, Dutch Cocoa, 40 ounce, 1.25l: Home & Kitchen",
+            "price": "$247.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/71ek6ypjDGL.jpg",
+            "url": "https://www.amazon.com/dp/B0CGVY4CPL?tag=noya0b-20"
+          }
+        ],
         "Fashion": [
           {
             "asin": "B09JSMSF7X",
@@ -73,41 +108,6 @@
             "category": "Beauty",
             "imageUrl": "https://m.media-amazon.com/images/I/71LK2tkaqBL.jpg",
             "url": "https://www.amazon.com/dp/B07VR1NDSQ?tag=noya0b-20"
-          },
-          {
-            "asin": "B006Z43V38",
-            "slug": "conair-curling-iron-double-ceramic-34-in-barrel-whiterose-go",
-            "title": "\udecd️Conair Curling Iron, Double Ceramic, 3/4-in. Barrel, White/Rose Gold | Hair curler for soft spirals and tight curls, 3",
-            "price": "$19.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/51V4zM+q6VL.jpg",
-            "url": "https://www.amazon.com/dp/B006Z43V38/ref=cmswrasglapiglidl_SAAMNHSC6ZMHQ0MY9C73?tag=noya0b-20"
-          }
-        ],
-        "Home & Kitchen": [
-          {
-            "asin": "B0D4SKBG6Z",
-            "slug": "hydrojug-traveler-32oz-insulated-water-bottle-with-handle-cr",
-            "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Cream | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
-            "price": "$23.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/41p2dpWPqZL.jpg",
-            "url": "https://www.amazon.com/dp/B0D4SKBG6Z?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CGVY4CPL",
-            "slug": "technivorm-moccamaster-53932-kbgv-select-10-cup-coffee-maker",
-            "title": "Technivorm Moccamaster 53932 KBGV Select 10-Cup Coffee Maker, Dutch Cocoa, 40 ounce, 1.25l: Home & Kitchen",
-            "price": "$247.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/71ek6ypjDGL.jpg",
-            "url": "https://www.amazon.com/dp/B0CGVY4CPL?tag=noya0b-20"
           }
         ],
         "Grocery & Food": [
@@ -138,6 +138,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0GQRR1P7G",
+          "slug": "pizza-cutter-home-kitchen",
+          "title": "Pizza Cutter: Home & Kitchen",
+          "price": "$9.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/61qikDxyESL.jpg",
+          "url": "https://www.amazon.com/dp/B0GQRR1P7G?tag=noya0b-20"
+        },
         {
           "asin": "B09JSMSF7X",
           "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-port-x-small-at-am",
@@ -236,27 +247,16 @@
           "category": "Health",
           "imageUrl": "https://m.media-amazon.com/images/I/71Xsi+LdYzL.jpg",
           "url": "https://www.amazon.com/dp/B0032BH76O?tag=noya0b-20"
-        },
-        {
-          "asin": "B006Z43V38",
-          "slug": "conair-curling-iron-double-ceramic-34-in-barrel-whiterose-go",
-          "title": "\udecd️Conair Curling Iron, Double Ceramic, 3/4-in. Barrel, White/Rose Gold | Hair curler for soft spirals and tight curls, 3",
-          "price": "$19.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Beauty",
-          "imageUrl": "https://m.media-amazon.com/images/I/51V4zM+q6VL.jpg",
-          "url": "https://www.amazon.com/dp/B006Z43V38/ref=cmswrasglapiglidl_SAAMNHSC6ZMHQ0MY9C73?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 1, 2026?",
-          "a": "The best deals today include \"Carhartt Men's Iconic K288 Logo Sweatshirt, Port, X-Small at...\" and 9 other hand-picked discounts. Deals span Beauty, Home & Kitchen, Fashion and are updated daily."
+          "a": "The best deals today include \"Pizza Cutter: Home & Kitchen...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Beauty, Fashion and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
-          "a": "Today's deals include special prices across Beauty and more categories. All deals are hand-curated and updated daily."
+          "a": "Today's deals include special prices across Home & Kitchen and more categories. All deals are hand-curated and updated daily."
         },
         {
           "q": "Where can I find the best daily deals online?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-01T19:40:03.077Z",
-      "updatedAt": "2026-12-01T19:40:03.077Z"
+      "generatedAt": "2026-12-01T19:50:04.029Z",
+      "updatedAt": "2026-12-01T19:50:04.029Z"
     },
     {
       "date": "2026-11-30",
@@ -16405,5 +16405,5 @@
       "updatedAt": "2026-10-04T03:50:01.978Z"
     }
   ],
-  "generatedAt": "2026-12-01T19:40:03.082Z"
+  "generatedAt": "2026-12-01T19:50:04.035Z"
 }

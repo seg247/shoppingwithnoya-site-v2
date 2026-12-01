@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T19:40:02.516Z",
+  "generatedAt": "2026-12-01T19:50:03.520Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -134,6 +134,26 @@
       "ts": "2026-12-01T14:50:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07CSKGLMM-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gqrr1p7g-pizza-cutter-home-kitchen",
+      "asin": "B0GQRR1P7G",
+      "title": "Pizza Cutter: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0GQRR1P7G?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-01T19:40:51.071Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61qikDxyESL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -476,11 +496,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/719Y7yMt3bL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8099,22 +8115,6 @@
       "ts": "2026-11-21T15:00:37.169Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51PkC6XZZsL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0hrds9n62-assistrust-sound-bar-for-smart-tv-90w-bluetooth-soundbar-sup",
-      "asin": "B0HRDS9N62",
-      "title": "\udecd️Assistrust Sound Bar for Smart TV, 90W Bluetooth Soundbar Support ARC/Opt/AUX",
-      "url": "https://www.amazon.com/dp/B0HRDS9N62?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-21T14:40:23.331Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81c+GM+y+fL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28760,6 +28760,16 @@
       "category": "Electronics",
       "ts": "2026-11-21T13:40:41.502Z",
       "archivedAt": "2026-12-01T19:30:03.237Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0hrds9n62-assistrust-sound-bar-for-smart-tv-90w-bluetooth-soundbar-sup",
+      "asin": "B0HRDS9N62",
+      "title": "\udecd️Assistrust Sound Bar for Smart TV, 90W Bluetooth Soundbar Support ARC/Opt/AUX",
+      "url": "https://www.amazon.com/dp/B0HRDS9N62?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-21T14:40:23.331Z",
+      "archivedAt": "2026-12-01T19:50:03.520Z",
       "status": "archived"
     }
   ]
