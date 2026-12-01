@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T09:20:05.656Z",
+  "generatedAt": "2026-12-01T09:30:05.683Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -120,6 +120,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b00f6zmbtm-carhartt-mens-logo-hooded-fashion-sweatshirts-heather-gray-x",
+      "asin": "B00F6ZMBTM",
+      "title": "Carhartt mens Logo Hooded fashion sweatshirts, Heather Gray, X-Large US at Amazon Men’s Clothing store: Novelty Hoodies",
+      "url": "https://www.amazon.com/dp/B00F6ZMBTM?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-01T09:21:11.172Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81wPKW8epGL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -435,11 +455,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61cVc9aspcL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-20T21:41:06.496Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81oD9XMMy8L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gt2dg9sk-dyson-v8-cordless-vacuum",
-      "asin": "B0GT2DG9SK",
-      "title": "\udecd️Dyson V8™ Cordless Vacuum",
-      "url": "https://www.amazon.com/dp/B0GT2DG9SK/ref=cmswrasglapigliXMF4HJFC5Q1C037VHMSE?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-11-20T20:40:42.563Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51byt8oD+LL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28581,6 +28581,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-20T20:20:44.032Z",
       "archivedAt": "2026-12-01T08:50:04.784Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gt2dg9sk-dyson-v8-cordless-vacuum",
+      "asin": "B0GT2DG9SK",
+      "title": "\udecd️Dyson V8™ Cordless Vacuum",
+      "url": "https://www.amazon.com/dp/B0GT2DG9SK/ref=cmswrasglapigliXMF4HJFC5Q1C037VHMSE?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-11-20T20:40:42.563Z",
+      "archivedAt": "2026-12-01T09:30:05.683Z",
       "status": "archived"
     }
   ]
