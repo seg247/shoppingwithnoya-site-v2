@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:00:03.645Z",
+  "generatedAt": "2026-12-02T05:10:02.884Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -137,6 +137,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b093dzd54q-moccamaster-53949-kbgv-select-coffee-maker-stone-grey-40-oun",
+      "asin": "B093DZD54Q",
+      "title": "Moccamaster 53949 KBGV Select Coffee Maker, Stone Grey, 40 ounce, 10-Cup, 1.25L: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B093DZD54Q?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Gold Box Deal",
+      "ts": "2026-12-02T05:01:15.856Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/91hyLLPV8aS.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -412,11 +432,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61QnQ4yY4eL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8068,22 +8084,6 @@
       "ts": "2026-11-21T23:00:37.582Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61cGMXNeZWL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fsgsyf79-ninja-blendboss-personal-blender-26oz-tumbler-1200pw-cybersp",
-      "asin": "B0FSGSYF79",
-      "title": "\udecd️Ninja BlendBOSS Personal Blender, 26oz Tumbler, 1200PW, Cyberspace, DB351CY | 1200-peak-watt BlendBOSS crushes ice to ",
-      "url": "https://www.amazon.com/dp/B0FSGSYF79/ref=cmswrasglapigliDM97JN9ETK028DB1CKD2?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-21T22:41:01.436Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71LeBJvWoKL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28869,6 +28869,16 @@
       "category": "Beauty",
       "ts": "2026-11-21T22:20:22.145Z",
       "archivedAt": "2026-12-02T03:50:04.272Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fsgsyf79-ninja-blendboss-personal-blender-26oz-tumbler-1200pw-cybersp",
+      "asin": "B0FSGSYF79",
+      "title": "\udecd️Ninja BlendBOSS Personal Blender, 26oz Tumbler, 1200PW, Cyberspace, DB351CY | 1200-peak-watt BlendBOSS crushes ice to ",
+      "url": "https://www.amazon.com/dp/B0FSGSYF79/ref=cmswrasglapigliDM97JN9ETK028DB1CKD2?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-21T22:41:01.436Z",
+      "archivedAt": "2026-12-02T05:10:02.884Z",
       "status": "archived"
     }
   ]
