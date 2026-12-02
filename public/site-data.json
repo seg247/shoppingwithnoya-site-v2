@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:20:02.754Z",
+  "generatedAt": "2026-12-02T20:30:02.682Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -151,6 +151,26 @@
       "ts": "2026-12-02T14:59:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B008EPPIQ4-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b094hx38hc-clear-plastic-christmas-ball-ornaments-30ct-2-36-inch-champa",
+      "asin": "B094HX38HC",
+      "title": "\udecd️Clear Plastic Christmas Ball Ornaments, 30ct 2.36 Inch Champagne Balls for Tree Decoration - Shatterproof for Holiday ",
+      "url": "https://www.amazon.com/dp/B094HX38HC?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-02T20:20:28.655Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81FoN6hJHpL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -433,11 +453,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/91CQ-R06B4L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8073,22 +8089,6 @@
       "ts": "2026-11-22T21:00:40.787Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/810rqN1MdgL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b01ko4j4t4-malbec-o-boticario-noir-men-s-cologne-3-4-oz-mysterious-dark",
-      "asin": "B01KO4J4T4",
-      "title": "\udecd️Malbec O Boticario Noir Men's Cologne, 3.4 oz | Mysterious dark and woody scent aged in French oak barrels with pinot ",
-      "url": "https://www.amazon.com/dp/B01KO4J4T4/ref=cmswrasglapaglidl_8T5XES2R5TFW7J9J22TT?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-22T21:00:30.700Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51RKsVbPdDL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29074,6 +29074,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-22T20:00:24.309Z",
       "archivedAt": "2026-12-02T19:10:02.191Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b01ko4j4t4-malbec-o-boticario-noir-men-s-cologne-3-4-oz-mysterious-dark",
+      "asin": "B01KO4J4T4",
+      "title": "\udecd️Malbec O Boticario Noir Men's Cologne, 3.4 oz | Mysterious dark and woody scent aged in French oak barrels with pinot ",
+      "url": "https://www.amazon.com/dp/B01KO4J4T4/ref=cmswrasglapaglidl_8T5XES2R5TFW7J9J22TT?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-22T21:00:30.700Z",
+      "archivedAt": "2026-12-02T20:30:02.682Z",
       "status": "archived"
     }
   ]
