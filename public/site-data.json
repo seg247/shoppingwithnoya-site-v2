@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:40:02.750Z",
+  "generatedAt": "2026-12-02T16:50:02.956Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -151,6 +151,26 @@
       "ts": "2026-12-02T14:59:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B008EPPIQ4-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dngvv156-mizuno-women-s-spike-long-sleeve-volleyball-jersey-womens-se",
+      "asin": "B0DNGVV156",
+      "title": "\udecd️Mizuno Women's Spike Long Sleeve Volleyball Jersey | Womens Semi-Fit Long Sleeve |Red-White | US Womens X-Large",
+      "url": "https://www.amazon.com/dp/B0DNGVV156?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Other",
+      "ts": "2026-12-02T16:40:16.666Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71wGMpRLRlL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -473,11 +493,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71tsObDhUVL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8081,22 +8097,6 @@
       "ts": "2026-11-22T17:41:22.380Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61jSLoat2RL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0bdcf6tmz-gci-outdoor-freestyle-rocker-w-side-table-camping-chair-heat",
-      "asin": "B0BDCF6TMZ",
-      "title": "GCI Outdoor Freestyle Rocker w Side Table Camping Chair - Heathered Indigo",
-      "url": "https://www.amazon.com/dp/B0BDCF6TMZ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-22T16:20:50.725Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/710LsvukMhL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29052,6 +29052,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-22T16:00:23.580Z",
       "archivedAt": "2026-12-02T16:30:02.316Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0bdcf6tmz-gci-outdoor-freestyle-rocker-w-side-table-camping-chair-heat",
+      "asin": "B0BDCF6TMZ",
+      "title": "GCI Outdoor Freestyle Rocker w Side Table Camping Chair - Heathered Indigo",
+      "url": "https://www.amazon.com/dp/B0BDCF6TMZ?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-22T16:20:50.725Z",
+      "archivedAt": "2026-12-02T16:50:02.956Z",
       "status": "archived"
     }
   ]
