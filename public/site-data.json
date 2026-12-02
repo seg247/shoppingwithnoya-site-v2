@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T05:20:03.442Z",
+  "generatedAt": "2026-12-02T05:30:02.010Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -137,6 +137,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0d45pk5v4-ninja-luxe-caf-premier-3-in-1-espresso-machine-stainless-ste",
+      "asin": "B0D45PK5V4",
+      "title": "Ninja® Luxe Café Premier 3-in-1 Espresso Machine, Stainless Steel, ES601 | Guided Barista Assist Technology for consistent results, dual froth system for hot or cold microfoam: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0D45PK5V4?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-02T05:21:01.576Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61D9GtphxuL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -412,11 +432,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51-A1cOukyL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8068,22 +8084,6 @@
       "ts": "2026-11-21T23:40:43.586Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51B7PqeUzVL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b099284srr-anker-621-maggo-power-bank-5-000mah-magnetic-portable-charge",
-      "asin": "B099284SRR",
-      "title": "\udecd️Anker 621 MagGo Power Bank, 5,000mAh Magnetic Portable Charger (Black) | Travel Essential Battery Pack with USB-C Cabl",
-      "url": "https://www.amazon.com/dp/B099284SRR/ref=cmswrasglapiglidl_Z8B056XG0A5EZFTKNZEA?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-21T23:00:37.582Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61cGMXNeZWL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28879,6 +28879,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-21T22:41:01.436Z",
       "archivedAt": "2026-12-02T05:10:02.884Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b099284srr-anker-621-maggo-power-bank-5-000mah-magnetic-portable-charge",
+      "asin": "B099284SRR",
+      "title": "\udecd️Anker 621 MagGo Power Bank, 5,000mAh Magnetic Portable Charger (Black) | Travel Essential Battery Pack with USB-C Cabl",
+      "url": "https://www.amazon.com/dp/B099284SRR/ref=cmswrasglapiglidl_Z8B056XG0A5EZFTKNZEA?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-21T23:00:37.582Z",
+      "archivedAt": "2026-12-02T05:30:02.010Z",
       "status": "archived"
     }
   ]
