@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:20:03.265Z",
+  "generatedAt": "2026-12-02T16:30:02.316Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -151,6 +151,26 @@
       "ts": "2026-12-02T14:59:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B008EPPIQ4-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b013ioet9m-tommy-hilfiger-men-s-cotton-classics-4-pack-brief",
+      "asin": "B013IOET9M",
+      "title": "\udecd️Tommy Hilfiger Men's Cotton Classics 4-Pack Brief",
+      "url": "https://www.amazon.com/dp/B013IOET9M?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Other",
+      "ts": "2026-12-02T16:20:14.958Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71UyIhzmTeL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -473,11 +493,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/816HlltRWqL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8081,22 +8097,6 @@
       "ts": "2026-11-22T16:20:50.725Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/710LsvukMhL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b01gnvf8s8-waterpik-cordless-advanced-portable-water-flosser-rechargeab",
-      "asin": "B01GNVF8S8",
-      "title": "\udecd️Waterpik Cordless Advanced Portable Water Flosser, Rechargeable, White | 3 Settings, 4 Tips, Travel Bag, for Gums, Tee",
-      "url": "https://www.amazon.com/dp/B01GNVF8S8?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-22T16:00:23.580Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71M6anWDc1L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29042,6 +29042,16 @@
       "category": "Other",
       "ts": "2026-11-22T15:40:23.477Z",
       "archivedAt": "2026-12-02T16:10:02.497Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b01gnvf8s8-waterpik-cordless-advanced-portable-water-flosser-rechargeab",
+      "asin": "B01GNVF8S8",
+      "title": "\udecd️Waterpik Cordless Advanced Portable Water Flosser, Rechargeable, White | 3 Settings, 4 Tips, Travel Bag, for Gums, Tee",
+      "url": "https://www.amazon.com/dp/B01GNVF8S8?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-22T16:00:23.580Z",
+      "archivedAt": "2026-12-02T16:30:02.316Z",
       "status": "archived"
     }
   ]
