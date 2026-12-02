@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:00:02.586Z",
+  "generatedAt": "2026-12-02T18:10:03.230Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -151,6 +151,26 @@
       "ts": "2026-12-02T14:59:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B008EPPIQ4-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0f9p1n5f2-thermal-underwear-set-for-women-fleece-lined-winter-clothes-",
+      "asin": "B0F9P1N5F2",
+      "title": "\udecd️Thermal Underwear Set for Women Fleece Lined Winter Clothes Black S | Long Sleeve Top & Leggings Base Layer for Cold W",
+      "url": "https://www.amazon.com/dp/B0F9P1N5F2/ref=cmswrasglapigliGNRW0XA056JBS5R1VDM4?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-02T18:00:21.664Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61PgMUhDZ7L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -473,11 +493,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81YdL2GXqEL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8081,22 +8097,6 @@
       "ts": "2026-11-22T18:40:35.520Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81Ap89R-ajL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dcv21g9g-smeg-ecf02-italian-espresso-machine-manual-15-bar-coffee-mak",
-      "asin": "B0DCV21G9G",
-      "title": "\udecd️Smeg ECF02 Italian Espresso Machine – Manual 15-Bar Coffee Maker, Made in Italy – Retro Design with Steam Wand (Cream)",
-      "url": "https://www.amazon.com/dp/B0DCV21G9G/ref=cmswrasglapigliJCNZBAVEKKAQ3BFHAAHT?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-22T18:20:30.030Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61zgg2a86mL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29062,6 +29062,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-22T16:20:50.725Z",
       "archivedAt": "2026-12-02T16:50:02.956Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dcv21g9g-smeg-ecf02-italian-espresso-machine-manual-15-bar-coffee-mak",
+      "asin": "B0DCV21G9G",
+      "title": "\udecd️Smeg ECF02 Italian Espresso Machine – Manual 15-Bar Coffee Maker, Made in Italy – Retro Design with Steam Wand (Cream)",
+      "url": "https://www.amazon.com/dp/B0DCV21G9G/ref=cmswrasglapigliJCNZBAVEKKAQ3BFHAAHT?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-22T18:20:30.030Z",
+      "archivedAt": "2026-12-02T18:10:03.230Z",
       "status": "archived"
     }
   ]
