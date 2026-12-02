@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:40:02.796Z",
+  "generatedAt": "2026-12-02T18:50:02.765Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -151,6 +151,26 @@
       "ts": "2026-12-02T14:59:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B008EPPIQ4-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b005bhgszi-kitchenaid-ksm150pses-artisan-series-5-qt-stand-mixer-with-p",
+      "asin": "B005BHGSZI",
+      "title": "KitchenAid KSM150PSES Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Espresso: Electric Stand Mixers: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B005BHGSZI?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-02T18:40:42.250Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61KsdkxZupL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -473,11 +493,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71yhTG8TNrL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8081,22 +8097,6 @@
       "ts": "2026-11-22T20:00:24.309Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71D5oebmXhL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b079m8fptw-rubbermaid-brilliance-tritan-plastic-food-storage-containers",
-      "asin": "B079M8FPTW",
-      "title": "\udecd️Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids Ideal for Lunch Meal Prep & Leftov",
-      "url": "https://www.amazon.com/dp/B079M8FPTW/ref=cmswrasglapiglidl_ZWMZB57VSKJ9PQZGZSYC?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-22T18:40:35.520Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81Ap89R-ajL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -27565,16 +27565,6 @@
       "status": "archived"
     },
     {
-      "slug": "b005bhgszi-kitchenaid-ksm150pses-artisan-series-5-qt-stand-mixer-with-p",
-      "asin": "B005BHGSZI",
-      "title": "KitchenAid KSM150PSES Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Espresso: Electric Stand Mixers: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B005BHGSZI?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-18T16:40:51.762Z",
-      "archivedAt": "2026-11-28T19:30:00.844Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0d1jg8crc-jbl-go-4-ultra-portable-bluetooth-speaker-pink-ultra-portabl",
       "asin": "B0D1JG8CRC",
       "title": "JBL Go 4 - Ultra-Portable Bluetooth Speaker - Pink | Ultra-portable JBL Pro Sound with punchier bass, Up to 7 hours of playtime plus 2 hours with Playtime Boost",
@@ -29072,6 +29062,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-22T18:20:30.030Z",
       "archivedAt": "2026-12-02T18:10:03.230Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b079m8fptw-rubbermaid-brilliance-tritan-plastic-food-storage-containers",
+      "asin": "B079M8FPTW",
+      "title": "\udecd️Rubbermaid Brilliance Tritan Plastic Food Storage Containers BPA Free Airtight Lids Ideal for Lunch Meal Prep & Leftov",
+      "url": "https://www.amazon.com/dp/B079M8FPTW/ref=cmswrasglapiglidl_ZWMZB57VSKJ9PQZGZSYC?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-22T18:40:35.520Z",
+      "archivedAt": "2026-12-02T18:50:02.765Z",
       "status": "archived"
     }
   ]
