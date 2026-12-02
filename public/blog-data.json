@@ -4,16 +4,51 @@
       "date": "2026-12-02",
       "slug": "2026-12-02",
       "title": "🔥 Best Deals Today — December 2, 2026",
-      "intro": "Today's best online deals for Wednesday, December 2, 2026 — 10 hand-picked discounts across Home & Kitchen, Other, Fashion and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Wednesday, December 2, 2026 — 10 hand-picked discounts across Fashion, Other, Home & Kitchen and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
-        "Home & Kitchen",
-        "Other",
         "Fashion",
+        "Other",
+        "Home & Kitchen",
         "Electronics",
         "Toys & Kids",
         "Beauty"
       ],
       "byCategory": {
+        "Fashion": [
+          {
+            "asin": "B0CLW4QVB4",
+            "slug": "columbia-mens-newton-ridge-ii-waterproof-hiking-boot-high-tr",
+            "title": "\udecd️Columbia Men's Newton Ridge II Waterproof Hiking Boot | High Traction, All Day Comfort, Fully Waterproof, Wide Fit Ava",
+            "price": "$110.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/612F9GA5UAL.jpg",
+            "url": "https://www.amazon.com/dp/B0CLW4QVB4/ref=cmswrasglapigliP1T6EBMSSJ9675J7P798?tag=noya0b-20"
+          },
+          {
+            "asin": "B085S7W87S",
+            "slug": "mintegra-women-shoulder-handbag-roomy-multiple-pockets-bag-l",
+            "title": "MINTEGRA Women Shoulder Handbag Roomy Multiple Pockets Bag Ladies Crossbody Purse Fashion Tote Top Handle Satchel: Handbags",
+            "price": "$32.39",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/61mkAdhVeOL.jpg",
+            "url": "https://www.amazon.com/dp/B085S7W87S?tag=noya0b-20"
+          },
+          {
+            "asin": "B09PZ5L88J",
+            "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-malt-x-small-at-am",
+            "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Malt, X-Small at Amazon Men’s Clothing store",
+            "price": "$44.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/61Gq-JCeKfL.jpg",
+            "url": "https://www.amazon.com/dp/B09PZ5L88J?tag=noya0b-20"
+          }
+        ],
         "Other": [
           {
             "asin": "B0FJ2VB4WB",
@@ -60,41 +95,6 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/715Xszm1naL.jpg",
             "url": "https://www.amazon.com/dp/B001AZU51S?tag=noya0b-20"
-          },
-          {
-            "asin": "B005BHGSZI",
-            "slug": "kitchenaid-ksm150pses-artisan-series-5-qt-stand-mixer-with-p",
-            "title": "KitchenAid KSM150PSES Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Espresso: Electric Stand Mixers: Home & Kitchen",
-            "price": "$329.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/61KsdkxZupL.jpg",
-            "url": "https://www.amazon.com/dp/B005BHGSZI?tag=noya0b-20"
-          }
-        ],
-        "Fashion": [
-          {
-            "asin": "B085S7W87S",
-            "slug": "mintegra-women-shoulder-handbag-roomy-multiple-pockets-bag-l",
-            "title": "MINTEGRA Women Shoulder Handbag Roomy Multiple Pockets Bag Ladies Crossbody Purse Fashion Tote Top Handle Satchel: Handbags",
-            "price": "$32.39",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61mkAdhVeOL.jpg",
-            "url": "https://www.amazon.com/dp/B085S7W87S?tag=noya0b-20"
-          },
-          {
-            "asin": "B09PZ5L88J",
-            "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-malt-x-small-at-am",
-            "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Malt, X-Small at Amazon Men’s Clothing store",
-            "price": "$44.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61Gq-JCeKfL.jpg",
-            "url": "https://www.amazon.com/dp/B09PZ5L88J?tag=noya0b-20"
           }
         ],
         "Electronics": [
@@ -138,6 +138,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0CLW4QVB4",
+          "slug": "columbia-mens-newton-ridge-ii-waterproof-hiking-boot-high-tr",
+          "title": "\udecd️Columbia Men's Newton Ridge II Waterproof Hiking Boot | High Traction, All Day Comfort, Fully Waterproof, Wide Fit Ava",
+          "price": "$110.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/612F9GA5UAL.jpg",
+          "url": "https://www.amazon.com/dp/B0CLW4QVB4/ref=cmswrasglapigliP1T6EBMSSJ9675J7P798?tag=noya0b-20"
+        },
         {
           "asin": "B0FJ2VB4WB",
           "slug": "miele-guard-l1-bagged-canister-vacuum-for-deep-carpet-cleani",
@@ -236,27 +247,16 @@
           "category": "Beauty",
           "imageUrl": "https://m.media-amazon.com/images/I/71K-LDTApAL.jpg",
           "url": "https://www.amazon.com/dp/B0H74BYLXX?tag=noya0b-20"
-        },
-        {
-          "asin": "B005BHGSZI",
-          "slug": "kitchenaid-ksm150pses-artisan-series-5-qt-stand-mixer-with-p",
-          "title": "KitchenAid KSM150PSES Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Espresso: Electric Stand Mixers: Home & Kitchen",
-          "price": "$329.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/61KsdkxZupL.jpg",
-          "url": "https://www.amazon.com/dp/B005BHGSZI?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 2, 2026?",
-          "a": "The best deals today include \"\udecd️Miele Guard L1 Bagged Canister Vacuum for Deep Carpet Clea...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Fashion and are updated daily."
+          "a": "The best deals today include \"\udecd️Columbia Men's Newton Ridge II Waterproof Hiking Boot | Hi...\" and 9 other hand-picked discounts. Deals span Fashion, Other, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
-          "a": "Today's deals include special prices across Home & Kitchen and more categories. All deals are hand-curated and updated daily."
+          "a": "Today's deals include special prices across Fashion and more categories. All deals are hand-curated and updated daily."
         },
         {
           "q": "Where can I find the best daily deals online?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-02T23:00:03.293Z",
-      "updatedAt": "2026-12-02T23:00:03.293Z"
+      "generatedAt": "2026-12-02T23:10:03.059Z",
+      "updatedAt": "2026-12-02T23:10:03.060Z"
     },
     {
       "date": "2026-12-01",
@@ -16402,5 +16402,5 @@
       "updatedAt": "2026-10-05T03:50:02.363Z"
     }
   ],
-  "generatedAt": "2026-12-02T23:00:03.299Z"
+  "generatedAt": "2026-12-02T23:10:03.064Z"
 }
