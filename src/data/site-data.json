@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T16:00:01.868Z",
+  "generatedAt": "2026-12-02T16:10:02.497Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -151,6 +151,26 @@
       "ts": "2026-12-02T14:59:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B008EPPIQ4-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0ffjn1cvk-amazon-essentials-x-sofia-grainge-unisex-babies-women-s-pj-s",
+      "asin": "B0FFJN1CVK",
+      "title": "\udecd️Amazon Essentials X Sofia Grainge Unisex Babies' Women's PJ Set, Ivory Multi Hearts, X-Large",
+      "url": "https://www.amazon.com/dp/B0FFJN1CVK?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Other",
+      "ts": "2026-12-02T16:00:23.289Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61WuG4RgSdL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -473,11 +493,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/710nDeoCg-L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8081,22 +8097,6 @@
       "ts": "2026-11-22T16:00:23.580Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71M6anWDc1L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gxx8kqy7-dyson-v15-detect-cordless-vacuum",
-      "asin": "B0GXX8KQY7",
-      "title": "\udecd️Dyson V15 Detect Cordless Vacuum",
-      "url": "https://www.amazon.com/dp/B0GXX8KQY7?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-11-22T15:40:23.477Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61KTlXRQ9ZL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29032,6 +29032,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-22T15:20:38.393Z",
       "archivedAt": "2026-12-02T15:50:03.588Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gxx8kqy7-dyson-v15-detect-cordless-vacuum",
+      "asin": "B0GXX8KQY7",
+      "title": "\udecd️Dyson V15 Detect Cordless Vacuum",
+      "url": "https://www.amazon.com/dp/B0GXX8KQY7?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-11-22T15:40:23.477Z",
+      "archivedAt": "2026-12-02T16:10:02.497Z",
       "status": "archived"
     }
   ]
