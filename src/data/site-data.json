@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T17:40:01.389Z",
+  "generatedAt": "2026-12-02T17:50:03.217Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -151,6 +151,26 @@
       "ts": "2026-12-02T14:59:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B008EPPIQ4-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dsgjcs47-shark-cryoglow-led-face-mask-red-light-therapy-under-eye-coo",
+      "asin": "B0DSGJCS47",
+      "title": "Shark CryoGlow LED Face Mask, Red Light Therapy, Under-Eye Cooling, FW312 | Red, Blue & Deep Infrared Light, Skincare Device for Fine Lines & Acne, Clinically Tested & FDA-Cleared, 4 Modes, Blue Frost​ : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B0DSGJCS47?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-02T17:41:09.303Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71JGSsBihcL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -473,11 +493,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61IV0Tc7hJL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -1179,22 +1195,6 @@
       "ts": "2026-12-01T18:21:04.069Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/41p2dpWPqZL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dsgjcs47-shark-cryoglow-led-face-mask-red-light-therapy-under-eye-coo",
-      "asin": "B0DSGJCS47",
-      "title": "Shark CryoGlow LED Face Mask, Red Light Therapy, Under-Eye Cooling, FW312 | Red, Blue & Deep Infrared Light, Skincare Device for Fine Lines & Acne, Clinically Tested & FDA-Cleared, 4 Modes, Blue Frost​ : Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B0DSGJCS47?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-12-01T17:41:03.272Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71JGSsBihcL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
