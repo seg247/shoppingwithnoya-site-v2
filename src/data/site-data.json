@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T23:40:01.887Z",
+  "generatedAt": "2026-12-02T23:50:01.835Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -154,6 +154,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0hdb7541x-desktop-shelf-organizer-bamboo-storage-with-shelves-and-draw",
+      "asin": "B0HDB7541X",
+      "title": "Desktop Shelf Organizer, Bamboo Storage With Shelves And Drawers | Compact Storage for Books, Tea Items, Decor, Offices, and Dorms : Office Products",
+      "url": "https://www.amazon.com/dp/B0HDB7541X?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Garden & Outdoor",
+      "ts": "2026-12-02T23:40:34.015Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71I91rXHtWL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -429,11 +449,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71JGSsBihcL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8069,22 +8085,6 @@
       "ts": "2026-11-23T03:20:34.836Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71vsGvIChZL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gndd57hz-stanley-quencher-h2-0-flow-state-tumbler-20-oz-frost-sprinkl",
-      "asin": "B0GNDD57HZ",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Frost Sprinkle",
-      "url": "https://www.amazon.com/dp/B0GNDD57HZ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-23T02:00:34.344Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51ao7FcD3QL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29130,6 +29130,16 @@
       "category": "Gaming",
       "ts": "2026-11-23T01:40:39.768Z",
       "archivedAt": "2026-12-02T23:10:02.514Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gndd57hz-stanley-quencher-h2-0-flow-state-tumbler-20-oz-frost-sprinkl",
+      "asin": "B0GNDD57HZ",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Frost Sprinkle",
+      "url": "https://www.amazon.com/dp/B0GNDD57HZ?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-23T02:00:34.344Z",
+      "archivedAt": "2026-12-02T23:50:01.835Z",
       "status": "archived"
     }
   ]
