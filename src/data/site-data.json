@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T03:40:04.173Z",
+  "generatedAt": "2026-12-02T03:50:04.272Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -137,6 +137,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b076cqb745-kitchenaid-ksm150psgu-artisan-series-5-qt-stand-mixers-14-3-",
+      "asin": "B076CQB745",
+      "title": "KitchenAid KSM150PSGU Artisan Series 5-Qt. Stand Mixers, 14.3 x 9.3 x 14, Guava Glaze: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B076CQB745?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Gold Box Deal",
+      "ts": "2026-12-02T03:41:14.824Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71m1yckRTIL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -452,11 +472,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81uO80Wf6kL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8076,22 +8092,6 @@
       "ts": "2026-11-21T22:41:01.436Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71LeBJvWoKL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0bt1d5j52-tirtir-mask-fit-make-up-fixer-24h-transfer-resistant-no-frag",
-      "asin": "B0BT1D5J52",
-      "title": "\udecd️TIRTIR Mask Fit Make-up Fixer | 24H Transfer-Resistant No Fragrance Lightweight Non-Greasy Centella Asiatica Makeup Se",
-      "url": "https://www.amazon.com/dp/B0BT1D5J52/ref=cmswrasglapiglidl_PGSREQENS9GCB5NGXN3G?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-21T22:20:22.145Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/41ixDmn6ABL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28867,6 +28867,16 @@
       "category": "Other",
       "ts": "2026-11-21T22:00:57.246Z",
       "archivedAt": "2026-12-02T02:50:03.096Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0bt1d5j52-tirtir-mask-fit-make-up-fixer-24h-transfer-resistant-no-frag",
+      "asin": "B0BT1D5J52",
+      "title": "\udecd️TIRTIR Mask Fit Make-up Fixer | 24H Transfer-Resistant No Fragrance Lightweight Non-Greasy Centella Asiatica Makeup Se",
+      "url": "https://www.amazon.com/dp/B0BT1D5J52/ref=cmswrasglapiglidl_PGSREQENS9GCB5NGXN3G?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-21T22:20:22.145Z",
+      "archivedAt": "2026-12-02T03:50:04.272Z",
       "status": "archived"
     }
   ]

@@ -4,16 +4,30 @@
       "date": "2026-12-01",
       "slug": "2026-12-01",
       "title": "🔥 Best Deals Today — December 1, 2026",
-      "intro": "Today's best online deals for Tuesday, December 1, 2026 — 10 hand-picked discounts across Fashion, Electronics, Home & Kitchen and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Tuesday, December 1, 2026 — 10 hand-picked discounts across Fashion, Home & Kitchen, Gold Box Deal and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Fashion",
-        "Electronics",
         "Home & Kitchen",
+        "Gold Box Deal",
+        "Electronics",
         "Appliances",
         "Garden & Outdoor",
         "Grocery & Food"
       ],
       "byCategory": {
+        "Gold Box Deal": [
+          {
+            "asin": "B076CQB745",
+            "slug": "kitchenaid-ksm150psgu-artisan-series-5-qt-stand-mixers-143-x",
+            "title": "KitchenAid KSM150PSGU Artisan Series 5-Qt. Stand Mixers, 14.3 x 9.3 x 14, Guava Glaze: Home & Kitchen",
+            "price": "$349.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/71m1yckRTIL.jpg",
+            "url": "https://www.amazon.com/dp/B076CQB745?tag=noya0b-20"
+          }
+        ],
         "Fashion": [
           {
             "asin": "B0GXGMJX5L",
@@ -60,17 +74,6 @@
             "category": "Electronics",
             "imageUrl": "https://m.media-amazon.com/images/I/51zjCLdId+L.jpg",
             "url": "https://www.amazon.com/dp/B0H9BXMWC4?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CZPLV566",
-            "slug": "beats-solo-4-on-ear-headphones-50-hours-battery-life-matte-b",
-            "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
-            "price": "$99.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/515FE+S4yLL.jpg",
-            "url": "https://www.amazon.com/dp/B0CZPLV566?tag=noya0b-20"
           }
         ],
         "Appliances": [
@@ -138,6 +141,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B076CQB745",
+          "slug": "kitchenaid-ksm150psgu-artisan-series-5-qt-stand-mixers-143-x",
+          "title": "KitchenAid KSM150PSGU Artisan Series 5-Qt. Stand Mixers, 14.3 x 9.3 x 14, Guava Glaze: Home & Kitchen",
+          "price": "$349.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Gold Box Deal",
+          "imageUrl": "https://m.media-amazon.com/images/I/71m1yckRTIL.jpg",
+          "url": "https://www.amazon.com/dp/B076CQB745?tag=noya0b-20"
+        },
         {
           "asin": "B0GXGMJX5L",
           "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-dark-clove-x-small",
@@ -236,23 +250,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/61tVVFbrG5L.jpg",
           "url": "https://www.amazon.com/dp/B096VRL32B?tag=noya0b-20"
-        },
-        {
-          "asin": "B0CZPLV566",
-          "slug": "beats-solo-4-on-ear-headphones-50-hours-battery-life-matte-b",
-          "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
-          "price": "$99.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/515FE+S4yLL.jpg",
-          "url": "https://www.amazon.com/dp/B0CZPLV566?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 1, 2026?",
-          "a": "The best deals today include \"Carhartt Men's Iconic K288 Logo Sweatshirt, Dark Clove, X-Sm...\" and 9 other hand-picked discounts. Deals span Fashion, Electronics, Home & Kitchen and are updated daily."
+          "a": "The best deals today include \"KitchenAid KSM150PSGU Artisan Series 5-Qt. Stand Mixers, 14....\" and 9 other hand-picked discounts. Deals span Fashion, Home & Kitchen, Gold Box Deal and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +274,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-02T03:40:04.725Z",
-      "updatedAt": "2026-12-02T03:40:04.725Z"
+      "generatedAt": "2026-12-02T03:50:04.939Z",
+      "updatedAt": "2026-12-02T03:50:04.939Z"
     },
     {
       "date": "2026-11-30",
@@ -16405,5 +16408,5 @@
       "updatedAt": "2026-10-04T03:50:01.978Z"
     }
   ],
-  "generatedAt": "2026-12-02T03:40:04.730Z"
+  "generatedAt": "2026-12-02T03:50:04.944Z"
 }
