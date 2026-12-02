@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T18:20:02.493Z",
+  "generatedAt": "2026-12-02T18:30:02.004Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -151,6 +151,26 @@
       "ts": "2026-12-02T14:59:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B008EPPIQ4-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dxy4d8d9-cuisinart-advantage-knife-set-11-piece-ceramic-coated-with-c",
+      "asin": "B0DXY4D8D9",
+      "title": "Cuisinart Advantage Knife Set, 11-Piece, Ceramic-Coated with Cutting Board: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DXY4D8D9?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-02T18:20:39.423Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81oD9XMMy8L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -473,11 +493,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/716VWGcTeQL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -1035,22 +1051,6 @@
       "ts": "2026-12-01T22:41:05.811Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51-aDY5-u7L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dxy4d8d9-cuisinart-advantage-knife-set-11-piece-ceramic-coated-with-c",
-      "asin": "B0DXY4D8D9",
-      "title": "Cuisinart Advantage Knife Set, 11-Piece, Ceramic-Coated with Cutting Board: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DXY4D8D9?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-01T22:21:06.806Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81oD9XMMy8L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
