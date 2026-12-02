@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:20:03.210Z",
+  "generatedAt": "2026-12-02T06:30:03.432Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -137,6 +137,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0bpjqs63w-technivorm-moccamaster-53923-kbgv-select-10-cup-coffee-maker",
+      "asin": "B0BPJQS63W",
+      "title": "Technivorm Moccamaster 53923 KBGV Select 10-Cup Coffee Maker, Juniper, 40 ounce, 10-Cup, 1.25L: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0BPJQS63W?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-02T06:21:05.988Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51gZg9CToFL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -392,11 +412,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/41wrJeo45hL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8064,22 +8080,6 @@
       "ts": "2026-11-22T00:40:24.010Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81aVjpdqUEL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fc4wl7zp-michael-kors-edison-notched-card-case-chocolate",
-      "asin": "B0FC4WL7ZP",
-      "title": "\udecd️Michael Kors Edison Notched Card Case, Chocolate",
-      "url": "https://www.amazon.com/dp/B0FC4WL7ZP/ref=cmswrasglapigli13W3JVY2ZKF07YD1K7B5?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-22T00:20:51.209Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61o25gPYTkL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28895,6 +28895,16 @@
       "category": "Fashion",
       "ts": "2026-11-21T23:40:43.586Z",
       "archivedAt": "2026-12-02T06:10:03.531Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fc4wl7zp-michael-kors-edison-notched-card-case-chocolate",
+      "asin": "B0FC4WL7ZP",
+      "title": "\udecd️Michael Kors Edison Notched Card Case, Chocolate",
+      "url": "https://www.amazon.com/dp/B0FC4WL7ZP/ref=cmswrasglapigli13W3JVY2ZKF07YD1K7B5?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-22T00:20:51.209Z",
+      "archivedAt": "2026-12-02T06:30:03.432Z",
       "status": "archived"
     }
   ]
