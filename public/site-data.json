@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T21:40:03.163Z",
+  "generatedAt": "2026-12-02T21:50:02.632Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -154,6 +154,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b09pz5l88j-carhartt-men-s-iconic-k288-logo-sweatshirt-malt-x-small-at-a",
+      "asin": "B09PZ5L88J",
+      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Malt, X-Small at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B09PZ5L88J?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-02T21:40:48.805Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61Gq-JCeKfL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -449,11 +469,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61XOyhdJ1iL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8073,22 +8089,6 @@
       "ts": "2026-11-22T22:40:27.310Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81ybvCpCavL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0hj9smyxy-apple-watch-se-3-gps-44mm-smartwatch-starlight-aluminum-case",
-      "asin": "B0HJ9SMYXY",
-      "title": "Apple Watch SE 3 GPS 44mm Smartwatch | Starlight Aluminum Case, Sand Sport Band - M/L. Fitness + Sleep + Cycle Tracking, Heart Rate, Vitals, Safety",
-      "url": "https://www.amazon.com/dp/B0HJ9SMYXY?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-22T22:37:17.723Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71IJyRmYCGL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29094,6 +29094,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-22T21:00:40.787Z",
       "archivedAt": "2026-12-02T20:50:02.397Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0hj9smyxy-apple-watch-se-3-gps-44mm-smartwatch-starlight-aluminum-case",
+      "asin": "B0HJ9SMYXY",
+      "title": "Apple Watch SE 3 GPS 44mm Smartwatch | Starlight Aluminum Case, Sand Sport Band - M/L. Fitness + Sleep + Cycle Tracking, Heart Rate, Vitals, Safety",
+      "url": "https://www.amazon.com/dp/B0HJ9SMYXY?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-22T22:37:17.723Z",
+      "archivedAt": "2026-12-02T21:50:02.632Z",
       "status": "archived"
     }
   ]
