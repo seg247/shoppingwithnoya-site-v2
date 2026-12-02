@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T15:20:03.096Z",
+  "generatedAt": "2026-12-02T15:30:02.993Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -151,6 +151,26 @@
       "ts": "2026-12-02T14:59:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B008EPPIQ4-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b01nbktpts-instant-pot-duo-plus-6-qt-9-in-1-electric-pressure-cooker-st",
+      "asin": "B01NBKTPTS",
+      "title": "Instant Pot Duo Plus 6 Qt 9-in-1 Electric Pressure Cooker, Stainless Steel | Slow cooks, makes rice and yogurt, steams, sautés, warms and sterilizes, with an app featuring 800+ recipes.: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B01NBKTPTS?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-02T15:20:51.993Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71nx65qZq6L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -473,11 +493,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61OmzBO+KQL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8081,22 +8097,6 @@
       "ts": "2026-11-22T15:20:38.393Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61hAVcD7nJL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "mm-skasr-20261122-magnetic-me-sketch-a-saurus-modal-magnetic-footie",
-      "asin": "MM-SKASR-20261122",
-      "title": "Magnetic Me Sketch-A-Saurus Modal Magnetic Footie",
-      "url": "https://mavely.app.link/ejFTHoVdh8b",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Baby & Kids",
-      "ts": "2026-11-22T15:06:49.413Z",
-      "type": "deal",
-      "imageUrl": "https://magneticme.com/cdn/shop/files/MF600051_1005.jpg?v=1781124082&width=1400",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -27392,16 +27392,6 @@
       "category": "Other",
       "ts": "2026-11-18T05:20:45.106Z",
       "archivedAt": "2026-11-28T10:30:01.580Z",
-      "status": "archived"
-    },
-    {
-      "slug": "b01nbktpts-instant-pot-duo-plus-6-qt-9-in-1-electric-pressure-cooker-st",
-      "asin": "B01NBKTPTS",
-      "title": "Instant Pot Duo Plus 6 Qt 9-in-1 Electric Pressure Cooker, Stainless Steel | Slow cooks, makes rice and yogurt, steams, sautés, warms and sterilizes, with an app featuring 800+ recipes.: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B01NBKTPTS?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-18T06:40:35.940Z",
-      "archivedAt": "2026-11-28T11:10:01.807Z",
       "status": "archived"
     },
     {
