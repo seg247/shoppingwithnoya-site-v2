@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T13:40:03.060Z",
+  "generatedAt": "2026-12-02T13:50:02.466Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -137,6 +137,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fc34dcr1-harry-s-anti-shine-stick-for-oily-skin-0-35-oz-2-pack-contro",
+      "asin": "B0FC34DCR1",
+      "title": "\udecd️Harry's Anti-Shine Stick for Oily Skin - 0.35 oz (2 Pack) | Controls and Absorbs Oil on Face for Matte Finish - Facial",
+      "url": "https://www.amazon.com/dp/B0FC34DCR1/ref=cmswrasglapiglidl_GN7TPS82ZK1SJ8JGBCJG?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-02T13:40:21.298Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61ol0VW52EL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -472,11 +492,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61SNDXZcmTL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8080,22 +8096,6 @@
       "ts": "2026-11-22T14:40:31.269Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51mXQ5qnEFL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fbzlrllv-final-fantasy-tactics-the-ivalice-chronicles-ps5",
-      "asin": "B0FBZLRLLV",
-      "title": "FINAL FANTASY TACTICS: The Ivalice Chronicles (PS5)",
-      "url": "https://www.amazon.com/dp/B0FBZLRLLV?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-11-22T14:20:46.463Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/91WAh1S1MxL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29011,6 +29011,16 @@
       "category": "Electronics",
       "ts": "2026-11-22T11:20:38.025Z",
       "archivedAt": "2026-12-02T12:30:03.489Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fbzlrllv-final-fantasy-tactics-the-ivalice-chronicles-ps5",
+      "asin": "B0FBZLRLLV",
+      "title": "FINAL FANTASY TACTICS: The Ivalice Chronicles (PS5)",
+      "url": "https://www.amazon.com/dp/B0FBZLRLLV?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-11-22T14:20:46.463Z",
+      "archivedAt": "2026-12-02T13:50:02.466Z",
       "status": "archived"
     }
   ]
