@@ -4,15 +4,38 @@
       "date": "2026-12-02",
       "slug": "2026-12-02",
       "title": "🔥 Best Deals Today — December 2, 2026",
-      "intro": "Today's best online deals for Wednesday, December 2, 2026 — 10 hand-picked discounts across Other, Home & Kitchen, Gold Box Deal and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Wednesday, December 2, 2026 — 10 hand-picked discounts across Other, Gold Box Deal, Home & Kitchen and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Other",
-        "Home & Kitchen",
         "Gold Box Deal",
-        "Beauty",
-        "Electronics"
+        "Home & Kitchen",
+        "Beauty"
       ],
       "byCategory": {
+        "Gold Box Deal": [
+          {
+            "asin": "B0DHLR4M9Z",
+            "slug": "graco-turn2me-3-in-1-rotating-convertible-car-seat-cambridge",
+            "title": "Graco Turn2Me 3-in-1 Rotating Convertible Car Seat, Cambridge | 180° Rotation in Rear-Facing Mode; 3 Modes of Use: Rear & Forward-Facing and Highback Booster; Easy SnugLock Installation : Baby",
+            "price": "$319.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/715dyGpBD6L.jpg",
+            "url": "https://www.amazon.com/dp/B0DHLR4M9Z?tag=noya0b-20"
+          },
+          {
+            "asin": "B0DW4KG8VM",
+            "slug": "ninja-air-fryer-pro-5-qt-5-in-1-grey-af142-air-fry-bake-roas",
+            "title": "Ninja Air Fryer Pro, 5 Qt, 5-in-1, Grey, AF142 | Air fry, bake, roast, reheat, dehydrate, 1750W, 400F max, Fits 4 lbs fries, Dishwasher-safe : Home & Kitchen",
+            "price": "$139.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/61XOyhdJ1iL.jpg",
+            "url": "https://www.amazon.com/dp/B0DW4KG8VM?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0B2K47S1T",
@@ -94,19 +117,6 @@
             "url": "https://www.amazon.com/dp/B0FC34DCR1/ref=cmswrasglapiglidl_GN7TPS82ZK1SJ8JGBCJG?tag=noya0b-20"
           }
         ],
-        "Gold Box Deal": [
-          {
-            "asin": "B0DW4KG8VM",
-            "slug": "ninja-air-fryer-pro-5-qt-5-in-1-grey-af142-air-fry-bake-roas",
-            "title": "Ninja Air Fryer Pro, 5 Qt, 5-in-1, Grey, AF142 | Air fry, bake, roast, reheat, dehydrate, 1750W, 400F max, Fits 4 lbs fries, Dishwasher-safe : Home & Kitchen",
-            "price": "$139.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/61XOyhdJ1iL.jpg",
-            "url": "https://www.amazon.com/dp/B0DW4KG8VM?tag=noya0b-20"
-          }
-        ],
         "Beauty": [
           {
             "asin": "B006Z43V38",
@@ -119,22 +129,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/51V4zM+q6VL.jpg",
             "url": "https://www.amazon.com/dp/B006Z43V38/ref=cmswrasglapiglidl_65VWA2G0WV0EMJ7QT4WV?tag=noya0b-20"
           }
-        ],
-        "Electronics": [
-          {
-            "asin": "B0CDG3JKQP",
-            "slug": "viewsonic-ls740hd-1080p-laser-projector-5500-lumens-full-hd",
-            "title": "ViewSonic LS740HD 1080P Laser Projector, 5500 Lumens, Full HD Home Theater | Optical Zoom, Keystone, Corner Adjustment, Golf Simulation, Classroom, Auditorium, Ceiling Mount, 360 Projection, Quick Setup",
-            "price": "$849.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/51C3BlqE8wL.jpg",
-            "url": "https://www.amazon.com/dp/B0CDG3JKQP?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0DHLR4M9Z",
+          "slug": "graco-turn2me-3-in-1-rotating-convertible-car-seat-cambridge",
+          "title": "Graco Turn2Me 3-in-1 Rotating Convertible Car Seat, Cambridge | 180° Rotation in Rear-Facing Mode; 3 Modes of Use: Rear & Forward-Facing and Highback Booster; Easy SnugLock Installation : Baby",
+          "price": "$319.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Gold Box Deal",
+          "imageUrl": "https://m.media-amazon.com/images/I/715dyGpBD6L.jpg",
+          "url": "https://www.amazon.com/dp/B0DHLR4M9Z?tag=noya0b-20"
+        },
         {
           "asin": "B0B2K47S1T",
           "slug": "carote-19pcs-pots-and-pans-set-non-stick-detachable-handle-c",
@@ -233,23 +241,12 @@
           "category": "Other",
           "imageUrl": "https://m.media-amazon.com/images/I/61ol0VW52EL.jpg",
           "url": "https://www.amazon.com/dp/B0FC34DCR1/ref=cmswrasglapiglidl_GN7TPS82ZK1SJ8JGBCJG?tag=noya0b-20"
-        },
-        {
-          "asin": "B0CDG3JKQP",
-          "slug": "viewsonic-ls740hd-1080p-laser-projector-5500-lumens-full-hd",
-          "title": "ViewSonic LS740HD 1080P Laser Projector, 5500 Lumens, Full HD Home Theater | Optical Zoom, Keystone, Corner Adjustment, Golf Simulation, Classroom, Auditorium, Ceiling Mount, 360 Projection, Quick Setup",
-          "price": "$849.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/51C3BlqE8wL.jpg",
-          "url": "https://www.amazon.com/dp/B0CDG3JKQP?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 2, 2026?",
-          "a": "The best deals today include \"CAROTE 19pcs Pots and Pans Set Non Stick, Detachable Handle ...\" and 9 other hand-picked discounts. Deals span Other, Home & Kitchen, Gold Box Deal and are updated daily."
+          "a": "The best deals today include \"Graco Turn2Me 3-in-1 Rotating Convertible Car Seat, Cambridg...\" and 9 other hand-picked discounts. Deals span Other, Gold Box Deal, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +265,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-02T17:20:02.900Z",
-      "updatedAt": "2026-12-02T17:20:02.900Z"
+      "generatedAt": "2026-12-02T17:30:03.227Z",
+      "updatedAt": "2026-12-02T17:30:03.227Z"
     },
     {
       "date": "2026-12-01",
@@ -16399,5 +16396,5 @@
       "updatedAt": "2026-10-05T03:50:02.363Z"
     }
   ],
-  "generatedAt": "2026-12-02T17:20:02.905Z"
+  "generatedAt": "2026-12-02T17:30:03.232Z"
 }
