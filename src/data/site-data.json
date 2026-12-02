@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T20:40:03.129Z",
+  "generatedAt": "2026-12-02T20:50:02.397Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -151,6 +151,26 @@
       "ts": "2026-12-02T14:59:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B008EPPIQ4-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0h7rkg62x-teyva-daily-7-87-bear-christmas-tree-topper-plush-bear-with-",
+      "asin": "B0H7RKG62X",
+      "title": "\udecd️Teyva Daily 7.87\" Bear Christmas Tree Topper Plush Bear with Plaid Hat | Vintage Xmas Bear Decor, Plaid Scarf, Soft Fa",
+      "url": "https://www.amazon.com/dp/B0H7RKG62X/ref=cmswrasglapigliQA0ZSP2PJ585ZCNZKFYS?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-02T20:40:38.084Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/713LEOo2dqL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -433,11 +453,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51V4zM+q6VL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8073,22 +8089,6 @@
       "ts": "2026-11-22T22:20:55.109Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71sPjmbfJkL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dpjkfd81-ugg-nita-throw-blanket-fluffy-soft-fleece-50-x-70-charcoal-g",
-      "asin": "B0DPJKFD81",
-      "title": "UGG Nita Throw Blanket, Fluffy & Soft Fleece, 50\" x 70\", Charcoal Grey | Plush Fleece Face, White UGGfluff Reverse, Box Stitched Fill, Oversized Throw Blanket, Ultra Soft, Winter Gift, Polyester : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DPJKFD81?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-22T21:00:40.787Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/810rqN1MdgL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29084,6 +29084,16 @@
       "category": "Beauty",
       "ts": "2026-11-22T21:00:30.700Z",
       "archivedAt": "2026-12-02T20:30:02.682Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dpjkfd81-ugg-nita-throw-blanket-fluffy-soft-fleece-50-x-70-charcoal-g",
+      "asin": "B0DPJKFD81",
+      "title": "UGG Nita Throw Blanket, Fluffy & Soft Fleece, 50\" x 70\", Charcoal Grey | Plush Fleece Face, White UGGfluff Reverse, Box Stitched Fill, Oversized Throw Blanket, Ultra Soft, Winter Gift, Polyester : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DPJKFD81?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-22T21:00:40.787Z",
+      "archivedAt": "2026-12-02T20:50:02.397Z",
       "status": "archived"
     }
   ]
