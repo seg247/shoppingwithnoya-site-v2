@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T01:20:03.676Z",
+  "generatedAt": "2026-12-02T01:30:03.319Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -137,6 +137,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b074534x6y-kitchenaid-ksm150pstd-artisan-stand-mixers-5-quart-truffle-d",
+      "asin": "B074534X6Y",
+      "title": "KitchenAid KSM150PSTD Artisan Stand Mixers, 5 quart, Truffle Dust: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B074534X6Y?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-02T01:21:05.488Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81qaJ9L2veL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -472,11 +492,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71oEsK+zPnL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8080,22 +8096,6 @@
       "ts": "2026-11-21T21:40:34.288Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61fz7f627FL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dtkcn3z4-medicube-capsule-cream-with-salmon-dna-pdrn-glow-firming-moi",
-      "asin": "B0DTKCN3Z4",
-      "title": "\udecd️medicube Capsule Cream with Salmon DNA PDRN, Glow & Firming Moisturizer | Lightweight Daily Cream with Pink PDRN & Col",
-      "url": "https://www.amazon.com/dp/B0DTKCN3Z4/ref=cmswrasglapiglidl_1PZ401ER6HHH4VPC1ASR?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-21T21:00:38.831Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51yJ5VGB3qL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28851,6 +28851,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-21T20:00:30.711Z",
       "archivedAt": "2026-12-02T00:30:04.157Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dtkcn3z4-medicube-capsule-cream-with-salmon-dna-pdrn-glow-firming-moi",
+      "asin": "B0DTKCN3Z4",
+      "title": "\udecd️medicube Capsule Cream with Salmon DNA PDRN, Glow & Firming Moisturizer | Lightweight Daily Cream with Pink PDRN & Col",
+      "url": "https://www.amazon.com/dp/B0DTKCN3Z4/ref=cmswrasglapiglidl_1PZ401ER6HHH4VPC1ASR?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-21T21:00:38.831Z",
+      "archivedAt": "2026-12-02T01:30:03.319Z",
       "status": "archived"
     }
   ]
