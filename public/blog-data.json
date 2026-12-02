@@ -12,31 +12,18 @@
         "Home & Kitchen"
       ],
       "byCategory": {
-        "Electronics": [
-          {
-            "asin": "B0HJ87W82P",
-            "slug": "android-16-tablet-101-inch-2-in-1-32gb-ram-512gb-rom-android",
-            "title": "\udecd️Android 16 Tablet, 10.1 Inch 2 in 1, 32GB RAM 512GB ROM | Android 16 tablet with 32GB RAM, 512GB ROM, 1TB expansion, k",
-            "price": "$313.79",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/81YdL2GXqEL.jpg",
-            "url": "https://www.amazon.com/dp/B0HJ87W82P/ref=cmswrasglapaglidl_FPFT6Q2M80V15KC96FQS?tag=noya0b-20"
-          },
-          {
-            "asin": "B0FNBPPB8W",
-            "slug": "beats-studio-pro-bluetooth-noise-cancelling-headphones-with",
-            "title": "Beats Studio Pro Bluetooth Noise Cancelling Headphones with Apple 20W USB-C Power Adapter - Sand Gray",
-            "price": "$164.94",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61OmzBO+KQL.jpg",
-            "url": "https://www.amazon.com/dp/B0FNBPPB8W?tag=noya0b-20"
-          }
-        ],
         "Fashion": [
+          {
+            "asin": "B09Q3N9NM6",
+            "slug": "water-shoes-for-women-men-quick-dry-aqua-socks-swim-beach-ba",
+            "title": "\udecd️Water Shoes for Women Men Quick-Dry Aqua Socks Swim Beach Barefoot Yoga Exercise Wear Sport Accessories Pool Camping M",
+            "price": "$14.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/716VWGcTeQL.jpg",
+            "url": "https://www.amazon.com/ATHMILE-Quick-Dry-Barefoot-Exercise-Accessories/dp/B09Q3N9NM6?tag=noya0b-20"
+          },
           {
             "asin": "B00WSWRZPQ",
             "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-new-navy-x-small-a",
@@ -69,17 +56,30 @@
             "category": "Fashion",
             "imageUrl": "https://m.media-amazon.com/images/I/71tsObDhUVL.jpg",
             "url": "https://www.amazon.com/dp/B0GPRQ4Z24?tag=noya0b-20"
-          },
+          }
+        ],
+        "Electronics": [
           {
-            "asin": "B07YXLMJDJ",
-            "slug": "under-armour-mens-rival-fleece-hoodiedisc-red-600onyx-white",
-            "title": "Under Armour Mens Rival Fleece HoodieDISC , Red (600)/Onyx White , Small at Amazon Men’s Clothing store",
-            "price": "$48.31",
+            "asin": "B0HJ87W82P",
+            "slug": "android-16-tablet-101-inch-2-in-1-32gb-ram-512gb-rom-android",
+            "title": "\udecd️Android 16 Tablet, 10.1 Inch 2 in 1, 32GB RAM 512GB ROM | Android 16 tablet with 32GB RAM, 512GB ROM, 1TB expansion, k",
+            "price": "$313.79",
             "discount": 0,
             "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/51QksO2LaJL.jpg",
-            "url": "https://www.amazon.com/dp/B07YXLMJDJ?tag=noya0b-20"
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/81YdL2GXqEL.jpg",
+            "url": "https://www.amazon.com/dp/B0HJ87W82P/ref=cmswrasglapaglidl_FPFT6Q2M80V15KC96FQS?tag=noya0b-20"
+          },
+          {
+            "asin": "B0FNBPPB8W",
+            "slug": "beats-studio-pro-bluetooth-noise-cancelling-headphones-with",
+            "title": "Beats Studio Pro Bluetooth Noise Cancelling Headphones with Apple 20W USB-C Power Adapter - Sand Gray",
+            "price": "$164.94",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61OmzBO+KQL.jpg",
+            "url": "https://www.amazon.com/dp/B0FNBPPB8W?tag=noya0b-20"
           }
         ],
         "Beauty": [
@@ -132,6 +132,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B09Q3N9NM6",
+          "slug": "water-shoes-for-women-men-quick-dry-aqua-socks-swim-beach-ba",
+          "title": "\udecd️Water Shoes for Women Men Quick-Dry Aqua Socks Swim Beach Barefoot Yoga Exercise Wear Sport Accessories Pool Camping M",
+          "price": "$14.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/716VWGcTeQL.jpg",
+          "url": "https://www.amazon.com/ATHMILE-Quick-Dry-Barefoot-Exercise-Accessories/dp/B09Q3N9NM6?tag=noya0b-20"
+        },
         {
           "asin": "B0HJ87W82P",
           "slug": "android-16-tablet-101-inch-2-in-1-32gb-ram-512gb-rom-android",
@@ -230,23 +241,12 @@
           "category": "Electronics",
           "imageUrl": "https://m.media-amazon.com/images/I/61OmzBO+KQL.jpg",
           "url": "https://www.amazon.com/dp/B0FNBPPB8W?tag=noya0b-20"
-        },
-        {
-          "asin": "B07YXLMJDJ",
-          "slug": "under-armour-mens-rival-fleece-hoodiedisc-red-600onyx-white",
-          "title": "Under Armour Mens Rival Fleece HoodieDISC , Red (600)/Onyx White , Small at Amazon Men’s Clothing store",
-          "price": "$48.31",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/51QksO2LaJL.jpg",
-          "url": "https://www.amazon.com/dp/B07YXLMJDJ?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 2, 2026?",
-          "a": "The best deals today include \"\udecd️Android 16 Tablet, 10.1 Inch 2 in 1, 32GB RAM 512GB ROM | ...\" and 9 other hand-picked discounts. Deals span Fashion, Electronics, Beauty and are updated daily."
+          "a": "The best deals today include \"\udecd️Water Shoes for Women Men Quick-Dry Aqua Socks Swim Beach ...\" and 9 other hand-picked discounts. Deals span Fashion, Electronics, Beauty and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -265,8 +265,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-02T12:20:04.054Z",
-      "updatedAt": "2026-12-02T12:20:04.054Z"
+      "generatedAt": "2026-12-02T12:30:04.036Z",
+      "updatedAt": "2026-12-02T12:30:04.036Z"
     },
     {
       "date": "2026-12-01",
@@ -16396,5 +16396,5 @@
       "updatedAt": "2026-10-05T03:50:02.363Z"
     }
   ],
-  "generatedAt": "2026-12-02T12:20:04.059Z"
+  "generatedAt": "2026-12-02T12:30:04.041Z"
 }
