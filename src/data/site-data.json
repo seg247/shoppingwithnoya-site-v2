@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T19:00:02.276Z",
+  "generatedAt": "2026-12-02T19:10:02.191Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -151,6 +151,26 @@
       "ts": "2026-12-02T14:59:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B008EPPIQ4-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0h74bylxx-biysber-retinol-peptide-anti-aging-serum-for-face-anti-wrink",
+      "asin": "B0H74BYLXX",
+      "title": "\udecd️BIYSBER Retinol Peptide Anti-Aging Serum for Face – Anti-Wrinkle Collagen Face Serum with Hyaluronic Acid for Deep Hyd",
+      "url": "https://www.amazon.com/dp/B0H74BYLXX?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-02T19:00:18.135Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71K-LDTApAL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -473,11 +493,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81XPDrUh9sL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8081,22 +8097,6 @@
       "ts": "2026-11-22T21:00:30.700Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51RKsVbPdDL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0drj23n2k-51-oz-carafes-for-hot-liquid-stainless-steel-insulated-vacuu",
-      "asin": "B0DRJ23N2K",
-      "title": "\udecd️51 Oz Carafes for Hot Liquid, Stainless Steel Insulated Vacuum Thermal Coffee Carafes For Keeping Hot, 1.5 Liter Coffe",
-      "url": "https://www.amazon.com/dp/B0DRJ23N2K/ref=cmswrasglapiglidl_5BPM0336E6DY6SDB8688?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-22T20:00:24.309Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71D5oebmXhL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29072,6 +29072,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-22T18:40:35.520Z",
       "archivedAt": "2026-12-02T18:50:02.765Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0drj23n2k-51-oz-carafes-for-hot-liquid-stainless-steel-insulated-vacuu",
+      "asin": "B0DRJ23N2K",
+      "title": "\udecd️51 Oz Carafes for Hot Liquid, Stainless Steel Insulated Vacuum Thermal Coffee Carafes For Keeping Hot, 1.5 Liter Coffe",
+      "url": "https://www.amazon.com/dp/B0DRJ23N2K/ref=cmswrasglapiglidl_5BPM0336E6DY6SDB8688?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-22T20:00:24.309Z",
+      "archivedAt": "2026-12-02T19:10:02.191Z",
       "status": "archived"
     }
   ]
