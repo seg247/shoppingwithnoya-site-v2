@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T07:00:02.486Z",
+  "generatedAt": "2026-12-02T07:10:03.953Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -137,6 +137,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0c2d21hbx-bluetooth-headphones-premium-active-noise-cancelling-wireles",
+      "asin": "B0C2D21HBX",
+      "title": "Bluetooth Headphones, Premium Active Noise Cancelling Wireless Headphones Over Ear, 50H Playtime, Hi-Res Audio, Deep Bass, Memory Foam Ear Cups for Travel, Home Office",
+      "url": "https://www.amazon.com/dp/B0C2D21HBX?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-02T07:01:00.728Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61RahTQtAqL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -412,11 +432,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/717Yoc6p-vL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8068,22 +8084,6 @@
       "ts": "2026-11-22T02:01:08.471Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61vOgq97xjL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dzq9gzns-stanley-quencher-h2-0-flow-state-tumbler-30-oz-lupine-handle",
-      "asin": "B0DZQ9GZNS",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Lupine | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DZQ9GZNS?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-22T01:20:44.841Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51wYp3IprKL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -27332,16 +27332,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0c2d21hbx-bluetooth-headphones-premium-active-noise-cancelling-wireles",
-      "asin": "B0C2D21HBX",
-      "title": "Bluetooth Headphones, Premium Active Noise Cancelling Wireless Headphones Over Ear, 50H Playtime, Hi-Res Audio, Deep Bass, Memory Foam Ear Cups for Travel, Home Office",
-      "url": "https://www.amazon.com/dp/B0C2D21HBX?tag=noya0b-20",
-      "category": "Electronics",
-      "ts": "2026-11-18T01:20:50.145Z",
-      "archivedAt": "2026-11-28T06:50:01.691Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0d74pl45r-4-cup-cuisinart-prepexpress-vegetable-fruit-box-chopper",
       "asin": "B0D74PL45R",
       "title": "4-Cup Cuisinart PrepExpress Vegetable & Fruit Box Chopper",
@@ -28909,6 +28899,16 @@
       "category": "Fashion",
       "ts": "2026-11-22T00:40:24.010Z",
       "archivedAt": "2026-12-02T06:50:03.103Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dzq9gzns-stanley-quencher-h2-0-flow-state-tumbler-30-oz-lupine-handle",
+      "asin": "B0DZQ9GZNS",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Lupine | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DZQ9GZNS?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-22T01:20:44.841Z",
+      "archivedAt": "2026-12-02T07:10:03.953Z",
       "status": "archived"
     }
   ]
