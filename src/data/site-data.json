@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T02:20:03.338Z",
+  "generatedAt": "2026-12-02T02:30:02.888Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -137,6 +137,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b000elx3cm-kitchenaid-artisan-series-5-quart-tilt-head-stand-mixe-ksm15",
+      "asin": "B000ELX3CM",
+      "title": "KitchenAid Artisan Series 5 Quart Tilt-Head Stand Mixe, KSM150PS, Blue Willow: Electric Stand Mixers: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B000ELX3CM?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-02T02:21:07.179Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/710zANuBySL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -452,11 +472,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71GhQg5CqyL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8076,22 +8092,6 @@
       "ts": "2026-11-21T22:00:57.246Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/714ml-6grWL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0d8ljwzpb-official-luna-wireless-controller",
-      "asin": "B0D8LJWZPB",
-      "title": "\udecd️Official Luna Wireless Controller.",
-      "url": "https://www.amazon.com/dp/B0D8LJWZPB/ref=cmswrasglapiglidl_EXZ45HX7AKAHPPSN7WD6?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-21T21:40:34.288Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61fz7f627FL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -25150,16 +25150,6 @@
       "status": "archived"
     },
     {
-      "slug": "b000elx3cm-kitchenaid-artisan-series-5-quart-tilt-head-stand-mixe-ksm15",
-      "asin": "B000ELX3CM",
-      "title": "KitchenAid Artisan Series 5 Quart Tilt-Head Stand Mixe, KSM150PS, Blue Willow",
-      "url": "https://www.amazon.com/dp/B000ELX3CM?tag=noya0b-20",
-      "category": "Other",
-      "ts": "2026-11-10T07:00:56.691Z",
-      "archivedAt": "2026-11-21T21:50:01.008Z",
-      "status": "archived"
-    },
-    {
       "slug": "b074h51qpn-15-5-oz-365-by-whole-foods-market-dark-red-kidney-beans-no-s",
       "asin": "B074H51QPN",
       "title": "15.5-Oz 365 by Whole Foods Market Dark Red Kidney Beans (No Salt Added)",
@@ -28857,6 +28847,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-21T21:00:38.831Z",
       "archivedAt": "2026-12-02T01:30:03.319Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0d8ljwzpb-official-luna-wireless-controller",
+      "asin": "B0D8LJWZPB",
+      "title": "\udecd️Official Luna Wireless Controller.",
+      "url": "https://www.amazon.com/dp/B0D8LJWZPB/ref=cmswrasglapiglidl_EXZ45HX7AKAHPPSN7WD6?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-21T21:40:34.288Z",
+      "archivedAt": "2026-12-02T02:30:02.888Z",
       "status": "archived"
     }
   ]
