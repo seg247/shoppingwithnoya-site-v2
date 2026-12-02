@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T06:00:02.773Z",
+  "generatedAt": "2026-12-02T06:10:03.531Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -137,6 +137,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b07dkxwpwy-kitchenaid-ksm150psfg-artisan-stand-mixers-5-quart-matte-gra",
+      "asin": "B07DKXWPWY",
+      "title": "KitchenAid KSM150PSFG Artisan Stand Mixers, 5 quart, Matte Gray: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B07DKXWPWY?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-02T06:01:09.209Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/616nnjI3raL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -392,11 +412,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61tVVFbrG5L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8064,22 +8080,6 @@
       "ts": "2026-11-22T00:20:51.209Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61o25gPYTkL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0br634c24-u-s-polo-assn-boys-hooded-zip-fleece-jacket-new-black-6-7-cl",
-      "asin": "B0BR634C24",
-      "title": "U.S. POLO ASSN. Boys' Hooded Zip Fleece Jacket, New Black, 6/7: Clothing, Shoes & Jewelry",
-      "url": "https://www.amazon.com/dp/B0BR634C24?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-21T23:40:43.586Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51B7PqeUzVL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28885,6 +28885,16 @@
       "category": "Electronics",
       "ts": "2026-11-21T23:00:37.582Z",
       "archivedAt": "2026-12-02T05:30:02.010Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0br634c24-u-s-polo-assn-boys-hooded-zip-fleece-jacket-new-black-6-7-cl",
+      "asin": "B0BR634C24",
+      "title": "U.S. POLO ASSN. Boys' Hooded Zip Fleece Jacket, New Black, 6/7: Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B0BR634C24?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-21T23:40:43.586Z",
+      "archivedAt": "2026-12-02T06:10:03.531Z",
       "status": "archived"
     }
   ]
