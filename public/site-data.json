@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:00:02.020Z",
+  "generatedAt": "2026-12-03T16:10:01.958Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -168,6 +168,26 @@
       "ts": "2026-12-03T14:55:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B09WSTBTJ8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0f5q5y96t-amazon-essentials-women-s-stretch-galloon-lace-unlined-trian",
+      "asin": "B0F5Q5Y96T",
+      "title": "\udecd️Amazon Essentials Women's Stretch Galloon Lace Unlined Triangle Bra, Wireless, Pack of 2, White / Washed Bronze, Mediu",
+      "url": "https://www.amazon.com/dp/B0F5Q5Y96T?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-03T16:00:21.548Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/814i1Oua0FL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -530,11 +550,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71Z401LjFFL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-23T22:00:19.061Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81NSPz0BEUL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fnx5sf26-samii-ryan-wicked-x-glinda-change-the-world-hoodie-blue-medi",
-      "asin": "B0FNX5SF26",
-      "title": "\udecd️Samii Ryan Wicked x Glinda Change The World Hoodie, Blue, Medium",
-      "url": "https://www.amazon.com/dp/B0FNX5SF26?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-23T21:40:19.415Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/6123lSzDlcL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29291,6 +29291,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-23T21:00:36.331Z",
       "archivedAt": "2026-12-03T15:30:02.018Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fnx5sf26-samii-ryan-wicked-x-glinda-change-the-world-hoodie-blue-medi",
+      "asin": "B0FNX5SF26",
+      "title": "\udecd️Samii Ryan Wicked x Glinda Change The World Hoodie, Blue, Medium",
+      "url": "https://www.amazon.com/dp/B0FNX5SF26?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-23T21:40:19.415Z",
+      "archivedAt": "2026-12-03T16:10:01.958Z",
       "status": "archived"
     }
   ]
