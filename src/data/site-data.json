@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:20:01.727Z",
+  "generatedAt": "2026-12-03T21:30:01.396Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -171,6 +171,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0f2fd9yh1-adidas-men-s-grand-court-3-0-white-black-white-9",
+      "asin": "B0F2FD9YH1",
+      "title": "\udecd️adidas Men's Grand Court 3.0, White/Black/White, 9",
+      "url": "https://www.amazon.com/adidas-Grand-Court-White-Black/dp/B0F2FD9YH1?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-03T21:20:17.244Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/41jPYwt2IcL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -506,11 +526,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/614C5CELKvL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8082,22 +8098,6 @@
       "ts": "2026-11-24T05:00:45.277Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61Vn5DCkwTL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0crmtvbjb-stanley-quencher-h2-0-flow-state-tumbler-30-oz-tigerlily-plu",
-      "asin": "B0CRMTVBJB",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Tigerlily Plum | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0CRMTVBJB?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-24T04:20:40.843Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61h6STBt0nL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29403,6 +29403,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-24T04:00:46.160Z",
       "archivedAt": "2026-12-03T21:10:02.056Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0crmtvbjb-stanley-quencher-h2-0-flow-state-tumbler-30-oz-tigerlily-plu",
+      "asin": "B0CRMTVBJB",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Tigerlily Plum | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0CRMTVBJB?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-24T04:20:40.843Z",
+      "archivedAt": "2026-12-03T21:30:01.396Z",
       "status": "archived"
     }
   ]

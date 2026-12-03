@@ -4,15 +4,50 @@
       "date": "2026-12-03",
       "slug": "2026-12-03",
       "title": "🔥 Best Deals Today — December 3, 2026",
-      "intro": "Today's best online deals for Thursday, December 3, 2026 — 10 hand-picked discounts across Home & Kitchen, Other, Fashion and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Thursday, December 3, 2026 — 10 hand-picked discounts across Fashion, Home & Kitchen, Other and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
+        "Fashion",
         "Home & Kitchen",
         "Other",
-        "Fashion",
         "Electronics",
         "Personal Care"
       ],
       "byCategory": {
+        "Fashion": [
+          {
+            "asin": "B0F2FD9YH1",
+            "slug": "adidas-mens-grand-court-30-whiteblackwhite-9",
+            "title": "\udecd️adidas Men's Grand Court 3.0, White/Black/White, 9",
+            "price": "$70.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/41jPYwt2IcL.jpg",
+            "url": "https://www.amazon.com/adidas-Grand-Court-White-Black/dp/B0F2FD9YH1?tag=noya0b-20"
+          },
+          {
+            "asin": "B0GXGPXDFB",
+            "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-deep-workwear-blue",
+            "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Deep Workwear Blue, X-Small at Amazon Men’s Clothing store",
+            "price": "$38.98",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/51kw2ZT1ZbL.jpg",
+            "url": "https://www.amazon.com/dp/B0GXGPXDFB?tag=noya0b-20"
+          },
+          {
+            "asin": "B0GXGWK2DF",
+            "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-dark-harbor-teal-h",
+            "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Dark Harbor Teal Heather, X-Small at Amazon Men’s Clothing store",
+            "price": "$14.50",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/61C423MKfoL.jpg",
+            "url": "https://www.amazon.com/dp/B0GXGWK2DF?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B078WMLXXG",
@@ -70,17 +105,6 @@
             "category": "Other",
             "imageUrl": "https://m.media-amazon.com/images/I/71DKp8I0MbL.jpg",
             "url": "https://www.amazon.com/dp/B0H2VWQY28?tag=noya0b-20"
-          },
-          {
-            "asin": "B0H5DGZTZ2",
-            "slug": "carters-girl-4-pack-short-sleeve-bodysuits-purple-bear-art-2",
-            "title": "\udecd️Carter's Girl 4-Pack Short Sleeve Bodysuits, Purple Bear Art, 24M",
-            "price": "$34.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/81Qlzz+JpYL.jpg",
-            "url": "https://www.amazon.com/dp/B0H5DGZTZ2?tag=noya0b-20"
           }
         ],
         "Electronics": [
@@ -94,30 +118,6 @@
             "category": "Electronics",
             "imageUrl": "https://m.media-amazon.com/images/I/71LYHO3+wnL.jpg",
             "url": "https://www.amazon.com/dp/B0002E4Z8M?tag=noya0b-20"
-          }
-        ],
-        "Fashion": [
-          {
-            "asin": "B0GXGPXDFB",
-            "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-deep-workwear-blue",
-            "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Deep Workwear Blue, X-Small at Amazon Men’s Clothing store",
-            "price": "$38.98",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/51kw2ZT1ZbL.jpg",
-            "url": "https://www.amazon.com/dp/B0GXGPXDFB?tag=noya0b-20"
-          },
-          {
-            "asin": "B0GXGWK2DF",
-            "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-dark-harbor-teal-h",
-            "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Dark Harbor Teal Heather, X-Small at Amazon Men’s Clothing store",
-            "price": "$14.50",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61C423MKfoL.jpg",
-            "url": "https://www.amazon.com/dp/B0GXGWK2DF?tag=noya0b-20"
           }
         ],
         "Personal Care": [
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0F2FD9YH1",
+          "slug": "adidas-mens-grand-court-30-whiteblackwhite-9",
+          "title": "\udecd️adidas Men's Grand Court 3.0, White/Black/White, 9",
+          "price": "$70.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/41jPYwt2IcL.jpg",
+          "url": "https://www.amazon.com/adidas-Grand-Court-White-Black/dp/B0F2FD9YH1?tag=noya0b-20"
+        },
         {
           "asin": "B078WMLXXG",
           "slug": "breville-bes880bss-barista-touch-espresso-machine-brushed-st",
@@ -233,27 +244,16 @@
           "category": "Personal Care",
           "imageUrl": "https://m.media-amazon.com/images/I/71wW8WV5EML.jpg",
           "url": "https://www.amazon.com/dp/B0H83824JZ?tag=noya0b-20"
-        },
-        {
-          "asin": "B0H5DGZTZ2",
-          "slug": "carters-girl-4-pack-short-sleeve-bodysuits-purple-bear-art-2",
-          "title": "\udecd️Carter's Girl 4-Pack Short Sleeve Bodysuits, Purple Bear Art, 24M",
-          "price": "$34.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/81Qlzz+JpYL.jpg",
-          "url": "https://www.amazon.com/dp/B0H5DGZTZ2?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 3, 2026?",
-          "a": "The best deals today include \"Breville BES880BSS Barista Touch Espresso Machine, Brushed S...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Fashion and are updated daily."
+          "a": "The best deals today include \"\udecd️adidas Men's Grand Court 3.0, White/Black/White, 9...\" and 9 other hand-picked discounts. Deals span Fashion, Home & Kitchen, Other and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
-          "a": "Today's deals include special prices across Home & Kitchen and more categories. All deals are hand-curated and updated daily."
+          "a": "Today's deals include special prices across Fashion and more categories. All deals are hand-curated and updated daily."
         },
         {
           "q": "Where can I find the best daily deals online?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-03T21:20:02.365Z",
-      "updatedAt": "2026-12-03T21:20:02.365Z"
+      "generatedAt": "2026-12-03T21:30:01.983Z",
+      "updatedAt": "2026-12-03T21:30:01.984Z"
     },
     {
       "date": "2026-12-02",
@@ -16402,5 +16402,5 @@
       "updatedAt": "2026-10-06T03:50:02.534Z"
     }
   ],
-  "generatedAt": "2026-12-03T21:20:02.370Z"
+  "generatedAt": "2026-12-03T21:30:01.989Z"
 }
