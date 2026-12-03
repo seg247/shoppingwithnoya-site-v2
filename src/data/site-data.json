@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:40:01.307Z",
+  "generatedAt": "2026-12-03T03:50:01.925Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -154,6 +154,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cr1p16k3-carhartt-men-s-iconic-k288-logo-sweatshirt-dusty-olive-x-sma",
+      "asin": "B0CR1P16K3",
+      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Dusty Olive, X-Small at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B0CR1P16K3?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-03T03:40:43.134Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71TQ6v-kKUL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -429,11 +449,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61Gq-JCeKfL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8069,22 +8085,6 @@
       "ts": "2026-11-23T08:40:31.935Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71Z-tN6dHrL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dpjhk8nw-ugg-nita-throw-blanket-reversible-plush-fleece-50-x-70-navy-",
-      "asin": "B0DPJHK8NW",
-      "title": "UGG Nita Throw Blanket, Reversible Plush Fleece, 50\" x 70\", Navy Blue | Plush Fleece Face, White UGGfluff Reverse, Box Stitched Fill, Oversized Throw Blanket, Ultra Soft, Holiday Gift, Polyester : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DPJHK8NW?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-23T08:00:35.455Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/817Bgppqv4L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29160,6 +29160,16 @@
       "category": "Gaming",
       "ts": "2026-11-23T07:00:41.239Z",
       "archivedAt": "2026-12-03T03:10:01.582Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dpjhk8nw-ugg-nita-throw-blanket-reversible-plush-fleece-50-x-70-navy-",
+      "asin": "B0DPJHK8NW",
+      "title": "UGG Nita Throw Blanket, Reversible Plush Fleece, 50\" x 70\", Navy Blue | Plush Fleece Face, White UGGfluff Reverse, Box Stitched Fill, Oversized Throw Blanket, Ultra Soft, Holiday Gift, Polyester : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DPJHK8NW?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-23T08:00:35.455Z",
+      "archivedAt": "2026-12-03T03:50:01.925Z",
       "status": "archived"
     }
   ]
