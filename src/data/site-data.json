@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:20:02.223Z",
+  "generatedAt": "2026-12-03T16:30:01.338Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -168,6 +168,26 @@
       "ts": "2026-12-03T14:55:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B09WSTBTJ8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0flxxjgjb-neer-4-pack-women-s-mock-turtleneck-slim-fit-tops-4-color-me",
+      "asin": "B0FLXXJGJB",
+      "title": "\udecd️Neer 4 Pack Women's Mock Turtleneck Slim Fit Tops, 4-Color, Medium | Ladies Long Sleeve Shirts, Mock Neck Tees, Basic,",
+      "url": "https://www.amazon.com/dp/B0FLXXJGJB?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-03T16:20:22.529Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81gRBMej3bL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -530,11 +550,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71pZRNC8txL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-23T22:20:22.231Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71OXaqyEwuL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0g27xdfc9-barbie-dream-besties-weekend-getaway-teresa-doll-accessories",
-      "asin": "B0G27XDFC9",
-      "title": "\udecd️Barbie Dream Besties Weekend Getaway Teresa Doll & Accessories | Fashion Doll with Removable Fashions & 7 Travel Theme",
-      "url": "https://www.amazon.com/dp/B0G27XDFC9?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Toys & Kids",
-      "ts": "2026-11-23T22:00:19.061Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81NSPz0BEUL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29301,6 +29301,16 @@
       "category": "Fashion",
       "ts": "2026-11-23T21:40:19.415Z",
       "archivedAt": "2026-12-03T16:10:01.958Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0g27xdfc9-barbie-dream-besties-weekend-getaway-teresa-doll-accessories",
+      "asin": "B0G27XDFC9",
+      "title": "\udecd️Barbie Dream Besties Weekend Getaway Teresa Doll & Accessories | Fashion Doll with Removable Fashions & 7 Travel Theme",
+      "url": "https://www.amazon.com/dp/B0G27XDFC9?tag=noya0b-20",
+      "category": "Toys & Kids",
+      "ts": "2026-11-23T22:00:19.061Z",
+      "archivedAt": "2026-12-03T16:30:01.338Z",
       "status": "archived"
     }
   ]
