@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T10:20:01.471Z",
+  "generatedAt": "2026-12-03T10:30:01.535Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -154,6 +154,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b09kmgxpy7-columbia-women-s-benton-springs-full-zip-blue-chill-petite-x",
+      "asin": "B09KMGXPY7",
+      "title": "Columbia Women's Benton Springs Full Zip, Blue Chill, Petite X-Small : Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B09KMGXPY7?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-03T10:20:40.326Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71pZRNC8txL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -509,11 +529,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61aeK-6v1zL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8085,22 +8101,6 @@
       "ts": "2026-11-23T15:41:03.413Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51XyDhW14bL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0flhk35yr-mise-en-scene-argan-oil-repair-hair-masks-protein-6-34-fl-oz",
-      "asin": "B0FLHK35YR",
-      "title": "\udecd️Mise En Scene Argan Oil Repair Hair Masks, Protein, 6.34 Fl. Oz. | Argan Capsule for Damaged Repair | Deep Conditionin",
-      "url": "https://www.amazon.com/dp/B0FLHK35YR?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-23T15:20:19.887Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61mhm9NdiqL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29206,6 +29206,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-23T14:20:28.378Z",
       "archivedAt": "2026-12-03T09:50:02.042Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0flhk35yr-mise-en-scene-argan-oil-repair-hair-masks-protein-6-34-fl-oz",
+      "asin": "B0FLHK35YR",
+      "title": "\udecd️Mise En Scene Argan Oil Repair Hair Masks, Protein, 6.34 Fl. Oz. | Argan Capsule for Damaged Repair | Deep Conditionin",
+      "url": "https://www.amazon.com/dp/B0FLHK35YR?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-23T15:20:19.887Z",
+      "archivedAt": "2026-12-03T10:30:01.535Z",
       "status": "archived"
     }
   ]
