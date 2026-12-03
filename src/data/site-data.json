@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:20:01.726Z",
+  "generatedAt": "2026-12-03T20:30:01.701Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -168,6 +168,26 @@
       "ts": "2026-12-03T14:55:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B09WSTBTJ8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dpnjvg1z-bella-12-cup-programmable-coffee-maker-with-no-drip-glass-ca",
+      "asin": "B0DPNJVG1Z",
+      "title": "\udecd️BELLA 12-Cup Programmable Coffee Maker with No-Drip Glass Carafe, Oatmilk",
+      "url": "https://www.amazon.com/dp/B0DPNJVG1Z?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-03T20:20:17.398Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61oRGU+ZhyL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -510,11 +530,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/812tgBmsHuL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8086,22 +8102,6 @@
       "ts": "2026-11-24T03:40:33.356Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/714UhZVsYBL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0043r48z4-nest-new-york-scented-classic-christmas-candle-holiday-up-to",
-      "asin": "B0043R48Z4",
-      "title": "NEST New York Scented Classic Christmas Candle, Holiday | Up to 60-Hour Burn Time - Reusable Glass Vessel - 8.1 oz : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0043R48Z4?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-24T03:21:23.666Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81XCSmjSPPL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29377,6 +29377,16 @@
       "category": "Other",
       "ts": "2026-11-24T03:00:39.295Z",
       "archivedAt": "2026-12-03T20:10:02.005Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0043r48z4-nest-new-york-scented-classic-christmas-candle-holiday-up-to",
+      "asin": "B0043R48Z4",
+      "title": "NEST New York Scented Classic Christmas Candle, Holiday | Up to 60-Hour Burn Time - Reusable Glass Vessel - 8.1 oz : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0043R48Z4?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-24T03:21:23.666Z",
+      "archivedAt": "2026-12-03T20:30:01.701Z",
       "status": "archived"
     }
   ]
