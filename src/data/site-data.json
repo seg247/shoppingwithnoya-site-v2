@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:00:02.183Z",
+  "generatedAt": "2026-12-03T15:10:01.309Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -168,6 +168,26 @@
       "ts": "2026-12-03T14:55:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B09WSTBTJ8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0czpgx972-beats-solo-4-on-ear-headphones-50-hours-battery-life-cloud-p",
+      "asin": "B0CZPGX972",
+      "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Cloud Pink | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
+      "url": "https://www.amazon.com/dp/B0CZPGX972?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-03T15:00:43.333Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51JNqP2C4rL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -530,11 +550,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51pgNpeKRfL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -6570,22 +6586,6 @@
       "ts": "2026-11-26T05:00:55.799Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/611mnS6-qeL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0czpgx972-beats-solo-4-on-ear-headphones-50-hours-battery-life-cloud-p",
-      "asin": "B0CZPGX972",
-      "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Cloud Pink | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
-      "url": "https://www.amazon.com/dp/B0CZPGX972?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-26T03:20:43.741Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51JNqP2C4rL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
