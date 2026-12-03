@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:00:01.427Z",
+  "generatedAt": "2026-12-03T18:10:01.962Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -168,6 +168,26 @@
       "ts": "2026-12-03T14:55:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B09WSTBTJ8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0h83824jz-google-pixel-11-pro-xl-unlocked-smartphone-gemini-256-gb-can",
+      "asin": "B0H83824JZ",
+      "title": "Google Pixel 11 Pro XL - Unlocked Smartphone, Gemini - 256 GB - Canyon | Android, Gemini Intelligence, 30+ hour battery, 6.8” Super Actua Display, Pixel HiLight, durable IP68 protection, 120x Zoom : Cell Phones & Accessories",
+      "url": "https://www.amazon.com/dp/B0H83824JZ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Other",
+      "ts": "2026-12-03T18:00:48.898Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71wW8WV5EML.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -530,11 +550,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81bxWODPC8L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-24T01:20:55.970Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71qygJIcKnL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b098t1yb5m-tymo-heat-protection-spray-for-hair-with-argan-oil-450-f-hea",
-      "asin": "B098T1YB5M",
-      "title": "\udecd️TYMO Heat Protection Spray for Hair with Argan Oil | 450°F Heat Protectant Leave-In Conditioner, For Heat Styling & Bl",
-      "url": "https://www.amazon.com/dp/B098T1YB5M/ref=cmswrasglapiglidl_HPZ8FS310A0PXJ8CKMSA?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-24T00:20:29.050Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61t9h67ArsL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29351,6 +29351,16 @@
       "category": "Electronics",
       "ts": "2026-11-24T00:00:45.429Z",
       "archivedAt": "2026-12-03T17:50:01.525Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b098t1yb5m-tymo-heat-protection-spray-for-hair-with-argan-oil-450-f-hea",
+      "asin": "B098T1YB5M",
+      "title": "\udecd️TYMO Heat Protection Spray for Hair with Argan Oil | 450°F Heat Protectant Leave-In Conditioner, For Heat Styling & Bl",
+      "url": "https://www.amazon.com/dp/B098T1YB5M/ref=cmswrasglapiglidl_HPZ8FS310A0PXJ8CKMSA?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-24T00:20:29.050Z",
+      "archivedAt": "2026-12-03T18:10:01.962Z",
       "status": "archived"
     }
   ]
