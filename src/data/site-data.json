@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T12:00:01.627Z",
+  "generatedAt": "2026-12-03T12:10:01.950Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -154,6 +154,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0ght44s9g-marvel-spiderman-slippers-for-men-fluffy-mens-house-shoes-7-",
+      "asin": "B0GHT44S9G",
+      "title": "\udecd️Marvel Spiderman Slippers for Men, Fluffy Mens House Shoes, 7/8, Black",
+      "url": "https://www.amazon.com/dp/B0GHT44S9G?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-03T12:00:17.937Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81bxWODPC8L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -509,11 +529,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61D9GtphxuL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8085,22 +8101,6 @@
       "ts": "2026-11-23T17:20:23.485Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/719b+Hj3MdL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dh1m3vdr-etude-heart-pop-blush-frosty-pink-cheek-color-natural-glow-g",
-      "asin": "B0DH1M3VDR",
-      "title": "\udecd️ETUDE Heart Pop Blush, Frosty Pink Cheek Color, Natural Glow & Glossy Finish, Lightweight Formula, Compact 0.2 oz – Fr",
-      "url": "https://www.amazon.com/dp/B0DH1M3VDR?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-23T17:00:28.229Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61-aHEqYHKL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29216,6 +29216,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-23T16:40:26.064Z",
       "archivedAt": "2026-12-03T11:50:01.962Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dh1m3vdr-etude-heart-pop-blush-frosty-pink-cheek-color-natural-glow-g",
+      "asin": "B0DH1M3VDR",
+      "title": "\udecd️ETUDE Heart Pop Blush, Frosty Pink Cheek Color, Natural Glow & Glossy Finish, Lightweight Formula, Compact 0.2 oz – Fr",
+      "url": "https://www.amazon.com/dp/B0DH1M3VDR?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-23T17:00:28.229Z",
+      "archivedAt": "2026-12-03T12:10:01.950Z",
       "status": "archived"
     }
   ]

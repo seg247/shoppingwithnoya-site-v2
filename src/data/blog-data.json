@@ -12,6 +12,41 @@
         "Electronics"
       ],
       "byCategory": {
+        "Fashion": [
+          {
+            "asin": "B0GHT44S9G",
+            "slug": "marvel-spiderman-slippers-for-men-fluffy-mens-house-shoes-78",
+            "title": "\udecd️Marvel Spiderman Slippers for Men, Fluffy Mens House Shoes, 7/8, Black",
+            "price": "$32.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/81bxWODPC8L.jpg",
+            "url": "https://www.amazon.com/dp/B0GHT44S9G?tag=noya0b-20"
+          },
+          {
+            "asin": "B09KMGXPY7",
+            "slug": "columbia-womens-benton-springs-full-zip-blue-chill-petite-x",
+            "title": "Columbia Women's Benton Springs Full Zip, Blue Chill, Petite X-Small : Clothing, Shoes & Jewelry",
+            "price": "$39.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/71pZRNC8txL.jpg",
+            "url": "https://www.amazon.com/dp/B09KMGXPY7?tag=noya0b-20"
+          },
+          {
+            "asin": "B0DYL93C8J",
+            "slug": "nike-mens-club-joggers-blackblackwhite-medium-clothing-shoes",
+            "title": "Nike Men's Club Joggers, Black/Black/White, Medium : Clothing, Shoes & Jewelry",
+            "price": "$39.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/71qmcAr+2EL.jpg",
+            "url": "https://www.amazon.com/dp/B0DYL93C8J?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0CX83ZCMJ",
@@ -69,30 +104,6 @@
             "url": "https://www.amazon.com/dp/B00FLYWNYQ?tag=noya0b-20"
           }
         ],
-        "Fashion": [
-          {
-            "asin": "B09KMGXPY7",
-            "slug": "columbia-womens-benton-springs-full-zip-blue-chill-petite-x",
-            "title": "Columbia Women's Benton Springs Full Zip, Blue Chill, Petite X-Small : Clothing, Shoes & Jewelry",
-            "price": "$39.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/71pZRNC8txL.jpg",
-            "url": "https://www.amazon.com/dp/B09KMGXPY7?tag=noya0b-20"
-          },
-          {
-            "asin": "B0DYL93C8J",
-            "slug": "nike-mens-club-joggers-blackblackwhite-medium-clothing-shoes",
-            "title": "Nike Men's Club Joggers, Black/Black/White, Medium : Clothing, Shoes & Jewelry",
-            "price": "$39.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/71qmcAr+2EL.jpg",
-            "url": "https://www.amazon.com/dp/B0DYL93C8J?tag=noya0b-20"
-          }
-        ],
         "Beauty": [
           {
             "asin": "B0BWNPQB6M",
@@ -104,17 +115,6 @@
             "category": "Beauty",
             "imageUrl": "https://m.media-amazon.com/images/I/71KLLFl0EaL.jpg",
             "url": "https://www.amazon.com/dp/B0BWNPQB6M?tag=noya0b-20"
-          },
-          {
-            "asin": "B08QCZRRXJ",
-            "slug": "face-make-up-set-full-coverage-concealer-pore-primer-black-m",
-            "title": "Face Make Up Set Full Coverage Concealer & Pore Primer & Black Mascara & Sponge Makeup Kit, Waterproof Matte Flawless Creamy Liquid Foundation Corrector Covers Face Eye Dark Circles Spot Acne Scar : Beauty & Personal Care",
-            "price": "$9.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/61YAGY9KNtL.jpg",
-            "url": "https://www.amazon.com/dp/B08QCZRRXJ?tag=noya0b-20"
           }
         ],
         "Electronics": [
@@ -132,6 +132,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0GHT44S9G",
+          "slug": "marvel-spiderman-slippers-for-men-fluffy-mens-house-shoes-78",
+          "title": "\udecd️Marvel Spiderman Slippers for Men, Fluffy Mens House Shoes, 7/8, Black",
+          "price": "$32.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/81bxWODPC8L.jpg",
+          "url": "https://www.amazon.com/dp/B0GHT44S9G?tag=noya0b-20"
+        },
         {
           "asin": "B0CX83ZCMJ",
           "slug": "smart-cutting-board-and-knife-setself-cleaning-cutting-board",
@@ -230,23 +241,12 @@
           "category": "Electronics",
           "imageUrl": "https://m.media-amazon.com/images/I/51pgNpeKRfL.jpg",
           "url": "https://www.amazon.com/dp/B0DT2LTRL7?tag=noya0b-20"
-        },
-        {
-          "asin": "B08QCZRRXJ",
-          "slug": "face-make-up-set-full-coverage-concealer-pore-primer-black-m",
-          "title": "Face Make Up Set Full Coverage Concealer & Pore Primer & Black Mascara & Sponge Makeup Kit, Waterproof Matte Flawless Creamy Liquid Foundation Corrector Covers Face Eye Dark Circles Spot Acne Scar : Beauty & Personal Care",
-          "price": "$9.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Beauty",
-          "imageUrl": "https://m.media-amazon.com/images/I/61YAGY9KNtL.jpg",
-          "url": "https://www.amazon.com/dp/B08QCZRRXJ?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 3, 2026?",
-          "a": "The best deals today include \"Smart Cutting Board and Knife Set,Self Cleaning Cutting Boar...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Fashion, Beauty and are updated daily."
+          "a": "The best deals today include \"\udecd️Marvel Spiderman Slippers for Men, Fluffy Mens House Shoes...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Fashion, Beauty and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -265,8 +265,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-03T12:00:02.207Z",
-      "updatedAt": "2026-12-03T12:00:02.207Z"
+      "generatedAt": "2026-12-03T12:10:02.529Z",
+      "updatedAt": "2026-12-03T12:10:02.529Z"
     },
     {
       "date": "2026-12-02",
@@ -16399,5 +16399,5 @@
       "updatedAt": "2026-10-06T03:50:02.534Z"
     }
   ],
-  "generatedAt": "2026-12-03T12:00:02.214Z"
+  "generatedAt": "2026-12-03T12:10:02.535Z"
 }
