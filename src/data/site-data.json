@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:00:01.352Z",
+  "generatedAt": "2026-12-03T09:10:01.671Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -154,6 +154,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dt2ltrl7-beats-powerbeats-pro-2-earbuds-hr-monitor-45h-battery-electr",
+      "asin": "B0DT2LTRL7",
+      "title": "Beats Powerbeats Pro 2 Earbuds, HR Monitor, 45H Battery - Electric Orange | Active Noise Cancelling, IPX4 Sweat & Water Resistant, Secure-Fit Earhooks, Works with Apple & Android Devices",
+      "url": "https://www.amazon.com/dp/B0DT2LTRL7?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-03T09:00:46.097Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51pgNpeKRfL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -489,11 +509,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61UVqL1wmYL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8081,22 +8097,6 @@
       "ts": "2026-11-23T14:00:27.854Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51ivKQFsFmL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b082kl1y1g-rockurwok-whistling-tea-kettle-tea-pot-all-stovetop-safe-1-6",
-      "asin": "B082KL1Y1G",
-      "title": "\udecd️ROCKURWOK Whistling Tea Kettle, Tea Pot All Stovetop Safe, 1.6 Quart Yellow | Non Toxic Tea Kettle for Stove with Cool",
-      "url": "https://www.amazon.com/dp/B082KL1Y1G/ref=cmswrasglapagliDRF8H7EEZGSWFXW1RNMJ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-23T13:40:18.980Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61cULUG+9vL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29192,6 +29192,16 @@
       "category": "Fashion",
       "ts": "2026-11-23T12:40:27.395Z",
       "archivedAt": "2026-12-03T08:30:01.639Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b082kl1y1g-rockurwok-whistling-tea-kettle-tea-pot-all-stovetop-safe-1-6",
+      "asin": "B082KL1Y1G",
+      "title": "\udecd️ROCKURWOK Whistling Tea Kettle, Tea Pot All Stovetop Safe, 1.6 Quart Yellow | Non Toxic Tea Kettle for Stove with Cool",
+      "url": "https://www.amazon.com/dp/B082KL1Y1G/ref=cmswrasglapagliDRF8H7EEZGSWFXW1RNMJ?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-23T13:40:18.980Z",
+      "archivedAt": "2026-12-03T09:10:01.671Z",
       "status": "archived"
     }
   ]
