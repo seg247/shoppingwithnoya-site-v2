@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:00:02.279Z",
+  "generatedAt": "2026-12-03T20:10:02.005Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -168,6 +168,26 @@
       "ts": "2026-12-03T14:55:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B09WSTBTJ8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0002e4z8m-shure-sm7b-dynamic-vocal-microphone-for-podcasting-streaming",
+      "asin": "B0002E4Z8M",
+      "title": "Shure SM7B Dynamic Vocal Microphone for Podcasting & Streaming | XLR studio dynamic mic for broadcast, podcast, recording, gaming and streaming; smooth warm vocals, rugged build : Musical Instruments",
+      "url": "https://www.amazon.com/dp/B0002E4Z8M?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-03T20:00:58.480Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71LYHO3+wnL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8086,22 +8106,6 @@
       "promoCode": null,
       "badge": null,
       "feedStatus": "active"
-    },
-    {
-      "slug": "b0g3m7n3th-ugg-women-s-classic-micro-moonlight-08-ankle-bootie",
-      "asin": "B0G3M7N3TH",
-      "title": "UGG Women's Classic Micro, Moonlight, 08 | Ankle & Bootie",
-      "url": "https://www.amazon.com/dp/B0G3M7N3TH?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-11-24T03:00:39.295Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81PijUuP83L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
     }
   ],
   "archivedPosts": [
@@ -8142,16 +8146,6 @@
       "url": "https://www.amazon.com/dp/B0CRMZ9PFR?tag=noya0b-20",
       "category": "Home & Kitchen",
       "ts": "2026-11-17T11:40:28.302Z",
-      "archivedAt": "2026-11-27T15:50:02.505Z",
-      "status": "archived"
-    },
-    {
-      "slug": "b0002e4z8m-shure-sm7b-dynamic-vocal-microphone-for-podcasting-streaming",
-      "asin": "B0002E4Z8M",
-      "title": "Shure SM7B Dynamic Vocal Microphone for Podcasting & Streaming | XLR studio dynamic mic for broadcast, podcast, recording, gaming and streaming; smooth warm vocals, rugged build : Musical Instruments",
-      "url": "https://www.amazon.com/dp/B0002E4Z8M?tag=noya0b-20",
-      "category": "Electronics",
-      "ts": "2026-11-17T11:20:31.975Z",
       "archivedAt": "2026-11-27T15:50:02.505Z",
       "status": "archived"
     },
@@ -29373,6 +29367,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-24T02:40:51.903Z",
       "archivedAt": "2026-12-03T19:10:02.255Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0g3m7n3th-ugg-women-s-classic-micro-moonlight-08-ankle-bootie",
+      "asin": "B0G3M7N3TH",
+      "title": "UGG Women's Classic Micro, Moonlight, 08 | Ankle & Bootie",
+      "url": "https://www.amazon.com/dp/B0G3M7N3TH?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-11-24T03:00:39.295Z",
+      "archivedAt": "2026-12-03T20:10:02.005Z",
       "status": "archived"
     }
   ]
