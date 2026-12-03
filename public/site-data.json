@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T23:40:02.220Z",
+  "generatedAt": "2026-12-03T23:50:02.074Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -171,6 +171,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0c3cf1bjd-bbq-grill-prep-carry-set",
+      "asin": "B0C3CF1BJD",
+      "title": "\udecd️BBQ Grill Prep & Carry Set",
+      "url": "https://www.amazon.com/dp/B0C3CF1BJD?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Garden & Outdoor",
+      "ts": "2026-12-03T23:40:25.065Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51L84pypsRL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -506,11 +526,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81Qlzz+JpYL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8082,22 +8098,6 @@
       "ts": "2026-11-24T10:41:09.645Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61ga4-mkjGL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0ckmg18yc-adidas-men-s-daily-4-0-sneakers-casual-shoes-skateboarding-s",
-      "asin": "B0CKMG18YC",
-      "title": "adidas Men's Daily 4.0 Sneakers | Casual Shoes, Skateboarding Shoes, Low-Cut, Regular Fit, Lace-Up, For Skateboarding and Everyday Wear",
-      "url": "https://www.amazon.com/dp/B0CKMG18YC?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-24T10:00:45.377Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71J2VHZH5iL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29433,6 +29433,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-24T09:40:39.946Z",
       "archivedAt": "2026-12-03T23:30:02.108Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0ckmg18yc-adidas-men-s-daily-4-0-sneakers-casual-shoes-skateboarding-s",
+      "asin": "B0CKMG18YC",
+      "title": "adidas Men's Daily 4.0 Sneakers | Casual Shoes, Skateboarding Shoes, Low-Cut, Regular Fit, Lace-Up, For Skateboarding and Everyday Wear",
+      "url": "https://www.amazon.com/dp/B0CKMG18YC?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-24T10:00:45.377Z",
+      "archivedAt": "2026-12-03T23:50:02.074Z",
       "status": "archived"
     }
   ]
