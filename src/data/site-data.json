@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:40:02.095Z",
+  "generatedAt": "2026-12-03T21:50:01.923Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -171,6 +171,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b07xb111d2-ekouaer-sweatsuits-womens-loungewear-set-tracksuit-long-slee",
+      "asin": "B07XB111D2",
+      "title": "\udecd️Ekouaer Sweatsuits Womens Loungewear Set Tracksuit Long Sleeve Pajamas Set | Soft & Breathable, 2 Piece Outfits Lounge",
+      "url": "https://www.amazon.com/dp/B07XB111D2?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-03T21:40:26.030Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61UYwgg7giL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -506,11 +526,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81uNPV4SJXL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8082,22 +8098,6 @@
       "ts": "2026-11-24T05:40:53.143Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51IUnzv8RNL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dyrgtq2g-stanley-quencher-h2-0-tumbler-with-handle-and-straw",
-      "asin": "B0DYRGTQ2G",
-      "title": "STANLEY Quencher H2.0 Tumbler with Handle and Straw",
-      "url": "https://www.amazon.com/dp/B0DYRGTQ2G?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-24T05:00:45.277Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61Vn5DCkwTL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29413,6 +29413,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-24T04:20:40.843Z",
       "archivedAt": "2026-12-03T21:30:01.396Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dyrgtq2g-stanley-quencher-h2-0-tumbler-with-handle-and-straw",
+      "asin": "B0DYRGTQ2G",
+      "title": "STANLEY Quencher H2.0 Tumbler with Handle and Straw",
+      "url": "https://www.amazon.com/dp/B0DYRGTQ2G?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-24T05:00:45.277Z",
+      "archivedAt": "2026-12-03T21:50:01.923Z",
       "status": "archived"
     }
   ]
