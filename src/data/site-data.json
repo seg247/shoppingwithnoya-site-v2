@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:20:02.059Z",
+  "generatedAt": "2026-12-03T19:30:01.860Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -168,6 +168,26 @@
       "ts": "2026-12-03T14:55:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B09WSTBTJ8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gxgpxdfb-carhartt-men-s-iconic-k288-logo-sweatshirt-deep-workwear-blu",
+      "asin": "B0GXGPXDFB",
+      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Deep Workwear Blue, X-Small at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B0GXGPXDFB?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-03T19:20:52.811Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51kw2ZT1ZbL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -510,11 +530,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61e-+zML51L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -1600,22 +1616,6 @@
       "ts": "2026-12-02T11:21:03.405Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71rN8jIPuZL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gxgpxdfb-carhartt-men-s-iconic-k288-logo-sweatshirt-deep-workwear-blu",
-      "asin": "B0GXGPXDFB",
-      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Deep Workwear Blue, X-Small at Amazon Men’s Clothing store",
-      "url": "https://www.amazon.com/dp/B0GXGPXDFB?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-12-02T11:01:09.057Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51kw2ZT1ZbL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
