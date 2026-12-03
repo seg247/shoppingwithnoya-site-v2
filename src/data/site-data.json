@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T03:00:01.472Z",
+  "generatedAt": "2026-12-03T03:10:01.582Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -154,6 +154,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fmbq1jf4-canon-imageclass-mf465dw-ii-monochrome-wireless-duplex-laser",
+      "asin": "B0FMBQ1JF4",
+      "title": "Canon imageCLASS MF465dw II - Monochrome Wireless Duplex Laser Printer with Print, Copy, Scan, Fax, Expandable Paper Capacity, 42 PPM : Office Products",
+      "url": "https://www.amazon.com/dp/B0FMBQ1JF4?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Office & Stationery",
+      "ts": "2026-12-03T03:00:39.392Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61UVqL1wmYL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -429,11 +449,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/715Xszm1naL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8069,22 +8085,6 @@
       "ts": "2026-11-23T08:00:35.455Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/817Bgppqv4L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fy6yrgrs-playstation-dualsense-wireless-controller-gray-camouflage-fo",
-      "asin": "B0FY6YRGRS",
-      "title": "PlayStation DualSense™ Wireless Controller – Gray Camouflage - For PS5, PC, MAC & Mobile",
-      "url": "https://www.amazon.com/dp/B0FY6YRGRS?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gaming",
-      "ts": "2026-11-23T07:00:41.239Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61yU5LP9zXL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29150,6 +29150,16 @@
       "category": "Electronics",
       "ts": "2026-11-23T06:00:48.220Z",
       "archivedAt": "2026-12-03T02:30:01.933Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fy6yrgrs-playstation-dualsense-wireless-controller-gray-camouflage-fo",
+      "asin": "B0FY6YRGRS",
+      "title": "PlayStation DualSense™ Wireless Controller – Gray Camouflage - For PS5, PC, MAC & Mobile",
+      "url": "https://www.amazon.com/dp/B0FY6YRGRS?tag=noya0b-20",
+      "category": "Gaming",
+      "ts": "2026-11-23T07:00:41.239Z",
+      "archivedAt": "2026-12-03T03:10:01.582Z",
       "status": "archived"
     }
   ]
