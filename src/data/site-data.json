@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:40:01.547Z",
+  "generatedAt": "2026-12-03T13:50:01.424Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -154,6 +154,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gjfwxmm9-martha-stewart-10-cup-food-processor-vegetable-chopper-one-t",
+      "asin": "B0GJFWXMM9",
+      "title": "\udecd️Martha Stewart 10 Cup Food Processor & Vegetable Chopper, One Touch Pulse | Chop, Slice, Shred, Puree, Includes 1 Blad",
+      "url": "https://www.amazon.com/dp/B0GJFWXMM9/ref=cmswrasglapigli8JBJ9PCYBQAY6APC0W05?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-03T13:40:37.787Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/614BuFhEh0L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -509,11 +529,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81OpPa1YjfL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8085,22 +8101,6 @@
       "ts": "2026-11-23T19:40:33.534Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61MBXg6ZKkL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0cv63638c-stanley-quencher-h2-0-flow-state-tumbler-30-oz-shale-handle-",
-      "asin": "B0CV63638C",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Shale | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0CV63638C?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-23T19:20:35.991Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51KFBhpJssL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29246,6 +29246,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-23T19:00:32.506Z",
       "archivedAt": "2026-12-03T13:30:01.513Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0cv63638c-stanley-quencher-h2-0-flow-state-tumbler-30-oz-shale-handle-",
+      "asin": "B0CV63638C",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Shale | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0CV63638C?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-23T19:20:35.991Z",
+      "archivedAt": "2026-12-03T13:50:01.424Z",
       "status": "archived"
     }
   ]
