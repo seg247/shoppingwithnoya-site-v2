@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T08:00:02.191Z",
+  "generatedAt": "2026-12-03T08:10:02.054Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -154,6 +154,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b07hfmyvz9-kitchenaid-ksm180rpmb-100-year-mixer-stand-5-qt-misty-blue-h",
+      "asin": "B07HFMYVZ9",
+      "title": "KitchenAid KSM180RPMB 100 Year Mixer Stand, 5 Qt, Misty Blue: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B07HFMYVZ9?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-03T08:00:45.875Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61RS49PeQ2L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -489,11 +509,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/713YSnEdjAL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8081,22 +8097,6 @@
       "ts": "2026-11-23T12:40:27.395Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/418ZYXBYqwL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dczxv6hl-tangle-teezer-chrome-ultimate-detangler-brush-straight-to-cu",
-      "asin": "B0DCZXV6HL",
-      "title": "\udecd️Tangle Teezer Chrome Ultimate Detangler Brush, Straight to Curly, Gold | Patented two-tier, regular-flex teeth reduce ",
-      "url": "https://www.amazon.com/dp/B0DCZXV6HL/ref=cmswrasglapiglidl_GH9QXNW4Z8YW2PWKEBG0?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-11-23T12:20:41.384Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61-qX9vx-bL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29182,6 +29182,16 @@
       "category": "Fashion",
       "ts": "2026-11-23T12:00:34.705Z",
       "archivedAt": "2026-12-03T07:50:01.729Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dczxv6hl-tangle-teezer-chrome-ultimate-detangler-brush-straight-to-cu",
+      "asin": "B0DCZXV6HL",
+      "title": "\udecd️Tangle Teezer Chrome Ultimate Detangler Brush, Straight to Curly, Gold | Patented two-tier, regular-flex teeth reduce ",
+      "url": "https://www.amazon.com/dp/B0DCZXV6HL/ref=cmswrasglapiglidl_GH9QXNW4Z8YW2PWKEBG0?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-11-23T12:20:41.384Z",
+      "archivedAt": "2026-12-03T08:10:02.054Z",
       "status": "archived"
     }
   ]
