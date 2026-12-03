@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T09:40:01.957Z",
+  "generatedAt": "2026-12-03T09:50:02.042Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -154,6 +154,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dyl93c8j-nike-men-s-club-joggers-black-black-white-medium-clothing-sh",
+      "asin": "B0DYL93C8J",
+      "title": "Nike Men's Club Joggers, Black/Black/White, Medium : Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B0DYL93C8J?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-03T09:40:36.234Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71qmcAr+2EL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -509,11 +529,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71TQ6v-kKUL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8085,22 +8101,6 @@
       "ts": "2026-11-23T15:04:14.894Z",
       "type": "deal",
       "imageUrl": "https://images.thdstatic.com/productImages/8c75c400-565e-4a3a-9886-690e5d42e902/svn/polished-silver-google-programmable-thermostats-ga05551-us-64_600.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0bqzdv8mw-stanley-quencher-h2-0-flow-state-tumbler-40-oz-flint-handle-",
-      "asin": "B0BQZDV8MW",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Flint | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free",
-      "url": "https://www.amazon.com/dp/B0BQZDV8MW?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-23T14:20:28.378Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51tyI85oyAL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29206,6 +29206,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-23T14:00:27.854Z",
       "archivedAt": "2026-12-03T09:30:01.896Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0bqzdv8mw-stanley-quencher-h2-0-flow-state-tumbler-40-oz-flint-handle-",
+      "asin": "B0BQZDV8MW",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Flint | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free",
+      "url": "https://www.amazon.com/dp/B0BQZDV8MW?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-23T14:20:28.378Z",
+      "archivedAt": "2026-12-03T09:50:02.042Z",
       "status": "archived"
     }
   ]
