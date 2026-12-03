@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T21:00:02.340Z",
+  "generatedAt": "2026-12-03T21:10:02.056Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -171,6 +171,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b078wmlxxg-breville-bes880bss-barista-touch-espresso-machine-brushed-st",
+      "asin": "B078WMLXXG",
+      "title": "Breville BES880BSS Barista Touch Espresso Machine, Brushed Stainless Steel | Pull barista-quality espresso shots, lattes and cappuccinos at home with semi-automatic coffee maker with built-in grinder: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B078WMLXXG?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-03T21:00:47.393Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71zWmCnDvBL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -506,11 +526,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51JNqP2C4rL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8082,22 +8098,6 @@
       "ts": "2026-11-24T04:20:40.843Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61h6STBt0nL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0bzybsrnf-owala-freesip-stainless-steel-water-bottle-32-oz-denim",
-      "asin": "B0BZYBSRNF",
-      "title": "Owala FreeSip Stainless Steel Water Bottle 32 oz Denim",
-      "url": "https://www.amazon.com/dp/B0BZYBSRNF?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-24T04:00:46.160Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61GufZ2yW0L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29393,6 +29393,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-24T03:40:33.356Z",
       "archivedAt": "2026-12-03T20:50:01.801Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0bzybsrnf-owala-freesip-stainless-steel-water-bottle-32-oz-denim",
+      "asin": "B0BZYBSRNF",
+      "title": "Owala FreeSip Stainless Steel Water Bottle 32 oz Denim",
+      "url": "https://www.amazon.com/dp/B0BZYBSRNF?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-24T04:00:46.160Z",
+      "archivedAt": "2026-12-03T21:10:02.056Z",
       "status": "archived"
     }
   ]
