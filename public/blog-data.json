@@ -4,16 +4,51 @@
       "date": "2026-12-02",
       "slug": "2026-12-02",
       "title": "🔥 Best Deals Today — December 2, 2026",
-      "intro": "Today's best online deals for Wednesday, December 2, 2026 — 10 hand-picked discounts across Garden & Outdoor, Fashion, Electronics and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Wednesday, December 2, 2026 — 10 hand-picked discounts across Electronics, Fashion, Garden & Outdoor and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
-        "Garden & Outdoor",
-        "Fashion",
         "Electronics",
+        "Fashion",
+        "Garden & Outdoor",
         "Other",
         "Sports",
         "Beauty"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B0DGWQYNY8",
+            "slug": "phone-holder-mount-bonus-cell-phones-accessories",
+            "title": "Phone Holder Mount Bonus : Cell Phones & Accessories",
+            "price": "$12.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61iyozf7KLL.jpg",
+            "url": "https://www.amazon.com/dp/B0DGWQYNY8?tag=noya0b-20"
+          },
+          {
+            "asin": "B0CTNYC4BS",
+            "slug": "jbl-go-4-ultra-portable-waterproof-and-dustproof-bluetooth-s",
+            "title": "JBL Go 4 - Ultra-Portable, Waterproof and Dustproof Bluetooth Speaker, Big JBL Pro Sound with Punchy bass, 7-Hour Built-in Battery, Made in Part with Recycled Materials (White)",
+            "price": "$31.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/71h64dYqkgL.jpg",
+            "url": "https://www.amazon.com/dp/B0CTNYC4BS?tag=noya0b-20"
+          },
+          {
+            "asin": "B0DKM1KNLG",
+            "slug": "beats-studio-pro-bluetooth-noise-cancelling-headphones-with",
+            "title": "Beats Studio Pro Bluetooth Noise Cancelling Headphones with Apple 20W USB-C Power Adapter - Sandstone",
+            "price": "$163.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61JQ5K9jZnL.jpg",
+            "url": "https://www.amazon.com/dp/B0DKM1KNLG?tag=noya0b-20"
+          }
+        ],
         "Fashion": [
           {
             "asin": "B0CR1P16K3",
@@ -51,30 +86,6 @@
             "url": "https://www.amazon.com/dp/B0FMBQ1JF4?tag=noya0b-20"
           }
         ],
-        "Electronics": [
-          {
-            "asin": "B0CTNYC4BS",
-            "slug": "jbl-go-4-ultra-portable-waterproof-and-dustproof-bluetooth-s",
-            "title": "JBL Go 4 - Ultra-Portable, Waterproof and Dustproof Bluetooth Speaker, Big JBL Pro Sound with Punchy bass, 7-Hour Built-in Battery, Made in Part with Recycled Materials (White)",
-            "price": "$31.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/71h64dYqkgL.jpg",
-            "url": "https://www.amazon.com/dp/B0CTNYC4BS?tag=noya0b-20"
-          },
-          {
-            "asin": "B0DKM1KNLG",
-            "slug": "beats-studio-pro-bluetooth-noise-cancelling-headphones-with",
-            "title": "Beats Studio Pro Bluetooth Noise Cancelling Headphones with Apple 20W USB-C Power Adapter - Sandstone",
-            "price": "$163.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61JQ5K9jZnL.jpg",
-            "url": "https://www.amazon.com/dp/B0DKM1KNLG?tag=noya0b-20"
-          }
-        ],
         "Garden & Outdoor": [
           {
             "asin": "B0FYCRSSVX",
@@ -97,17 +108,6 @@
             "category": "Garden & Outdoor",
             "imageUrl": "https://m.media-amazon.com/images/I/61ITtpa9VGL.jpg",
             "url": "https://www.amazon.com/dp/B08HWQTJ7K?tag=noya0b-20"
-          },
-          {
-            "asin": "B0HDB7541X",
-            "slug": "desktop-shelf-organizer-bamboo-storage-with-shelves-and-draw",
-            "title": "Desktop Shelf Organizer, Bamboo Storage With Shelves And Drawers | Compact Storage for Books, Tea Items, Decor, Offices, and Dorms : Office Products",
-            "price": "$114.38",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Garden & Outdoor",
-            "imageUrl": "https://m.media-amazon.com/images/I/71I91rXHtWL.jpg",
-            "url": "https://www.amazon.com/dp/B0HDB7541X?tag=noya0b-20"
           }
         ],
         "Sports": [
@@ -138,6 +138,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0DGWQYNY8",
+          "slug": "phone-holder-mount-bonus-cell-phones-accessories",
+          "title": "Phone Holder Mount Bonus : Cell Phones & Accessories",
+          "price": "$12.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/61iyozf7KLL.jpg",
+          "url": "https://www.amazon.com/dp/B0DGWQYNY8?tag=noya0b-20"
+        },
         {
           "asin": "B0CR1P16K3",
           "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-dusty-olive-x-smal",
@@ -236,27 +247,16 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/51EU5uM9uDL.jpg",
           "url": "https://www.amazon.com/dp/B0GXGMJX5L?tag=noya0b-20"
-        },
-        {
-          "asin": "B0HDB7541X",
-          "slug": "desktop-shelf-organizer-bamboo-storage-with-shelves-and-draw",
-          "title": "Desktop Shelf Organizer, Bamboo Storage With Shelves And Drawers | Compact Storage for Books, Tea Items, Decor, Offices, and Dorms : Office Products",
-          "price": "$114.38",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Garden & Outdoor",
-          "imageUrl": "https://m.media-amazon.com/images/I/71I91rXHtWL.jpg",
-          "url": "https://www.amazon.com/dp/B0HDB7541X?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 2, 2026?",
-          "a": "The best deals today include \"Carhartt Men's Iconic K288 Logo Sweatshirt, Dusty Olive, X-S...\" and 9 other hand-picked discounts. Deals span Garden & Outdoor, Fashion, Electronics and are updated daily."
+          "a": "The best deals today include \"Phone Holder Mount Bonus : Cell Phones & Accessories...\" and 9 other hand-picked discounts. Deals span Electronics, Fashion, Garden & Outdoor and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
-          "a": "Today's deals include special prices across Garden & Outdoor and more categories. All deals are hand-curated and updated daily."
+          "a": "Today's deals include special prices across Electronics and more categories. All deals are hand-curated and updated daily."
         },
         {
           "q": "Where can I find the best daily deals online?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-03T04:00:01.963Z",
-      "updatedAt": "2026-12-03T04:00:01.963Z"
+      "generatedAt": "2026-12-03T04:10:02.681Z",
+      "updatedAt": "2026-12-03T04:10:02.681Z"
     },
     {
       "date": "2026-12-01",
@@ -16402,5 +16402,5 @@
       "updatedAt": "2026-10-05T03:50:02.363Z"
     }
   ],
-  "generatedAt": "2026-12-03T04:00:01.969Z"
+  "generatedAt": "2026-12-03T04:10:02.687Z"
 }
