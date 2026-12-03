@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:00:01.715Z",
+  "generatedAt": "2026-12-03T17:10:01.808Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -168,6 +168,26 @@
       "ts": "2026-12-03T14:55:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B09WSTBTJ8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b01lyr6vnz-black-decker-1-5-cup-electric-food-chopper-one-touch-pulse-1",
+      "asin": "B01LYR6VNZ",
+      "title": "\udecd️BLACK+DECKER 1.5-Cup Electric Food Chopper, One Touch Pulse, 150W Motor, Stay-Sharp Blade, Dishwasher Safe",
+      "url": "https://www.amazon.com/dp/B01LYR6VNZ/ref=cmswrasglapigliAE28V86704KYDNX5597J?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Tools & Hardware",
+      "ts": "2026-12-03T17:00:19.658Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/815Gfj8hrhL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -530,11 +550,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61XRVcpkxxL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-23T23:40:29.052Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/41vF1WPgcTL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0d1xlxssy-medicube-jelly-brush-mask-application-tool-for-even-coverage",
-      "asin": "B0D1XLXSSY",
-      "title": "\udecd️medicube Jelly Brush - Mask Application Tool for Even Coverage | Easy to Clean, Durable Silicone - For All Skin Types,",
-      "url": "https://www.amazon.com/dp/B0D1XLXSSY/ref=cmswrasglapiglidl_Y69BY8A1QBG40MPP72W7?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-23T22:40:25.124Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/41H6rK7NyhL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29321,6 +29321,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-23T22:20:22.231Z",
       "archivedAt": "2026-12-03T16:50:01.773Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0d1xlxssy-medicube-jelly-brush-mask-application-tool-for-even-coverage",
+      "asin": "B0D1XLXSSY",
+      "title": "\udecd️medicube Jelly Brush - Mask Application Tool for Even Coverage | Easy to Clean, Durable Silicone - For All Skin Types,",
+      "url": "https://www.amazon.com/dp/B0D1XLXSSY/ref=cmswrasglapiglidl_Y69BY8A1QBG40MPP72W7?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-23T22:40:25.124Z",
+      "archivedAt": "2026-12-03T17:10:01.808Z",
       "status": "archived"
     }
   ]
