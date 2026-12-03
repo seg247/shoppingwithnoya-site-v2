@@ -1,7 +1,42 @@
 ---
 import Base from '../../layouts/Base.astro';
+import { serializeStructuredData } from '../../lib/structured-data.mjs';
+
+const canonicalUrl = 'https://deals.shoppingwithnoya.com/guides/';
+const pageTitle = 'Shopping Guides | Shopping With Noya';
+const pageDesc = 'Practical shopping guides to help you understand coupons, subscriptions and the terms behind an offer before you buy.';
+
+const collectionLd = serializeStructuredData({
+  '@context': 'https://schema.org',
+  '@type': 'CollectionPage',
+  name: pageTitle,
+  description: pageDesc,
+  url: canonicalUrl,
+  publisher: {
+    '@type': 'Organization',
+    name: 'Shopping With Noya',
+    url: 'https://deals.shoppingwithnoya.com',
+    sameAs: [
+      'https://t.me/shoppingwithnoya',
+      'https://www.facebook.com/groups/1224964507605101',
+      'https://www.instagram.com/shoppingwithnoya/',
+    ],
+  },
+  hasPart: [
+    {
+      '@type': 'Article',
+      name: 'Amazon Coupons & Subscribe & Save: Check What You’ll Actually Pay',
+      url: 'https://deals.shoppingwithnoya.com/guides/amazon-coupons-subscribe-save/',
+    },
+    {
+      '@type': 'Article',
+      name: 'Beauty Deals—Compare Sizes, Sets and Refills Before Buying',
+      url: 'https://deals.shoppingwithnoya.com/guides/compare-beauty-deals/',
+    },
+  ],
+});
 ---
-<Base title="Shopping Guides | Shopping With Noya" description="Practical shopping guides to help you understand coupons, subscriptions and the terms behind an offer before you buy.">
+<Base title={pageTitle} description={pageDesc} url={canonicalUrl} structuredData={collectionLd}>
   <section class="guide-hub">
     <h1>Shopping Guides</h1>
     <p class="intro">Understand the offer before you buy. Use these practical guides to check purchase conditions and compare what you get.</p>

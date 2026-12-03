@@ -10,9 +10,11 @@ export interface Props {
   url?: string;
   type?: string;
   noindex?: boolean;
+  structuredData?: string | string[];
 }
 
-const { title, description, image, url, type = 'website', noindex = false } = Astro.props;
+const { title, description, image, url, type = 'website', noindex = false, structuredData } = Astro.props;
+const jsonLdItems = Array.isArray(structuredData) ? structuredData : structuredData ? [structuredData] : [];
 const canonicalUrl = url || `https://deals.shoppingwithnoya.com${Astro.url.pathname}`;
 const base = import.meta.env.BASE_URL.replace(/\/$/, '') || '';
 ---
@@ -44,6 +46,7 @@ const base = import.meta.env.BASE_URL.replace(/\/$/, '') || '';
   <meta name="twitter:title" content={title} />
   <meta name="twitter:description" content={description} />
   {image && <meta name="twitter:image" content={image} />}
+  {jsonLdItems.map((item) => <script type="application/ld+json" set:html={item} />)}
 
   <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }

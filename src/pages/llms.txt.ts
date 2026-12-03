@@ -24,38 +24,50 @@ export const GET: APIRoute = () => {
 
   const body = `# Shopping With Noya
 
-> A daily deal site run by Sarah, a mom of two, that hand-picks discounts on
-> Amazon and partner retailers and publishes them free. Deals are sourced
-> continuously and the site refreshes hourly. Every link is an affiliate link,
-> disclosed with #ad, and costs the reader nothing extra.
+> A daily deal site run by Sarah, a mom of two, curating practical Amazon and
+> partner-retailer finds across beauty, comfortable everyday fashion, home and
+> kitchen, groceries, and kid/family gifts. The site refreshes regularly
+> throughout the day, is free with no paywall or signup, and marks all
+> affiliate links with #ad.
 
-Shopping With Noya tracks ${posts.length} live deals across groceries, home and
-kitchen, beauty, electronics, fashion, toys, health and more. Deals are rated by
-discount depth, and each one links out to the retailer. There is no paywall, no
-signup, and no email required.
+Shopping With Noya tracks ${posts.length} live deals across beauty, home and
+kitchen, fashion, groceries, toys and kids, electronics, health, and more —
+built for busy parents and everyday shoppers who want vetted markdowns without
+scrolling through filler.
 
 ## Deal categories
 
 ${cats}
+
+## Shopping guides
+
+- [Shopping Guides hub](https://deals.shoppingwithnoya.com/guides/): practical guides for checking coupon terms, subscription fine print, and unit sizes before buying
+- [Amazon Coupons & Subscribe & Save](https://deals.shoppingwithnoya.com/guides/amazon-coupons-subscribe-save/): how to compare one-time vs. subscription orders and check coupon terms
+- [Beauty Deals: Compare Sizes, Sets and Refills](https://deals.shoppingwithnoya.com/guides/compare-beauty-deals/): how to match formulas, net contents, and refill value before checkout
+- [23 Gifts for Tween Girls That Do Not Feel Babyish (2026)](https://deals.shoppingwithnoya.com/guides/tween-gifts-2026/): curated gift ideas for girls ages 9 to 13
+- [21 Advent Calendars Worth the Countdown (2026)](https://deals.shoppingwithnoya.com/guides/advent-calendars-2026/): advent calendars grouped by age and interest
 
 ## Daily roundups
 
 - [Deal blog](https://deals.shoppingwithnoya.com/blog/): a dated roundup of the day's best discounts, published every day
 - [Beauty deals blog](https://deals.shoppingwithnoya.com/beauty/): daily roundups focused on skincare, makeup, hair and fragrance
 
-## Key pages
+## Key pages & channels
 
 - [All deals](https://deals.shoppingwithnoya.com/): the full live feed, searchable and filterable
 - [About](https://deals.shoppingwithnoya.com/about/): who runs the site and how deals are chosen
 - [Contact](https://deals.shoppingwithnoya.com/contact/)
 - [Telegram channel](https://t.me/shoppingwithnoya): deals pushed as they are found
+- [Friend Finds Facebook group](https://www.facebook.com/groups/1224964507605101): community deal posts and discussion
+- [Instagram (@shoppingwithnoya)](https://www.instagram.com/shoppingwithnoya/): daily deal stories and highlights
 
 ## How deals are chosen
 
-Deals come from monitored retailer feeds and community deal channels. Each is
-checked for a real discount against its usual price before publishing. Prices
-are shown rounded (for example \`$5.xx\`) because retailer prices change
-frequently; the retailer's page is always authoritative.
+Deals come from monitored retailer feeds, verified sale checks, and community
+deal channels. Each is checked against its usual price, deduplicated across
+color and size variants, and filtered for audience fit before publishing.
+Because retailer prices and availability change quickly, unverified or stale
+prices are hidden and the retailer's page is always authoritative.
 
 ## Disclosure
 

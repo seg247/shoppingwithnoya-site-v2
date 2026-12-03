@@ -24,17 +24,23 @@ const personLd = JSON.stringify({
   mainEntity: {
     '@type': 'Person',
     name: 'Sarah',
-    description: 'Founder of Shopping With Noya, a daily deal site.',
+    description: 'Founder of Shopping With Noya, curating practical daily deals on beauty, comfortable fashion, home essentials, and family/kid gifts.',
     url: 'https://deals.shoppingwithnoya.com',
     sameAs: [
       'https://t.me/shoppingwithnoya',
       'https://www.facebook.com/groups/1224964507605101',
+      'https://www.instagram.com/shoppingwithnoya/',
     ],
   },
   publisher: {
     '@type': 'Organization',
     name: 'Shopping With Noya',
     url: 'https://deals.shoppingwithnoya.com',
+    sameAs: [
+      'https://t.me/shoppingwithnoya',
+      'https://www.facebook.com/groups/1224964507605101',
+      'https://www.instagram.com/shoppingwithnoya/',
+    ],
   },
 });
 
@@ -47,7 +53,7 @@ const faqLd = JSON.stringify({
       name: 'Who runs Shopping With Noya?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Shopping With Noya is run by Sarah, who grew up with a mom who used coupons and knew how to find a good bargain. She wants to help other people save money, too.',
+        text: 'Shopping With Noya is run by Sarah, who grew up with a mom who used coupons and knew how to find a good bargain. She curates practical deals across beauty, comfortable fashion, home essentials, and family gifts.',
       },
     },
     {
@@ -68,10 +74,10 @@ const faqLd = JSON.stringify({
     },
     {
       '@type': 'Question',
-      name: 'Why are prices shown as $5.xx instead of the exact price?',
+      name: 'Why are some prices not shown directly on the site?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Retailer prices change frequently, sometimes hourly. Rounded prices signal the ballpark without implying a guarantee — the retailer page is always the authoritative price.',
+        text: 'Retailer prices and coupon terms change constantly. When a live price cannot be verified or is more than an hour old, it is hidden so you always check the current price directly on the retailer page.',
       },
     },
   ],
@@ -172,17 +178,28 @@ const faqLd = JSON.stringify({
     </ul>
 
     <p>
-      The site refreshes hourly. Deals move fast, and some expire before you get
-      to them; that's the nature of it. The retailer's page is always the
-      authoritative price.
+      The site refreshes regularly throughout the day. Deals move fast, and some
+      expire before you get to them; that's the nature of it. The retailer's
+      page is always the authoritative price.
     </p>
 
-    <h2>Why prices show as $5.xx</h2>
+    <h2>What you'll find here</h2>
 
     <p>
-      Retailer prices change constantly, sometimes within the same hour. Showing
-      a rounded price signals the ballpark without implying a guarantee that
-      might be wrong by the time you click.
+      Most finds focus on practical everyday categories for busy families and
+      deal hunters: skincare and beauty, comfortable fashion, home and kitchen
+      essentials, groceries, and kid or teen gift ideas. You can also browse our
+      <a href="/guides/">shopping guides</a> for tips on checking Amazon coupons,
+      Subscribe &amp; Save terms, and beauty sizes before you buy.
+    </p>
+
+    <h2>How prices are shown</h2>
+
+    <p>
+      Retailer prices, coupons, and stock change constantly. When a live price
+      cannot be verified or is more than an hour old, it is hidden rather than
+      guessed — click through to the retailer's page to see the current checkout
+      total.
     </p>
 
     <h2>How the site makes money</h2>
@@ -205,8 +222,7 @@ const faqLd = JSON.stringify({
     <h2>Where else to find the deals</h2>
 
     <p>
-      Deals are posted to Telegram as they're found, which is usually faster than
-      checking the site.
+      Deals are posted to <a href="https://t.me/shoppingwithnoya" target="_blank" rel="noopener">Telegram</a> as they're found, and shared in the <a href="https://www.facebook.com/groups/1224964507605101" target="_blank" rel="noopener">Friend Finds Facebook group</a> and on <a href="https://www.instagram.com/shoppingwithnoya/" target="_blank" rel="noopener">Instagram (@shoppingwithnoya)</a>.
     </p>
 
     <a class="cta" href="https://t.me/shoppingwithnoya" target="_blank" rel="noopener">📲 Join the Telegram channel</a>

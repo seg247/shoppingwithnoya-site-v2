@@ -1,8 +1,45 @@
 ---
 import Base from './Base.astro';
+import { serializeStructuredData } from '../lib/structured-data.mjs';
+
 const { frontmatter } = Astro.props;
+const pathname = Astro.url.pathname.endsWith('/') ? Astro.url.pathname : `${Astro.url.pathname}/`;
+const canonicalUrl = `https://deals.shoppingwithnoya.com${pathname}`;
+const parseLabelDate = (label?: string) => {
+  if (!label) return undefined;
+  const parsed = new Date(`${label} UTC`);
+  return Number.isNaN(parsed.getTime()) ? undefined : parsed.toISOString().slice(0, 10);
+};
+const datePublished = parseLabelDate(frontmatter.published_label ?? 'September 14, 2026');
+const dateModified = parseLabelDate(frontmatter.sources_checked_label ?? frontmatter.published_label ?? 'September 14, 2026');
+
+const articleLd = serializeStructuredData({
+  '@context': 'https://schema.org',
+  '@type': 'Article',
+  headline: frontmatter.seo_title,
+  description: frontmatter.meta_description,
+  url: canonicalUrl,
+  mainEntityOfPage: canonicalUrl,
+  ...(datePublished ? { datePublished } : {}),
+  ...(dateModified ? { dateModified } : {}),
+  author: {
+    '@type': 'Person',
+    name: 'Sarah',
+    url: 'https://deals.shoppingwithnoya.com/about/',
+  },
+  publisher: {
+    '@type': 'Organization',
+    name: 'Shopping With Noya',
+    url: 'https://deals.shoppingwithnoya.com',
+    sameAs: [
+      'https://t.me/shoppingwithnoya',
+      'https://www.facebook.com/groups/1224964507605101',
+      'https://www.instagram.com/shoppingwithnoya/',
+    ],
+  },
+});
 ---
-<Base title={frontmatter.seo_title} description={frontmatter.meta_description} type="article">
+<Base title={frontmatter.seo_title} description={frontmatter.meta_description} url={canonicalUrl} type="article" structuredData={articleLd}>
   <article class="shopping-guide">
     <a class="back-link" href="/guides/">← Shopping Guides</a>
     <p class="review-date">Published {frontmatter.published_label ?? 'September 14, 2026'} · Sources checked {frontmatter.sources_checked_label ?? 'September 14, 2026'}</p>
