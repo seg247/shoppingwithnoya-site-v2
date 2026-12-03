@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T17:40:01.389Z",
+  "generatedAt": "2026-12-03T17:50:01.525Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -168,6 +168,26 @@
       "ts": "2026-12-03T14:55:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B09WSTBTJ8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0h5dgztz2-carter-s-girl-4-pack-short-sleeve-bodysuits-purple-bear-art-",
+      "asin": "B0H5DGZTZ2",
+      "title": "\udecd️Carter's Girl 4-Pack Short Sleeve Bodysuits, Purple Bear Art, 24M",
+      "url": "https://www.amazon.com/dp/B0H5DGZTZ2?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-03T17:40:22.131Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81Qlzz+JpYL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -530,11 +550,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61MukvlWbPL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-24T00:20:29.050Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61t9h67ArsL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0cq6wnxkf-soundcore-boom-2-by-anker-80w-outdoor-bluetooth-speaker-24h-",
-      "asin": "B0CQ6WNXKF",
-      "title": "Soundcore Boom 2 by Anker, 80W Outdoor Bluetooth Speaker, 24H Playtime",
-      "url": "https://www.amazon.com/dp/B0CQ6WNXKF?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-24T00:00:45.429Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71DxmmmF-RL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29341,6 +29341,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-23T23:40:29.052Z",
       "archivedAt": "2026-12-03T17:30:01.334Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0cq6wnxkf-soundcore-boom-2-by-anker-80w-outdoor-bluetooth-speaker-24h-",
+      "asin": "B0CQ6WNXKF",
+      "title": "Soundcore Boom 2 by Anker, 80W Outdoor Bluetooth Speaker, 24H Playtime",
+      "url": "https://www.amazon.com/dp/B0CQ6WNXKF?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-24T00:00:45.429Z",
+      "archivedAt": "2026-12-03T17:50:01.525Z",
       "status": "archived"
     }
   ]

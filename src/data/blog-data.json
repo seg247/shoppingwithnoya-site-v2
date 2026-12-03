@@ -12,10 +12,44 @@
         "Garden & Outdoor",
         "Grocery & Food",
         "Fashion",
-        "Beauty",
-        "Home & Kitchen"
+        "Beauty"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B0H5DGZTZ2",
+            "slug": "carters-girl-4-pack-short-sleeve-bodysuits-purple-bear-art-2",
+            "title": "\udecd️Carter's Girl 4-Pack Short Sleeve Bodysuits, Purple Bear Art, 24M",
+            "price": "$34.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/81Qlzz+JpYL.jpg",
+            "url": "https://www.amazon.com/dp/B0H5DGZTZ2?tag=noya0b-20"
+          },
+          {
+            "asin": "B0FLXXJGJB",
+            "slug": "neer-4-pack-womens-mock-turtleneck-slim-fit-tops-4-color-med",
+            "title": "\udecd️Neer 4 Pack Women's Mock Turtleneck Slim Fit Tops, 4-Color, Medium | Ladies Long Sleeve Shirts, Mock Neck Tees, Basic,",
+            "price": "$24.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/81gRBMej3bL.jpg",
+            "url": "https://www.amazon.com/dp/B0FLXXJGJB?tag=noya0b-20"
+          },
+          {
+            "asin": "B0F5Q5Y96T",
+            "slug": "amazon-essentials-womens-stretch-galloon-lace-unlined-triang",
+            "title": "\udecd️Amazon Essentials Women's Stretch Galloon Lace Unlined Triangle Bra, Wireless, Pack of 2, White / Washed Bronze, Mediu",
+            "price": "$5.43",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/814i1Oua0FL.jpg",
+            "url": "https://www.amazon.com/dp/B0F5Q5Y96T?tag=noya0b-20"
+          }
+        ],
         "Gold Box Deal": [
           {
             "asin": "B0B8SYRGVN",
@@ -53,30 +87,6 @@
             "category": "Grocery & Food",
             "imageUrl": "https://m.media-amazon.com/images/I/81-R3tVWFBL.jpg",
             "url": "https://www.amazon.com/dp/B00FU1YIEI?tag=noya0b-20"
-          }
-        ],
-        "Other": [
-          {
-            "asin": "B0FLXXJGJB",
-            "slug": "neer-4-pack-womens-mock-turtleneck-slim-fit-tops-4-color-med",
-            "title": "\udecd️Neer 4 Pack Women's Mock Turtleneck Slim Fit Tops, 4-Color, Medium | Ladies Long Sleeve Shirts, Mock Neck Tees, Basic,",
-            "price": "$24.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/81gRBMej3bL.jpg",
-            "url": "https://www.amazon.com/dp/B0FLXXJGJB?tag=noya0b-20"
-          },
-          {
-            "asin": "B0F5Q5Y96T",
-            "slug": "amazon-essentials-womens-stretch-galloon-lace-unlined-triang",
-            "title": "\udecd️Amazon Essentials Women's Stretch Galloon Lace Unlined Triangle Bra, Wireless, Pack of 2, White / Washed Bronze, Mediu",
-            "price": "$5.43",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/814i1Oua0FL.jpg",
-            "url": "https://www.amazon.com/dp/B0F5Q5Y96T?tag=noya0b-20"
           }
         ],
         "Fashion": [
@@ -128,22 +138,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/61m2nKo87gL.jpg",
             "url": "https://www.amazon.com/dp/B0BDTM9XVS?tag=noya0b-20"
           }
-        ],
-        "Home & Kitchen": [
-          {
-            "asin": "B0HMBY61TP",
-            "slug": "red-light-therapy-660nm850nm-4-in-1-neck-massager-pillow-cor",
-            "title": "\udecd️Red Light Therapy (660nm/850nm) 4-in-1 Neck Massager Pillow Cordless | Red Light ,Vibration, Airbag Traction & Heating",
-            "price": "$129.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/812tgBmsHuL.jpg",
-            "url": "https://www.amazon.com/dp/B0HMBY61TP?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0H5DGZTZ2",
+          "slug": "carters-girl-4-pack-short-sleeve-bodysuits-purple-bear-art-2",
+          "title": "\udecd️Carter's Girl 4-Pack Short Sleeve Bodysuits, Purple Bear Art, 24M",
+          "price": "$34.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/81Qlzz+JpYL.jpg",
+          "url": "https://www.amazon.com/dp/B0H5DGZTZ2?tag=noya0b-20"
+        },
         {
           "asin": "B0B8SYRGVN",
           "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-brite-lime-x-small",
@@ -242,23 +250,12 @@
           "category": "Beauty",
           "imageUrl": "https://m.media-amazon.com/images/I/61m2nKo87gL.jpg",
           "url": "https://www.amazon.com/dp/B0BDTM9XVS?tag=noya0b-20"
-        },
-        {
-          "asin": "B0HMBY61TP",
-          "slug": "red-light-therapy-660nm850nm-4-in-1-neck-massager-pillow-cor",
-          "title": "\udecd️Red Light Therapy (660nm/850nm) 4-in-1 Neck Massager Pillow Cordless | Red Light ,Vibration, Airbag Traction & Heating",
-          "price": "$129.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/812tgBmsHuL.jpg",
-          "url": "https://www.amazon.com/dp/B0HMBY61TP?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 3, 2026?",
-          "a": "The best deals today include \"Carhartt Men's Iconic K288 Logo Sweatshirt, Brite Lime, X-Sm...\" and 9 other hand-picked discounts. Deals span Other, Electronics, Gold Box Deal and are updated daily."
+          "a": "The best deals today include \"\udecd️Carter's Girl 4-Pack Short Sleeve Bodysuits, Purple Bear A...\" and 9 other hand-picked discounts. Deals span Other, Electronics, Gold Box Deal and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -277,8 +274,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-03T17:40:01.992Z",
-      "updatedAt": "2026-12-03T17:40:01.992Z"
+      "generatedAt": "2026-12-03T17:50:02.227Z",
+      "updatedAt": "2026-12-03T17:50:02.227Z"
     },
     {
       "date": "2026-12-02",
@@ -16411,5 +16408,5 @@
       "updatedAt": "2026-10-06T03:50:02.534Z"
     }
   ],
-  "generatedAt": "2026-12-03T17:40:01.997Z"
+  "generatedAt": "2026-12-03T17:50:02.235Z"
 }
