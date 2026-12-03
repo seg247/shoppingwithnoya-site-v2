@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T15:20:02.114Z",
+  "generatedAt": "2026-12-03T15:30:02.018Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -168,6 +168,26 @@
       "ts": "2026-12-03T14:55:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B09WSTBTJ8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fdbk4s6j-eufy-security-solocam-e42-4-cam-kit-4k-solar-security-camera",
+      "asin": "B0FDBK4S6J",
+      "title": "eufy Security SoloCam E42, 4-Cam Kit, 4K Solar Security Camera | AI Facial Recognition & Motion Tracking, Strobe Light, Pan & Tilt, Solar Powered, Built-in Local Storage (Up to 16TB)",
+      "url": "https://www.amazon.com/dp/B0FDBK4S6J?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-03T15:20:39.470Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/614C5CELKvL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -530,11 +550,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71KLLFl0EaL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-23T21:20:21.473Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/612LUYM1hyL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0h71ms45b-medicube-pdrn-silky-sun-stick-spf-50-airy-pore-blurring-fini",
-      "asin": "B0H71MS45B",
-      "title": "\udecd️medicube PDRN Silky Sun Stick, SPF 50 Airy & Pore-Blurring Finish, 0.81 oz. | Lightweight Sunscreen Bar with Oil Contr",
-      "url": "https://www.amazon.com/dp/B0H71MS45B/ref=cmswrasglapiglidl_D2HHXNJM5E4FWZ8MGQDQ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-23T21:00:36.331Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/615ChiZnAgL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29281,6 +29281,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-23T20:40:30.251Z",
       "archivedAt": "2026-12-03T15:00:02.183Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0h71ms45b-medicube-pdrn-silky-sun-stick-spf-50-airy-pore-blurring-fini",
+      "asin": "B0H71MS45B",
+      "title": "\udecd️medicube PDRN Silky Sun Stick, SPF 50 Airy & Pore-Blurring Finish, 0.81 oz. | Lightweight Sunscreen Bar with Oil Contr",
+      "url": "https://www.amazon.com/dp/B0H71MS45B/ref=cmswrasglapiglidl_D2HHXNJM5E4FWZ8MGQDQ?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-23T21:00:36.331Z",
+      "archivedAt": "2026-12-03T15:30:02.018Z",
       "status": "archived"
     }
   ]
