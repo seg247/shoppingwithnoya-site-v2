@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T20:40:02.078Z",
+  "generatedAt": "2026-12-03T20:50:01.801Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -168,6 +168,26 @@
       "ts": "2026-12-03T14:55:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B09WSTBTJ8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b07z6s2dgj-kipling-alenya-crossbody-bag",
+      "asin": "B07Z6S2DGJ",
+      "title": "\udecd️Kipling Alenya Crossbody Bag",
+      "url": "https://www.amazon.com/dp/B07Z6S2DGJ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Other",
+      "ts": "2026-12-03T20:40:30.198Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71oR8Ac-zFL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -510,11 +530,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61m2nKo87gL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8086,22 +8102,6 @@
       "ts": "2026-11-24T04:00:46.160Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61GufZ2yW0L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dxwp12c8-kitsch-hair-perfume-for-women-hair-spray-body-mist-warm-suga",
-      "asin": "B0DXWP12C8",
-      "title": "Kitsch Hair Perfume for Women – Hair Spray & Body Mist – Warm Sugar, 50mL",
-      "url": "https://www.amazon.com/dp/B0DXWP12C8?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-24T03:40:33.356Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/714UhZVsYBL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29387,6 +29387,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-24T03:21:23.666Z",
       "archivedAt": "2026-12-03T20:30:01.701Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dxwp12c8-kitsch-hair-perfume-for-women-hair-spray-body-mist-warm-suga",
+      "asin": "B0DXWP12C8",
+      "title": "Kitsch Hair Perfume for Women – Hair Spray & Body Mist – Warm Sugar, 50mL",
+      "url": "https://www.amazon.com/dp/B0DXWP12C8?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-24T03:40:33.356Z",
+      "archivedAt": "2026-12-03T20:50:01.801Z",
       "status": "archived"
     }
   ]
