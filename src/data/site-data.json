@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T19:00:01.733Z",
+  "generatedAt": "2026-12-03T19:10:02.255Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -168,6 +168,26 @@
       "ts": "2026-12-03T14:55:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B09WSTBTJ8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0hkyzr3hp-salt-earth-20pcs-set-kitchen-towel-black-kitchen-bundle-home",
+      "asin": "B0HKYZR3HP",
+      "title": "Salt Earth 20Pcs set Kitchen towel - Black | Kitchen Bundle : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0HKYZR3HP?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-03T19:00:52.394Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/91i96zqBudL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -510,11 +530,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/41+wECbb0jL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8086,22 +8102,6 @@
       "ts": "2026-11-24T03:00:39.295Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81PijUuP83L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b07kry43kn-amazon-official-site-echo-glow-smart-lamp-for-kids",
-      "asin": "B07KRY43KN",
-      "title": "Amazon Official Site: Echo Glow - Smart lamp for kids",
-      "url": "https://www.amazon.com/dp/B07KRY43KN?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-24T02:40:51.903Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61aUgsHlJLL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29367,6 +29367,16 @@
       "category": "Electronics",
       "ts": "2026-11-24T01:20:55.970Z",
       "archivedAt": "2026-12-03T18:50:01.797Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b07kry43kn-amazon-official-site-echo-glow-smart-lamp-for-kids",
+      "asin": "B07KRY43KN",
+      "title": "Amazon Official Site: Echo Glow - Smart lamp for kids",
+      "url": "https://www.amazon.com/dp/B07KRY43KN?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-24T02:40:51.903Z",
+      "archivedAt": "2026-12-03T19:10:02.255Z",
       "status": "archived"
     }
   ]
