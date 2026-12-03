@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T18:40:01.820Z",
+  "generatedAt": "2026-12-03T18:50:01.797Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -168,6 +168,26 @@
       "ts": "2026-12-03T14:55:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B09WSTBTJ8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0h2vwqy28-reoria-womens-cowl-neck-ribbed-knit-long-bell-sleeve-going-o",
+      "asin": "B0H2VWQY28",
+      "title": "\udecd️REORIA Womens Cowl Neck Ribbed Knit Long Bell Sleeve Going Out Top Latte L | Elegant Cowl Neck Design, Soft Ribbed Str",
+      "url": "https://www.amazon.com/dp/B0H2VWQY28?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-03T18:40:33.571Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71DKp8I0MbL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -510,11 +530,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61DcJQlKmTL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8086,22 +8102,6 @@
       "ts": "2026-11-24T02:40:51.903Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61aUgsHlJLL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dx2g349m-samsung-ssd-9100-pro-1tb-pcie-5-0x4-m-2-2280-up-to-14-700mb-",
-      "asin": "B0DX2G349M",
-      "title": "Samsung SSD 9100 PRO 1TB, PCIe 5.0x4 M.2 2280, Up to 14,700MB/s | NVMe Internal Solid State Hard Drive best for AI Computing, Gaming, and Heavy Duty Workstations (MZ VAP1T0B/AM)",
-      "url": "https://www.amazon.com/dp/B0DX2G349M?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-24T01:20:55.970Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71qygJIcKnL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29357,6 +29357,16 @@
       "category": "Beauty",
       "ts": "2026-11-24T00:20:29.050Z",
       "archivedAt": "2026-12-03T18:10:01.962Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dx2g349m-samsung-ssd-9100-pro-1tb-pcie-5-0x4-m-2-2280-up-to-14-700mb-",
+      "asin": "B0DX2G349M",
+      "title": "Samsung SSD 9100 PRO 1TB, PCIe 5.0x4 M.2 2280, Up to 14,700MB/s | NVMe Internal Solid State Hard Drive best for AI Computing, Gaming, and Heavy Duty Workstations (MZ VAP1T0B/AM)",
+      "url": "https://www.amazon.com/dp/B0DX2G349M?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-24T01:20:55.970Z",
+      "archivedAt": "2026-12-03T18:50:01.797Z",
       "status": "archived"
     }
   ]
