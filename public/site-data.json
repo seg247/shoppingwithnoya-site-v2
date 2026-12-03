@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T16:40:01.749Z",
+  "generatedAt": "2026-12-03T16:50:01.773Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -168,6 +168,26 @@
       "ts": "2026-12-03T14:55:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B09WSTBTJ8-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b00fu1yiei-coca-cola-zero-sugar-soda-soft-drink-bottles-16-9-fl-oz-6-pa",
+      "asin": "B00FU1YIEI",
+      "title": "\udecd️Coca-Cola Zero Sugar Soda Soft Drink Bottles, 16.9 fl oz, 6 Pack | Carbonated cola soda pop with zero calories",
+      "url": "https://www.amazon.com/dp/B00FU1YIEI?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-03T16:40:23.217Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81-R3tVWFBL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -530,11 +550,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71oZ1-QYomL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-23T22:40:25.124Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/41H6rK7NyhL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0f9kv3kxz-knife-set-astercook-22-piece-kitchen-knife-set-with-sharpene",
-      "asin": "B0F9KV3KXZ",
-      "title": "\udecd️Knife Set, Astercook 22-Piece Kitchen Knife Set with Sharpener Block, High Carbon Stainless Steel Knives, Dishwasher S",
-      "url": "https://www.amazon.com/dp/B0F9KV3KXZ/ref=cmswrasglapiglidl_Z69K2QYYWRSQT1ZDKJAV?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-23T22:20:22.231Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71OXaqyEwuL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29311,6 +29311,16 @@
       "category": "Toys & Kids",
       "ts": "2026-11-23T22:00:19.061Z",
       "archivedAt": "2026-12-03T16:30:01.338Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0f9kv3kxz-knife-set-astercook-22-piece-kitchen-knife-set-with-sharpene",
+      "asin": "B0F9KV3KXZ",
+      "title": "\udecd️Knife Set, Astercook 22-Piece Kitchen Knife Set with Sharpener Block, High Carbon Stainless Steel Knives, Dishwasher S",
+      "url": "https://www.amazon.com/dp/B0F9KV3KXZ/ref=cmswrasglapiglidl_Z69K2QYYWRSQT1ZDKJAV?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-23T22:20:22.231Z",
+      "archivedAt": "2026-12-03T16:50:01.773Z",
       "status": "archived"
     }
   ]
