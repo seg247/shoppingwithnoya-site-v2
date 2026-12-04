@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:20:02.039Z",
+  "generatedAt": "2026-12-04T15:30:02.270Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -185,6 +185,26 @@
       "ts": "2026-12-04T14:08:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07GF4WYGT-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0d9nsqpzp-artoid-mode-snowman-gingerbread-table-runner-home-party-deco",
+      "asin": "B0D9NSQPZP",
+      "title": "\udecd️Artoid Mode Snowman Gingerbread Table Runner Home Party Decor 13x36 Inch | Xmas Pine Merry Christmas, Winter Holiday S",
+      "url": "https://www.amazon.com/dp/B0D9NSQPZP?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-04T15:20:33.349Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71+oBfLm6yL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -567,11 +587,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51z4bLg5ffL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -587,11 +603,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/614NOGeCo0L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8099,22 +8111,6 @@
       "ts": "2026-11-25T05:20:32.470Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51GYmdehHmL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fhlps8zf-beats-solo-4-on-ear-headphones-50-hours-battery-life-metalli",
-      "asin": "B0FHLPS8ZF",
-      "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Metallic Pink | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
-      "url": "https://www.amazon.com/dp/B0FHLPS8ZF?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-25T04:21:00.958Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51kJvfwJSWL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29670,6 +29666,16 @@
       "category": "Gaming",
       "ts": "2026-11-25T00:20:35.808Z",
       "archivedAt": "2026-12-04T15:10:02.221Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fhlps8zf-beats-solo-4-on-ear-headphones-50-hours-battery-life-metalli",
+      "asin": "B0FHLPS8ZF",
+      "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Metallic Pink | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
+      "url": "https://www.amazon.com/dp/B0FHLPS8ZF?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-25T04:21:00.958Z",
+      "archivedAt": "2026-12-04T15:30:02.270Z",
       "status": "archived"
     }
   ]
