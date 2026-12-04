@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:20:02.028Z",
+  "generatedAt": "2026-12-04T06:30:02.242Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -171,6 +171,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b002jdumfo-l-oreal-paris-collagen-daily-face-moisturizer-anti-aging-fac",
+      "asin": "B002JDUMFO",
+      "title": "L’Oreal Paris Collagen Daily Face Moisturizer, Anti Aging Face Cream to Reduce Wrinkles and Provide Intense Hydration, 1.7 oz : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B002JDUMFO?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-04T06:20:35.411Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71jTuSY+xSL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -506,11 +526,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81OpPa1YjfL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8082,22 +8098,6 @@
       "ts": "2026-11-24T14:00:17.961Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71hzBZi5cqL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0f86492hh-ugg-men-s-classic-micro-boot-chestnut-11",
-      "asin": "B0F86492HH",
-      "title": "\udecd️UGG Men's Classic Micro Boot, Chestnut, 11",
-      "url": "https://www.amazon.com/dp/B0F86492HH?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-24T13:40:16.203Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/614ZjJiQsPL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -20996,16 +20996,6 @@
       "status": "archived"
     },
     {
-      "slug": "b002jdumfo-l-oreal-paris-collagen-daily-face-moisturizer-anti-aging-fac",
-      "asin": "B002JDUMFO",
-      "title": "L’Oreal Paris Collagen Daily Face Moisturizer, Anti Aging Face Cream to Reduce Wrinkles and Provide Intense Hydration, 1.7 oz : Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B002JDUMFO?tag=noya0b-20",
-      "category": "Beauty",
-      "ts": "2026-10-22T18:20:48.606Z",
-      "archivedAt": "2026-11-08T21:50:02.696Z",
-      "status": "archived"
-    },
-    {
       "slug": "b09mphq3q7-hodiczk-upgraded-small-desk-shelf-organizer-with-tiers-cute-",
       "asin": "B09MPHQ3Q7",
       "title": "hodiczk Upgraded Small Desk Shelf Organizer with Tiers, Cute Desktop Organizer Shelf Storage, Kawai Desktop Bookshelf Hutch for Dorm, Home, School, Office (White Rack White Frame, 2 Layer) : Everything Else",
@@ -29463,6 +29453,16 @@
       "category": "Beauty",
       "ts": "2026-11-24T13:00:46.657Z",
       "archivedAt": "2026-12-04T06:10:02.270Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0f86492hh-ugg-men-s-classic-micro-boot-chestnut-11",
+      "asin": "B0F86492HH",
+      "title": "\udecd️UGG Men's Classic Micro Boot, Chestnut, 11",
+      "url": "https://www.amazon.com/dp/B0F86492HH?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-24T13:40:16.203Z",
+      "archivedAt": "2026-12-04T06:30:02.242Z",
       "status": "archived"
     }
   ]
