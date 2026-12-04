@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T20:20:02.230Z",
+  "generatedAt": "2026-12-04T20:30:01.657Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0c2bmnhw2-getpals-wireless-charger-iphone-charging-station-for-apple-m",
+      "asin": "B0C2BMNHW2",
+      "title": "\udecd️GETPALS Wireless Charger iPhone Charging Station for Apple Multiple Devices | 3 in 1 Charger Stand for iPhone 18 Pro M",
+      "url": "https://www.amazon.com/dp/B0C2BMNHW2?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-04T20:20:23.453Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61ZLKSBrcyL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -523,11 +543,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61FEMj4BpjL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8083,22 +8099,6 @@
       "ts": "2026-11-25T10:40:32.946Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61+wfQgf7UL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fy6y9wzt-playstation-dualsense-wireless-controller-midnight-black-for",
-      "asin": "B0FY6Y9WZT",
-      "title": "PlayStation DualSense™ Wireless Controller – Midnight Black - For PS5, PC, MAC & Mobile",
-      "url": "https://www.amazon.com/dp/B0FY6Y9WZT?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gaming",
-      "ts": "2026-11-25T10:00:36.435Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61GNEp3auhL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29754,6 +29754,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-25T09:40:38.677Z",
       "archivedAt": "2026-12-04T19:50:02.219Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fy6y9wzt-playstation-dualsense-wireless-controller-midnight-black-for",
+      "asin": "B0FY6Y9WZT",
+      "title": "PlayStation DualSense™ Wireless Controller – Midnight Black - For PS5, PC, MAC & Mobile",
+      "url": "https://www.amazon.com/dp/B0FY6Y9WZT?tag=noya0b-20",
+      "category": "Gaming",
+      "ts": "2026-11-25T10:00:36.435Z",
+      "archivedAt": "2026-12-04T20:30:01.657Z",
       "status": "archived"
     }
   ]
