@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T07:20:02.215Z",
+  "generatedAt": "2026-12-04T07:30:02.274Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -171,6 +171,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0h4w87zvl-hydrojug-traveler-32oz-insulated-water-bottle-with-handle-be",
+      "asin": "B0H4W87ZVL",
+      "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Berry Pop | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+      "url": "https://www.amazon.com/dp/B0H4W87ZVL?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-04T07:20:39.139Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51FC+GERJ+L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -506,11 +526,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71sc1zpEWlL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8082,22 +8098,6 @@
       "ts": "2026-11-24T14:40:27.389Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61im9QgR7rL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gj18225h-bella-10-x20-ceramic-griddle-with-warming-tray-1500w-non-tox",
-      "asin": "B0GJ18225H",
-      "title": "\udecd️bella 10\"x20\" Ceramic Griddle with Warming Tray, 1500W, Non-Toxic, Slate",
-      "url": "https://www.amazon.com/dp/B0GJ18225H?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-24T14:20:20.295Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71TF+FpEvgL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29473,6 +29473,16 @@
       "category": "Other",
       "ts": "2026-11-24T14:00:17.961Z",
       "archivedAt": "2026-12-04T06:50:00.317Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gj18225h-bella-10-x20-ceramic-griddle-with-warming-tray-1500w-non-tox",
+      "asin": "B0GJ18225H",
+      "title": "\udecd️bella 10\"x20\" Ceramic Griddle with Warming Tray, 1500W, Non-Toxic, Slate",
+      "url": "https://www.amazon.com/dp/B0GJ18225H?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-24T14:20:20.295Z",
+      "archivedAt": "2026-12-04T07:30:02.274Z",
       "status": "archived"
     }
   ]
