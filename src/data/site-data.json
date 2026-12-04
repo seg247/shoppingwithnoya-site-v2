@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:20:01.978Z",
+  "generatedAt": "2026-12-04T19:30:01.816Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -185,6 +185,26 @@
       "ts": "2026-12-04T14:08:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07GF4WYGT-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b07nfrl4m5-pantene-curl-mousse-for-curly-hair-tames-frizz-for-soft-touc",
+      "asin": "B07NFRL4M5",
+      "title": "\udecd️Pantene Curl Mousse For Curly Hair, Tames Frizz for Soft Touchable Curls, 6.6 Oz Each (Pack of 3)",
+      "url": "https://www.amazon.com/dp/B07NFRL4M5?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-04T19:20:21.904Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/716qDLkIC-L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -547,11 +567,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81DcZbh8U3L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8091,22 +8107,6 @@
       "ts": "2026-11-25T09:40:38.677Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61XDEMjJlML.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0c9v13lnf-hanes-comfortblend-ecosmart-hoodie-midweight-fleece-pullover",
-      "asin": "B0C9V13LNF",
-      "title": "Hanes Comfortblend EcoSmart Hoodie, Midweight Fleece, Pullover Hooded Sweatshirt for Men, Dark Eggplant, Small at Amazon Men’s Clothing store",
-      "url": "https://www.amazon.com/dp/B0C9V13LNF?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-25T09:20:36.179Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81Omm9qUsoL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29742,6 +29742,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-25T08:20:35.560Z",
       "archivedAt": "2026-12-04T19:10:01.377Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0c9v13lnf-hanes-comfortblend-ecosmart-hoodie-midweight-fleece-pullover",
+      "asin": "B0C9V13LNF",
+      "title": "Hanes Comfortblend EcoSmart Hoodie, Midweight Fleece, Pullover Hooded Sweatshirt for Men, Dark Eggplant, Small at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B0C9V13LNF?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-25T09:20:36.179Z",
+      "archivedAt": "2026-12-04T19:30:01.816Z",
       "status": "archived"
     }
   ]
