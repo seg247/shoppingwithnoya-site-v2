@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:40:00.474Z",
+  "generatedAt": "2026-12-04T16:50:00.599Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -185,6 +185,26 @@
       "ts": "2026-12-04T14:08:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07GF4WYGT-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0b89p16mc-shark-flexstyle-air-multi-styler-hair-drying-system-stone-hd",
+      "asin": "B0B89P16MC",
+      "title": "\udecd️Shark FlexStyle, Air Multi-Styler & Hair Drying System, Stone, HD430 | No Heat Damage, One Twist between Dryer & Style",
+      "url": "https://www.amazon.com/dp/B0B89P16MC?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Personal Care",
+      "ts": "2026-12-04T16:41:36.178Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71XnLIh6Q1L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -567,11 +587,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71L3Hi7SFFL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -809,22 +825,6 @@
       "ts": "2026-12-04T06:00:36.619Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61a-N7XTyGL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0b89p16mc-shark-flexstyle-air-multi-styler-hair-drying-system-stone-hd",
-      "asin": "B0B89P16MC",
-      "title": "Shark FlexStyle, Air Multi-Styler & Hair Drying System, Stone, HD430 | No Heat Damage, One Twist between Dryer & Styler, Coanda Curlers, 4 Heat/3 Airflow Settings, Cool Shot : Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B0B89P16MC?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Personal Care",
-      "ts": "2026-12-04T05:40:43.264Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71XnLIh6Q1L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
