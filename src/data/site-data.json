@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:40:01.910Z",
+  "generatedAt": "2026-12-04T17:50:01.655Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -185,6 +185,26 @@
       "ts": "2026-12-04T14:08:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07GF4WYGT-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b083ytq6nt-creativity-for-kids-mini-garden-unicorn",
+      "asin": "B083YTQ6NT",
+      "title": "\udecd️Creativity for Kids Mini Garden: Unicorn",
+      "url": "https://www.amazon.com/dp/B083YTQ6NT?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Garden & Outdoor",
+      "ts": "2026-12-04T17:40:22.957Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/91eek47kz0L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -587,11 +607,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/91bTD306b7L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8099,22 +8115,6 @@
       "ts": "2026-11-25T06:40:34.508Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61rBjfLGCcL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b09wxx4dgm-rove-r3-3-channel-dash-cam-front-and-rear-with-cabin-3in-ips",
-      "asin": "B09WXX4DGM",
-      "title": "ROVE R3 3 Channel Dash Cam Front and Rear with Cabin, 3in IPS Touch Screen | 1440P+1080P+1080P Recording, IR Night Vision, 5.8GHz WiFi up to 30MB/s, Quad-Mode GPS, Supports 512GB Max, for Rideshare",
-      "url": "https://www.amazon.com/dp/B09WXX4DGM?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-25T06:20:31.712Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/91ThXHIN-eL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29710,6 +29710,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-25T06:00:34.216Z",
       "archivedAt": "2026-12-04T16:30:02.113Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b09wxx4dgm-rove-r3-3-channel-dash-cam-front-and-rear-with-cabin-3in-ips",
+      "asin": "B09WXX4DGM",
+      "title": "ROVE R3 3 Channel Dash Cam Front and Rear with Cabin, 3in IPS Touch Screen | 1440P+1080P+1080P Recording, IR Night Vision, 5.8GHz WiFi up to 30MB/s, Quad-Mode GPS, Supports 512GB Max, for Rideshare",
+      "url": "https://www.amazon.com/dp/B09WXX4DGM?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-25T06:20:31.712Z",
+      "archivedAt": "2026-12-04T17:50:01.655Z",
       "status": "archived"
     }
   ]
