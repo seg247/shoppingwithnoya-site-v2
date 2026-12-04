@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:00:00.472Z",
+  "generatedAt": "2026-12-04T16:10:00.516Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -185,6 +185,26 @@
       "ts": "2026-12-04T14:08:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07GF4WYGT-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0f6bt9lxv-led-icicle-lights-for-outdoor-christmas-decorations-49ft-600",
+      "asin": "B0F6BT9LXV",
+      "title": "\udecd️LED Icicle Lights for Outdoor Christmas Decorations,49Ft 600 LEDs Color Changing Christmas Fairy Light,APP & Remote Co",
+      "url": "https://www.amazon.com/dp/B0F6BT9LXV/ref=cmswrasglapiglidl_5TFSJE641PXAF7YRKCFQ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-04T16:00:16.885Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81UB8eR184L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -567,11 +587,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81F0mmxWKvL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8095,22 +8111,6 @@
       "ts": "2026-11-25T06:00:34.216Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51MgdOkXREL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0h3kqwxfz-merokeety-womens-fall-velvet-formal-wedding-guest-maxi-dress",
-      "asin": "B0H3KQWXFZ",
-      "title": "MEROKEETY Womens Fall Velvet Formal Wedding Guest Maxi Dress, Dustyblue, S | Bodycon, Floral, Long Sleeve, Mesh, Round Neck, Formal Cocktail Party Birthday Club Date Night Prom, 2026 Winter Long Dress : Clothing, Shoes & Jewelry",
-      "url": "https://www.amazon.com/dp/B0H3KQWXFZ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-25T05:40:31.791Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61dY60sg8gL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29686,6 +29686,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-25T05:20:32.470Z",
       "archivedAt": "2026-12-04T15:50:01.758Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0h3kqwxfz-merokeety-womens-fall-velvet-formal-wedding-guest-maxi-dress",
+      "asin": "B0H3KQWXFZ",
+      "title": "MEROKEETY Womens Fall Velvet Formal Wedding Guest Maxi Dress, Dustyblue, S | Bodycon, Floral, Long Sleeve, Mesh, Round Neck, Formal Cocktail Party Birthday Club Date Night Prom, 2026 Winter Long Dress : Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B0H3KQWXFZ?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-25T05:40:31.791Z",
+      "archivedAt": "2026-12-04T16:10:00.516Z",
       "status": "archived"
     }
   ]
