@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T17:20:01.725Z",
+  "generatedAt": "2026-12-04T17:30:02.282Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -185,6 +185,26 @@
       "ts": "2026-12-04T14:08:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07GF4WYGT-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dgwqyny8-phone-holder-mount-bonus-cell-phones-accessories",
+      "asin": "B0DGWQYNY8",
+      "title": "Phone Holder Mount Bonus : Cell Phones & Accessories",
+      "url": "https://www.amazon.com/dp/B0DGWQYNY8?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-04T17:20:35.305Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61iyozf7KLL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -587,11 +607,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61PWWAXK9eL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -1901,22 +1917,6 @@
       "ts": "2026-12-03T04:21:22.490Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61aeK-6v1zL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dgwqyny8-phone-holder-mount-bonus-cell-phones-accessories",
-      "asin": "B0DGWQYNY8",
-      "title": "Phone Holder Mount Bonus : Cell Phones & Accessories",
-      "url": "https://www.amazon.com/dp/B0DGWQYNY8?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-12-03T04:01:21.934Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61iyozf7KLL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,

@@ -9,8 +9,8 @@
         "Other",
         "Beauty",
         "Free Deal",
-        "Gold Box Deal",
-        "Fashion"
+        "Electronics",
+        "Gold Box Deal"
       ],
       "byCategory": {
         "Free Deal": [
@@ -24,6 +24,19 @@
             "category": "Free Deal",
             "imageUrl": "https://m.media-amazon.com/images/I/81qxHYd1HDL.jpg",
             "url": "https://www.amazon.com/dp/B0721C21RZ/ref=sspadkdetail_2?tag=noya0b-20"
+          }
+        ],
+        "Electronics": [
+          {
+            "asin": "B0DGWQYNY8",
+            "slug": "phone-holder-mount-bonus-cell-phones-accessories",
+            "title": "Phone Holder Mount Bonus : Cell Phones & Accessories",
+            "price": "$12.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61iyozf7KLL.jpg",
+            "url": "https://www.amazon.com/dp/B0DGWQYNY8?tag=noya0b-20"
           }
         ],
         "Gold Box Deal": [
@@ -119,19 +132,6 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71Q+MCFRkTL.jpg",
             "url": "https://www.amazon.com/dp/B08H3JPH74/ref=cmswrasglapigliRE0BDMA3MXYTT6EWCPTT?tag=noya0b-20"
           }
-        ],
-        "Fashion": [
-          {
-            "asin": "B0FJ265N15",
-            "slug": "uvipc-toddler-snow-suit-newborn-baby-winter-clothes-long-sle",
-            "title": "\udecd️UVIPC Toddler Snow Suit Newborn Baby Winter Clothes Long Sleeve Romper Convenient Dual Zipper Design Outdoor Boys Girl",
-            "price": "$19.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61FEMj4BpjL.jpg",
-            "url": "https://www.amazon.com/UVIPC-Toddler-Convenient-Snowsuit-12-18months/dp/B0FJ265N15/ref=sr1128?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
@@ -145,6 +145,17 @@
           "category": "Free Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/81qxHYd1HDL.jpg",
           "url": "https://www.amazon.com/dp/B0721C21RZ/ref=sspadkdetail_2?tag=noya0b-20"
+        },
+        {
+          "asin": "B0DGWQYNY8",
+          "slug": "phone-holder-mount-bonus-cell-phones-accessories",
+          "title": "Phone Holder Mount Bonus : Cell Phones & Accessories",
+          "price": "$12.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/61iyozf7KLL.jpg",
+          "url": "https://www.amazon.com/dp/B0DGWQYNY8?tag=noya0b-20"
         },
         {
           "asin": "B0002E4Z8M",
@@ -233,17 +244,6 @@
           "category": "Beauty",
           "imageUrl": "https://m.media-amazon.com/images/I/71Q+MCFRkTL.jpg",
           "url": "https://www.amazon.com/dp/B08H3JPH74/ref=cmswrasglapigliRE0BDMA3MXYTT6EWCPTT?tag=noya0b-20"
-        },
-        {
-          "asin": "B0FJ265N15",
-          "slug": "uvipc-toddler-snow-suit-newborn-baby-winter-clothes-long-sle",
-          "title": "\udecd️UVIPC Toddler Snow Suit Newborn Baby Winter Clothes Long Sleeve Romper Convenient Dual Zipper Design Outdoor Boys Girl",
-          "price": "$19.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/61FEMj4BpjL.jpg",
-          "url": "https://www.amazon.com/UVIPC-Toddler-Convenient-Snowsuit-12-18months/dp/B0FJ265N15/ref=sr1128?tag=noya0b-20"
         }
       ],
       "faq": [
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-04T17:20:02.361Z",
-      "updatedAt": "2026-12-04T17:20:02.361Z"
+      "generatedAt": "2026-12-04T17:30:02.893Z",
+      "updatedAt": "2026-12-04T17:30:02.893Z"
     },
     {
       "date": "2026-12-03",
@@ -16396,5 +16396,5 @@
       "updatedAt": "2026-10-07T03:50:02.130Z"
     }
   ],
-  "generatedAt": "2026-12-04T17:20:02.366Z"
+  "generatedAt": "2026-12-04T17:30:02.899Z"
 }
