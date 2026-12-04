@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T16:20:01.744Z",
+  "generatedAt": "2026-12-04T16:30:02.113Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -185,6 +185,26 @@
       "ts": "2026-12-04T14:08:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07GF4WYGT-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0d5vz7s7b-columbia-men-s-steens-mountain-2-0-full-zip-fleece-jacket-fl",
+      "asin": "B0D5VZ7S7B",
+      "title": "\udecd️Columbia Men's Steens Mountain 2.0 Full Zip Fleece Jacket | Fleece Jacket, Perfect For Layering, Extended Fit Availabl",
+      "url": "https://www.amazon.com/dp/B0D5VZ7S7B/ref=cmswrasglapiglidl_BX770678V2B3N03GBQRF?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-04T16:20:24.212Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61WXkjRk31L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -567,11 +587,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81mX2oz0sUL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8095,22 +8111,6 @@
       "ts": "2026-11-25T06:20:31.712Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/91ThXHIN-eL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gpfhrybh-stanley-quencher-h2-0-flow-state-tumbler-30-oz-rose-quartz-b",
-      "asin": "B0GPFHRYBH",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Rose Quartz Bouquets | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0GPFHRYBH?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-25T06:00:34.216Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51MgdOkXREL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29696,6 +29696,16 @@
       "category": "Fashion",
       "ts": "2026-11-25T05:40:31.791Z",
       "archivedAt": "2026-12-04T16:10:00.516Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gpfhrybh-stanley-quencher-h2-0-flow-state-tumbler-30-oz-rose-quartz-b",
+      "asin": "B0GPFHRYBH",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Rose Quartz Bouquets | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0GPFHRYBH?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-25T06:00:34.216Z",
+      "archivedAt": "2026-12-04T16:30:02.113Z",
       "status": "archived"
     }
   ]
