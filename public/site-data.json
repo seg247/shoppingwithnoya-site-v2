@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:00:00.492Z",
+  "generatedAt": "2026-12-04T06:10:02.270Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -171,6 +171,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gl2m88m7-nike-men-s-calm-2-0-slides-camo-green-camo-green-6-sport-san",
+      "asin": "B0GL2M88M7",
+      "title": "Nike Men's Calm 2.0 Slides, Camo Green/Camo Green, 6 | Sport Sandals & Slides",
+      "url": "https://www.amazon.com/dp/B0GL2M88M7?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-04T06:00:36.619Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61a-N7XTyGL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -506,11 +526,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51C3BlqE8wL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8082,22 +8098,6 @@
       "ts": "2026-11-24T13:40:16.203Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/614ZjJiQsPL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fz8d92wf-adidas-women-s-vl-court-3-0-warm-clay-halo-blush-gum-5-casua",
-      "asin": "B0FZ8D92WF",
-      "title": "adidas Women's VL Court 3.0, Warm Clay/Halo Blush/Gum, 5 | Casual Shoes, Skateboarding-Inspired, Low-Cut, T-Toe, Lace Closure, Lightweight Cushioning, Standard Fit, For Everyday Wear | Fashion Sneakers",
-      "url": "https://www.amazon.com/dp/B0FZ8D92WF?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-24T13:00:46.657Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61fLMDb5BDL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29453,6 +29453,16 @@
       "category": "Fashion",
       "ts": "2026-11-24T11:20:43.055Z",
       "archivedAt": "2026-12-04T02:10:00.654Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fz8d92wf-adidas-women-s-vl-court-3-0-warm-clay-halo-blush-gum-5-casua",
+      "asin": "B0FZ8D92WF",
+      "title": "adidas Women's VL Court 3.0, Warm Clay/Halo Blush/Gum, 5 | Casual Shoes, Skateboarding-Inspired, Low-Cut, T-Toe, Lace Closure, Lightweight Cushioning, Standard Fit, For Everyday Wear | Fashion Sneakers",
+      "url": "https://www.amazon.com/dp/B0FZ8D92WF?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-24T13:00:46.657Z",
+      "archivedAt": "2026-12-04T06:10:02.270Z",
       "status": "archived"
     }
   ]
