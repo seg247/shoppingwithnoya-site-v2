@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:40:01.494Z",
+  "generatedAt": "2026-12-04T18:50:02.000Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -185,6 +185,26 @@
       "ts": "2026-12-04T14:08:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07GF4WYGT-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0c8psmpth-beats-studio-pro-over-ear-headphones-40h-battery-anc-sandsto",
+      "asin": "B0C8PSMPTH",
+      "title": "Beats Studio Pro Over-Ear Headphones - 40H Battery, ANC - Sandstone | USB-C Lossless Audio, Fast Fuel Charging, Great for Travel & Commuting, Foldable Design, Apple & Android Compatible",
+      "url": "https://www.amazon.com/dp/B0C8PSMPTH?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-04T18:40:56.726Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51t0IE0zjaL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -547,11 +567,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/8165VSHcJlL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8091,22 +8107,6 @@
       "ts": "2026-11-25T08:20:35.560Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51oW7vzg6RL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0grhymq8f-heydude-men-s-wally-funk-craft-mesh-slip-on-loafer-burgundy-",
-      "asin": "B0GRHYMQ8F",
-      "title": "HEYDUDE Men's Wally Funk Craft Mesh Slip On Loafer, Burgundy/Navy Size 7 | Breathable Cotton Upper, Elastic Laces, Rounded Toe, Flex And Fold Outsole, Memory Foam Insole, Odor Guard, Machine Washable | Loafers & Slip-Ons",
-      "url": "https://www.amazon.com/dp/B0GRHYMQ8F?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Toys & Kids",
-      "ts": "2026-11-25T07:20:38.131Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71d+OGndBeL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29722,6 +29722,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-25T06:40:34.508Z",
       "archivedAt": "2026-12-04T18:10:00.344Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0grhymq8f-heydude-men-s-wally-funk-craft-mesh-slip-on-loafer-burgundy-",
+      "asin": "B0GRHYMQ8F",
+      "title": "HEYDUDE Men's Wally Funk Craft Mesh Slip On Loafer, Burgundy/Navy Size 7 | Breathable Cotton Upper, Elastic Laces, Rounded Toe, Flex And Fold Outsole, Memory Foam Insole, Odor Guard, Machine Washable | Loafers & Slip-Ons",
+      "url": "https://www.amazon.com/dp/B0GRHYMQ8F?tag=noya0b-20",
+      "category": "Toys & Kids",
+      "ts": "2026-11-25T07:20:38.131Z",
+      "archivedAt": "2026-12-04T18:50:02.000Z",
       "status": "archived"
     }
   ]
