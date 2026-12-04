@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:40:01.840Z",
+  "generatedAt": "2026-12-04T15:50:01.758Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -185,6 +185,26 @@
       "ts": "2026-12-04T14:08:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07GF4WYGT-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b07nzw7vxj-joico-defy-damage-protective-conditioner-strengthen-bond-33-",
+      "asin": "B07NZW7VXJ",
+      "title": "\udecd️Joico Defy Damage Protective Conditioner | Strengthen Bond | 33.8 Fl Oz | For All Hair Types | Preserve Hair Color | R",
+      "url": "https://www.amazon.com/dp/B07NZW7VXJ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-04T15:40:28.842Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/611JqFvfIlL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -567,11 +587,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/814SFYyaoLL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8095,22 +8111,6 @@
       "ts": "2026-11-25T05:40:31.791Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61dY60sg8gL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fb7pw98q-stanley-quencher-h2-0-flow-state-tumbler-20-oz-dew-drop-hand",
-      "asin": "B0FB7PW98Q",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Dew Drop | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0FB7PW98Q?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-25T05:20:32.470Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51GYmdehHmL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29676,6 +29676,16 @@
       "category": "Electronics",
       "ts": "2026-11-25T04:21:00.958Z",
       "archivedAt": "2026-12-04T15:30:02.270Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fb7pw98q-stanley-quencher-h2-0-flow-state-tumbler-20-oz-dew-drop-hand",
+      "asin": "B0FB7PW98Q",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Dew Drop | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0FB7PW98Q?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-25T05:20:32.470Z",
+      "archivedAt": "2026-12-04T15:50:01.758Z",
       "status": "archived"
     }
   ]
