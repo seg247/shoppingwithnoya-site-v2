@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T12:20:01.883Z",
+  "generatedAt": "2026-12-04T12:30:00.735Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -171,6 +171,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b076vhq8gm-columbia-women-s-benton-springs-full-zip-outerwear-eve-l-clo",
+      "asin": "B076VHQ8GM",
+      "title": "Columbia Women's Benton Springs™ Full Zip Outerwear, -eve, L : Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B076VHQ8GM?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-04T12:20:41.721Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81ynyyeXvbL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -546,11 +566,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71jTuSY+xSL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-24T19:20:35.786Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61aeK-6v1zL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fy54nsp9-trendy-queen-cropped-cardigan-sweaters-for-women-fall-fashio",
-      "asin": "B0FY54NSP9",
-      "title": "Trendy Queen Cropped Cardigan Sweaters for Women Fall Fashion Clothes 2026 | Lightweight Knit Button-Down, Versatile Layering Piece for Fall, Spring & Office Wear at Amazon Women’s Clothing store",
-      "url": "https://www.amazon.com/dp/B0FY54NSP9?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-24T19:00:34.886Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61tQ6po5MNL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29551,6 +29551,16 @@
       "category": "Beauty",
       "ts": "2026-11-24T18:40:15.405Z",
       "archivedAt": "2026-12-04T12:10:00.539Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fy54nsp9-trendy-queen-cropped-cardigan-sweaters-for-women-fall-fashio",
+      "asin": "B0FY54NSP9",
+      "title": "Trendy Queen Cropped Cardigan Sweaters for Women Fall Fashion Clothes 2026 | Lightweight Knit Button-Down, Versatile Layering Piece for Fall, Spring & Office Wear at Amazon Women’s Clothing store",
+      "url": "https://www.amazon.com/dp/B0FY54NSP9?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-24T19:00:34.886Z",
+      "archivedAt": "2026-12-04T12:30:00.735Z",
       "status": "archived"
     }
   ]
