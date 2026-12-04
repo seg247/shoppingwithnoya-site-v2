@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T19:40:01.830Z",
+  "generatedAt": "2026-12-04T19:50:02.219Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -185,6 +185,26 @@
       "ts": "2026-12-04T14:08:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07GF4WYGT-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0df36cbmk-rejork-men-s-extra-long-fleece-puffer-jacket-outerwear-winte",
+      "asin": "B0DF36CBMK",
+      "title": "\udecd️Rejork Men's Extra Long Fleece Puffer Jacket Outerwear Winter Coats | Hooded Parka Warm Water-resistant Cold Weather",
+      "url": "https://www.amazon.com/dp/B0DF36CBMK/ref=cmswrasglapagli0AK6K8JQ23CJAEBJ77H7?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-04T19:40:19.196Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71zveXGzpcL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -547,11 +567,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/718vl2GBpsL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8091,22 +8107,6 @@
       "ts": "2026-11-25T10:00:36.435Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61GNEp3auhL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b018a0bo92-youth-to-the-people-superfood-antioxidant-cleanser-full-size",
-      "asin": "B018A0BO92",
-      "title": "Youth To The People Superfood Antioxidant Cleanser - Full Size (8 fl oz) | Antioxidant-Rich Daily Facial Cleanser - Refillable, pH-balanced, Non-drying, Gentle Makeup Remover, All Skin Types, Vegan : Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B018A0BO92?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-25T09:40:38.677Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61XDEMjJlML.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29752,6 +29752,16 @@
       "category": "Fashion",
       "ts": "2026-11-25T09:20:36.179Z",
       "archivedAt": "2026-12-04T19:30:01.816Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b018a0bo92-youth-to-the-people-superfood-antioxidant-cleanser-full-size",
+      "asin": "B018A0BO92",
+      "title": "Youth To The People Superfood Antioxidant Cleanser - Full Size (8 fl oz) | Antioxidant-Rich Daily Facial Cleanser - Refillable, pH-balanced, Non-drying, Gentle Makeup Remover, All Skin Types, Vegan : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B018A0BO92?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-25T09:40:38.677Z",
+      "archivedAt": "2026-12-04T19:50:02.219Z",
       "status": "archived"
     }
   ]
