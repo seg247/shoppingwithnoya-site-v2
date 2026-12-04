@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:20:01.977Z",
+  "generatedAt": "2026-12-04T14:30:01.894Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -185,6 +185,26 @@
       "ts": "2026-12-04T14:08:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07GF4WYGT-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fj265n15-uvipc-toddler-snow-suit-newborn-baby-winter-clothes-long-sle",
+      "asin": "B0FJ265N15",
+      "title": "\udecd️UVIPC Toddler Snow Suit Newborn Baby Winter Clothes Long Sleeve Romper Convenient Dual Zipper Design Outdoor Boys Girl",
+      "url": "https://www.amazon.com/UVIPC-Toddler-Convenient-Snowsuit-12-18months/dp/B0FJ265N15/ref=sr1128?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Toys & Kids",
+      "ts": "2026-12-04T14:20:23.760Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61FEMj4BpjL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -567,11 +587,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/710ruz2vbbL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8095,22 +8111,6 @@
       "ts": "2026-11-24T22:20:23.168Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81hiFKtR+nL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dprc4zvt-michael-kors-women-s-zoe-small-convertible-pochette-gold-ton",
-      "asin": "B0DPRC4ZVT",
-      "title": "\udecd️Michael Kors Women's Zoe Small Convertible Pochette, Gold-Tone Hardware/Luggage",
-      "url": "https://www.amazon.com/dp/B0DPRC4ZVT/ref=cmswrasglapiglidl_X8PGNPVEQHGY6R6AA3TW?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-24T22:00:26.338Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71GilU4KKFL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29626,6 +29626,16 @@
       "category": "Beauty",
       "ts": "2026-11-24T21:20:26.243Z",
       "archivedAt": "2026-12-04T14:20:01.977Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dprc4zvt-michael-kors-women-s-zoe-small-convertible-pochette-gold-ton",
+      "asin": "B0DPRC4ZVT",
+      "title": "\udecd️Michael Kors Women's Zoe Small Convertible Pochette, Gold-Tone Hardware/Luggage",
+      "url": "https://www.amazon.com/dp/B0DPRC4ZVT/ref=cmswrasglapiglidl_X8PGNPVEQHGY6R6AA3TW?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-24T22:00:26.338Z",
+      "archivedAt": "2026-12-04T14:30:01.894Z",
       "status": "archived"
     }
   ]
