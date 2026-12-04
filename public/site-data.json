@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T13:00:00.548Z",
+  "generatedAt": "2026-12-04T13:10:01.890Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -171,6 +171,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b08974gknj-celestial-seasonings-white-chocolate-peppermint-white-tea-ba",
+      "asin": "B08974GKNJ",
+      "title": "\udecd️Celestial Seasonings White Chocolate Peppermint White Tea Bags, 20 Tea Bags",
+      "url": "https://www.amazon.com/dp/B08974GKNJ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-04T13:00:33.520Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81Z5RnnlLUL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -546,11 +566,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61u-OaDSfQL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-24T20:20:24.756Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51Kj-46VoGL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dp3nxkpx-gap-womens-mid-rise-baggy-denim-medium-indigo-21-24-reg-at-a",
-      "asin": "B0DP3NXKPX",
-      "title": "GAP Womens Mid Rise Baggy Denim Medium Indigo 21 24 Reg at Amazon Women's Jeans store",
-      "url": "https://www.amazon.com/dp/B0DP3NXKPX?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-24T20:00:41.685Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61chyJW313L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29571,6 +29571,16 @@
       "category": "Sports & Fitness",
       "ts": "2026-11-24T19:20:35.786Z",
       "archivedAt": "2026-12-04T12:50:02.163Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dp3nxkpx-gap-womens-mid-rise-baggy-denim-medium-indigo-21-24-reg-at-a",
+      "asin": "B0DP3NXKPX",
+      "title": "GAP Womens Mid Rise Baggy Denim Medium Indigo 21 24 Reg at Amazon Women's Jeans store",
+      "url": "https://www.amazon.com/dp/B0DP3NXKPX?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-24T20:00:41.685Z",
+      "archivedAt": "2026-12-04T13:10:01.890Z",
       "status": "archived"
     }
   ]
