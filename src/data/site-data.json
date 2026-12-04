@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T11:20:00.307Z",
+  "generatedAt": "2026-12-04T11:30:02.036Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -171,6 +171,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fmn9shkh-nike-calm-2-0-men-s-slides-coconut-milk-coconut-milk-10-spor",
+      "asin": "B0FMN9SHKH",
+      "title": "Nike Calm 2.0 Men's Slides, Coconut Milk/Coconut Milk, 10 | Sport Sandals & Slides",
+      "url": "https://www.amazon.com/dp/B0FMN9SHKH?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-04T11:20:41.770Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61PWWAXK9eL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -526,11 +546,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61RS49PeQ2L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8086,22 +8102,6 @@
       "ts": "2026-11-24T18:00:48.067Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61ro2W333+L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0f45p6k8n-frye-and-co-womens-miranda-14-new-black-6-medium-ankle-booti",
-      "asin": "B0F45P6K8N",
-      "title": "FRYE AND CO. Womens Miranda 14, New Black, 6, Medium | Ankle & Bootie",
-      "url": "https://www.amazon.com/dp/B0F45P6K8N?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-11-24T17:40:39.646Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71RENECb7rL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29527,6 +29527,16 @@
       "category": "Electronics",
       "ts": "2026-11-24T16:40:34.919Z",
       "archivedAt": "2026-12-04T10:50:00.733Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0f45p6k8n-frye-and-co-womens-miranda-14-new-black-6-medium-ankle-booti",
+      "asin": "B0F45P6K8N",
+      "title": "FRYE AND CO. Womens Miranda 14, New Black, 6, Medium | Ankle & Bootie",
+      "url": "https://www.amazon.com/dp/B0F45P6K8N?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-11-24T17:40:39.646Z",
+      "archivedAt": "2026-12-04T11:30:02.036Z",
       "status": "archived"
     }
   ]
