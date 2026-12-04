@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T18:00:00.424Z",
+  "generatedAt": "2026-12-04T18:10:00.344Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -185,6 +185,26 @@
       "ts": "2026-12-04T14:08:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07GF4WYGT-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fxbl17jm-tree-hut-violet-victory-moisturizing-shave-oil-7-7-fl-oz-nou",
+      "asin": "B0FXBL17JM",
+      "title": "\udecd️Tree Hut Violet Victory Moisturizing Shave Oil, 7.7 Fl Oz | Nourishing Gel-to-Oil Formula for a Close, Smooth Shave, M",
+      "url": "https://www.amazon.com/dp/B0FXBL17JM?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-04T18:00:26.669Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/612Ca9XEwJL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -567,11 +587,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51gfNsXzcWL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -587,11 +603,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61GtaIVyg0L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8099,22 +8111,6 @@
       "ts": "2026-11-25T07:20:38.131Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71d+OGndBeL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dqy7ns8s-stanley-quencher-h2-0-flow-state-tumbler-30-oz-meadow-handle",
-      "asin": "B0DQY7NS8S",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Meadow | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DQY7NS8S?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-25T06:40:34.508Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61rBjfLGCcL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29720,6 +29716,16 @@
       "category": "Electronics",
       "ts": "2026-11-25T06:20:31.712Z",
       "archivedAt": "2026-12-04T17:50:01.655Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dqy7ns8s-stanley-quencher-h2-0-flow-state-tumbler-30-oz-meadow-handle",
+      "asin": "B0DQY7NS8S",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Meadow | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DQY7NS8S?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-25T06:40:34.508Z",
+      "archivedAt": "2026-12-04T18:10:00.344Z",
       "status": "archived"
     }
   ]
