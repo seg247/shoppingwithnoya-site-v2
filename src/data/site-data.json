@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T02:00:01.005Z",
+  "generatedAt": "2026-12-04T02:10:00.654Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -171,6 +171,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b07pn7fp76-disney-store-official-jessie-interactive-talking-action-figu",
+      "asin": "B07PN7FP76",
+      "title": "Disney Store Official Jessie Interactive Talking Action Figure from Toy Story, Features Sounds and Phrases from The Movies, Interacts with Other Figures and Toys : Toys & Games",
+      "url": "https://www.amazon.com/dp/B07PN7FP76?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Gold Box Deal",
+      "ts": "2026-12-04T02:01:15.626Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71bgLkGjDvL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -526,11 +546,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71LYHO3+wnL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8086,22 +8102,6 @@
       "ts": "2026-11-24T11:40:56.318Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61uEZUjS3CL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fj1x12by-merokeety-womens-fall-velvet-formal-wedding-guest-maxi-dress",
-      "asin": "B0FJ1X12BY",
-      "title": "MEROKEETY Womens Fall Velvet Formal Wedding Guest Maxi Dress, Brown, M | Bodycon, Floral, Long Sleeve, Mesh, Round Neck, Formal Cocktail Party Birthday Club Date Night Prom, 2026 Winter Long Dress : Clothing, Shoes & Jewelry",
-      "url": "https://www.amazon.com/dp/B0FJ1X12BY?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-24T11:20:43.055Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/610-ttdCCBL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29447,6 +29447,16 @@
       "category": "Fashion",
       "ts": "2026-11-24T10:00:45.377Z",
       "archivedAt": "2026-12-03T23:50:02.074Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fj1x12by-merokeety-womens-fall-velvet-formal-wedding-guest-maxi-dress",
+      "asin": "B0FJ1X12BY",
+      "title": "MEROKEETY Womens Fall Velvet Formal Wedding Guest Maxi Dress, Brown, M | Bodycon, Floral, Long Sleeve, Mesh, Round Neck, Formal Cocktail Party Birthday Club Date Night Prom, 2026 Winter Long Dress : Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B0FJ1X12BY?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-24T11:20:43.055Z",
+      "archivedAt": "2026-12-04T02:10:00.654Z",
       "status": "archived"
     }
   ]
