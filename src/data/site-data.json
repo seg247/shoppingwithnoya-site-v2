@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T14:40:02.110Z",
+  "generatedAt": "2026-12-04T14:50:02.287Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -191,6 +191,26 @@
         "key": "new",
         "label": "✨ Just added",
         "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0721c21rz-hanes-men-s-pullover-ecosmart-hooded-sweatshirt-gold-small",
+      "asin": "B0721C21RZ",
+      "title": "\udecd️Hanes Men's Pullover EcoSmart Hooded Sweatshirt, gold, Small",
+      "url": "https://www.amazon.com/dp/B0721C21RZ/ref=sspadkdetail_2?tag=noya0b-20",
+      "discount": 100,
+      "rating": "FIRE",
+      "category": "Free Deal",
+      "ts": "2026-12-04T14:40:44.300Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81qxHYd1HDL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "fire",
+        "label": "🔥 100% OFF",
+        "tone": "fire"
       },
       "feedStatus": "active"
     },
@@ -567,11 +587,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71RqdVcRgDL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8095,22 +8111,6 @@
       "ts": "2026-11-25T00:20:35.808Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61wKe+YH9BL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dgyyvjqb-adidas-midway-school-backpack-28l-padded-laptop-sleeve-multi",
-      "asin": "B0DGYYVJQB",
-      "title": "\udecd️adidas Midway School Backpack 28L | Padded Laptop Sleeve, Multiple Organizer Pockets, Water-Bottle Pockets, Durable Bu",
-      "url": "https://www.amazon.com/dp/B0DGYYVJQB/ref=cmswrasglapiglidl_XP73ZEDH1180M9C3X9VP?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-24T22:20:23.168Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81hiFKtR+nL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29636,6 +29636,16 @@
       "category": "Fashion",
       "ts": "2026-11-24T22:00:26.338Z",
       "archivedAt": "2026-12-04T14:30:01.894Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dgyyvjqb-adidas-midway-school-backpack-28l-padded-laptop-sleeve-multi",
+      "asin": "B0DGYYVJQB",
+      "title": "\udecd️adidas Midway School Backpack 28L | Padded Laptop Sleeve, Multiple Organizer Pockets, Water-Bottle Pockets, Durable Bu",
+      "url": "https://www.amazon.com/dp/B0DGYYVJQB/ref=cmswrasglapiglidl_XP73ZEDH1180M9C3X9VP?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-24T22:20:23.168Z",
+      "archivedAt": "2026-12-04T14:50:02.287Z",
       "status": "archived"
     }
   ]
