@@ -10,8 +10,7 @@
         "Beauty",
         "Electronics",
         "Free Deal",
-        "Smart Home",
-        "Garden & Outdoor"
+        "Smart Home"
       ],
       "byCategory": {
         "Free Deal": [
@@ -25,6 +24,52 @@
             "category": "Free Deal",
             "imageUrl": "https://m.media-amazon.com/images/I/81qxHYd1HDL.jpg",
             "url": "https://www.amazon.com/dp/B0721C21RZ/ref=sspadkdetail_2?tag=noya0b-20"
+          }
+        ],
+        "Other": [
+          {
+            "asin": "B0DFGNY3P5",
+            "slug": "jaweru-winter-coats-for-men-winter-jackets-water-resistant-w",
+            "title": "\udecd️JAWERU Winter Coats For Men Winter Jackets Water Resistant Warm Thicken Insulated Hooded Windproof Coat 7195-Black/Red",
+            "price": "$69.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/81eOYTe2XaL.jpg",
+            "url": "https://www.amazon.com/dp/B0DFGNY3P5/ref=cmswrasglapagliFKFQ1KGAXH5G9RY15MJE?tag=noya0b-20"
+          },
+          {
+            "asin": "B0DF36CBMK",
+            "slug": "rejork-mens-extra-long-fleece-puffer-jacket-outerwear-winter",
+            "title": "\udecd️Rejork Men's Extra Long Fleece Puffer Jacket Outerwear Winter Coats | Hooded Parka Warm Water-resistant Cold Weather",
+            "price": "$79.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71zveXGzpcL.jpg",
+            "url": "https://www.amazon.com/dp/B0DF36CBMK/ref=cmswrasglapagli0AK6K8JQ23CJAEBJ77H7?tag=noya0b-20"
+          },
+          {
+            "asin": "B07NFRL4M5",
+            "slug": "pantene-curl-mousse-for-curly-hair-tames-frizz-for-soft-touc",
+            "title": "\udecd️Pantene Curl Mousse For Curly Hair, Tames Frizz for Soft Touchable Curls, 6.6 Oz Each (Pack of 3)",
+            "price": "$17.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/716qDLkIC-L.jpg",
+            "url": "https://www.amazon.com/dp/B07NFRL4M5?tag=noya0b-20"
+          },
+          {
+            "asin": "B0FXBL17JM",
+            "slug": "tree-hut-violet-victory-moisturizing-shave-oil-77-fl-oz-nour",
+            "title": "\udecd️Tree Hut Violet Victory Moisturizing Shave Oil, 7.7 Fl Oz | Nourishing Gel-to-Oil Formula for a Close, Smooth Shave, M",
+            "price": "$12.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/612Ca9XEwJL.jpg",
+            "url": "https://www.amazon.com/dp/B0FXBL17JM?tag=noya0b-20"
           }
         ],
         "Beauty": [
@@ -75,41 +120,6 @@
             "url": "https://www.amazon.com/dp/B0C8PSMPTH?tag=noya0b-20"
           }
         ],
-        "Other": [
-          {
-            "asin": "B0DF36CBMK",
-            "slug": "rejork-mens-extra-long-fleece-puffer-jacket-outerwear-winter",
-            "title": "\udecd️Rejork Men's Extra Long Fleece Puffer Jacket Outerwear Winter Coats | Hooded Parka Warm Water-resistant Cold Weather",
-            "price": "$79.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71zveXGzpcL.jpg",
-            "url": "https://www.amazon.com/dp/B0DF36CBMK/ref=cmswrasglapagli0AK6K8JQ23CJAEBJ77H7?tag=noya0b-20"
-          },
-          {
-            "asin": "B07NFRL4M5",
-            "slug": "pantene-curl-mousse-for-curly-hair-tames-frizz-for-soft-touc",
-            "title": "\udecd️Pantene Curl Mousse For Curly Hair, Tames Frizz for Soft Touchable Curls, 6.6 Oz Each (Pack of 3)",
-            "price": "$17.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/716qDLkIC-L.jpg",
-            "url": "https://www.amazon.com/dp/B07NFRL4M5?tag=noya0b-20"
-          },
-          {
-            "asin": "B0FXBL17JM",
-            "slug": "tree-hut-violet-victory-moisturizing-shave-oil-77-fl-oz-nour",
-            "title": "\udecd️Tree Hut Violet Victory Moisturizing Shave Oil, 7.7 Fl Oz | Nourishing Gel-to-Oil Formula for a Close, Smooth Shave, M",
-            "price": "$12.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/612Ca9XEwJL.jpg",
-            "url": "https://www.amazon.com/dp/B0FXBL17JM?tag=noya0b-20"
-          }
-        ],
         "Smart Home": [
           {
             "asin": "B0GLDY91WR",
@@ -121,19 +131,6 @@
             "category": "Smart Home",
             "imageUrl": "https://m.media-amazon.com/images/I/51vBzF1v8gL.jpg",
             "url": "https://www.amazon.com/dp/B0GLDY91WR?tag=noya0b-20"
-          }
-        ],
-        "Garden & Outdoor": [
-          {
-            "asin": "B083YTQ6NT",
-            "slug": "creativity-for-kids-mini-garden-unicorn",
-            "title": "\udecd️Creativity for Kids Mini Garden: Unicorn",
-            "price": "$12.49",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Garden & Outdoor",
-            "imageUrl": "https://m.media-amazon.com/images/I/91eek47kz0L.jpg",
-            "url": "https://www.amazon.com/dp/B083YTQ6NT?tag=noya0b-20"
           }
         ]
       },
@@ -148,6 +145,17 @@
           "category": "Free Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/81qxHYd1HDL.jpg",
           "url": "https://www.amazon.com/dp/B0721C21RZ/ref=sspadkdetail_2?tag=noya0b-20"
+        },
+        {
+          "asin": "B0DFGNY3P5",
+          "slug": "jaweru-winter-coats-for-men-winter-jackets-water-resistant-w",
+          "title": "\udecd️JAWERU Winter Coats For Men Winter Jackets Water Resistant Warm Thicken Insulated Hooded Windproof Coat 7195-Black/Red",
+          "price": "$69.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/81eOYTe2XaL.jpg",
+          "url": "https://www.amazon.com/dp/B0DFGNY3P5/ref=cmswrasglapagliFKFQ1KGAXH5G9RY15MJE?tag=noya0b-20"
         },
         {
           "asin": "B0H72GTYLV",
@@ -236,17 +244,6 @@
           "category": "Other",
           "imageUrl": "https://m.media-amazon.com/images/I/612Ca9XEwJL.jpg",
           "url": "https://www.amazon.com/dp/B0FXBL17JM?tag=noya0b-20"
-        },
-        {
-          "asin": "B083YTQ6NT",
-          "slug": "creativity-for-kids-mini-garden-unicorn",
-          "title": "\udecd️Creativity for Kids Mini Garden: Unicorn",
-          "price": "$12.49",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Garden & Outdoor",
-          "imageUrl": "https://m.media-amazon.com/images/I/91eek47kz0L.jpg",
-          "url": "https://www.amazon.com/dp/B083YTQ6NT?tag=noya0b-20"
         }
       ],
       "faq": [
@@ -271,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-04T21:20:02.596Z",
-      "updatedAt": "2026-12-04T21:20:02.596Z"
+      "generatedAt": "2026-12-04T21:30:02.544Z",
+      "updatedAt": "2026-12-04T21:30:02.544Z"
     },
     {
       "date": "2026-12-03",
@@ -16399,5 +16396,5 @@
       "updatedAt": "2026-10-07T03:50:02.130Z"
     }
   ],
-  "generatedAt": "2026-12-04T21:20:02.602Z"
+  "generatedAt": "2026-12-04T21:30:02.551Z"
 }
