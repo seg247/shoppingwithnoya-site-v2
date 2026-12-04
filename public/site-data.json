@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T22:20:01.924Z",
+  "generatedAt": "2026-12-04T22:30:02.294Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fpcvcbc3-sweetyweee-2-pack-waffle-pajama-sets-for-women-2-piece-2colo",
+      "asin": "B0FPCVCBC3",
+      "title": "\udecd️Sweetyweee 2 Pack Waffle Pajama Sets for Women 2 Piece 2Color L | Lightweight Matching Pjs, Long Sleeve Henley Shirts ",
+      "url": "https://www.amazon.com/dp/B0FPCVCBC3?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-04T22:20:21.066Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81tZokNBUfL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -483,11 +503,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61WXkjRk31L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8079,22 +8095,6 @@
       "ts": "2026-11-25T13:00:22.994Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/614Lg5BUEwL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b003jtos0c-nautica-blue-eau-de-toilette-men-s-fragrance-3-4-fl-oz",
-      "asin": "B003JTOS0C",
-      "title": "\udecd️Nautica Blue Eau de Toilette, Men's Fragrance, 3.4 fl oz",
-      "url": "https://www.amazon.com/dp/B003JTOS0C?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-25T12:40:19.769Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51X6GpwzBTL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29800,6 +29800,16 @@
       "category": "Beauty",
       "ts": "2026-11-25T12:20:18.311Z",
       "archivedAt": "2026-12-04T21:50:01.517Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b003jtos0c-nautica-blue-eau-de-toilette-men-s-fragrance-3-4-fl-oz",
+      "asin": "B003JTOS0C",
+      "title": "\udecd️Nautica Blue Eau de Toilette, Men's Fragrance, 3.4 fl oz",
+      "url": "https://www.amazon.com/dp/B003JTOS0C?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-25T12:40:19.769Z",
+      "archivedAt": "2026-12-04T22:30:02.294Z",
       "status": "archived"
     }
   ]
