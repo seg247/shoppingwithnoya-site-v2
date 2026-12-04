@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T06:40:00.849Z",
+  "generatedAt": "2026-12-04T06:50:00.317Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -171,6 +171,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b07qgl1n8g-kitchenaid-artisan-series-5-quart-tilt-head-stand-mixer-ksm1",
+      "asin": "B07QGL1N8G",
+      "title": "KitchenAid Artisan Series 5-Quart Tilt-Head Stand Mixer - KSM150PS: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B07QGL1N8G?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-04T06:40:41.210Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/9158U5dNDxL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -506,11 +526,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61tVVFbrG5L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8082,22 +8098,6 @@
       "ts": "2026-11-24T14:20:20.295Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71TF+FpEvgL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dth3qh7m-kirundo-summer-dresses-for-women-2026-knee-length-army-green",
-      "asin": "B0DTH3QH7M",
-      "title": "\udecd️KIRUNDO Summer Dresses for Women 2026 Knee Length(Army Green, M) | Flutter Sleeve, Button Up V Neck, Cute Ruffle Flowy",
-      "url": "https://www.amazon.com/dp/B0DTH3QH7M?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-11-24T14:00:17.961Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71hzBZi5cqL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29463,6 +29463,16 @@
       "category": "Fashion",
       "ts": "2026-11-24T13:40:16.203Z",
       "archivedAt": "2026-12-04T06:30:02.242Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dth3qh7m-kirundo-summer-dresses-for-women-2026-knee-length-army-green",
+      "asin": "B0DTH3QH7M",
+      "title": "\udecd️KIRUNDO Summer Dresses for Women 2026 Knee Length(Army Green, M) | Flutter Sleeve, Button Up V Neck, Cute Ruffle Flowy",
+      "url": "https://www.amazon.com/dp/B0DTH3QH7M?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-11-24T14:00:17.961Z",
+      "archivedAt": "2026-12-04T06:50:00.317Z",
       "status": "archived"
     }
   ]
