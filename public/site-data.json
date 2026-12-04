@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T15:00:01.605Z",
+  "generatedAt": "2026-12-04T15:10:02.221Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -185,6 +185,46 @@
       "ts": "2026-12-04T14:08:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07GF4WYGT-feed-black-friday.png",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gd6r7cfj-biodance-hydrogel-eye-patches-for-under-eye-collagen-peptide",
+      "asin": "B0GD6R7CFJ",
+      "title": "\udecd️BIODANCE Hydrogel Eye Patches for Under Eye, Collagen Peptide (60 Count) | Under Eye Patches for Wrinkles, Smile Line ",
+      "url": "https://www.amazon.com/dp/B0GD6R7CFJ/ref=cmswrasglapigliNY9J3VMQKZAE0SRM0TF0?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-04T15:07:05.466Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61jB74Wpd5L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b08h3jph74-maybelline-lash-sensational-sky-high-mascara-volumizing-blac",
+      "asin": "B08H3JPH74",
+      "title": "\udecd️Maybelline Lash Sensational Sky High Mascara, Volumizing, Blackest Black | Lengthening, Defining, Curling, Multiplying",
+      "url": "https://www.amazon.com/dp/B08H3JPH74/ref=cmswrasglapigliRE0BDMA3MXYTT6EWCPTT?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-04T15:00:46.558Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71Q+MCFRkTL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -567,11 +607,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71Z401LjFFL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8079,38 +8115,6 @@
       "ts": "2026-11-25T04:21:00.958Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51kJvfwJSWL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fvxrg5w9-samsung-galaxy-tab-a11-8gb-ram-256gb-storage-ai-assist-slim-",
-      "asin": "B0FVXRG5W9",
-      "title": "Samsung Galaxy Tab A11+ 8GB RAM, 256GB Storage, AI Assist, Slim Light, Gray | Optimized Performance, Long Lasting Battery, Expandable Storage, Large Display, Dolby Atmos Speakers, 2 Year Warranty",
-      "url": "https://www.amazon.com/dp/B0FVXRG5W9?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-25T01:40:34.058Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61J95lO0oLL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fy6x8vfs-playstation-dualsense-wireless-controller-chroma-pearl-for-p",
-      "asin": "B0FY6X8VFS",
-      "title": "PlayStation DualSense™ Wireless Controller – Chroma Pearl - For PS5, PC, MAC & Mobile",
-      "url": "https://www.amazon.com/dp/B0FY6X8VFS?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gaming",
-      "ts": "2026-11-25T00:20:35.808Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61wKe+YH9BL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29646,6 +29650,26 @@
       "category": "Grocery & Food",
       "ts": "2026-11-24T22:20:23.168Z",
       "archivedAt": "2026-12-04T14:50:02.287Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fvxrg5w9-samsung-galaxy-tab-a11-8gb-ram-256gb-storage-ai-assist-slim-",
+      "asin": "B0FVXRG5W9",
+      "title": "Samsung Galaxy Tab A11+ 8GB RAM, 256GB Storage, AI Assist, Slim Light, Gray | Optimized Performance, Long Lasting Battery, Expandable Storage, Large Display, Dolby Atmos Speakers, 2 Year Warranty",
+      "url": "https://www.amazon.com/dp/B0FVXRG5W9?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-25T01:40:34.058Z",
+      "archivedAt": "2026-12-04T15:10:02.221Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fy6x8vfs-playstation-dualsense-wireless-controller-chroma-pearl-for-p",
+      "asin": "B0FY6X8VFS",
+      "title": "PlayStation DualSense™ Wireless Controller – Chroma Pearl - For PS5, PC, MAC & Mobile",
+      "url": "https://www.amazon.com/dp/B0FY6X8VFS?tag=noya0b-20",
+      "category": "Gaming",
+      "ts": "2026-11-25T00:20:35.808Z",
+      "archivedAt": "2026-12-04T15:10:02.221Z",
       "status": "archived"
     }
   ]
