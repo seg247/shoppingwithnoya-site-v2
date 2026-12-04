@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-04T10:40:02.146Z",
+  "generatedAt": "2026-12-04T10:50:00.733Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -171,6 +171,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b01iowtzr4-columbia-women-s-benton-springs-classic-fit-full-zip-soft-fl",
+      "asin": "B01IOWTZR4",
+      "title": "Columbia Women's Benton Springs Classic Fit Full Zip Soft Fleece Jacket, Paisley Purple, X-Small : Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B01IOWTZR4?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-04T10:40:41.112Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71L3Hi7SFFL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -546,11 +566,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71bgLkGjDvL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8090,22 +8106,6 @@
       "ts": "2026-11-24T17:40:39.646Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71RENECb7rL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b091699z3w-kasa-smart-plug-ultra-mini-15a-ep10-smart-home-wi-fi-outlet-",
-      "asin": "B091699Z3W",
-      "title": "\udecd️Kasa Smart Plug Ultra Mini 15A, EP10, Smart Home Wi-Fi Outlet | Works with Alexa & Google Home, No Hub Required, UP Ce",
-      "url": "https://www.amazon.com/dp/B091699Z3W?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-24T16:40:34.919Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51BFrPaLzZL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29521,6 +29521,16 @@
       "category": "Beauty",
       "ts": "2026-11-24T16:20:16.684Z",
       "archivedAt": "2026-12-04T10:30:00.424Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b091699z3w-kasa-smart-plug-ultra-mini-15a-ep10-smart-home-wi-fi-outlet-",
+      "asin": "B091699Z3W",
+      "title": "\udecd️Kasa Smart Plug Ultra Mini 15A, EP10, Smart Home Wi-Fi Outlet | Works with Alexa & Google Home, No Hub Required, UP Ce",
+      "url": "https://www.amazon.com/dp/B091699Z3W?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-24T16:40:34.919Z",
+      "archivedAt": "2026-12-04T10:50:00.733Z",
       "status": "archived"
     }
   ]
