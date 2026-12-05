@@ -4,12 +4,12 @@
       "date": "2026-12-04",
       "slug": "2026-12-04",
       "title": "🔥 Best Deals Today — December 4, 2026",
-      "intro": "Today's best online deals for Friday, December 4, 2026 — 10 hand-picked discounts across Electronics, Home & Kitchen, Beauty and more. The best discount today is 100% off. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Friday, December 4, 2026 — 10 hand-picked discounts across Home & Kitchen, Beauty, Free Deal and more. The best discount today is 100% off. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
-        "Electronics",
         "Home & Kitchen",
         "Beauty",
         "Free Deal",
+        "Electronics",
         "Garden & Outdoor",
         "Gold Box Deal",
         "Fashion"
@@ -28,31 +28,18 @@
             "url": "https://www.amazon.com/dp/B0721C21RZ/ref=sspadkdetail_2?tag=noya0b-20"
           }
         ],
-        "Electronics": [
-          {
-            "asin": "B0002E4Z8M",
-            "slug": "shure-sm7b-dynamic-vocal-microphone-for-podcasting-streaming",
-            "title": "Shure SM7B Dynamic Vocal Microphone for Podcasting & Streaming | XLR studio dynamic mic for broadcast, podcast, recording, gaming and streaming; smooth warm vocals, rugged build : Musical Instruments",
-            "price": "$369.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/71LYHO3+wnL.jpg",
-            "url": "https://www.amazon.com/dp/B0002E4Z8M?tag=noya0b-20"
-          },
-          {
-            "asin": "B0DK6VCGBC",
-            "slug": "8bitdo-64-bluetooth-controller-for-analogue-3d-white",
-            "title": "8Bitdo 64 Bluetooth Controller for Analogue 3D (White)",
-            "price": "$25.85",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/51Q6MU5xZVL.jpg",
-            "url": "https://www.amazon.com/dp/B0DK6VCGBC?tag=noya0b-20"
-          }
-        ],
         "Home & Kitchen": [
+          {
+            "asin": "B01NBKTPTS",
+            "slug": "instant-pot-duo-plus-6-qt-9-in-1-electric-pressure-cooker-st",
+            "title": "Instant Pot Duo Plus 6 Qt 9-in-1 Electric Pressure Cooker, Stainless Steel | Slow cooks, makes rice and yogurt, steams, sautés, warms and sterilizes, with an app featuring 800+ recipes.: Home & Kitchen",
+            "price": "$149.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/71nx65qZq6L.jpg",
+            "url": "https://www.amazon.com/dp/B01NBKTPTS?tag=noya0b-20"
+          },
           {
             "asin": "B000BIVIH0",
             "slug": "kitchenaid-ksm150psga-artisan-series-5-qt-stand-mixer-with-p",
@@ -74,6 +61,19 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/41SjNE0bpsL.jpg",
             "url": "https://www.amazon.com/dp/B0H6N9TXBD?tag=noya0b-20"
+          }
+        ],
+        "Electronics": [
+          {
+            "asin": "B0002E4Z8M",
+            "slug": "shure-sm7b-dynamic-vocal-microphone-for-podcasting-streaming",
+            "title": "Shure SM7B Dynamic Vocal Microphone for Podcasting & Streaming | XLR studio dynamic mic for broadcast, podcast, recording, gaming and streaming; smooth warm vocals, rugged build : Musical Instruments",
+            "price": "$369.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/71LYHO3+wnL.jpg",
+            "url": "https://www.amazon.com/dp/B0002E4Z8M?tag=noya0b-20"
           }
         ],
         "Beauty": [
@@ -151,6 +151,17 @@
           "category": "Free Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/81qxHYd1HDL.jpg",
           "url": "https://www.amazon.com/dp/B0721C21RZ/ref=sspadkdetail_2?tag=noya0b-20"
+        },
+        {
+          "asin": "B01NBKTPTS",
+          "slug": "instant-pot-duo-plus-6-qt-9-in-1-electric-pressure-cooker-st",
+          "title": "Instant Pot Duo Plus 6 Qt 9-in-1 Electric Pressure Cooker, Stainless Steel | Slow cooks, makes rice and yogurt, steams, sautés, warms and sterilizes, with an app featuring 800+ recipes.: Home & Kitchen",
+          "price": "$149.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/71nx65qZq6L.jpg",
+          "url": "https://www.amazon.com/dp/B01NBKTPTS?tag=noya0b-20"
         },
         {
           "asin": "B0002E4Z8M",
@@ -239,23 +250,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/51vRMjAt3WL.jpg",
           "url": "https://www.amazon.com/dp/B0GXGNLF7K?tag=noya0b-20"
-        },
-        {
-          "asin": "B0DK6VCGBC",
-          "slug": "8bitdo-64-bluetooth-controller-for-analogue-3d-white",
-          "title": "8Bitdo 64 Bluetooth Controller for Analogue 3D (White)",
-          "price": "$25.85",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/51Q6MU5xZVL.jpg",
-          "url": "https://www.amazon.com/dp/B0DK6VCGBC?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 4, 2026?",
-          "a": "The best deals today include \"\udecd️Hanes Men's Pullover EcoSmart Hooded Sweatshirt, gold, Sma...\" and 9 other hand-picked discounts. Deals span Electronics, Home & Kitchen, Beauty and are updated daily."
+          "a": "The best deals today include \"\udecd️Hanes Men's Pullover EcoSmart Hooded Sweatshirt, gold, Sma...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Beauty, Free Deal and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -274,8 +274,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-05T04:00:14.979Z",
-      "updatedAt": "2026-12-05T04:00:14.979Z"
+      "generatedAt": "2026-12-05T04:10:07.449Z",
+      "updatedAt": "2026-12-05T04:10:07.450Z"
     },
     {
       "date": "2026-12-03",
@@ -16402,5 +16402,5 @@
       "updatedAt": "2026-10-07T03:50:02.130Z"
     }
   ],
-  "generatedAt": "2026-12-05T04:00:14.990Z"
+  "generatedAt": "2026-12-05T04:10:07.463Z"
 }
