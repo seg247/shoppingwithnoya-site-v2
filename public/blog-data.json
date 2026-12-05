@@ -10,35 +10,21 @@
         "Home & Kitchen",
         "Electronics",
         "Grocery & Food",
-        "Women's Fashion",
-        "Gold Box Deal"
+        "Women's Fashion"
       ],
       "byCategory": {
-        "Home & Kitchen": [
-          {
-            "asin": "B076CQB745",
-            "slug": "kitchenaid-ksm150psgu-artisan-series-5-qt-stand-mixers-143-x",
-            "title": "KitchenAid KSM150PSGU Artisan Series 5-Qt. Stand Mixers, 14.3 x 9.3 x 14, Guava Glaze: Home & Kitchen",
-            "price": "$999.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/71m1yckRTIL.jpg",
-            "url": "https://www.amazon.com/dp/B076CQB745?tag=noya0b-20"
-          },
-          {
-            "asin": "B0HKYH3MSP",
-            "slug": "hydrojug-traveler-32oz-insulated-water-bottle-with-handle-ro",
-            "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Rosewood | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
-            "price": "$29.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/518YzaE5eML.jpg",
-            "url": "https://www.amazon.com/dp/B0HKYH3MSP?tag=noya0b-20"
-          }
-        ],
         "Fashion": [
+          {
+            "asin": "B0GXGNLF7K",
+            "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-harvest-sage-heath",
+            "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Harvest Sage Heather, X-Small at Amazon Men’s Clothing store",
+            "price": "$44.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/51vRMjAt3WL.jpg",
+            "url": "https://www.amazon.com/dp/B0GXGNLF7K?tag=noya0b-20"
+          },
           {
             "asin": "B0F21FGJQP",
             "slug": "canvas-tote-bag-women-crossbody-shoulder-multi-pocket-work-t",
@@ -71,6 +57,30 @@
             "category": "Fashion",
             "imageUrl": "https://m.media-amazon.com/images/I/51leH+g8RNL.jpg",
             "url": "https://www.amazon.com/dp/B0DMVCDVMD?tag=noya0b-20"
+          }
+        ],
+        "Home & Kitchen": [
+          {
+            "asin": "B076CQB745",
+            "slug": "kitchenaid-ksm150psgu-artisan-series-5-qt-stand-mixers-143-x",
+            "title": "KitchenAid KSM150PSGU Artisan Series 5-Qt. Stand Mixers, 14.3 x 9.3 x 14, Guava Glaze: Home & Kitchen",
+            "price": "$999.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/71m1yckRTIL.jpg",
+            "url": "https://www.amazon.com/dp/B076CQB745?tag=noya0b-20"
+          },
+          {
+            "asin": "B0HKYH3MSP",
+            "slug": "hydrojug-traveler-32oz-insulated-water-bottle-with-handle-ro",
+            "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Rosewood | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+            "price": "$29.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/518YzaE5eML.jpg",
+            "url": "https://www.amazon.com/dp/B0HKYH3MSP?tag=noya0b-20"
           }
         ],
         "Grocery & Food": [
@@ -122,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/91+FlmwjZBL.jpg",
             "url": "https://www.amazon.com/dp/B01MRYZ5T9?tag=noya0b-20"
           }
-        ],
-        "Gold Box Deal": [
-          {
-            "asin": "B0GL2M88M7",
-            "slug": "nike-mens-calm-20-slides-camo-greencamo-green-6-sport-sandal",
-            "title": "Nike Men's Calm 2.0 Slides, Camo Green/Camo Green, 6 | Sport Sandals & Slides",
-            "price": "$55.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/61a-N7XTyGL.jpg",
-            "url": "https://www.amazon.com/dp/B0GL2M88M7?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0GXGNLF7K",
+          "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-harvest-sage-heath",
+          "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Harvest Sage Heather, X-Small at Amazon Men’s Clothing store",
+          "price": "$44.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/51vRMjAt3WL.jpg",
+          "url": "https://www.amazon.com/dp/B0GXGNLF7K?tag=noya0b-20"
+        },
         {
           "asin": "B076CQB745",
           "slug": "kitchenaid-ksm150psgu-artisan-series-5-qt-stand-mixers-143-x",
@@ -236,23 +244,12 @@
           "category": "Electronics",
           "imageUrl": "https://m.media-amazon.com/images/I/71kzInVwzgL.jpg",
           "url": "https://www.amazon.com/dp/B0CTNWBT1Z?tag=noya0b-20"
-        },
-        {
-          "asin": "B0GL2M88M7",
-          "slug": "nike-mens-calm-20-slides-camo-greencamo-green-6-sport-sandal",
-          "title": "Nike Men's Calm 2.0 Slides, Camo Green/Camo Green, 6 | Sport Sandals & Slides",
-          "price": "$55.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Gold Box Deal",
-          "imageUrl": "https://m.media-amazon.com/images/I/61a-N7XTyGL.jpg",
-          "url": "https://www.amazon.com/dp/B0GL2M88M7?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 5, 2026?",
-          "a": "The best deals today include \"KitchenAid KSM150PSGU Artisan Series 5-Qt. Stand Mixers, 14....\" and 9 other hand-picked discounts. Deals span Fashion, Home & Kitchen, Electronics and are updated daily."
+          "a": "The best deals today include \"Carhartt Men's Iconic K288 Logo Sweatshirt, Harvest Sage Hea...\" and 9 other hand-picked discounts. Deals span Fashion, Home & Kitchen, Electronics and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-05T16:20:05.913Z",
-      "updatedAt": "2026-12-05T16:20:05.913Z"
+      "generatedAt": "2026-12-05T16:30:05.482Z",
+      "updatedAt": "2026-12-05T16:30:05.482Z"
     },
     {
       "date": "2026-12-04",
@@ -16405,5 +16402,5 @@
       "updatedAt": "2026-10-08T03:50:02.384Z"
     }
   ],
-  "generatedAt": "2026-12-05T16:20:05.931Z"
+  "generatedAt": "2026-12-05T16:30:05.506Z"
 }
