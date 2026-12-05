@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T23:40:01.398Z",
+  "generatedAt": "2026-12-05T23:50:02.694Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0grjvbph3-oura-ring-5-smart-ring-silver-size-9-fitness-sleep-tracker-w",
+      "asin": "B0GRJVBPH3",
+      "title": "Oura Ring 5 Smart Ring - Silver - Size 9 - Fitness & Sleep Tracker | World’s Smallest Smart Ring, Activity, Women's Health, AI Advisor, 1 Week Battery Life, IP68 Waterproof, Size Before You Buy",
+      "url": "https://www.amazon.com/dp/B0GRJVBPH3?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Sports & Fitness",
+      "ts": "2026-12-05T23:40:45.001Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61aeK-6v1zL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -383,11 +403,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81waCZLEnAL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8059,22 +8075,6 @@
       "ts": "2026-11-26T05:52:37.976Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71Mcspt-6AL._SL1500_.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gwkcf7yt-lg-s6ftr-5-1-ch-home-theater-soundbar-with-rear-surround-spe",
-      "asin": "B0GWKCF7YT",
-      "title": "LG S6FTR 5.1 ch. Home Theater Soundbar with Rear Surround Speakers | Dolby Audio, Wireless Subwoofer, TV Synergy, WOW Interface, AI Sound Pro, HDMI ARC, Bluetooth Streaming, LG ThinQ App",
-      "url": "https://www.amazon.com/dp/B0GWKCF7YT?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-26T05:00:55.799Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/611mnS6-qeL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29493,16 +29493,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0grjvbph3-oura-ring-5-smart-ring-silver-size-9-fitness-sleep-tracker-w",
-      "asin": "B0GRJVBPH3",
-      "title": "Oura Ring 5 Smart Ring - Silver - Size 9 - Fitness & Sleep Tracker | World’s Smallest Smart Ring, Activity, Women's Health, AI Advisor, 1 Week Battery Life, IP68 Waterproof, Size Before You Buy",
-      "url": "https://www.amazon.com/dp/B0GRJVBPH3?tag=noya0b-20",
-      "category": "Sports & Fitness",
-      "ts": "2026-11-24T19:20:35.786Z",
-      "archivedAt": "2026-12-04T12:50:02.163Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0dp3nxkpx-gap-womens-mid-rise-baggy-denim-medium-indigo-21-24-reg-at-a",
       "asin": "B0DP3NXKPX",
       "title": "GAP Womens Mid Rise Baggy Denim Medium Indigo 21 24 Reg at Amazon Women's Jeans store",
@@ -29990,6 +29980,16 @@
       "category": "Beauty",
       "ts": "2026-11-26T03:00:46.230Z",
       "archivedAt": "2026-12-05T23:30:01.325Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gwkcf7yt-lg-s6ftr-5-1-ch-home-theater-soundbar-with-rear-surround-spe",
+      "asin": "B0GWKCF7YT",
+      "title": "LG S6FTR 5.1 ch. Home Theater Soundbar with Rear Surround Speakers | Dolby Audio, Wireless Subwoofer, TV Synergy, WOW Interface, AI Sound Pro, HDMI ARC, Bluetooth Streaming, LG ThinQ App",
+      "url": "https://www.amazon.com/dp/B0GWKCF7YT?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-26T05:00:55.799Z",
+      "archivedAt": "2026-12-05T23:50:02.694Z",
       "status": "archived"
     }
   ]
