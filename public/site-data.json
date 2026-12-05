@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T00:40:01.848Z",
+  "generatedAt": "2026-12-05T00:50:02.215Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gxgnlf7k-carhartt-men-s-iconic-k288-logo-sweatshirt-harvest-sage-heat",
+      "asin": "B0GXGNLF7K",
+      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Harvest Sage Heather, X-Small at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B0GXGNLF7K?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-05T00:40:40.144Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51vRMjAt3WL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -503,11 +523,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51t0IE0zjaL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8083,22 +8099,6 @@
       "ts": "2026-11-25T15:00:25.615Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61ae2QVWDUL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0flydwqdz-meta-ray-ban-gen-2-wayfarer-smart-ai-glasses-black-polarized",
-      "asin": "B0FLYDWQDZ",
-      "title": "Meta Ray-Ban (Gen 2) Wayfarer Smart AI Glasses, Black, Polarized Lenses | Gen 2 Wayfarer, Matte Black",
-      "url": "https://www.amazon.com/dp/B0FLYDWQDZ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-11-25T14:20:40.888Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51aLztXp3HL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29844,6 +29844,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-25T14:00:28.691Z",
       "archivedAt": "2026-12-05T00:30:01.795Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0flydwqdz-meta-ray-ban-gen-2-wayfarer-smart-ai-glasses-black-polarized",
+      "asin": "B0FLYDWQDZ",
+      "title": "Meta Ray-Ban (Gen 2) Wayfarer Smart AI Glasses, Black, Polarized Lenses | Gen 2 Wayfarer, Matte Black",
+      "url": "https://www.amazon.com/dp/B0FLYDWQDZ?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-11-25T14:20:40.888Z",
+      "archivedAt": "2026-12-05T00:50:02.215Z",
       "status": "archived"
     }
   ]
