@@ -11,7 +11,7 @@
         "Electronics",
         "Home & Kitchen",
         "Free Deal",
-        "Grocery & Food"
+        "Gold Box Deal"
       ],
       "byCategory": {
         "Free Deal": [
@@ -25,6 +25,19 @@
             "category": "Free Deal",
             "imageUrl": "https://m.media-amazon.com/images/I/81qxHYd1HDL.jpg",
             "url": "https://www.amazon.com/dp/B0721C21RZ/ref=sspadkdetail_2?tag=noya0b-20"
+          }
+        ],
+        "Gold Box Deal": [
+          {
+            "asin": "B077SK4SWT",
+            "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-carbon-heather-x-s",
+            "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Carbon Heather, X-Small at Amazon Men’s Clothing store",
+            "price": "$32.24",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/51i1ynZqSyL.jpg",
+            "url": "https://www.amazon.com/dp/B077SK4SWT?tag=noya0b-20"
           }
         ],
         "Beauty": [
@@ -122,19 +135,6 @@
             "imageUrl": "https://m.media-amazon.com/images/I/51Uppx4IrNL.jpg",
             "url": "https://www.amazon.com/dp/B0H4WJGBN9?tag=noya0b-20"
           }
-        ],
-        "Grocery & Food": [
-          {
-            "asin": "B0FPCVCBC3",
-            "slug": "sweetyweee-2-pack-waffle-pajama-sets-for-women-2-piece-2colo",
-            "title": "\udecd️Sweetyweee 2 Pack Waffle Pajama Sets for Women 2 Piece 2Color L | Lightweight Matching Pjs, Long Sleeve Henley Shirts ",
-            "price": "$29.69",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Grocery & Food",
-            "imageUrl": "https://m.media-amazon.com/images/I/81tZokNBUfL.jpg",
-            "url": "https://www.amazon.com/dp/B0FPCVCBC3?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
@@ -148,6 +148,17 @@
           "category": "Free Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/81qxHYd1HDL.jpg",
           "url": "https://www.amazon.com/dp/B0721C21RZ/ref=sspadkdetail_2?tag=noya0b-20"
+        },
+        {
+          "asin": "B077SK4SWT",
+          "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-carbon-heather-x-s",
+          "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Carbon Heather, X-Small at Amazon Men’s Clothing store",
+          "price": "$32.24",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Gold Box Deal",
+          "imageUrl": "https://m.media-amazon.com/images/I/51i1ynZqSyL.jpg",
+          "url": "https://www.amazon.com/dp/B077SK4SWT?tag=noya0b-20"
         },
         {
           "asin": "B0175DVMMY",
@@ -236,17 +247,6 @@
           "category": "Electronics",
           "imageUrl": "https://m.media-amazon.com/images/I/71v56eI6McL.jpg",
           "url": "https://www.amazon.com/dp/B0GTLKWZQL/ref=cmswrasglapigliQXCTWCRNQ3N97ZC082GN?tag=noya0b-20"
-        },
-        {
-          "asin": "B0FPCVCBC3",
-          "slug": "sweetyweee-2-pack-waffle-pajama-sets-for-women-2-piece-2colo",
-          "title": "\udecd️Sweetyweee 2 Pack Waffle Pajama Sets for Women 2 Piece 2Color L | Lightweight Matching Pjs, Long Sleeve Henley Shirts ",
-          "price": "$29.69",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Grocery & Food",
-          "imageUrl": "https://m.media-amazon.com/images/I/81tZokNBUfL.jpg",
-          "url": "https://www.amazon.com/dp/B0FPCVCBC3?tag=noya0b-20"
         }
       ],
       "faq": [
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-05T01:20:02.439Z",
-      "updatedAt": "2026-12-05T01:20:02.439Z"
+      "generatedAt": "2026-12-05T01:30:03.157Z",
+      "updatedAt": "2026-12-05T01:30:03.157Z"
     },
     {
       "date": "2026-12-03",
@@ -16399,5 +16399,5 @@
       "updatedAt": "2026-10-07T03:50:02.130Z"
     }
   ],
-  "generatedAt": "2026-12-05T01:20:02.448Z"
+  "generatedAt": "2026-12-05T01:30:03.163Z"
 }
