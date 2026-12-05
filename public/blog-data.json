@@ -4,53 +4,27 @@
       "date": "2026-12-05",
       "slug": "2026-12-05",
       "title": "🔥 Best Deals Today — December 5, 2026",
-      "intro": "Today's best online deals for Saturday, December 5, 2026 — 10 hand-picked discounts across Fashion, Electronics, Home & Kitchen and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Saturday, December 5, 2026 — 10 hand-picked discounts across Fashion, Home & Kitchen, Garden & Outdoor and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Fashion",
-        "Electronics",
         "Home & Kitchen",
         "Garden & Outdoor",
+        "Electronics",
         "Grocery & Food"
       ],
       "byCategory": {
-        "Garden & Outdoor": [
-          {
-            "asin": "B017CD6JYS",
-            "slug": "mygift-adjustable-dark-brown-solid-wood-desktop-storage-orga",
-            "title": "MyGift Adjustable Dark Brown Solid Wood Desktop Storage Organizer Display Shelf Book Rack, Home Office Desk Decor Bookshelf : Office Products",
-            "price": "$32.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Garden & Outdoor",
-            "imageUrl": "https://m.media-amazon.com/images/I/81waCZLEnAL.jpg",
-            "url": "https://www.amazon.com/dp/B017CD6JYS?tag=noya0b-20"
-          }
-        ],
-        "Electronics": [
-          {
-            "asin": "B07FDXDB3W",
-            "slug": "blavor-solar-power-bank-10000mah-portable-wireless-charger-f",
-            "title": "\udecd️BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones | 20W USB-C battery pack, battery bank, IP",
-            "price": "$39.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/81+a8VjhdyL.jpg",
-            "url": "https://www.amazon.com/dp/B07FDXDB3W?tag=noya0b-20"
-          },
-          {
-            "asin": "B0DT2H17F6",
-            "slug": "beats-powerbeats-pro-2-earbuds-hr-monitor-45h-battery-quick",
-            "title": "Beats Powerbeats Pro 2 Earbuds, HR Monitor, 45H Battery - Quick Sand | Active Noise Cancelling, IPX4 Sweat & Water Resistant, Secure-Fit Earhooks, Works with Apple & Android Devices",
-            "price": "$179.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/51gfNsXzcWL.jpg",
-            "url": "https://www.amazon.com/dp/B0DT2H17F6?tag=noya0b-20"
-          }
-        ],
         "Fashion": [
+          {
+            "asin": "B0GXGPP5VC",
+            "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-night-fatigue-x-sm",
+            "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Night Fatigue, X-Small at Amazon Men’s Clothing store",
+            "price": "$74.69",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/71GhQg5CqyL.jpg",
+            "url": "https://www.amazon.com/dp/B0GXGPP5VC?tag=noya0b-20"
+          },
           {
             "asin": "B0GXGNLF7K",
             "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-harvest-sage-heath",
@@ -96,6 +70,32 @@
             "url": "https://www.amazon.com/dp/B0DMVCDVMD?tag=noya0b-20"
           }
         ],
+        "Garden & Outdoor": [
+          {
+            "asin": "B017CD6JYS",
+            "slug": "mygift-adjustable-dark-brown-solid-wood-desktop-storage-orga",
+            "title": "MyGift Adjustable Dark Brown Solid Wood Desktop Storage Organizer Display Shelf Book Rack, Home Office Desk Decor Bookshelf : Office Products",
+            "price": "$32.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Garden & Outdoor",
+            "imageUrl": "https://m.media-amazon.com/images/I/81waCZLEnAL.jpg",
+            "url": "https://www.amazon.com/dp/B017CD6JYS?tag=noya0b-20"
+          }
+        ],
+        "Electronics": [
+          {
+            "asin": "B07FDXDB3W",
+            "slug": "blavor-solar-power-bank-10000mah-portable-wireless-charger-f",
+            "title": "\udecd️BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones | 20W USB-C battery pack, battery bank, IP",
+            "price": "$39.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/81+a8VjhdyL.jpg",
+            "url": "https://www.amazon.com/dp/B07FDXDB3W?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B076CQB745",
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0GXGPP5VC",
+          "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-night-fatigue-x-sm",
+          "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Night Fatigue, X-Small at Amazon Men’s Clothing store",
+          "price": "$74.69",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/71GhQg5CqyL.jpg",
+          "url": "https://www.amazon.com/dp/B0GXGPP5VC?tag=noya0b-20"
+        },
         {
           "asin": "B017CD6JYS",
           "slug": "mygift-adjustable-dark-brown-solid-wood-desktop-storage-orga",
@@ -233,23 +244,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/518YzaE5eML.jpg",
           "url": "https://www.amazon.com/dp/B0HKYH3MSP?tag=noya0b-20"
-        },
-        {
-          "asin": "B0DT2H17F6",
-          "slug": "beats-powerbeats-pro-2-earbuds-hr-monitor-45h-battery-quick",
-          "title": "Beats Powerbeats Pro 2 Earbuds, HR Monitor, 45H Battery - Quick Sand | Active Noise Cancelling, IPX4 Sweat & Water Resistant, Secure-Fit Earhooks, Works with Apple & Android Devices",
-          "price": "$179.95",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/51gfNsXzcWL.jpg",
-          "url": "https://www.amazon.com/dp/B0DT2H17F6?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 5, 2026?",
-          "a": "The best deals today include \"MyGift Adjustable Dark Brown Solid Wood Desktop Storage Orga...\" and 9 other hand-picked discounts. Deals span Fashion, Electronics, Home & Kitchen and are updated daily."
+          "a": "The best deals today include \"Carhartt Men's Iconic K288 Logo Sweatshirt, Night Fatigue, X...\" and 9 other hand-picked discounts. Deals span Fashion, Home & Kitchen, Garden & Outdoor and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-05T18:00:06.010Z",
-      "updatedAt": "2026-12-05T18:00:06.011Z"
+      "generatedAt": "2026-12-05T18:10:09.227Z",
+      "updatedAt": "2026-12-05T18:10:09.228Z"
     },
     {
       "date": "2026-12-04",
@@ -16402,5 +16402,5 @@
       "updatedAt": "2026-10-08T03:50:02.384Z"
     }
   ],
-  "generatedAt": "2026-12-05T18:00:06.031Z"
+  "generatedAt": "2026-12-05T18:10:09.403Z"
 }
