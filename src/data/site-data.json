@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T01:40:02.203Z",
+  "generatedAt": "2026-12-05T01:50:01.689Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cb1qx1q2-ninja-woodfire-proconnect-premium-xl-bbq-grill-7-in-1-app-en",
+      "asin": "B0CB1QX1Q2",
+      "title": "Ninja Woodfire ProConnect Premium XL BBQ Grill, 7-in-1, App Enabled, Blue | 180 sq in of cooking space with app-connected dual thermometers, and real wood-fired flavor : Patio, Lawn & Garden",
+      "url": "https://www.amazon.com/dp/B0CB1QX1Q2?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Garden & Outdoor",
+      "ts": "2026-12-05T01:40:40.781Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71V-FZF2cyL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -483,11 +503,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71zveXGzpcL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8079,22 +8095,6 @@
       "ts": "2026-11-25T15:40:20.138Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71HGkfANCzL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fjzt8qjz-ipanema-women-s-anatomica-tan-fem-sandals-marrom-11-medium-u",
-      "asin": "B0FJZT8QJZ",
-      "title": "\udecd️Ipanema Women's Anatomica Tan Fem Sandals, Marrom, 11 Medium US",
-      "url": "https://www.amazon.com/Ipanema-Womens-Anatomica-Marrom-Medium/dp/B0FJZT8QJZ/ref=sr113_sspa?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-25T15:20:21.236Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/41qU3c2LgJL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29850,6 +29850,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-25T15:00:25.615Z",
       "archivedAt": "2026-12-05T01:10:02.218Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fjzt8qjz-ipanema-women-s-anatomica-tan-fem-sandals-marrom-11-medium-u",
+      "asin": "B0FJZT8QJZ",
+      "title": "\udecd️Ipanema Women's Anatomica Tan Fem Sandals, Marrom, 11 Medium US",
+      "url": "https://www.amazon.com/Ipanema-Womens-Anatomica-Marrom-Medium/dp/B0FJZT8QJZ/ref=sr113_sspa?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-25T15:20:21.236Z",
+      "archivedAt": "2026-12-05T01:50:01.689Z",
       "status": "archived"
     }
   ]
