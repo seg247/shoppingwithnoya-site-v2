@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T04:00:02.042Z",
+  "generatedAt": "2026-12-06T04:10:01.920Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cczc9j1v-bose-quietcomfort-headphones-wireless-bluetooth-headphones-a",
+      "asin": "B0CCZC9J1V",
+      "title": "Bose QuietComfort Headphones - Wireless Bluetooth Headphones, Active Over Ear Noise Cancelling and Mic, USB-C Charging, Deep Bass, Up to 24 Hours of Playtime, White Smoke",
+      "url": "https://www.amazon.com/dp/B0CCZC9J1V?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-06T04:00:50.000Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51K77J9rCjL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8082,23 +8102,6 @@
         "tone": "coupon"
       },
       "feedStatus": "expired"
-    },
-    {
-      "slug": "b00bagtnaq-chomchom-roller-pet-hair-remover-original-size-white",
-      "asin": "B00BAGTNAQ",
-      "title": "ChomChom Roller Pet Hair Remover — Original Size, White",
-      "description": "Original-size white reusable pet-hair roller for fabric surfaces. This is the single roller, not the Mini or a roller-and-rake bundle. No adhesive refills. Check current shipping terms at Amazon.",
-      "url": "https://www.amazon.com/dp/B00BAGTNAQ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-26T05:52:38.684Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/71mmJsbMGZL._AC_SL1500_.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
     }
   ],
   "archivedPosts": [
@@ -24293,16 +24296,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0cczc9j1v-bose-quietcomfort-headphones-wireless-bluetooth-headphones-a",
-      "asin": "B0CCZC9J1V",
-      "title": "Bose QuietComfort Headphones - Wireless Bluetooth Headphones, Active Over Ear Noise Cancelling and Mic, USB-C Charging, Deep Bass, Up to 24 Hours of Playtime, White Smoke",
-      "url": "https://www.amazon.com/dp/B0CCZC9J1V?tag=noya0b-20",
-      "category": "Electronics",
-      "ts": "2026-11-07T07:21:31.768Z",
-      "archivedAt": "2026-11-19T10:50:00.593Z",
-      "status": "archived"
-    },
-    {
       "slug": "b081ttym93-citizen-men-s-eco-drive-pcat-42mm-super-titanium-cb5908-57e-",
       "asin": "B081TTYM93",
       "title": "CITIZEN Men's Eco-Drive PCAT 42mm Super Titanium CB5908-57E : Clothing, Shoes & Jewelry",
@@ -30020,6 +30013,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-26T05:52:38.607Z",
       "archivedAt": "2026-12-06T03:30:01.991Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b00bagtnaq-chomchom-roller-pet-hair-remover-original-size-white",
+      "asin": "B00BAGTNAQ",
+      "title": "ChomChom Roller Pet Hair Remover — Original Size, White",
+      "url": "https://www.amazon.com/dp/B00BAGTNAQ?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-26T05:52:38.684Z",
+      "archivedAt": "2026-12-06T04:10:01.920Z",
       "status": "archived"
     }
   ]
