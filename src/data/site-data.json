@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T09:40:02.314Z",
+  "generatedAt": "2026-12-06T09:50:03.072Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b074817dk1-amazon-basics-non-stick-kitchen-cookware-8-piece-set-non-ind",
+      "asin": "B074817DK1",
+      "title": "Amazon Basics Non-Stick Kitchen Cookware 8-Piece Set, Non-Induction, Includes Pots and Pans, Black: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B074817DK1?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-06T09:40:42.459Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71mDTOYtDSL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -483,11 +503,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51vBzF1v8gL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8064,22 +8080,6 @@
       "ts": "2026-11-26T08:00:59.353Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71d5PcRe08L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dvf9nclj-stanley-quencher-h2-0-flow-state-tumbler-20-oz-peach-whip-gl",
-      "asin": "B0DVF9NCLJ",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Peach Whip Gloss | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DVF9NCLJ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-26T07:41:00.257Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51JG0rCfOoL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -26128,16 +26128,6 @@
       "status": "archived"
     },
     {
-      "slug": "b074817dk1-amazon-basics-non-stick-kitchen-cookware-8-piece-set-non-ind",
-      "asin": "B074817DK1",
-      "title": "Amazon Basics Non-Stick Kitchen Cookware 8-Piece Set, Non-Induction, Includes Pots and Pans, Black: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B074817DK1?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-14T04:00:38.826Z",
-      "archivedAt": "2026-11-24T20:10:01.677Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0chrnm2yf-4-tier-plastic-storage-bins-with-lid-23qt-stackable-storage-",
       "asin": "B0CHRNM2YF",
       "title": "4 Tier Plastic Storage Bins with Lid 23QT - Stackable Storage Bins",
@@ -29995,6 +29985,16 @@
       "category": "Beauty",
       "ts": "2026-11-26T07:20:53.757Z",
       "archivedAt": "2026-12-06T09:30:02.134Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dvf9nclj-stanley-quencher-h2-0-flow-state-tumbler-20-oz-peach-whip-gl",
+      "asin": "B0DVF9NCLJ",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Peach Whip Gloss | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DVF9NCLJ?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-26T07:41:00.257Z",
+      "archivedAt": "2026-12-06T09:50:03.072Z",
       "status": "archived"
     }
   ]
