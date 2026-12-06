@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T12:40:02.138Z",
+  "generatedAt": "2026-12-06T12:50:02.229Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b01ea642da-nautica-boys-school-uniform-flat-front-twill-pant-navy-12-sl",
+      "asin": "B01EA642DA",
+      "title": "\udecd️Nautica Boys' School Uniform Flat Front Twill Pant, Navy, 12 Slim",
+      "url": "https://www.amazon.com/dp/B01EA642DA?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-06T12:40:17.722Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/613BGbbzkTL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -503,11 +523,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51l0rePVuAL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8068,22 +8084,6 @@
       "ts": "2026-11-26T12:01:04.472Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61WxXfsQquL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dtbrxs8v-heydude-men-s-wally-canvas-mono-slip-on-loafer-black-clay-si",
-      "asin": "B0DTBRXS8V",
-      "title": "HEYDUDE Men's Wally Canvas Mono Slip On Loafer, Black Clay Size 7 | Breathable Textile Upper, Elastic Laces, Cushioned Ankle Collar, Removable Foam Insole, Flexible EVA Outsole, Travel Ready | Loafers & Slip-Ons",
-      "url": "https://www.amazon.com/dp/B0DTBRXS8V?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-26T11:40:56.123Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51T1WTxiVmL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30029,6 +30029,16 @@
       "category": "Fashion",
       "ts": "2026-11-26T11:00:56.258Z",
       "archivedAt": "2026-12-06T11:50:01.821Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dtbrxs8v-heydude-men-s-wally-canvas-mono-slip-on-loafer-black-clay-si",
+      "asin": "B0DTBRXS8V",
+      "title": "HEYDUDE Men's Wally Canvas Mono Slip On Loafer, Black Clay Size 7 | Breathable Textile Upper, Elastic Laces, Cushioned Ankle Collar, Removable Foam Insole, Flexible EVA Outsole, Travel Ready | Loafers & Slip-Ons",
+      "url": "https://www.amazon.com/dp/B0DTBRXS8V?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-26T11:40:56.123Z",
+      "archivedAt": "2026-12-06T12:50:02.229Z",
       "status": "archived"
     }
   ]
