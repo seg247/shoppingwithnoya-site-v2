@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:00:02.307Z",
+  "generatedAt": "2026-12-06T15:10:01.771Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fb6697fn-columbia-women-s-pfg-tidal-iii-quick-dry-stretch-short",
+      "asin": "B0FB6697FN",
+      "title": "\udecd️Columbia Women's PFG Tidal III Quick Dry Stretch Short",
+      "url": "https://www.amazon.com/dp/B0FB6697FN?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Other",
+      "ts": "2026-12-06T15:00:26.938Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61iFRjG2gsL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -523,11 +543,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71Z401LjFFL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8072,22 +8088,6 @@
       "ts": "2026-11-26T15:00:24.030Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51PmEC6m46L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0d71gnv8t-dude-wipes-shea-butter-adult-flushable-wet-wipes-moisturizin",
-      "asin": "B0D71GNV8T",
-      "title": "\udecd️DUDE Wipes Shea BUTTer Adult Flushable Wet Wipes, Moisturizing, 144 Count | Moisturizing XL flushable butt wipes. Sept",
-      "url": "https://www.amazon.com/dp/B0D71GNV8T?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-26T14:20:16.207Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71RM-tzLoDL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30083,6 +30083,16 @@
       "category": "Electronics",
       "ts": "2026-11-26T14:00:15.634Z",
       "archivedAt": "2026-12-06T14:50:01.709Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0d71gnv8t-dude-wipes-shea-butter-adult-flushable-wet-wipes-moisturizin",
+      "asin": "B0D71GNV8T",
+      "title": "\udecd️DUDE Wipes Shea BUTTer Adult Flushable Wet Wipes, Moisturizing, 144 Count | Moisturizing XL flushable butt wipes. Sept",
+      "url": "https://www.amazon.com/dp/B0D71GNV8T?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-26T14:20:16.207Z",
+      "archivedAt": "2026-12-06T15:10:01.771Z",
       "status": "archived"
     }
   ]
