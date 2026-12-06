@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T23:00:02.047Z",
+  "generatedAt": "2026-12-06T23:10:02.394Z",
   "total": 500,
   "activeTotal": 498,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cltkpy2n-neutrogena-hydro-boost-lip-oil-light-pink-2-fl-oz-hyaluronic",
+      "asin": "B0CLTKPY2N",
+      "title": "\udecd️Neutrogena Hydro Boost Lip Oil, Light Pink, .2 fl. oz | Hyaluronic Acid to Hydrate and Nourish, Mirror-Like Shine, Ful",
+      "url": "https://www.amazon.com/dp/B0CLTKPY2N?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-06T23:00:28.436Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/610dRw60UZL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -443,11 +463,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51npEYHZuAL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8054,22 +8070,6 @@
       "ts": "2026-11-26T21:01:02.540Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61PpI95TRNL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b095psj7qv-urban-decay-naked3-mini-eyeshadow-palette-6-rosy-pink-neutra",
-      "asin": "B095PSJ7QV",
-      "title": "Urban Decay Naked3 Mini Eyeshadow Palette - 6 Rosy Pink Neutral Shadows | Ultra-blendable Mattes + Shimmers for Natural + Romantic Eye Looks, Travel Makeup Palette, Includes Mirror, Bridal Palette : Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B095PSJ7QV?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-26T20:40:54.730Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/716d48S0WBL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30105,6 +30105,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-26T20:20:56.072Z",
       "archivedAt": "2026-12-06T22:50:01.684Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b095psj7qv-urban-decay-naked3-mini-eyeshadow-palette-6-rosy-pink-neutra",
+      "asin": "B095PSJ7QV",
+      "title": "Urban Decay Naked3 Mini Eyeshadow Palette - 6 Rosy Pink Neutral Shadows | Ultra-blendable Mattes + Shimmers for Natural + Romantic Eye Looks, Travel Makeup Palette, Includes Mirror, Bridal Palette : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B095PSJ7QV?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-26T20:40:54.730Z",
+      "archivedAt": "2026-12-06T23:10:02.394Z",
       "status": "archived"
     }
   ]
