@@ -4,17 +4,30 @@
       "date": "2026-12-05",
       "slug": "2026-12-05",
       "title": "🔥 Best Deals Today — December 5, 2026",
-      "intro": "Today's best online deals for Saturday, December 5, 2026 — 10 hand-picked discounts across Home & Kitchen, Electronics, Pet Supplies and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Saturday, December 5, 2026 — 10 hand-picked discounts across Home & Kitchen, Electronics, Smart Home and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Home & Kitchen",
         "Electronics",
+        "Smart Home",
         "Pet Supplies",
         "Garden & Outdoor",
         "Sports",
-        "Gold Box Deal",
-        "Fashion"
+        "Gold Box Deal"
       ],
       "byCategory": {
+        "Smart Home": [
+          {
+            "asin": "B0GLDY91WR",
+            "slug": "eightree-5ghz-smart-plug-15a-wifi-outlet-works-with-alexa-go",
+            "title": "EIGHTREE 5GHz Smart Plug 15A WiFi Outlet Works with Alexa & Google, 1 Pack | Smart Home WiFi Plug with Remote Control & Group Control, Timer Outlet with Schedule, Dual-Band WiFi Outlet, No Hub Required",
+            "price": "$13.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Smart Home",
+            "imageUrl": "https://m.media-amazon.com/images/I/51vBzF1v8gL.jpg",
+            "url": "https://www.amazon.com/dp/B0GLDY91WR?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B00MUIYAHO",
@@ -125,22 +138,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/51zjCLdId+L.jpg",
             "url": "https://www.amazon.com/dp/B0H9BXMWC4?tag=noya0b-20"
           }
-        ],
-        "Fashion": [
-          {
-            "asin": "B0GXGPP5VC",
-            "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-night-fatigue-x-sm",
-            "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Night Fatigue, X-Small at Amazon Men’s Clothing store",
-            "price": "$44.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/71GhQg5CqyL.jpg",
-            "url": "https://www.amazon.com/dp/B0GXGPP5VC?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0GLDY91WR",
+          "slug": "eightree-5ghz-smart-plug-15a-wifi-outlet-works-with-alexa-go",
+          "title": "EIGHTREE 5GHz Smart Plug 15A WiFi Outlet Works with Alexa & Google, 1 Pack | Smart Home WiFi Plug with Remote Control & Group Control, Timer Outlet with Schedule, Dual-Band WiFi Outlet, No Hub Required",
+          "price": "$13.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Smart Home",
+          "imageUrl": "https://m.media-amazon.com/images/I/51vBzF1v8gL.jpg",
+          "url": "https://www.amazon.com/dp/B0GLDY91WR?tag=noya0b-20"
+        },
         {
           "asin": "B00MUIYAHO",
           "slug": "kitchenaid-ksm150psbx-artisan-series-5-qt-stand-mixer-with-p",
@@ -239,23 +250,12 @@
           "category": "Gold Box Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/51zjCLdId+L.jpg",
           "url": "https://www.amazon.com/dp/B0H9BXMWC4?tag=noya0b-20"
-        },
-        {
-          "asin": "B0GXGPP5VC",
-          "slug": "carhartt-mens-iconic-k288-logo-sweatshirt-night-fatigue-x-sm",
-          "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Night Fatigue, X-Small at Amazon Men’s Clothing store",
-          "price": "$44.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/71GhQg5CqyL.jpg",
-          "url": "https://www.amazon.com/dp/B0GXGPP5VC?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 5, 2026?",
-          "a": "The best deals today include \"KitchenAid KSM150PSBX Artisan Series 5-Qt. Stand Mixer with ...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Electronics, Pet Supplies and are updated daily."
+          "a": "The best deals today include \"EIGHTREE 5GHz Smart Plug 15A WiFi Outlet Works with Alexa & ...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Electronics, Smart Home and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -274,8 +274,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-06T03:40:02.635Z",
-      "updatedAt": "2026-12-06T03:40:02.636Z"
+      "generatedAt": "2026-12-06T03:50:02.700Z",
+      "updatedAt": "2026-12-06T03:50:02.700Z"
     },
     {
       "date": "2026-12-04",
@@ -16408,5 +16408,5 @@
       "updatedAt": "2026-10-08T03:50:02.384Z"
     }
   ],
-  "generatedAt": "2026-12-06T03:40:02.643Z"
+  "generatedAt": "2026-12-06T03:50:02.708Z"
 }
