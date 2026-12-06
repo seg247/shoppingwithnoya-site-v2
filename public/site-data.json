@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T08:20:01.361Z",
+  "generatedAt": "2026-12-06T08:30:01.712Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b08sl72g3p-vitamins-keratin-hair-treatment-kit-deep-conditioner-mask-an",
+      "asin": "B08SL72G3P",
+      "title": "Vitamins Keratin Hair Treatment Kit - Deep Conditioner Mask and Protein Shampoo for Fine, Dry, Damaged, Color-Treated Hair : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B08SL72G3P?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-06T08:20:38.095Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/713nsilKbAL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -503,11 +523,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/718CCs6aFHL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8068,22 +8084,6 @@
       "ts": "2026-11-26T07:20:53.757Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71Dh0X7uSQL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0g4swzp8b-samsung-galaxy-s26-unlocked-android-smartphone-256gb-sky-blu",
-      "asin": "B0G4SWZP8B",
-      "title": "Samsung Galaxy S26, Unlocked Android Smartphone, 256GB, Sky Blue | Powerful Processor, Galaxy AI, Immersive Viewing, Durable Battery, 2026, US 1 Year Warranty : Cell Phones & Accessories",
-      "url": "https://www.amazon.com/dp/B0G4SWZP8B?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-26T06:02:54.189Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/6192kDZfS8L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -27602,16 +27602,6 @@
       "status": "archived"
     },
     {
-      "slug": "b08sl72g3p-vitamins-keratin-hair-treatment-kit-deep-conditioner-mask-an",
-      "asin": "B08SL72G3P",
-      "title": "Vitamins Keratin Hair Treatment Kit - Deep Conditioner Mask and Protein Shampoo for Fine, Dry, Damaged, Color-Treated Hair : Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B08SL72G3P?tag=noya0b-20",
-      "category": "Beauty",
-      "ts": "2026-11-19T05:20:48.098Z",
-      "archivedAt": "2026-11-29T12:10:01.340Z",
-      "status": "archived"
-    },
-    {
       "slug": "b06y2nm6y6-kitchenaid-artisan-stand-mixers-5-quart-pearl-metallic-home-",
       "asin": "B06Y2NM6Y6",
       "title": "KitchenAid Artisan Stand Mixers, 5 quart, Pearl Metallic: Home & Kitchen",
@@ -29989,6 +29979,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-26T05:52:38.684Z",
       "archivedAt": "2026-12-06T04:10:01.920Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0g4swzp8b-samsung-galaxy-s26-unlocked-android-smartphone-256gb-sky-blu",
+      "asin": "B0G4SWZP8B",
+      "title": "Samsung Galaxy S26, Unlocked Android Smartphone, 256GB, Sky Blue | Powerful Processor, Galaxy AI, Immersive Viewing, Durable Battery, 2026, US 1 Year Warranty : Cell Phones & Accessories",
+      "url": "https://www.amazon.com/dp/B0G4SWZP8B?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-26T06:02:54.189Z",
+      "archivedAt": "2026-12-06T08:30:01.712Z",
       "status": "archived"
     }
   ]
