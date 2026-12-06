@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T17:00:02.039Z",
+  "generatedAt": "2026-12-06T17:10:02.361Z",
   "total": 500,
   "activeTotal": 498,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b08q8rrj5h-nike-women-s-victori-one-slides-white-black-white-9",
+      "asin": "B08Q8RRJ5H",
+      "title": "\udecd️Nike Women's Victori One Slides, White/Black-White, 9",
+      "url": "https://www.amazon.com/dp/B08Q8RRJ5H?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-06T17:00:28.071Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51npEYHZuAL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -503,11 +523,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/713JOv7KwWL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -523,11 +539,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61C423MKfoL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8072,22 +8084,6 @@
       "ts": "2026-11-26T17:20:49.584Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71RqdVcRgDL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0bsmc4nzc-mccormick-grill-mates-classic-smash-seasoning-2-85-oz",
-      "asin": "B0BSMC4NZC",
-      "title": "\udecd️McCormick Grill Mates Classic Smash Seasoning, 2.85 oz",
-      "url": "https://www.amazon.com/dp/B0BSMC4NZC?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-26T16:00:18.090Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71FtEGGHRRL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30113,6 +30109,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-26T15:40:25.550Z",
       "archivedAt": "2026-12-06T16:50:02.086Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0bsmc4nzc-mccormick-grill-mates-classic-smash-seasoning-2-85-oz",
+      "asin": "B0BSMC4NZC",
+      "title": "\udecd️McCormick Grill Mates Classic Smash Seasoning, 2.85 oz",
+      "url": "https://www.amazon.com/dp/B0BSMC4NZC?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-26T16:00:18.090Z",
+      "archivedAt": "2026-12-06T17:10:02.361Z",
       "status": "archived"
     }
   ]
