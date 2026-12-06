@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T03:20:02.215Z",
+  "generatedAt": "2026-12-06T03:30:01.991Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b00muiyaho-kitchenaid-ksm150psbx-artisan-series-5-qt-stand-mixer-with-p",
+      "asin": "B00MUIYAHO",
+      "title": "KitchenAid KSM150PSBX Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Bordeaux, 5 Qt: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B00MUIYAHO?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-06T03:20:47.823Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61U3AgGHLnL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -503,11 +523,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51iZ9NQaI7L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8083,23 +8099,6 @@
       "promoCode": null,
       "badge": null,
       "feedStatus": "active"
-    },
-    {
-      "slug": "b0028mb3hm-shark-steam-pocket-mop-s3501-purple-two-washable-double-side",
-      "asin": "B0028MB3HM",
-      "title": "Shark Steam Pocket Mop S3501 — Purple, two washable double-sided pads",
-      "description": "Purple S3501 steam mop with two washable double-sided pads. Use only on sealed hard floors where the flooring manufacturer permits steam. Select a new item; optional protection plans are separate.",
-      "url": "https://www.amazon.com/dp/B0028MB3HM?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-26T05:52:38.607Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/W/BW_MEDIAX_AVIF_MEASUREMENT_1306696-T4/images/I/617LbA+swPL._AC_SL1500_.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
     }
   ],
   "archivedPosts": [
@@ -8261,16 +8260,6 @@
       "category": "Electronics",
       "ts": "2026-11-17T12:00:38.985Z",
       "archivedAt": "2026-11-27T17:30:22.090Z",
-      "status": "archived"
-    },
-    {
-      "slug": "b00muiyaho-kitchenaid-ksm150psbx-artisan-series-5-qt-stand-mixer-with-p",
-      "asin": "B00MUIYAHO",
-      "title": "KitchenAid KSM150PSBX Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Bordeaux, 5 Qt",
-      "url": "https://www.amazon.com/dp/B00MUIYAHO?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-17T19:00:40.821Z",
-      "archivedAt": "2026-11-27T20:20:27.416Z",
       "status": "archived"
     },
     {
@@ -30021,6 +30010,16 @@
       "category": "Toys & Kids",
       "ts": "2026-11-26T05:52:38.530Z",
       "archivedAt": "2026-12-06T02:30:02.361Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0028mb3hm-shark-steam-pocket-mop-s3501-purple-two-washable-double-side",
+      "asin": "B0028MB3HM",
+      "title": "Shark Steam Pocket Mop S3501 — Purple, two washable double-sided pads",
+      "url": "https://www.amazon.com/dp/B0028MB3HM?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-26T05:52:38.607Z",
+      "archivedAt": "2026-12-06T03:30:01.991Z",
       "status": "archived"
     }
   ]
