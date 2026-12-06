@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T15:20:02.446Z",
+  "generatedAt": "2026-12-06T15:30:02.210Z",
   "total": 500,
   "activeTotal": 497,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0clb7xplw-new-balance-furon-dispatch-fg-v7-soccer-shoe-white-hi-lite-b",
+      "asin": "B0CLB7XPLW",
+      "title": "\udecd️New Balance Furon Dispatch Fg V7+ Soccer Shoe, White/Hi-Lite/Black, 12 US Unisex Little Kid",
+      "url": "https://www.amazon.com/dp/B0CLB7XPLW?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Sports & Fitness",
+      "ts": "2026-12-06T15:20:31.196Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/41vFZ-pmtXL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -523,11 +543,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71Jot9nj6qL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8076,22 +8092,6 @@
       "promoCode": null,
       "badge": null,
       "feedStatus": "expired"
-    },
-    {
-      "slug": "b0drldpm5r-stanley-quencher-h2-0-tumbler-with-handle-and-straw-14-oz-fl",
-      "asin": "B0DRLDPM5R",
-      "title": "Stanley Quencher H2.0 Tumbler with Handle and Straw 14 oz | Flowstate 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free | Frost : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DRLDPM5R?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-26T15:00:24.030Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51PmEC6m46L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
     }
   ],
   "archivedPosts": [
@@ -30093,6 +30093,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-26T14:20:16.207Z",
       "archivedAt": "2026-12-06T15:10:01.771Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0drldpm5r-stanley-quencher-h2-0-tumbler-with-handle-and-straw-14-oz-fl",
+      "asin": "B0DRLDPM5R",
+      "title": "Stanley Quencher H2.0 Tumbler with Handle and Straw 14 oz | Flowstate 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free | Frost : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DRLDPM5R?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-26T15:00:24.030Z",
+      "archivedAt": "2026-12-06T15:30:02.210Z",
       "status": "archived"
     }
   ]
