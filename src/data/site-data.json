@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T22:40:02.523Z",
+  "generatedAt": "2026-12-06T22:50:01.684Z",
   "total": 500,
   "activeTotal": 498,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dk6cbl91-arm-hammer-clean-scentsations-laundry-scent-booster-tropical",
+      "asin": "B0DK6CBL91",
+      "title": "\udecd️ARM & HAMMER Clean Scentsations Laundry Scent Booster, Tropical, 45 Oz | In-Wash Laundry Fragrance, Tropical Paradise ",
+      "url": "https://www.amazon.com/dp/B0DK6CBL91?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-06T22:40:26.810Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71uRdyQ61dL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -443,11 +463,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61hXmKuQJvL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8054,22 +8070,6 @@
       "ts": "2026-11-26T20:40:54.730Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/716d48S0WBL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b09vn62hf3-azzaro-the-most-wanted-parfum-spicy-woody-men-s-cologne-3-4-",
-      "asin": "B09VN62HF3",
-      "title": "Azzaro The Most Wanted Parfum Spicy Woody Men's Cologne - 3.4 Fl Oz | Fragrance with Ginger, Woody Notes & Bourbon Vanilla - Long Lasting - Sexy Mens Scent Best for Fall and Winter : Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B09VN62HF3?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-26T20:20:56.072Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61nkCltKCaL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30095,6 +30095,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-26T20:00:51.373Z",
       "archivedAt": "2026-12-06T22:30:01.925Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b09vn62hf3-azzaro-the-most-wanted-parfum-spicy-woody-men-s-cologne-3-4-",
+      "asin": "B09VN62HF3",
+      "title": "Azzaro The Most Wanted Parfum Spicy Woody Men's Cologne - 3.4 Fl Oz | Fragrance with Ginger, Woody Notes & Bourbon Vanilla - Long Lasting - Sexy Mens Scent Best for Fall and Winter : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B09VN62HF3?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-26T20:20:56.072Z",
+      "archivedAt": "2026-12-06T22:50:01.684Z",
       "status": "archived"
     }
   ]
