@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:20:02.401Z",
+  "generatedAt": "2026-12-07T11:30:02.073Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -223,6 +223,26 @@
       "ts": "2026-12-07T09:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07PR9NM54-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0hl2jfzhf-hydrojug-traveler-32oz-insulated-water-bottle-with-handle-sp",
+      "asin": "B0HL2JFZHF",
+      "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Spice | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+      "url": "https://www.amazon.com/dp/B0HL2JFZHF?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-07T11:20:35.583Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51QmyJhVMsL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -465,11 +485,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71taaJgZ9yL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8055,22 +8071,6 @@
       "ts": "2026-11-27T09:41:02.818Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61yKb5y7U5L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0hj9vpb3c-apple-watch-se-3-gps-44mm-smartwatch-midnight-aluminum-case-",
-      "asin": "B0HJ9VPB3C",
-      "title": "Apple Watch SE 3 GPS 44mm Smartwatch | Midnight Aluminum Case, Navy Blue Sport Band - M/L. Fitness + Sleep + Cycle Tracking, Heart Rate, Vitals, Safety",
-      "url": "https://www.amazon.com/dp/B0HJ9VPB3C?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-27T08:41:21.741Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71ifUBhRSCL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30256,6 +30256,16 @@
       "category": "Gaming",
       "ts": "2026-11-27T08:02:01.228Z",
       "archivedAt": "2026-12-07T11:10:01.571Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0hj9vpb3c-apple-watch-se-3-gps-44mm-smartwatch-midnight-aluminum-case-",
+      "asin": "B0HJ9VPB3C",
+      "title": "Apple Watch SE 3 GPS 44mm Smartwatch | Midnight Aluminum Case, Navy Blue Sport Band - M/L. Fitness + Sleep + Cycle Tracking, Heart Rate, Vitals, Safety",
+      "url": "https://www.amazon.com/dp/B0HJ9VPB3C?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-27T08:41:21.741Z",
+      "archivedAt": "2026-12-07T11:30:02.073Z",
       "status": "archived"
     }
   ]
