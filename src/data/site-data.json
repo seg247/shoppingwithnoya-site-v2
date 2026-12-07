@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T10:40:02.409Z",
+  "generatedAt": "2026-12-07T10:50:02.118Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -223,6 +223,26 @@
       "ts": "2026-12-07T09:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07PR9NM54-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dgg2zppy-anrabess-women-long-sleeve-shirts-ribbed-fitted-tops",
+      "asin": "B0DGG2ZPPY",
+      "title": "ANRABESS Women Long Sleeve Shirts Ribbed Fitted Tops",
+      "url": "https://www.amazon.com/dp/B0DGG2ZPPY?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-07T10:40:41.167Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71qisew6G2L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8047,22 +8067,6 @@
       "ts": "2026-11-27T08:02:01.228Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61ro2W333+L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0cqkldwy8-playstation-dualsense-wireless-controller-gray-camouflage",
-      "asin": "B0CQKLDWY8",
-      "title": "PlayStation DualSense® Wireless Controller - Gray Camouflage",
-      "url": "https://www.amazon.com/dp/B0CQKLDWY8?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gaming",
-      "ts": "2026-11-27T07:01:19.011Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61yU5LP9zXL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30228,6 +30232,16 @@
       "category": "Electronics",
       "ts": "2026-11-27T06:21:17.665Z",
       "archivedAt": "2026-12-07T10:10:01.683Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0cqkldwy8-playstation-dualsense-wireless-controller-gray-camouflage",
+      "asin": "B0CQKLDWY8",
+      "title": "PlayStation DualSense® Wireless Controller - Gray Camouflage",
+      "url": "https://www.amazon.com/dp/B0CQKLDWY8?tag=noya0b-20",
+      "category": "Gaming",
+      "ts": "2026-11-27T07:01:19.011Z",
+      "archivedAt": "2026-12-07T10:50:02.118Z",
       "status": "archived"
     }
   ]
