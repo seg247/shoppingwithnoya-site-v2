@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T19:00:00.335Z",
+  "generatedAt": "2026-12-07T19:10:01.058Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -222,6 +222,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0bvstlm9z-klipsch-r-50pm-powered-speakers-with-5-25-woofers-black",
+      "asin": "B0BVSTLM9Z",
+      "title": "\udecd️Klipsch R-50PM Powered Speakers with 5.25\" Woofers, Black",
+      "url": "https://www.amazon.com/dp/B0BVSTLM9Z?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-07T19:00:31.892Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71FU7NWklfL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -457,11 +477,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81fN7XLc8QL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8047,22 +8063,6 @@
       "ts": "2026-11-27T17:22:25.991Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51YGHoZOjfL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fj2pxqmq-miele-guard-l1-allfloor-bagged-canister-vacuum-for-hard-floo",
-      "asin": "B0FJ2PXQMQ",
-      "title": "\udecd️Miele Guard L1 AllFloor Bagged Canister Vacuum for Hard Floors & Low-Pile Carpet",
-      "url": "https://www.amazon.com/dp/B0FJ2PXQMQ/ref=cmswrasglapiglidl_WPH02Q34TZN6VZCY2T1V?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-27T16:20:19.925Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61fgIhfXrSL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30338,6 +30338,16 @@
       "category": "Gaming",
       "ts": "2026-11-27T16:18:14.074Z",
       "archivedAt": "2026-12-07T18:30:00.933Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fj2pxqmq-miele-guard-l1-allfloor-bagged-canister-vacuum-for-hard-floo",
+      "asin": "B0FJ2PXQMQ",
+      "title": "\udecd️Miele Guard L1 AllFloor Bagged Canister Vacuum for Hard Floors & Low-Pile Carpet",
+      "url": "https://www.amazon.com/dp/B0FJ2PXQMQ/ref=cmswrasglapiglidl_WPH02Q34TZN6VZCY2T1V?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-27T16:20:19.925Z",
+      "archivedAt": "2026-12-07T19:10:01.058Z",
       "status": "archived"
     }
   ]
