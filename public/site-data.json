@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:40:01.975Z",
+  "generatedAt": "2026-12-07T14:50:01.772Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -223,6 +223,26 @@
       "ts": "2026-12-07T09:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07PR9NM54-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0g7mdc37s-anne-klein-women-s-mule-pump-cassia-black-micro-suede-8-5",
+      "asin": "B0G7MDC37S",
+      "title": "\udecd️Anne Klein Women's Mule Pump Cassia, Black Micro Suede, 8.5",
+      "url": "https://www.amazon.com/dp/B0G7MDC37S?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-07T14:40:38.207Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61lisBKY-xL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -525,11 +545,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/91fH8w5boBL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8067,22 +8083,6 @@
       "ts": "2026-11-27T15:44:28.866Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51py9zS2uSL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0c5s46qc1-jlab-go-pop-true-wireless-earbuds-bluetooth-5-dual-connect-i",
-      "asin": "B0C5S46QC1",
-      "title": "\udecd️JLab Go Pop+, True Wireless Earbuds, Bluetooth 5, Dual Connect, IPX4, App Support, Confetti",
-      "url": "https://www.amazon.com/dp/B0C5S46QC1?th=1&linkCode=sl2&tag=noya0b-20&linkId=520bcd072c4f12924e009e4ba9dfe04a&language=en_US&gaOptInStatus=true",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-27T15:41:39.648Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71-QqOu2q+L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30298,6 +30298,16 @@
       "category": "Other",
       "ts": "2026-11-27T15:27:51.661Z",
       "archivedAt": "2026-12-07T14:10:02.259Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0c5s46qc1-jlab-go-pop-true-wireless-earbuds-bluetooth-5-dual-connect-i",
+      "asin": "B0C5S46QC1",
+      "title": "\udecd️JLab Go Pop+, True Wireless Earbuds, Bluetooth 5, Dual Connect, IPX4, App Support, Confetti",
+      "url": "https://www.amazon.com/dp/B0C5S46QC1?th=1&linkCode=sl2&tag=noya0b-20&linkId=520bcd072c4f12924e009e4ba9dfe04a&language=en_US&gaOptInStatus=true",
+      "category": "Electronics",
+      "ts": "2026-11-27T15:41:39.648Z",
+      "archivedAt": "2026-12-07T14:50:01.772Z",
       "status": "archived"
     }
   ]
