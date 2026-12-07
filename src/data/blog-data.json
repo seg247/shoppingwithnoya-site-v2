@@ -9,9 +9,23 @@
         "Home & Kitchen",
         "Gold Box Deal",
         "Other",
+        "Toys & Games",
         "Fashion"
       ],
       "byCategory": {
+        "Toys & Games": [
+          {
+            "asin": "B00N4OP3OW",
+            "slug": "hasbro-gaming-simon-classic-micro-series-electronic-game",
+            "title": "Hasbro Gaming Simon Classic Micro Series Electronic Game",
+            "price": "$9",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Toys & Games",
+            "imageUrl": "https://m.media-amazon.com/images/I/61rk6JB8-PL.jpg",
+            "url": "https://www.amazon.com/dp/B00N4OP3OW?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0H6N9G9JR",
@@ -56,17 +70,6 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/81XKNh-agAL.jpg",
             "url": "https://www.amazon.com/dp/B0GWDDRGVQ?tag=noya0b-20"
-          },
-          {
-            "asin": "B0B1G5M31V",
-            "slug": "instant-pot-duo-crisp-ultimate-65-qt-13-in-1-pressure-cooker",
-            "title": "Instant Pot Duo Crisp Ultimate 6.5 Qt 13-in-1 Pressure Cooker + Air Fryer",
-            "price": "$149.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/71N53mHL5-L.jpg",
-            "url": "https://www.amazon.com/dp/B0B1G5M31V?tag=noya0b-20"
           }
         ],
         "Gold Box Deal": [
@@ -132,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B00N4OP3OW",
+          "slug": "hasbro-gaming-simon-classic-micro-series-electronic-game",
+          "title": "Hasbro Gaming Simon Classic Micro Series Electronic Game",
+          "price": "$9",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Toys & Games",
+          "imageUrl": "https://m.media-amazon.com/images/I/61rk6JB8-PL.jpg",
+          "url": "https://www.amazon.com/dp/B00N4OP3OW?tag=noya0b-20"
+        },
         {
           "asin": "B0H6N9G9JR",
           "slug": "hydrojug-traveler-32oz-insulated-water-bottle-with-handle-me",
@@ -230,23 +244,12 @@
           "category": "Gold Box Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/91fH8w5boBL.jpg",
           "url": "https://www.amazon.com/dp/B0D49BPF8M?tag=noya0b-20"
-        },
-        {
-          "asin": "B0B1G5M31V",
-          "slug": "instant-pot-duo-crisp-ultimate-65-qt-13-in-1-pressure-cooker",
-          "title": "Instant Pot Duo Crisp Ultimate 6.5 Qt 13-in-1 Pressure Cooker + Air Fryer",
-          "price": "$149.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/71N53mHL5-L.jpg",
-          "url": "https://www.amazon.com/dp/B0B1G5M31V?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 7, 2026?",
-          "a": "The best deals today include \"HydroJug Traveler 32oz, Insulated Water Bottle with Handle, ...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Gold Box Deal, Other and are updated daily."
+          "a": "The best deals today include \"Hasbro Gaming Simon Classic Micro Series Electronic Game...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Gold Box Deal, Other and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -265,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-07T12:00:02.574Z",
-      "updatedAt": "2026-12-07T12:00:02.574Z"
+      "generatedAt": "2026-12-07T12:10:01.249Z",
+      "updatedAt": "2026-12-07T12:10:01.249Z"
     },
     {
       "date": "2026-12-06",
@@ -16396,5 +16399,5 @@
       "updatedAt": "2026-10-10T03:50:01.828Z"
     }
   ],
-  "generatedAt": "2026-12-07T12:00:02.580Z"
+  "generatedAt": "2026-12-07T12:10:01.257Z"
 }

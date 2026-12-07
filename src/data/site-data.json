@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:00:01.895Z",
+  "generatedAt": "2026-12-07T12:10:00.566Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -223,6 +223,26 @@
       "ts": "2026-12-07T09:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07PR9NM54-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b00n4op3ow-hasbro-gaming-simon-classic-micro-series-electronic-game",
+      "asin": "B00N4OP3OW",
+      "title": "Hasbro Gaming Simon Classic Micro Series Electronic Game",
+      "url": "https://www.amazon.com/dp/B00N4OP3OW?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Toys & Games",
+      "ts": "2026-12-07T12:01:58.127Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61rk6JB8-PL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8055,22 +8075,6 @@
       "ts": "2026-11-27T14:03:36.747Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/41lArSiD5hL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0cjt9wcrd-playstation-dualsense-wireless-controller-volcanic-red",
-      "asin": "B0CJT9WCRD",
-      "title": "PlayStation DualSense Wireless Controller - Volcanic Red",
-      "url": "https://www.amazon.com/dp/B0CJT9WCRD?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gaming",
-      "ts": "2026-11-27T09:41:02.818Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61yKb5y7U5L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30266,6 +30270,16 @@
       "category": "Electronics",
       "ts": "2026-11-27T08:41:21.741Z",
       "archivedAt": "2026-12-07T11:30:02.073Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0cjt9wcrd-playstation-dualsense-wireless-controller-volcanic-red",
+      "asin": "B0CJT9WCRD",
+      "title": "PlayStation DualSense Wireless Controller - Volcanic Red",
+      "url": "https://www.amazon.com/dp/B0CJT9WCRD?tag=noya0b-20",
+      "category": "Gaming",
+      "ts": "2026-11-27T09:41:02.818Z",
+      "archivedAt": "2026-12-07T12:10:00.566Z",
       "status": "archived"
     }
   ]
