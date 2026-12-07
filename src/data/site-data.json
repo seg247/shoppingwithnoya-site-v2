@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T12:20:01.968Z",
+  "generatedAt": "2026-12-07T12:30:01.520Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -223,6 +223,26 @@
       "ts": "2026-12-07T09:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07PR9NM54-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0h92d15zc-hydrojug-ease2o-24oz-insulated-water-bottle-straw-chug-lid-p",
+      "asin": "B0H92D15ZC",
+      "title": "HydroJug Ease2o 24oz Insulated Water Bottle, Straw & Chug Lid, Petal | Pressure-vented lid, leak-resistant, stainless steel, vacuum insulated, water-level window, cup holder friendly, BPA-free: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0H92D15ZC?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-07T12:20:44.849Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51S3eU3qSAL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -485,11 +505,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/41C3jNdWrPL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8059,22 +8075,6 @@
       "ts": "2026-11-27T15:05:28.655Z",
       "type": "deal",
       "imageUrl": "https://cdn.shopify.com/s/files/1/0283/0185/2747/files/variant_images-size-Medium-5056446644587-5.jpg?v=1763415847",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0bs1prc4l-sony-wh-ch520-wireless-on-ear-bluetooth-headphones-with-micr",
-      "asin": "B0BS1PRC4L",
-      "title": "Sony WH-CH520 Wireless On-Ear Bluetooth Headphones with Microphone, Black | Comfortable Lightweight Design, Up to 50 Hrs Battery with Quick Charging, Multipoint Connection, Clear Calls, Swivel design",
-      "url": "https://www.amazon.com/dp/B0BS1PRC4L?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-27T14:03:36.747Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/41lArSiD5hL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30280,6 +30280,16 @@
       "category": "Gaming",
       "ts": "2026-11-27T09:41:02.818Z",
       "archivedAt": "2026-12-07T12:10:00.566Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0bs1prc4l-sony-wh-ch520-wireless-on-ear-bluetooth-headphones-with-micr",
+      "asin": "B0BS1PRC4L",
+      "title": "Sony WH-CH520 Wireless On-Ear Bluetooth Headphones with Microphone, Black | Comfortable Lightweight Design, Up to 50 Hrs Battery with Quick Charging, Multipoint Connection, Clear Calls, Swivel design",
+      "url": "https://www.amazon.com/dp/B0BS1PRC4L?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-27T14:03:36.747Z",
+      "archivedAt": "2026-12-07T12:30:01.520Z",
       "status": "archived"
     }
   ]
