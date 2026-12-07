@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T11:00:01.796Z",
+  "generatedAt": "2026-12-07T11:10:01.571Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -223,6 +223,26 @@
       "ts": "2026-12-07T09:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07PR9NM54-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0flx89x4p-anrabess-women-long-sleeve-shirts-ribbed-fitted-tops-bright-",
+      "asin": "B0FLX89X4P",
+      "title": "ANRABESS Women Long Sleeve Shirts Ribbed Fitted Tops,Bright Red,XS | Slim Basic Tee,2026 Fall Outfits,Lightweight Knit T-Shirt,Soft Underscrub,Winter Layer Clothing,Casual Work & Everyday Wear at Amazon Women’s Clothing store",
+      "url": "https://www.amazon.com/dp/B0FLX89X4P?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Gold Box Deal",
+      "ts": "2026-12-07T11:00:55.247Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71uTisrrzDL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8051,22 +8071,6 @@
       "ts": "2026-11-27T08:41:21.741Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71ifUBhRSCL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dhy8dc6r-playstation-dualsense-wireless-controller-chroma-teal",
-      "asin": "B0DHY8DC6R",
-      "title": "PlayStation DualSense™ Wireless Controller – Chroma Teal",
-      "url": "https://www.amazon.com/dp/B0DHY8DC6R?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gaming",
-      "ts": "2026-11-27T08:02:01.228Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61ro2W333+L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30242,6 +30246,16 @@
       "category": "Gaming",
       "ts": "2026-11-27T07:01:19.011Z",
       "archivedAt": "2026-12-07T10:50:02.118Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dhy8dc6r-playstation-dualsense-wireless-controller-chroma-teal",
+      "asin": "B0DHY8DC6R",
+      "title": "PlayStation DualSense™ Wireless Controller – Chroma Teal",
+      "url": "https://www.amazon.com/dp/B0DHY8DC6R?tag=noya0b-20",
+      "category": "Gaming",
+      "ts": "2026-11-27T08:02:01.228Z",
+      "archivedAt": "2026-12-07T11:10:01.571Z",
       "status": "archived"
     }
   ]
