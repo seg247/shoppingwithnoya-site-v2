@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T09:00:01.683Z",
+  "generatedAt": "2026-12-07T09:10:01.826Z",
   "total": 500,
   "activeTotal": 499,
   "posts": [
@@ -188,6 +188,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0h15xt7tc-columbia-women-s-benton-springs-full-zip-fleece-jacket-fleec",
+      "asin": "B0H15XT7TC",
+      "title": "Columbia Women's Benton Springs Full Zip Fleece Jacket | Fleece Jacket, Lightweight, Slim Silhouette, Extended Fit Available at Amazon Women's Coats Shop",
+      "url": "https://www.amazon.com/dp/B0H15XT7TC?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-07T09:00:46.543Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81ECfMpo-iL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8038,22 +8058,6 @@
       "promoCode": null,
       "badge": null,
       "feedStatus": "expired"
-    },
-    {
-      "slug": "b0ff5jj3cp-samsung-galaxy-tab-s10-lite-6gb-ram-128gb-2tb-expand-10-9-lc",
-      "asin": "B0FF5JJ3CP",
-      "title": "Samsung Galaxy Tab S10 Lite, 6GB RAM, 128GB, 2TB Expand, 10.9” LCD, Gray | Long Battery Life, S Pen for Note-Taking, Exynos 1380, Circle to Search, AI Tools",
-      "url": "https://www.amazon.com/dp/B0FF5JJ3CP?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-27T02:21:49.766Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61jwusQUP2L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
     }
   ],
   "archivedPosts": [
@@ -30175,6 +30179,16 @@
       "category": "Beauty",
       "ts": "2026-11-27T01:41:26.978Z",
       "archivedAt": "2026-12-07T08:30:01.457Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0ff5jj3cp-samsung-galaxy-tab-s10-lite-6gb-ram-128gb-2tb-expand-10-9-lc",
+      "asin": "B0FF5JJ3CP",
+      "title": "Samsung Galaxy Tab S10 Lite, 6GB RAM, 128GB, 2TB Expand, 10.9” LCD, Gray | Long Battery Life, S Pen for Note-Taking, Exynos 1380, Circle to Search, AI Tools",
+      "url": "https://www.amazon.com/dp/B0FF5JJ3CP?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-27T02:21:49.766Z",
+      "archivedAt": "2026-12-07T09:10:01.826Z",
       "status": "archived"
     }
   ]
