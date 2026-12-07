@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:20:02.082Z",
+  "generatedAt": "2026-12-07T15:30:01.765Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -219,6 +219,26 @@
       "ts": "2026-12-07T09:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07PR9NM54-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dmtvf8yv-cetaphil-acne-patches-salicylic-acid-cica-sensitive-skin-car",
+      "asin": "B0DMTVF8YV",
+      "title": "\udecd️Cetaphil Acne Patches Salicylic Acid & CICA, Sensitive Skin Care, 24ct | Hydrocolloid Pimple Patches, Salicylic Acid +",
+      "url": "https://www.amazon.com/dp/B0DMTVF8YV?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-07T15:20:20.048Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61jCh7ehzCL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8063,22 +8083,6 @@
       "ts": "2026-11-27T15:49:36.659Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71GKWd1QnzL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b00c5ahtac-nexxus-color-assure-vibrancy-shampoo-conditioner-set-33-8-oz",
-      "asin": "B00C5AHTAC",
-      "title": "\udecd️Nexxus Color Assure Vibrancy Shampoo & Conditioner Set 33.8 oz 2 ct | For frizz-prone hair, Helps hydrate & moisturize",
-      "url": "https://www.amazon.com/dp/B00C5AHTAC?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-27T15:47:38.534Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81CtJ0Uc1mL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30314,6 +30318,16 @@
       "category": "Electronics",
       "ts": "2026-11-27T15:44:28.866Z",
       "archivedAt": "2026-12-07T15:10:02.417Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b00c5ahtac-nexxus-color-assure-vibrancy-shampoo-conditioner-set-33-8-oz",
+      "asin": "B00C5AHTAC",
+      "title": "\udecd️Nexxus Color Assure Vibrancy Shampoo & Conditioner Set 33.8 oz 2 ct | For frizz-prone hair, Helps hydrate & moisturize",
+      "url": "https://www.amazon.com/dp/B00C5AHTAC?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-27T15:47:38.534Z",
+      "archivedAt": "2026-12-07T15:30:01.765Z",
       "status": "archived"
     }
   ]
