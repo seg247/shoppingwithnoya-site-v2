@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:20:02.290Z",
+  "generatedAt": "2026-12-07T18:30:00.933Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -222,6 +222,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dwcpf9q6-indoor-outdoor-heathered-knit-brady-clog-slippers-with-memor",
+      "asin": "B0DWCPF9Q6",
+      "title": "\udecd️Indoor/Outdoor Heathered Knit Brady Clog Slippers with Memory Foam Comfort and Heel Support",
+      "url": "https://www.amazon.com/dp/B0DWCPF9Q6?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-07T18:20:51.504Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71+2LaRJ5CL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -457,11 +477,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51S3eU3qSAL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8047,22 +8063,6 @@
       "ts": "2026-11-27T16:20:19.925Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61fgIhfXrSL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0hdwx4j41-pok-mon-tcg-deck-crafter-s-collection-2026",
-      "asin": "B0HDWX4J41",
-      "title": "\udecd️Pokémon TCG: Deck Crafter’s Collection (2026)",
-      "url": "https://www.amazon.com/dp/B0HDWX4J41?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gaming",
-      "ts": "2026-11-27T16:18:14.074Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81vPiJ6dwhL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30328,6 +30328,16 @@
       "category": "Electronics",
       "ts": "2026-11-27T15:57:02.253Z",
       "archivedAt": "2026-12-07T18:10:01.497Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0hdwx4j41-pok-mon-tcg-deck-crafter-s-collection-2026",
+      "asin": "B0HDWX4J41",
+      "title": "\udecd️Pokémon TCG: Deck Crafter’s Collection (2026)",
+      "url": "https://www.amazon.com/dp/B0HDWX4J41?tag=noya0b-20",
+      "category": "Gaming",
+      "ts": "2026-11-27T16:18:14.074Z",
+      "archivedAt": "2026-12-07T18:30:00.933Z",
       "status": "archived"
     }
   ]
