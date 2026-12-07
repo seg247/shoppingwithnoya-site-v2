@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T19:20:02.361Z",
+  "generatedAt": "2026-12-07T19:30:02.336Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -222,6 +222,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cdlqp396-berkshire-blanket-peanuts-velvetloft-cute-character-snoopy-p",
+      "asin": "B0CDLQP396",
+      "title": "\udecd️Berkshire Blanket Peanuts® VelvetLoft® Cute Character Snoopy Plush Oversized Throw Blanket, Snoopy Keep it Clean Keep ",
+      "url": "https://www.amazon.com/dp/B0CDLQP396?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-07T19:21:00.914Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71kE9MxTkiL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -457,11 +477,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/817TKtr-x5L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8047,22 +8063,6 @@
       "ts": "2026-11-27T17:25:46.661Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71pJG761-UL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0flyd7g7d-meta-ray-ban-gen-2-wayfarer-large-smart-ai-glasses-black-cle",
-      "asin": "B0FLYD7G7D",
-      "title": "\udecd️Meta Ray-Ban (Gen 2) Wayfarer Large Smart AI Glasses, Black, Clear Lenses | Classic, 12MP Camera, 3K UHD Video, 5-Mic ",
-      "url": "https://www.amazon.com/dp/B0FLYD7G7D/ref=cmswrasglapiglidl_9JQBZBJKB0V66SCD8V66?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-27T17:22:25.991Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51YGHoZOjfL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30348,6 +30348,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-27T16:20:19.925Z",
       "archivedAt": "2026-12-07T19:10:01.058Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0flyd7g7d-meta-ray-ban-gen-2-wayfarer-large-smart-ai-glasses-black-cle",
+      "asin": "B0FLYD7G7D",
+      "title": "\udecd️Meta Ray-Ban (Gen 2) Wayfarer Large Smart AI Glasses, Black, Clear Lenses | Classic, 12MP Camera, 3K UHD Video, 5-Mic ",
+      "url": "https://www.amazon.com/dp/B0FLYD7G7D/ref=cmswrasglapiglidl_9JQBZBJKB0V66SCD8V66?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-27T17:22:25.991Z",
+      "archivedAt": "2026-12-07T19:30:02.336Z",
       "status": "archived"
     }
   ]
