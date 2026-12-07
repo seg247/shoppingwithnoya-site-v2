@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T21:20:02.310Z",
+  "generatedAt": "2026-12-07T21:30:02.630Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -222,6 +222,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0g57xwcgk-honeyguardian-cat-window-prech-metal-support-from-below-with",
+      "asin": "B0G57XWCGK",
+      "title": "\udecd️HoneyGuardian Cat Window Prech,Metal Support from Below with 4 Suction Cups, pet Bed, cat Window Hammock for Large Cat",
+      "url": "https://www.amazon.com/dp/B0G57XWCGK?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-07T21:20:23.833Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/8157EEUCBbL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -457,11 +477,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61jCh7ehzCL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8047,22 +8063,6 @@
       "ts": "2026-11-27T20:40:58.793Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71BvCt6eAFL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fy6x2xxy-playstation-dualsense-wireless-controller-for-ps5-pc-mac-mob",
-      "asin": "B0FY6X2XXY",
-      "title": "PlayStation DualSense™ Wireless Controller - for PS5, PC, MAC & Mobile",
-      "url": "https://www.amazon.com/dp/B0FY6X2XXY?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gaming",
-      "ts": "2026-11-27T20:20:53.925Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51zRVFcqMLL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30388,6 +30388,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-27T19:51:05.428Z",
       "archivedAt": "2026-12-07T21:10:01.189Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fy6x2xxy-playstation-dualsense-wireless-controller-for-ps5-pc-mac-mob",
+      "asin": "B0FY6X2XXY",
+      "title": "PlayStation DualSense™ Wireless Controller - for PS5, PC, MAC & Mobile",
+      "url": "https://www.amazon.com/dp/B0FY6X2XXY?tag=noya0b-20",
+      "category": "Gaming",
+      "ts": "2026-11-27T20:20:53.925Z",
+      "archivedAt": "2026-12-07T21:30:02.630Z",
       "status": "archived"
     }
   ]
