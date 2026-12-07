@@ -13,6 +13,41 @@
         "Other"
       ],
       "byCategory": {
+        "Fashion": [
+          {
+            "asin": "B0F8S4R8NJ",
+            "slug": "nike-calm-20-mens-slides-linenlinen-linen-8-sport-sandals-sl",
+            "title": "Nike Calm 2.0 Men's Slides, Linen/Linen-Linen, 8 | Sport Sandals & Slides",
+            "price": "$41.25",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/61nVGTKcovL.jpg",
+            "url": "https://www.amazon.com/dp/B0F8S4R8NJ?tag=noya0b-20"
+          },
+          {
+            "asin": "B07NYR18X4",
+            "slug": "bedsure-7-piece-queen-bedding-comforter-set-sheet-set-grey-b",
+            "title": "Bedsure 7-Piece Queen Bedding Comforter Set & Sheet Set, Grey Bed in a Bag",
+            "price": "$35.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/817TKtr-x5L.jpg",
+            "url": "https://www.amazon.com/dp/B07NYR18X4?tag=noya0b-20"
+          },
+          {
+            "asin": "B0C2C41T67",
+            "slug": "chicarousal-crossbody-purses-and-handbags-for-women-pu-leath",
+            "title": "CHICAROUSAL Crossbody Purses and Handbags for Women PU Leather Tote Top Handle Satchel Shoulder Bags (Black) : Clothing, Shoes & Jewelry",
+            "price": "$29.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/81fN7XLc8QL.jpg",
+            "url": "https://www.amazon.com/dp/B0C2C41T67?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0D9R2PTP8",
@@ -57,41 +92,6 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/51QmyJhVMsL.jpg",
             "url": "https://www.amazon.com/dp/B0HL2JFZHF?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CX83ZCMJ",
-            "slug": "smart-cutting-board-and-knife-setself-cleaning-cutting-board",
-            "title": "Smart Cutting Board and Knife Set,Self Cleaning Cutting Board and Knife Set with 4 Stainless Steel Knives,3 Color Coded Cutting Boards,10 Pairs of Chopsticks and 1 Pair of Scissors",
-            "price": "$78.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/61MukvlWbPL.jpg",
-            "url": "https://www.amazon.com/dp/B0CX83ZCMJ?tag=noya0b-20"
-          }
-        ],
-        "Fashion": [
-          {
-            "asin": "B07NYR18X4",
-            "slug": "bedsure-7-piece-queen-bedding-comforter-set-sheet-set-grey-b",
-            "title": "Bedsure 7-Piece Queen Bedding Comforter Set & Sheet Set, Grey Bed in a Bag",
-            "price": "$35.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/817TKtr-x5L.jpg",
-            "url": "https://www.amazon.com/dp/B07NYR18X4?tag=noya0b-20"
-          },
-          {
-            "asin": "B0C2C41T67",
-            "slug": "chicarousal-crossbody-purses-and-handbags-for-women-pu-leath",
-            "title": "CHICAROUSAL Crossbody Purses and Handbags for Women PU Leather Tote Top Handle Satchel Shoulder Bags (Black) : Clothing, Shoes & Jewelry",
-            "price": "$29.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/81fN7XLc8QL.jpg",
-            "url": "https://www.amazon.com/dp/B0C2C41T67?tag=noya0b-20"
           }
         ],
         "Toys & Games": [
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0F8S4R8NJ",
+          "slug": "nike-calm-20-mens-slides-linenlinen-linen-8-sport-sandals-sl",
+          "title": "Nike Calm 2.0 Men's Slides, Linen/Linen-Linen, 8 | Sport Sandals & Slides",
+          "price": "$41.25",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/61nVGTKcovL.jpg",
+          "url": "https://www.amazon.com/dp/B0F8S4R8NJ?tag=noya0b-20"
+        },
         {
           "asin": "B0D9R2PTP8",
           "slug": "hydrojug-traveler-32oz-insulated-water-bottle-with-handle-sa",
@@ -233,23 +244,12 @@
           "category": "Other",
           "imageUrl": "https://m.media-amazon.com/images/I/71qisew6G2L.jpg",
           "url": "https://www.amazon.com/dp/B0DGG2ZPPY?tag=noya0b-20"
-        },
-        {
-          "asin": "B0CX83ZCMJ",
-          "slug": "smart-cutting-board-and-knife-setself-cleaning-cutting-board",
-          "title": "Smart Cutting Board and Knife Set,Self Cleaning Cutting Board and Knife Set with 4 Stainless Steel Knives,3 Color Coded Cutting Boards,10 Pairs of Chopsticks and 1 Pair of Scissors",
-          "price": "$78.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/61MukvlWbPL.jpg",
-          "url": "https://www.amazon.com/dp/B0CX83ZCMJ?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 7, 2026?",
-          "a": "The best deals today include \"HydroJug Traveler 32oz, Insulated Water Bottle with Handle, ...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Fashion, Toys & Games and are updated daily."
+          "a": "The best deals today include \"Nike Calm 2.0 Men's Slides, Linen/Linen-Linen, 8 | Sport San...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Fashion, Toys & Games and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-07T14:00:02.521Z",
-      "updatedAt": "2026-12-07T14:00:02.521Z"
+      "generatedAt": "2026-12-07T14:10:03.204Z",
+      "updatedAt": "2026-12-07T14:10:03.204Z"
     },
     {
       "date": "2026-12-06",
@@ -16399,5 +16399,5 @@
       "updatedAt": "2026-10-10T03:50:01.828Z"
     }
   ],
-  "generatedAt": "2026-12-07T14:00:02.530Z"
+  "generatedAt": "2026-12-07T14:10:03.211Z"
 }

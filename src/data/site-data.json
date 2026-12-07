@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T14:00:01.685Z",
+  "generatedAt": "2026-12-07T14:10:02.259Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -223,6 +223,26 @@
       "ts": "2026-12-07T09:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07PR9NM54-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0f8s4r8nj-nike-calm-2-0-men-s-slides-linen-linen-linen-8-sport-sandals",
+      "asin": "B0F8S4R8NJ",
+      "title": "Nike Calm 2.0 Men's Slides, Linen/Linen-Linen, 8 | Sport Sandals & Slides",
+      "url": "https://www.amazon.com/dp/B0F8S4R8NJ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-07T14:00:53.703Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61nVGTKcovL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8067,22 +8087,6 @@
       "ts": "2026-11-27T15:41:39.648Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71-QqOu2q+L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b07yl5dxfc-calvin-klein-men-s-cotton-stretch-5-pack-boxer-brief-5-black",
-      "asin": "B07YL5DXFC",
-      "title": "\udecd️Calvin Klein Men's Cotton Stretch 5-Pack Boxer Brief, 5 Black, Medium",
-      "url": "https://www.amazon.com/dp/B07YL5DXFC/ref=cmswrasglapaglidl_C195RD6TW8JWZSGQ1V0S?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-11-27T15:27:51.661Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/717wRJhgVZL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30288,6 +30292,16 @@
       "category": "Electronics",
       "ts": "2026-11-27T14:03:36.747Z",
       "archivedAt": "2026-12-07T12:30:01.520Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b07yl5dxfc-calvin-klein-men-s-cotton-stretch-5-pack-boxer-brief-5-black",
+      "asin": "B07YL5DXFC",
+      "title": "\udecd️Calvin Klein Men's Cotton Stretch 5-Pack Boxer Brief, 5 Black, Medium",
+      "url": "https://www.amazon.com/dp/B07YL5DXFC/ref=cmswrasglapaglidl_C195RD6TW8JWZSGQ1V0S?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-11-27T15:27:51.661Z",
+      "archivedAt": "2026-12-07T14:10:02.259Z",
       "status": "archived"
     }
   ]
