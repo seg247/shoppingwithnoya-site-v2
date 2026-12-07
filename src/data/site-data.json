@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T18:00:00.774Z",
+  "generatedAt": "2026-12-07T18:10:01.497Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -222,6 +222,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fdh2cb79-mattel-disney-and-pixar-toy-story-5-woody-action-figure-7-in",
+      "asin": "B0FDH2CB79",
+      "title": "\udecd️​Mattel Disney and Pixar Toy Story 5 Woody Action Figure | 7-inch Playscale, 1 Key Character, 8+ Posable Joints, Movie",
+      "url": "https://www.amazon.com/dp/B0FDH2CB79?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Toys & Kids",
+      "ts": "2026-12-07T18:00:21.170Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81is3IWsGvL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -457,11 +477,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61rk6JB8-PL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8047,22 +8063,6 @@
       "ts": "2026-11-27T16:18:14.074Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81vPiJ6dwhL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0hjtsc96m-hp-omnistudio-24-fhd-all-in-one-desktop-intel-quad-core-proc",
-      "asin": "B0HJTSC96M",
-      "title": "\udecd️HP OmniStudio 24\" FHD All-in-One Desktop, Intel Quad-Core Processor, 8GB DDR5 RAM, 128GB SSD, Wi-Fi 6, Windows 11, Key",
-      "url": "https://www.amazon.com/dp/B0HJTSC96M?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-27T15:57:02.253Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61XN9locmNL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30318,6 +30318,16 @@
       "category": "Other",
       "ts": "2026-11-27T15:49:36.659Z",
       "archivedAt": "2026-12-07T16:10:01.086Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0hjtsc96m-hp-omnistudio-24-fhd-all-in-one-desktop-intel-quad-core-proc",
+      "asin": "B0HJTSC96M",
+      "title": "\udecd️HP OmniStudio 24\" FHD All-in-One Desktop, Intel Quad-Core Processor, 8GB DDR5 RAM, 128GB SSD, Wi-Fi 6, Windows 11, Key",
+      "url": "https://www.amazon.com/dp/B0HJTSC96M?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-27T15:57:02.253Z",
+      "archivedAt": "2026-12-07T18:10:01.497Z",
       "status": "archived"
     }
   ]
