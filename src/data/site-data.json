@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T15:00:01.367Z",
+  "generatedAt": "2026-12-07T15:10:02.417Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -223,6 +223,26 @@
       "ts": "2026-12-07T09:36:00.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B07PR9NM54-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dmn2j5s8-youngever-8-pack-22-ounce-plastic-beer-glasses-unbreakable-b",
+      "asin": "B0DMN2J5S8",
+      "title": "\udecd️Youngever 8 Pack 22 Ounce Plastic Beer Glasses, Unbreakable Beer Mug, Plastic Drinking Glasses, Reusable Plastic Beer ",
+      "url": "https://www.amazon.com/dp/B0DMN2J5S8?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-07T15:00:26.605Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71TlPvB9R9L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -525,11 +545,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81ECfMpo-iL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8067,22 +8083,6 @@
       "ts": "2026-11-27T15:47:38.534Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81CtJ0Uc1mL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0h9blmgyf-beats-studio-pro-bluetooth-noise-cancelling-headphones-with-",
-      "asin": "B0H9BLMGYF",
-      "title": "Beats Studio Pro Bluetooth Noise Cancelling Headphones with Apple 20W USB-C Power Adapter - Amazon Exclusive Khaki",
-      "url": "https://www.amazon.com/dp/B0H9BLMGYF?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-27T15:44:28.866Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51py9zS2uSL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30308,6 +30308,16 @@
       "category": "Electronics",
       "ts": "2026-11-27T15:41:39.648Z",
       "archivedAt": "2026-12-07T14:50:01.772Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0h9blmgyf-beats-studio-pro-bluetooth-noise-cancelling-headphones-with-",
+      "asin": "B0H9BLMGYF",
+      "title": "Beats Studio Pro Bluetooth Noise Cancelling Headphones with Apple 20W USB-C Power Adapter - Amazon Exclusive Khaki",
+      "url": "https://www.amazon.com/dp/B0H9BLMGYF?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-27T15:44:28.866Z",
+      "archivedAt": "2026-12-07T15:10:02.417Z",
       "status": "archived"
     }
   ]
