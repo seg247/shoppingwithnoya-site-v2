@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-07T19:40:02.527Z",
+  "generatedAt": "2026-12-07T19:50:01.235Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -222,6 +222,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cnx6dczv-baby-bouncer-chair-comfortable-support-for-your-little-one-s",
+      "asin": "B0CNX6DCZV",
+      "title": "Baby Bouncer Chair - Comfortable Support for Your Little One's Blissful Moments (Normal, Black)",
+      "url": "https://www.amazon.com/dp/B0CNX6DCZV?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Garden & Outdoor",
+      "ts": "2026-12-07T19:41:08.116Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61ZH0PYWlVL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -457,11 +477,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51YeZ8hdIQL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8047,22 +8063,6 @@
       "ts": "2026-11-27T19:26:50.299Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/710yeUO8SZL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fqdm23s4-bestoffice-ergonomic-office-chair-mid-back-swivel-desk-chair",
-      "asin": "B0FQDM23S4",
-      "title": "\udecd️BestOffice Ergonomic Office Chair | Mid-Back Swivel Desk Chair | Dark Black | with Lumbar Support, Adjustable Height &",
-      "url": "https://www.amazon.com/dp/B0FQDM23S4/ref=cmswrasglapiglidl_25VGDGY7HMH8MB4TZYK3?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-27T17:25:46.661Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71pJG761-UL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -21381,16 +21381,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0cnx6dczv-baby-bouncer-chair-comfortable-support-for-your-little-one-s",
-      "asin": "B0CNX6DCZV",
-      "title": "Baby Bouncer Chair - Comfortable Support for Your Little One's Blissful Moments (Normal, Black)",
-      "url": "https://www.amazon.com/dp/B0CNX6DCZV?tag=noya0b-20",
-      "category": "Garden & Outdoor",
-      "ts": "2026-10-28T15:00:42.649Z",
-      "archivedAt": "2026-11-10T15:50:01.663Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0glpfsk4d-electric-scooter-350w-500w-motor-21-28-40-miles-long-range-1",
       "asin": "B0GLPFSK4D",
       "title": "Electric Scooter, 350W/500W Motor, 21/28/40 Miles Long Range, 19 MPH Max Speed, 8.5\" Solid Tire, Lightweight EScooter wi",
@@ -30358,6 +30348,16 @@
       "category": "Electronics",
       "ts": "2026-11-27T17:22:25.991Z",
       "archivedAt": "2026-12-07T19:30:02.336Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fqdm23s4-bestoffice-ergonomic-office-chair-mid-back-swivel-desk-chair",
+      "asin": "B0FQDM23S4",
+      "title": "\udecd️BestOffice Ergonomic Office Chair | Mid-Back Swivel Desk Chair | Dark Black | with Lumbar Support, Adjustable Height &",
+      "url": "https://www.amazon.com/dp/B0FQDM23S4/ref=cmswrasglapiglidl_25VGDGY7HMH8MB4TZYK3?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-27T17:25:46.661Z",
+      "archivedAt": "2026-12-07T19:50:01.235Z",
       "status": "archived"
     }
   ]
