@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:00:01.910Z",
+  "generatedAt": "2026-12-08T21:10:01.835Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -236,6 +236,26 @@
       "ts": "2026-12-08T16:45:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B005FQ28SQ-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dvd67f76-nespresso-vertuo-pop-coffee-and-espresso-machine-by-de-longh",
+      "asin": "B0DVD67F76",
+      "title": "Nespresso Vertuo Pop+ Coffee and Espresso Machine by De'Longhi, Black | Black coffee machine with compact design, 25 fl. oz. side tank, 30 second heat-up and one touch brewing: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DVD67F76?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-08T21:01:22.671Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51VFGnvK+dL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -518,11 +538,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51ivKQFsFmL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8060,22 +8076,6 @@
       "ts": "2026-11-28T19:40:25.686Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71-dEyY8YxL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0h9rbcnw2-first-ride-on-wagon-stroller-for-2-kids-all-terrain-stroller",
-      "asin": "B0H9RBCNW2",
-      "title": "\udecd️First Ride On Wagon Stroller for 2 Kids, All-Terrain Stroller Wagon Foldable with Parent Organizer, Removable Canopy, ",
-      "url": "https://www.amazon.com/dp/B0H9RBCNW2/ref=cmswrasglapiglidl_DS3AKC6MJYQH5W5XB9JZ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-28T19:20:15.349Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81c+Pv6aDZL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30731,6 +30731,16 @@
       "category": "Fashion",
       "ts": "2026-11-28T19:00:50.610Z",
       "archivedAt": "2026-12-08T20:50:01.813Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0h9rbcnw2-first-ride-on-wagon-stroller-for-2-kids-all-terrain-stroller",
+      "asin": "B0H9RBCNW2",
+      "title": "\udecd️First Ride On Wagon Stroller for 2 Kids, All-Terrain Stroller Wagon Foldable with Parent Organizer, Removable Canopy, ",
+      "url": "https://www.amazon.com/dp/B0H9RBCNW2/ref=cmswrasglapiglidl_DS3AKC6MJYQH5W5XB9JZ?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-28T19:20:15.349Z",
+      "archivedAt": "2026-12-08T21:10:01.835Z",
       "status": "archived"
     }
   ]
