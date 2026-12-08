@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:20:02.159Z",
+  "generatedAt": "2026-12-08T17:30:00.805Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -236,6 +236,26 @@
       "ts": "2026-12-08T16:45:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B005FQ28SQ-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b08crjym55-cozylux-queen-comforter-set-88-x88-dark-grey-7-piece-bed-in-",
+      "asin": "B08CRJYM55",
+      "title": "CozyLux Queen Comforter Set 88\"x88\" Dark Grey - 7 Piece Bed in a Bag | Fits Mattresses up to 14in, Sheets & Shams Included, OEKO-TEX Certified, 240GSM All-Season Fill, Couples & Guest Rooms : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B08CRJYM55?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-08T17:20:34.314Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81h5lBDrl2L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -538,11 +558,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/8169HkOvaeL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8064,22 +8080,6 @@
       "ts": "2026-11-28T17:00:47.502Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71MYHWI1P4L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0f3dr5ywf-yankee-candle-sugared-cinnamon-apple-scented-candle-22oz-lar",
-      "asin": "B0F3DR5YWF",
-      "title": "Yankee Candle Sugared Cinnamon Apple Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Giftable : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0F3DR5YWF?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-28T16:20:48.359Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71bef2-4l4L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30665,6 +30665,16 @@
       "category": "Fashion",
       "ts": "2026-11-28T16:00:22.690Z",
       "archivedAt": "2026-12-08T17:10:01.845Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0f3dr5ywf-yankee-candle-sugared-cinnamon-apple-scented-candle-22oz-lar",
+      "asin": "B0F3DR5YWF",
+      "title": "Yankee Candle Sugared Cinnamon Apple Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Giftable : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0F3DR5YWF?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-28T16:20:48.359Z",
+      "archivedAt": "2026-12-08T17:30:00.805Z",
       "status": "archived"
     }
   ]
