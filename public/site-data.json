@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T09:40:01.309Z",
+  "generatedAt": "2026-12-08T09:50:01.691Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -222,6 +222,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b08pq2kwhs-instant-pot-pro-6-qt-10-in-1-electric-pressure-cooker-black",
+      "asin": "B08PQ2KWHS",
+      "title": "Instant Pot Pro 6 Qt 10-in-1 Electric Pressure Cooker, Black",
+      "url": "https://www.amazon.com/dp/B08PQ2KWHS?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-08T09:40:56.772Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71crmdgrhpL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -477,11 +497,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/41N614XQR7L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8051,22 +8067,6 @@
       "ts": "2026-11-28T09:00:50.002Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61A3bYEXAWL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0grj6cxq1-heydude-men-s-wally-funk-craft-mesh-slip-on-loafer-tan-brown",
-      "asin": "B0GRJ6CXQ1",
-      "title": "HEYDUDE Men's Wally Funk Craft Mesh Slip On Loafer, Tan/Brown Size 7 | Breathable Cotton Upper, Elastic Laces, Rounded Toe, Flex And Fold Outsole, Memory Foam Insole, Odor Guard, Machine Washable | Loafers & Slip-Ons",
-      "url": "https://www.amazon.com/dp/B0GRJ6CXQ1?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Toys & Kids",
-      "ts": "2026-11-28T08:40:48.870Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71dDKDVi3HL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30512,6 +30512,16 @@
       "category": "Other",
       "ts": "2026-11-28T07:00:58.484Z",
       "archivedAt": "2026-12-08T09:30:02.147Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0grj6cxq1-heydude-men-s-wally-funk-craft-mesh-slip-on-loafer-tan-brown",
+      "asin": "B0GRJ6CXQ1",
+      "title": "HEYDUDE Men's Wally Funk Craft Mesh Slip On Loafer, Tan/Brown Size 7 | Breathable Cotton Upper, Elastic Laces, Rounded Toe, Flex And Fold Outsole, Memory Foam Insole, Odor Guard, Machine Washable | Loafers & Slip-Ons",
+      "url": "https://www.amazon.com/dp/B0GRJ6CXQ1?tag=noya0b-20",
+      "category": "Toys & Kids",
+      "ts": "2026-11-28T08:40:48.870Z",
+      "archivedAt": "2026-12-08T09:50:01.691Z",
       "status": "archived"
     }
   ]
