@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T07:40:00.721Z",
+  "generatedAt": "2026-12-08T07:50:00.876Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -222,6 +222,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b00365dabc-cerave-pm-daily-facial-moisturizer-skin-care-for-dry-skin-oi",
+      "asin": "B00365DABC",
+      "title": "CeraVe PM Daily Facial Moisturizer, Skin Care for Dry Skin, Oil-Free, 3oz",
+      "url": "https://www.amazon.com/dp/B00365DABC?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-08T07:40:42.576Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61TuwUQ-qvL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -497,11 +517,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61+3HkIcX3L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8055,22 +8071,6 @@
       "ts": "2026-11-28T06:40:48.049Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51Sn-cOmIHL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0f3dq4prv-yankee-candle-cinnamon-stick-scented-candle-22oz-large-jar-u",
-      "asin": "B0F3DQ4PRV",
-      "title": "Yankee Candle Cinnamon Stick Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Giftable : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0F3DQ4PRV?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-28T06:20:49.296Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71M0E6IyEwL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30079,16 +30079,6 @@
       "status": "archived"
     },
     {
-      "slug": "b00365dabc-cerave-pm-daily-facial-moisturizer-skin-care-for-dry-skin-oi",
-      "asin": "B00365DABC",
-      "title": "CeraVe PM Daily Facial Moisturizer, Skin Care for Dry Skin, Oil-Free, 3oz | Travel Sized Face Lotion with Hyaluronic Acid, Niacinamide & Ceramides, Face Moisturizer for Men & Women, Skin Barrier Repair : Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B00365DABC?tag=noya0b-20",
-      "category": "Beauty",
-      "ts": "2026-11-26T23:21:06.107Z",
-      "archivedAt": "2026-12-07T04:10:01.522Z",
-      "status": "archived"
-    },
-    {
       "slug": "b00004ockr-oxo-good-grips-salad-spinner-white-large-6-22-qt",
       "asin": "B00004OCKR",
       "title": "OXO Good Grips Salad Spinner — White, Large 6.22 qt",
@@ -30496,6 +30486,16 @@
       "category": "Automotive",
       "ts": "2026-11-28T05:01:08.722Z",
       "archivedAt": "2026-12-08T07:10:01.682Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0f3dq4prv-yankee-candle-cinnamon-stick-scented-candle-22oz-large-jar-u",
+      "asin": "B0F3DQ4PRV",
+      "title": "Yankee Candle Cinnamon Stick Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Giftable : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0F3DQ4PRV?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-28T06:20:49.296Z",
+      "archivedAt": "2026-12-08T07:50:00.876Z",
       "status": "archived"
     }
   ]
