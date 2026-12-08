@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:20:02.351Z",
+  "generatedAt": "2026-12-08T05:30:02.209Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -222,6 +222,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0c3gl93h8-stanley-quencher-h2-0-flow-state-tumbler-30-oz-orchid-soft-m",
+      "asin": "B0C3GL93H8",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Orchid Soft Matte",
+      "url": "https://www.amazon.com/dp/B0C3GL93H8?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-08T05:20:58.158Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51Xxoab0AKL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -517,11 +537,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/613WdvLcMSL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8059,22 +8075,6 @@
       "ts": "2026-11-28T04:41:00.079Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/613FOsLjyOL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0f8p3phqq-corelle-vitrelle-18-piece-glass-dinnerware-sets-service-for-",
-      "asin": "B0F8P3PHQQ",
-      "title": "Corelle Vitrelle 18 Piece Glass Dinnerware Sets Service for 6, Triple Layer Chip & Crack Resistant Glass Plate and Bowl Sets, Acadia: Dinnerware Sets",
-      "url": "https://www.amazon.com/dp/B0F8P3PHQQ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-28T04:20:53.806Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71Pf9OxbxpL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28483,16 +28483,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0c3gl93h8-stanley-quencher-h2-0-flow-state-tumbler-30-oz-orchid-soft-m",
-      "asin": "B0C3GL93H8",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Orchid Soft Matte | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0C3GL93H8?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-22T08:00:43.563Z",
-      "archivedAt": "2026-12-02T10:30:03.297Z",
-      "status": "archived"
-    },
-    {
       "slug": "b07bjfb3hs-suncast-300-foot-heavy-duty-5-gallon-decorative-plastic-hose",
       "asin": "B07BJFB3HS",
       "title": "Suncast 300 Foot Heavy Duty 5 Gallon Decorative Plastic Hose Pot for Expandable and Lightweight Hoses, Ideal for Garden, Patio and Backyard Use : Patio, Lawn & Garden",
@@ -30490,6 +30480,16 @@
       "category": "Gaming",
       "ts": "2026-11-28T04:00:49.208Z",
       "archivedAt": "2026-12-08T05:10:00.995Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0f8p3phqq-corelle-vitrelle-18-piece-glass-dinnerware-sets-service-for-",
+      "asin": "B0F8P3PHQQ",
+      "title": "Corelle Vitrelle 18 Piece Glass Dinnerware Sets Service for 6, Triple Layer Chip & Crack Resistant Glass Plate and Bowl Sets, Acadia: Dinnerware Sets",
+      "url": "https://www.amazon.com/dp/B0F8P3PHQQ?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-28T04:20:53.806Z",
+      "archivedAt": "2026-12-08T05:30:02.209Z",
       "status": "archived"
     }
   ]
