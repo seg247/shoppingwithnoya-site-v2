@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:40:01.682Z",
+  "generatedAt": "2026-12-08T21:50:02.129Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -236,6 +236,26 @@
       "ts": "2026-12-08T16:45:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B005FQ28SQ-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0g4q857vz-4x6-ft-abstract-washable-area-rugs-for-living-room-brown-car",
+      "asin": "B0G4Q857VZ",
+      "title": "\udecd️4x6 Ft Abstract Washable Area Rugs for Living Room Brown | carpet for bedroom, kitchen, hallway, entryway, nursery, no",
+      "url": "https://www.amazon.com/dp/B0G4Q857VZ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-08T21:40:38.744Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81lUe9u7fuL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -518,11 +538,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/514aYTw7P7L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8060,22 +8076,6 @@
       "ts": "2026-11-28T21:20:50.112Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61OehZlaL6L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0bw2flgl5-corelle-18-piece-round-dinnerware-set-service-for-6-lightwei",
-      "asin": "B0BW2FLGL5",
-      "title": "Corelle 18-Piece Round Dinnerware Set Service for 6, Lightweight Round Plates and Bowls Set, Vitrelle Triple Layer Glass, Chip and Scratch Resistant, Microwave and Dishwasher Safe, Brasserie: Dinnerware Sets",
-      "url": "https://www.amazon.com/dp/B0BW2FLGL5?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-28T20:40:51.259Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/7156wKNqfQL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30741,6 +30741,16 @@
       "category": "Toys & Kids",
       "ts": "2026-11-28T19:40:25.686Z",
       "archivedAt": "2026-12-08T21:30:02.219Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0bw2flgl5-corelle-18-piece-round-dinnerware-set-service-for-6-lightwei",
+      "asin": "B0BW2FLGL5",
+      "title": "Corelle 18-Piece Round Dinnerware Set Service for 6, Lightweight Round Plates and Bowls Set, Vitrelle Triple Layer Glass, Chip and Scratch Resistant, Microwave and Dishwasher Safe, Brasserie: Dinnerware Sets",
+      "url": "https://www.amazon.com/dp/B0BW2FLGL5?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-28T20:40:51.259Z",
+      "archivedAt": "2026-12-08T21:50:02.129Z",
       "status": "archived"
     }
   ]
