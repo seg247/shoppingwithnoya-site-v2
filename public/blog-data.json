@@ -9,11 +9,24 @@
         "Electronics",
         "Gold Box Deal",
         "Other",
+        "Home & Kitchen",
         "Pet Supplies",
-        "Tools",
-        "Grocery & Food"
+        "Tools"
       ],
       "byCategory": {
+        "Home & Kitchen": [
+          {
+            "asin": "B0000635XB",
+            "slug": "kitchenaid-ksm150pslv-artisan-series-5-quart-mixer-lavender",
+            "title": "KitchenAid KSM150PSLV Artisan Series 5-Quart Mixer, Lavender: Electric Stand Mixers: Home & Kitchen",
+            "price": "$279.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/41N614XQR7L.jpg",
+            "url": "https://www.amazon.com/dp/B0000635XB?tag=noya0b-20"
+          }
+        ],
         "Electronics": [
           {
             "asin": "B0C2D21HBX",
@@ -122,22 +135,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/81UBjtltOyL.jpg",
             "url": "https://www.amazon.com/dp/B0DGG8FV3K?tag=noya0b-20"
           }
-        ],
-        "Grocery & Food": [
-          {
-            "asin": "B0G57XWCGK",
-            "slug": "honeyguardian-cat-window-prechmetal-support-from-below-with",
-            "title": "\udecd️HoneyGuardian Cat Window Prech,Metal Support from Below with 4 Suction Cups, pet Bed, cat Window Hammock for Large Cat",
-            "price": "$24.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Grocery & Food",
-            "imageUrl": "https://m.media-amazon.com/images/I/8157EEUCBbL.jpg",
-            "url": "https://www.amazon.com/dp/B0G57XWCGK?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0000635XB",
+          "slug": "kitchenaid-ksm150pslv-artisan-series-5-quart-mixer-lavender",
+          "title": "KitchenAid KSM150PSLV Artisan Series 5-Quart Mixer, Lavender: Electric Stand Mixers: Home & Kitchen",
+          "price": "$279.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/41N614XQR7L.jpg",
+          "url": "https://www.amazon.com/dp/B0000635XB?tag=noya0b-20"
+        },
         {
           "asin": "B0C2D21HBX",
           "slug": "bluetooth-headphones-premium-active-noise-cancelling-wireles",
@@ -236,23 +247,12 @@
           "category": "Other",
           "imageUrl": "https://m.media-amazon.com/images/I/81UBjtltOyL.jpg",
           "url": "https://www.amazon.com/dp/B0DGG8FV3K?tag=noya0b-20"
-        },
-        {
-          "asin": "B0G57XWCGK",
-          "slug": "honeyguardian-cat-window-prechmetal-support-from-below-with",
-          "title": "\udecd️HoneyGuardian Cat Window Prech,Metal Support from Below with 4 Suction Cups, pet Bed, cat Window Hammock for Large Cat",
-          "price": "$24.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Grocery & Food",
-          "imageUrl": "https://m.media-amazon.com/images/I/8157EEUCBbL.jpg",
-          "url": "https://www.amazon.com/dp/B0G57XWCGK?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 7, 2026?",
-          "a": "The best deals today include \"Bluetooth Headphones, Premium Active Noise Cancelling Wirele...\" and 9 other hand-picked discounts. Deals span Electronics, Gold Box Deal, Other and are updated daily."
+          "a": "The best deals today include \"KitchenAid KSM150PSLV Artisan Series 5-Quart Mixer, Lavender...\" and 9 other hand-picked discounts. Deals span Electronics, Gold Box Deal, Other and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-08T03:40:02.897Z",
-      "updatedAt": "2026-12-08T03:40:02.897Z"
+      "generatedAt": "2026-12-08T03:50:01.725Z",
+      "updatedAt": "2026-12-08T03:50:01.725Z"
     },
     {
       "date": "2026-12-06",
@@ -16402,5 +16402,5 @@
       "updatedAt": "2026-10-10T03:50:01.828Z"
     }
   ],
-  "generatedAt": "2026-12-08T03:40:02.904Z"
+  "generatedAt": "2026-12-08T03:50:01.734Z"
 }
