@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:40:01.275Z",
+  "generatedAt": "2026-12-08T19:50:01.844Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -236,6 +236,26 @@
       "ts": "2026-12-08T16:45:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B005FQ28SQ-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b004d24818-neutrogena-rapid-wrinkle-repair-retinol-eye-cream-0-5-fl-oz-",
+      "asin": "B004D24818",
+      "title": "\udecd️Neutrogena Rapid Wrinkle Repair Retinol Eye Cream, 0.5 fl. oz | For Dark Circles, Anti-Aging Under Eye Cream, Retinol ",
+      "url": "https://www.amazon.com/dp/B004D24818?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-08T19:40:40.117Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71RDYj4gf6L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -538,11 +558,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71QLU3sm3CL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8064,22 +8080,6 @@
       "ts": "2026-11-28T18:40:49.134Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51sllgPCSSL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dqy65bx6-stanley-quencher-h2-0-flow-state-tumbler-30-oz-chili-red-han",
-      "asin": "B0DQY65BX6",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Chili Red | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DQY65BX6?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-28T18:20:49.658Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61iDkD+FnrL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30705,6 +30705,16 @@
       "category": "Beauty",
       "ts": "2026-11-28T18:00:20.633Z",
       "archivedAt": "2026-12-08T19:30:01.346Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dqy65bx6-stanley-quencher-h2-0-flow-state-tumbler-30-oz-chili-red-han",
+      "asin": "B0DQY65BX6",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Chili Red | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DQY65BX6?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-28T18:20:49.658Z",
+      "archivedAt": "2026-12-08T19:50:01.844Z",
       "status": "archived"
     }
   ]
