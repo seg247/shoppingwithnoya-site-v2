@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T10:00:01.969Z",
+  "generatedAt": "2026-12-08T10:10:02.230Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -222,6 +222,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dqy5jk9g-stanley-quencher-h2-0-flow-state-tumbler-20-oz-meadow-handle",
+      "asin": "B0DQY5JK9G",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Meadow | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DQY5JK9G?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-08T10:01:41.738Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61Vz8O1TNxL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -477,11 +497,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/41SJCfukzlL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8051,22 +8067,6 @@
       "ts": "2026-11-28T09:20:48.076Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71xJkeV5I8L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dhjnrmdw-twin-3-piece-boho-botanical-floral-sheet-set-soft-cooling-ro",
-      "asin": "B0DHJNRMDW",
-      "title": "Twin 3 Piece Boho Botanical Floral Sheet Set - Soft & Cooling - Rosebud | 1 Flat, 1 Fitted & 1 Pillowcase w/ Deep Pockets, Boho Floral Bedding for Women, Men, Kids & Teens, Breathable & Cooling : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DHJNRMDW?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-28T09:00:50.002Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61A3bYEXAWL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30522,6 +30522,16 @@
       "category": "Toys & Kids",
       "ts": "2026-11-28T08:40:48.870Z",
       "archivedAt": "2026-12-08T09:50:01.691Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dhjnrmdw-twin-3-piece-boho-botanical-floral-sheet-set-soft-cooling-ro",
+      "asin": "B0DHJNRMDW",
+      "title": "Twin 3 Piece Boho Botanical Floral Sheet Set - Soft & Cooling - Rosebud | 1 Flat, 1 Fitted & 1 Pillowcase w/ Deep Pockets, Boho Floral Bedding for Women, Men, Kids & Teens, Breathable & Cooling : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DHJNRMDW?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-28T09:00:50.002Z",
+      "archivedAt": "2026-12-08T10:10:02.230Z",
       "status": "archived"
     }
   ]
