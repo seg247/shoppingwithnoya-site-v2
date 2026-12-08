@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T14:40:00.621Z",
+  "generatedAt": "2026-12-08T14:50:02.353Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -222,6 +222,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b09k414t23-christmas-cake-topper-sprinkles-decoration-candy-santa-claus",
+      "asin": "B09K414T23",
+      "title": "\udecd️Christmas Cake Topper Sprinkles Decoration Candy Santa Claus Cupcake Dessert Cookie Sprinkle",
+      "url": "https://www.amazon.com/dp/B09K414T23?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-08T14:40:19.338Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81mn+HfNb2L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8055,22 +8075,6 @@
       "ts": "2026-11-28T14:21:01.165Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81K1V2ubOiL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fqr3zn5y-new-balance-women-s-515-sneaker-reflection-rose-sugar-red-wh",
-      "asin": "B0FQR3ZN5Y",
-      "title": "New Balance Women's 515 Sneaker, Reflection/Rose Sugar/Red/White, 6 W | Fashion Sneakers",
-      "url": "https://www.amazon.com/dp/B0FQR3ZN5Y?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-28T13:40:45.545Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51Qvz4N2N6L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30606,6 +30610,16 @@
       "category": "Cleaning Supplies",
       "ts": "2026-11-28T13:20:15.885Z",
       "archivedAt": "2026-12-08T14:30:01.616Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fqr3zn5y-new-balance-women-s-515-sneaker-reflection-rose-sugar-red-wh",
+      "asin": "B0FQR3ZN5Y",
+      "title": "New Balance Women's 515 Sneaker, Reflection/Rose Sugar/Red/White, 6 W | Fashion Sneakers",
+      "url": "https://www.amazon.com/dp/B0FQR3ZN5Y?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-28T13:40:45.545Z",
+      "archivedAt": "2026-12-08T14:50:02.353Z",
       "status": "archived"
     }
   ]
