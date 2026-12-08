@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T05:00:02.596Z",
+  "generatedAt": "2026-12-08T05:10:00.995Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -222,6 +222,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dctzz9hg-stanley-quencher-h2-0-flow-state-tumbler-30-oz-goldenrod-cor",
+      "asin": "B0DCTZZ9HG",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Goldenrod Coral",
+      "url": "https://www.amazon.com/dp/B0DCTZZ9HG?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-08T05:01:50.036Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51QRQQy7eeL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -517,11 +537,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71DWdwbZToL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8059,22 +8075,6 @@
       "ts": "2026-11-28T04:20:53.806Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71Pf9OxbxpL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0hpv758px-playstation-dualsense-wireless-controller-graphite-gray",
-      "asin": "B0HPV758PX",
-      "title": "PlayStation DualSense™ Wireless Controller – Graphite Gray",
-      "url": "https://www.amazon.com/dp/B0HPV758PX?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gaming",
-      "ts": "2026-11-28T04:00:49.208Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71AEN-MVSBL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -26823,16 +26823,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0dctzz9hg-stanley-quencher-h2-0-flow-state-tumbler-30-oz-goldenrod-cor",
-      "asin": "B0DCTZZ9HG",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Goldenrod Coral | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DCTZZ9HG?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-17T03:20:33.028Z",
-      "archivedAt": "2026-11-27T01:50:05.468Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0cv64341s-stanley-quencher-h2-0-flow-state-tumbler-30-oz-nectarine-han",
       "asin": "B0CV64341S",
       "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Nectarine | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
@@ -30490,6 +30480,16 @@
       "category": "Personal Care",
       "ts": "2026-11-28T02:20:54.125Z",
       "archivedAt": "2026-12-08T04:30:00.836Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0hpv758px-playstation-dualsense-wireless-controller-graphite-gray",
+      "asin": "B0HPV758PX",
+      "title": "PlayStation DualSense™ Wireless Controller – Graphite Gray",
+      "url": "https://www.amazon.com/dp/B0HPV758PX?tag=noya0b-20",
+      "category": "Gaming",
+      "ts": "2026-11-28T04:00:49.208Z",
+      "archivedAt": "2026-12-08T05:10:00.995Z",
       "status": "archived"
     }
   ]
