@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:00:02.162Z",
+  "generatedAt": "2026-12-08T17:10:01.845Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -236,6 +236,26 @@
       "ts": "2026-12-08T16:45:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B005FQ28SQ-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b09g6g9wt8-pealwel-women-shoulder-handbag-roomy-multiple-pockets-bag-la",
+      "asin": "B09G6G9WT8",
+      "title": "Pealwel Women Shoulder Handbag Roomy Multiple Pockets Bag Ladies Crossbody Purse Tote Top Handle Satchel(Black) : Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B09G6G9WT8?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-08T17:00:35.068Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81TFE34Bk9L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -538,11 +558,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/615SGw-MOIL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8064,22 +8080,6 @@
       "ts": "2026-11-28T16:20:48.359Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71bef2-4l4L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b09r2l85ds-gap-womens-logo-hoodie-sweatshirt-ruby-wine-small-us",
-      "asin": "B09R2L85DS",
-      "title": "\udecd️GAP womens Logo Hoodie Sweatshirt, Ruby Wine, Small US",
-      "url": "https://www.amazon.com/dp/B09R2L85DS/ref=cmswrasglapiglidl_ECGDVX4EKASJF9F3A469?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-28T16:00:22.690Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51l8VZlY6oL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -27758,16 +27758,6 @@
       "status": "archived"
     },
     {
-      "slug": "b09g6g9wt8-pealwel-women-shoulder-handbag-roomy-multiple-pockets-bag-la",
-      "asin": "B09G6G9WT8",
-      "title": "Pealwel Women Shoulder Handbag Roomy Multiple Pockets Bag Ladies Crossbody Purse Tote Top Handle Satchel(Black) : Clothing, Shoes & Jewelry",
-      "url": "https://www.amazon.com/dp/B09G6G9WT8?tag=noya0b-20",
-      "category": "Fashion",
-      "ts": "2026-11-20T00:01:25.572Z",
-      "archivedAt": "2026-11-30T13:50:02.274Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0drlc124s-stanley-quencher-h2-0-flow-state-tumbler-14-oz-lilac-handle-",
       "asin": "B0DRLC124S",
       "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Lilac | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
@@ -30665,6 +30655,16 @@
       "category": "Fashion",
       "ts": "2026-11-28T15:40:15.347Z",
       "archivedAt": "2026-12-08T16:48:19.547Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b09r2l85ds-gap-womens-logo-hoodie-sweatshirt-ruby-wine-small-us",
+      "asin": "B09R2L85DS",
+      "title": "\udecd️GAP womens Logo Hoodie Sweatshirt, Ruby Wine, Small US",
+      "url": "https://www.amazon.com/dp/B09R2L85DS/ref=cmswrasglapiglidl_ECGDVX4EKASJF9F3A469?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-28T16:00:22.690Z",
+      "archivedAt": "2026-12-08T17:10:01.845Z",
       "status": "archived"
     }
   ]
