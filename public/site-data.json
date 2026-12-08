@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T21:20:01.873Z",
+  "generatedAt": "2026-12-08T21:30:02.219Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -236,6 +236,26 @@
       "ts": "2026-12-08T16:45:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B005FQ28SQ-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cn672yqh-nonstick-pots-and-pans-set-5-piece-cookware-set-with-detacha",
+      "asin": "B0CN672YQH",
+      "title": "Nonstick Pots and Pans Set, 5 Piece Cookware Set with Detachable Handle，Ceramic Non Stick Pot 5-Piece Set, Frying Pan, Soup Pot Set, Stove Universal",
+      "url": "https://www.amazon.com/dp/B0CN672YQH?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-08T21:21:22.062Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61cGP9UhhmL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -518,11 +538,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51I3oWkBXNL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8060,22 +8076,6 @@
       "ts": "2026-11-28T20:40:51.259Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/7156wKNqfQL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gc7gbxgh-heydude-men-s-wally-funk-craft-mesh-slip-on-loafer-navy-size",
-      "asin": "B0GC7GBXGH",
-      "title": "HEYDUDE Men's Wally Funk Craft Mesh Slip On Loafer, Navy Size 8 | Breathable Cotton Upper, Elastic Laces, Rounded Toe, Flex And Fold Outsole, Memory Foam Insole, Odor Guard, Machine Washable | Loafers & Slip-Ons",
-      "url": "https://www.amazon.com/dp/B0GC7GBXGH?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Toys & Kids",
-      "ts": "2026-11-28T19:40:25.686Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71-dEyY8YxL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -21264,16 +21264,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0cn672yqh-nonstick-pots-and-pans-set-5-piece-cookware-set-with-detacha",
-      "asin": "B0CN672YQH",
-      "title": "Nonstick Pots and Pans Set, 5 Piece Cookware Set with Detachable Handle，Ceramic Non Stick Pot 5-Piece Set, Frying Pan, Soup Pot Set, Stove Universal: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0CN672YQH?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-10-27T12:20:42.742Z",
-      "archivedAt": "2026-11-10T04:30:01.617Z",
-      "status": "archived"
-    },
-    {
       "slug": "b00939i7ek-ninja-mega-kitchen-system-1500w-72oz-pitcher-8-cup-black-bl7",
       "asin": "B00939I7EK",
       "title": "Ninja Mega Kitchen System, 1500W, 72oz Pitcher, 8-Cup, Black, BL770 | 1500W all-in-one blends smoothies, processes salsa & dough. 72-oz pitcher, 8-cup processor bowl, (2) 16-oz cups.: Electric Countertop Blenders: Home & Kitchen",
@@ -30741,6 +30731,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-28T19:20:15.349Z",
       "archivedAt": "2026-12-08T21:10:01.835Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gc7gbxgh-heydude-men-s-wally-funk-craft-mesh-slip-on-loafer-navy-size",
+      "asin": "B0GC7GBXGH",
+      "title": "HEYDUDE Men's Wally Funk Craft Mesh Slip On Loafer, Navy Size 8 | Breathable Cotton Upper, Elastic Laces, Rounded Toe, Flex And Fold Outsole, Memory Foam Insole, Odor Guard, Machine Washable | Loafers & Slip-Ons",
+      "url": "https://www.amazon.com/dp/B0GC7GBXGH?tag=noya0b-20",
+      "category": "Toys & Kids",
+      "ts": "2026-11-28T19:40:25.686Z",
+      "archivedAt": "2026-12-08T21:30:02.219Z",
       "status": "archived"
     }
   ]
