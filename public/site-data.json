@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:00:02.331Z",
+  "generatedAt": "2026-12-08T22:10:00.884Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -236,6 +236,26 @@
       "ts": "2026-12-08T16:45:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B005FQ28SQ-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cm7x424t-amazon-kindle-paperwhite-and-kindle-colorsoft-case-lightweig",
+      "asin": "B0CM7X424T",
+      "title": "\udecd️Amazon Kindle Paperwhite and Kindle Colorsoft Case, Lightweight and Water-Safe, Foldable Protective Cover - Fabric",
+      "url": "https://www.amazon.com/dp/B0CM7X424T?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-08T22:00:47.789Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71eMeoSUWxL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -518,11 +538,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51p0Kc4S9bL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8060,22 +8076,6 @@
       "ts": "2026-11-28T21:40:49.804Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/41Ee6V-aySL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0ggrtd2zy-amazon-com-roborock-2026-new-qrevo-s-pro-robot-vacuum-and-mo",
-      "asin": "B0GGRTD2ZY",
-      "title": "Amazon.com - roborock 2026 New Qrevo S Pro Robot Vacuum and Mop, 18,500Pa Suction | Multifunctional Dock with 167℉ Mop Self-Cleaning, Smart Obstacle Avoidance, Anti-Tangle Brush, Liftable Spinning Mop, White",
-      "url": "https://www.amazon.com/dp/B0GGRTD2ZY?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-28T21:20:50.112Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61OehZlaL6L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30751,6 +30751,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-28T20:40:51.259Z",
       "archivedAt": "2026-12-08T21:50:02.129Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0ggrtd2zy-amazon-com-roborock-2026-new-qrevo-s-pro-robot-vacuum-and-mo",
+      "asin": "B0GGRTD2ZY",
+      "title": "Amazon.com - roborock 2026 New Qrevo S Pro Robot Vacuum and Mop, 18,500Pa Suction | Multifunctional Dock with 167℉ Mop Self-Cleaning, Smart Obstacle Avoidance, Anti-Tangle Brush, Liftable Spinning Mop, White",
+      "url": "https://www.amazon.com/dp/B0GGRTD2ZY?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-28T21:20:50.112Z",
+      "archivedAt": "2026-12-08T22:10:00.884Z",
       "status": "archived"
     }
   ]
