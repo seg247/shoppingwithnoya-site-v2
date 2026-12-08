@@ -13,6 +13,41 @@
         "Grocery & Food"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B0BG8H7YDV",
+            "slug": "amazon-essentials-mens-corduroy-work-jacket-available-in-big",
+            "title": "\udecd️Amazon Essentials Men's Corduroy Work Jacket (Available in Big & Tall), Navy, XX-Large",
+            "price": "$13.61",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/81wl34NHzPL.jpg",
+            "url": "https://www.amazon.com/dp/B0BG8H7YDV?tag=noya0b-20"
+          },
+          {
+            "asin": "B002M4B0MO",
+            "slug": "headlightsdepot-incandescent-parking-light-for-ford-mustang",
+            "title": "\udecd️HEADLIGHTSDEPOT Incandescent Parking Light for Ford Mustang 1987-1993, Pair | Fits All Submodels",
+            "price": "$69.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71CW-KF5RhL.jpg",
+            "url": "https://www.amazon.com/dp/B002M4B0MO?tag=noya0b-20"
+          },
+          {
+            "asin": "B0FLD92XLB",
+            "slug": "lamicall-ultra-compact-magsafe-tripod-stand",
+            "title": "Lamicall Ultra-Compact Magsafe Tripod Stand",
+            "price": "$16",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/615SGw-MOIL.jpg",
+            "url": "https://www.amazon.com/dp/B0FLD92XLB?tag=noya0b-20"
+          }
+        ],
         "Women's Fashion": [
           {
             "asin": "B0F93MYDQN",
@@ -50,30 +85,6 @@
             "category": "Grocery & Food",
             "imageUrl": "https://m.media-amazon.com/images/I/61ZW2vqJOhL.jpg",
             "url": "https://www.amazon.com/dp/B0GY7W1243?tag=noya0b-20"
-          }
-        ],
-        "Other": [
-          {
-            "asin": "B002M4B0MO",
-            "slug": "headlightsdepot-incandescent-parking-light-for-ford-mustang",
-            "title": "\udecd️HEADLIGHTSDEPOT Incandescent Parking Light for Ford Mustang 1987-1993, Pair | Fits All Submodels",
-            "price": "$69.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71CW-KF5RhL.jpg",
-            "url": "https://www.amazon.com/dp/B002M4B0MO?tag=noya0b-20"
-          },
-          {
-            "asin": "B0FLD92XLB",
-            "slug": "lamicall-ultra-compact-magsafe-tripod-stand",
-            "title": "Lamicall Ultra-Compact Magsafe Tripod Stand",
-            "price": "$16",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/615SGw-MOIL.jpg",
-            "url": "https://www.amazon.com/dp/B0FLD92XLB?tag=noya0b-20"
           }
         ],
         "Home & Kitchen": [
@@ -120,21 +131,21 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/71mDTOYtDSL.jpg",
             "url": "https://www.amazon.com/dp/B074817DK1?tag=noya0b-20"
-          },
-          {
-            "asin": "B0DQY5JK9G",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-meadow-handle",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Meadow | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$17.50",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/61Vz8O1TNxL.jpg",
-            "url": "https://www.amazon.com/dp/B0DQY5JK9G?tag=noya0b-20"
           }
         ]
       },
       "deals": [
+        {
+          "asin": "B0BG8H7YDV",
+          "slug": "amazon-essentials-mens-corduroy-work-jacket-available-in-big",
+          "title": "\udecd️Amazon Essentials Men's Corduroy Work Jacket (Available in Big & Tall), Navy, XX-Large",
+          "price": "$13.61",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/81wl34NHzPL.jpg",
+          "url": "https://www.amazon.com/dp/B0BG8H7YDV?tag=noya0b-20"
+        },
         {
           "asin": "B0F93MYDQN",
           "slug": "automet-womens-long-sleeve-shirts-fall-sweaters-business-cas",
@@ -233,23 +244,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/71mDTOYtDSL.jpg",
           "url": "https://www.amazon.com/dp/B074817DK1?tag=noya0b-20"
-        },
-        {
-          "asin": "B0DQY5JK9G",
-          "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-meadow-handle",
-          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Meadow | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-          "price": "$17.50",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/61Vz8O1TNxL.jpg",
-          "url": "https://www.amazon.com/dp/B0DQY5JK9G?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 8, 2026?",
-          "a": "The best deals today include \"AUTOMET Womens Long Sleeve Shirts Fall Sweaters Business Cas...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Women's Fashion and are updated daily."
+          "a": "The best deals today include \"\udecd️Amazon Essentials Men's Corduroy Work Jacket (Available in...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Women's Fashion and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-08T14:00:03.478Z",
-      "updatedAt": "2026-12-08T14:00:03.478Z"
+      "generatedAt": "2026-12-08T14:10:01.361Z",
+      "updatedAt": "2026-12-08T14:10:01.361Z"
     },
     {
       "date": "2026-12-07",
@@ -16396,5 +16396,5 @@
       "updatedAt": "2026-10-11T03:50:02.379Z"
     }
   ],
-  "generatedAt": "2026-12-08T14:00:03.486Z"
+  "generatedAt": "2026-12-08T14:10:01.367Z"
 }
