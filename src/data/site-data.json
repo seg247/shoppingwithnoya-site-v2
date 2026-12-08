@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T20:30:02.495Z",
+  "generatedAt": "2026-12-08T20:40:02.300Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -236,6 +236,26 @@
       "ts": "2026-12-08T16:45:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B005FQ28SQ-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0hdv2q1dx-samsung-galaxy-smarttag3-white-lightweight-bluetooth-tracker",
+      "asin": "B0HDV2Q1DX",
+      "title": "\udecd️Samsung Galaxy SmartTag3, White | Lightweight Bluetooth tracker with location history, up to 790-day battery life, IP6",
+      "url": "https://www.amazon.com/dp/B0HDV2Q1DX?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-08T20:32:34.360Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/41jqvIgrUnL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8056,22 +8076,6 @@
       "ts": "2026-11-28T19:00:50.610Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61AFavVEQRL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gq5f3rz7-hydrojug-traveler-40oz-insulated-water-bottle-with-handle-am",
-      "asin": "B0GQ5F3RZ7",
-      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Americana | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
-      "url": "https://www.amazon.com/dp/B0GQ5F3RZ7?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-28T18:40:49.134Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51sllgPCSSL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30707,6 +30711,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-28T18:20:49.658Z",
       "archivedAt": "2026-12-08T19:50:01.844Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gq5f3rz7-hydrojug-traveler-40oz-insulated-water-bottle-with-handle-am",
+      "asin": "B0GQ5F3RZ7",
+      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Americana | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+      "url": "https://www.amazon.com/dp/B0GQ5F3RZ7?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-28T18:40:49.134Z",
+      "archivedAt": "2026-12-08T20:40:02.300Z",
       "status": "archived"
     }
   ]
