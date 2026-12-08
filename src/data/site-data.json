@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T19:20:02.272Z",
+  "generatedAt": "2026-12-08T19:30:01.346Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -236,6 +236,26 @@
       "ts": "2026-12-08T16:45:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B005FQ28SQ-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fg2pmns2-stocking-stuffers-true-wireless-earbuds-bluetooth-headphones",
+      "asin": "B0FG2PMNS2",
+      "title": "\udecd️Stocking Stuffers,True Wireless Earbuds Bluetooth Headphones: White | Christmas White Elephant Gifts ,for Teen,Boys,Gi",
+      "url": "https://www.amazon.com/dp/B0FG2PMNS2?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-08T19:20:54.284Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51x8Sq6QJ7L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8060,22 +8080,6 @@
       "ts": "2026-11-28T18:20:49.658Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61iDkD+FnrL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0b2rm68g2-biodance-bio-collagen-real-deep-mask-for-hydrating-plumping-",
-      "asin": "B0B2RM68G2",
-      "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gifts for Women, Travel Essentials, Stocking Stuffers, Korean Skin Care : Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B0B2RM68G2?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-28T18:00:20.633Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51ubxqzNGIL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30691,6 +30695,16 @@
       "category": "Electronics",
       "ts": "2026-11-28T17:40:50.104Z",
       "archivedAt": "2026-12-08T18:50:01.796Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0b2rm68g2-biodance-bio-collagen-real-deep-mask-for-hydrating-plumping-",
+      "asin": "B0B2RM68G2",
+      "title": "BIODANCE Bio-Collagen Real Deep Mask for Hydrating & Plumping (4ea) | Overnight Hydrogel Hydrating Face Masks, Glass Skin, Gifts for Women, Travel Essentials, Stocking Stuffers, Korean Skin Care : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B0B2RM68G2?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-28T18:00:20.633Z",
+      "archivedAt": "2026-12-08T19:30:01.346Z",
       "status": "archived"
     }
   ]
