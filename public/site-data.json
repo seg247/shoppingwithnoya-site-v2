@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T17:40:07.622Z",
+  "generatedAt": "2026-12-08T17:50:01.537Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -236,6 +236,26 @@
       "ts": "2026-12-08T16:45:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B005FQ28SQ-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0g77185jn-stanley-quencher-h2-0-flow-state-tumbler-14-oz-daffodil-hand",
+      "asin": "B0G77185JN",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Daffodil | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0G77185JN?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Gold Box Deal",
+      "ts": "2026-12-08T17:41:06.672Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/518trdZjvbL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -538,11 +558,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51SYigqt3BL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8064,22 +8080,6 @@
       "ts": "2026-11-28T17:40:49.846Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51vb7O-HbWL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b08mvfkgjm-samsonite-freeform-2-piece-luggage-set-carry-on-large-checke",
-      "asin": "B08MVFKGJM",
-      "title": "Samsonite Freeform 2-Piece Luggage Set - Carry-On & Large Checked Luggage with Dual Spinner Wheels - Durable Polypropylene Hardshell - TSA Lock, Airline-Approved - Expandable Hard Shell - Navy | Suitcases",
-      "url": "https://www.amazon.com/dp/B08MVFKGJM?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-28T17:00:47.502Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71MYHWI1P4L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -27838,16 +27838,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0g77185jn-stanley-quencher-h2-0-flow-state-tumbler-14-oz-daffodil-hand",
-      "asin": "B0G77185JN",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Daffodil | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0G77185JN?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-20T10:20:48.891Z",
-      "archivedAt": "2026-11-30T20:10:02.047Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0f3drvvvy-yankee-candle-silver-birch-scented-candle-22oz-large-jar-up-",
       "asin": "B0F3DRVVVY",
       "title": "Yankee Candle Silver Birch Scented Candle, 22oz Large Jar | Up to 150 Hour Burn Time, Room Filling Fragrance, Long-Lasting Scent, Premium Plant Wax Blend, Consistent Burn, Giftable : Home & Kitchen",
@@ -30675,6 +30665,16 @@
       "category": "Beauty",
       "ts": "2026-11-28T16:20:48.359Z",
       "archivedAt": "2026-12-08T17:30:00.805Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b08mvfkgjm-samsonite-freeform-2-piece-luggage-set-carry-on-large-checke",
+      "asin": "B08MVFKGJM",
+      "title": "Samsonite Freeform 2-Piece Luggage Set - Carry-On & Large Checked Luggage with Dual Spinner Wheels - Durable Polypropylene Hardshell - TSA Lock, Airline-Approved - Expandable Hard Shell - Navy | Suitcases",
+      "url": "https://www.amazon.com/dp/B08MVFKGJM?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-28T17:00:47.502Z",
+      "archivedAt": "2026-12-08T17:50:01.537Z",
       "status": "archived"
     }
   ]
