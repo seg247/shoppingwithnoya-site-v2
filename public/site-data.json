@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:20:01.961Z",
+  "generatedAt": "2026-12-08T22:30:01.305Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -236,6 +236,26 @@
       "ts": "2026-12-08T16:45:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B005FQ28SQ-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b09m3cjc8r-happygrill-5ft-pencil-christmas-tree-slim-xmas-tree-unlit-sk",
+      "asin": "B09M3CJC8R",
+      "title": "\udecd️HAPPYGRILL 5FT Pencil Christmas Tree Slim Xmas Tree Unlit Skinny Artificial Christmas Tree with Foldable Metal Stand P",
+      "url": "https://www.amazon.com/dp/B09M3CJC8R?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-08T22:21:03.795Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61c8yudqnPL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -518,11 +538,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/5113StdKEYL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8060,22 +8076,6 @@
       "ts": "2026-11-28T22:20:16.410Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51XjLYM-leL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0hf5c2pny-hydrojug-traveler-32oz-insulated-water-bottle-with-handle-pe",
-      "asin": "B0HF5C2PNY",
-      "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Petal | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
-      "url": "https://www.amazon.com/dp/B0HF5C2PNY?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-28T21:40:49.804Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/41Ee6V-aySL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30761,6 +30761,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-28T21:20:50.112Z",
       "archivedAt": "2026-12-08T22:10:00.884Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0hf5c2pny-hydrojug-traveler-32oz-insulated-water-bottle-with-handle-pe",
+      "asin": "B0HF5C2PNY",
+      "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Petal | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+      "url": "https://www.amazon.com/dp/B0HF5C2PNY?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-28T21:40:49.804Z",
+      "archivedAt": "2026-12-08T22:30:01.305Z",
       "status": "archived"
     }
   ]
