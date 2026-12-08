@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T22:40:01.706Z",
+  "generatedAt": "2026-12-08T22:50:02.072Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -236,6 +236,22 @@
       "ts": "2026-12-08T16:45:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B005FQ28SQ-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gtdr5l1q-sweetcrispy-20-inch-carry-on-luggage-suitcase-with-spinner-w",
+      "asin": "B0GTDR5L1Q",
+      "title": "\udecd️Sweetcrispy 20 Inch Carry On Luggage, Suitcase with Spinner Wheels | Lightweight ABS Shell, TSA-Approved Lock, Expanda",
+      "url": "https://www.amazon.com/dp/B0GTDR5L1Q?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-08T22:40:48.580Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71BSjMGSE2L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8060,22 +8076,6 @@
       "ts": "2026-11-28T22:40:27.420Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81bgmNWLMBL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dtmmmmb9-stanley-quick-flip-go-bottle-24-oz-frost-push-button-lid-pac",
-      "asin": "B0DTMMMMB9",
-      "title": "\udecd️STANLEY Quick Flip GO Bottle, 24 oz, Frost | Push Button Lid | Packable for Travel and Sports | Leakproof Water Bottle",
-      "url": "https://www.amazon.com/dp/B0DTMMMMB9/ref=cmswrasglapiglidl_1N83HFNY0H7WTPBAPHGC?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-28T22:20:16.410Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51XjLYM-leL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30771,6 +30771,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-28T21:40:49.804Z",
       "archivedAt": "2026-12-08T22:30:01.305Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dtmmmmb9-stanley-quick-flip-go-bottle-24-oz-frost-push-button-lid-pac",
+      "asin": "B0DTMMMMB9",
+      "title": "\udecd️STANLEY Quick Flip GO Bottle, 24 oz, Frost | Push Button Lid | Packable for Travel and Sports | Leakproof Water Bottle",
+      "url": "https://www.amazon.com/dp/B0DTMMMMB9/ref=cmswrasglapiglidl_1N83HFNY0H7WTPBAPHGC?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-28T22:20:16.410Z",
+      "archivedAt": "2026-12-08T22:50:02.072Z",
       "status": "archived"
     }
   ]
