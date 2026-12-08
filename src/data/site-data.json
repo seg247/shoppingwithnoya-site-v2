@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-08T18:40:00.168Z",
+  "generatedAt": "2026-12-08T18:50:01.796Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -236,6 +236,26 @@
       "ts": "2026-12-08T16:45:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B005FQ28SQ-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0bdd3g3jc-epson-expression-home-xp-5200-wireless-color-all-in-one-inkj",
+      "asin": "B0BDD3G3JC",
+      "title": "\udecd️Epson Expression Home XP-5200 Wireless Color All-in-One Inkjet Printer | Print, scan, copy; up to 14 ppm, auto 2-sided",
+      "url": "https://www.amazon.com/dp/B0BDD3G3JC?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-08T18:41:06.642Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71+nFDsUk3L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -538,11 +558,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61ZW2vqJOhL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8064,22 +8080,6 @@
       "ts": "2026-11-28T18:00:20.633Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51ubxqzNGIL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b07n3wylkz-vinyl-record-player-turntable-with-built-in-bluetooth-receiv",
-      "asin": "B07N3WYLKZ",
-      "title": "Vinyl Record Player Turntable with Built-in Bluetooth Receiver & 2 Stereo Speakers, 3 Speed 3 Size Portable Retro Record Player for Entertainment and Home Decoration",
-      "url": "https://www.amazon.com/dp/B07N3WYLKZ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-28T17:40:50.104Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71ntqXVSmKL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30685,6 +30685,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-28T17:40:49.846Z",
       "archivedAt": "2026-12-08T18:10:00.945Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b07n3wylkz-vinyl-record-player-turntable-with-built-in-bluetooth-receiv",
+      "asin": "B07N3WYLKZ",
+      "title": "Vinyl Record Player Turntable with Built-in Bluetooth Receiver & 2 Stereo Speakers, 3 Speed 3 Size Portable Retro Record Player for Entertainment and Home Decoration",
+      "url": "https://www.amazon.com/dp/B07N3WYLKZ?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-28T17:40:50.104Z",
+      "archivedAt": "2026-12-08T18:50:01.796Z",
       "status": "archived"
     }
   ]
