@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:40:01.878Z",
+  "generatedAt": "2026-12-09T02:50:02.003Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -239,6 +239,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0g727wrlq-1-gal-endless-summer-dream-cloud-hydrangea-shrub",
+      "asin": "B0G727WRLQ",
+      "title": "1-Gal Endless Summer Dream Cloud Hydrangea Shrub",
+      "url": "https://www.amazon.com/dp/B0G727WRLQ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Other",
+      "ts": "2026-12-09T02:40:52.007Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61GrJrZhUwL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -574,11 +594,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71qBg5nYYQL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8068,22 +8084,6 @@
       "ts": "2026-11-29T02:21:03.450Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81PijUuP83L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0hgxsnmsz-christmas-dinnerware-set-holiday-dishes-melamine-plates-and-",
-      "asin": "B0HGXSNMSZ",
-      "title": "\udecd️Christmas Dinnerware Set, Holiday Dishes Melamine Plates and Bowl Set for 4 | 12 Pieces Reindeer Dishes Set for 4, Lig",
-      "url": "https://www.amazon.com/dp/B0HGXSNMSZ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-29T01:20:49.497Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/91DvFriJJaL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30819,6 +30819,16 @@
       "category": "Electronics",
       "ts": "2026-11-29T01:01:02.139Z",
       "archivedAt": "2026-12-09T02:30:00.576Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0hgxsnmsz-christmas-dinnerware-set-holiday-dishes-melamine-plates-and-",
+      "asin": "B0HGXSNMSZ",
+      "title": "\udecd️Christmas Dinnerware Set, Holiday Dishes Melamine Plates and Bowl Set for 4 | 12 Pieces Reindeer Dishes Set for 4, Lig",
+      "url": "https://www.amazon.com/dp/B0HGXSNMSZ?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-29T01:20:49.497Z",
+      "archivedAt": "2026-12-09T02:50:02.003Z",
       "status": "archived"
     }
   ]
