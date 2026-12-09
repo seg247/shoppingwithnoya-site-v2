@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:00:01.729Z",
+  "generatedAt": "2026-12-09T20:10:00.543Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -358,6 +358,26 @@
       "ts": "2026-12-09T15:35:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0CBCZ49D2-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b00ei7dppi-hamilton-beach-2-way-programmable-coffee-maker-single-serve-",
+      "asin": "B00EI7DPPI",
+      "title": "\udecd️Hamilton Beach 2-Way Programmable Coffee Maker & Single Serve Coffee Maker | 12 Cup Glass Carafe | Black with Stainles",
+      "url": "https://www.amazon.com/dp/B00EI7DPPI?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-09T20:00:46.678Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71N2-+T50pL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8086,22 +8106,6 @@
       "ts": "2026-11-29T11:00:58.000Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/514KNJ79wRL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b071jgcn35-levi-s-men-s-501-original-fit-jeans-also-available-in-big-ta",
-      "asin": "B071JGCN35",
-      "title": "Levi's Men's 501 Original Fit Jeans (Also Available in Big & Tall), Anchor, 32W x 30L at Amazon Men’s Clothing store",
-      "url": "https://www.amazon.com/dp/B071JGCN35?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-29T10:40:58.429Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61-bShWropL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30997,6 +31001,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-29T10:00:59.342Z",
       "archivedAt": "2026-12-09T19:30:01.725Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b071jgcn35-levi-s-men-s-501-original-fit-jeans-also-available-in-big-ta",
+      "asin": "B071JGCN35",
+      "title": "Levi's Men's 501 Original Fit Jeans (Also Available in Big & Tall), Anchor, 32W x 30L at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B071JGCN35?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-29T10:40:58.429Z",
+      "archivedAt": "2026-12-09T20:10:00.543Z",
       "status": "archived"
     }
   ]
