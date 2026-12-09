@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:20:01.632Z",
+  "generatedAt": "2026-12-09T17:30:00.297Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -358,6 +358,26 @@
       "ts": "2026-12-09T15:35:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0CBCZ49D2-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cmw3x9zk-crest-3d-white-advanced-toothpaste-radiant-mint-3-3-oz-pack-",
+      "asin": "B0CMW3X9ZK",
+      "title": "\udecd️Crest 3D White Advanced Toothpaste, Radiant Mint, 3.3 oz (Pack of 2), Whiter Teeth in 5 Days, Enamel Safe Fluoride Ant",
+      "url": "https://www.amazon.com/dp/B0CMW3X9ZK?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-09T17:20:24.463Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71lwDy2thxL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8058,22 +8078,6 @@
       "ts": "2026-11-29T08:00:59.272Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51tgu-gU8zL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0hptvmh7p-playstation-dualsense-wireless-controller-emerald-green",
-      "asin": "B0HPTVMH7P",
-      "title": "PlayStation DualSense™ Wireless Controller – Emerald Green",
-      "url": "https://www.amazon.com/dp/B0HPTVMH7P?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gaming",
-      "ts": "2026-11-29T07:41:09.983Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71+ZNNNb5GL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30929,6 +30933,16 @@
       "category": "Gaming",
       "ts": "2026-11-29T07:20:57.429Z",
       "archivedAt": "2026-12-09T17:10:00.521Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0hptvmh7p-playstation-dualsense-wireless-controller-emerald-green",
+      "asin": "B0HPTVMH7P",
+      "title": "PlayStation DualSense™ Wireless Controller – Emerald Green",
+      "url": "https://www.amazon.com/dp/B0HPTVMH7P?tag=noya0b-20",
+      "category": "Gaming",
+      "ts": "2026-11-29T07:41:09.983Z",
+      "archivedAt": "2026-12-09T17:30:00.297Z",
       "status": "archived"
     }
   ]
