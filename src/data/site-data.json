@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:40:01.566Z",
+  "generatedAt": "2026-12-09T19:50:01.226Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -358,6 +358,26 @@
       "ts": "2026-12-09T15:35:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0CBCZ49D2-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b001aqctpc-kitchenaid-ksm150pscy-stand-mixers-bing-cherry-electric-stan",
+      "asin": "B001AQCTPC",
+      "title": "KitchenAid KSM150PSCY Stand Mixers, Bing Cherry: Electric Stand Mixers: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B001AQCTPC?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-09T19:40:48.661Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71jHGvF19nL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -750,22 +770,6 @@
       "ts": "2026-12-09T02:20:41.886Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51ATf4o9tvL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b001aqctpc-kitchenaid-ksm150pscy-stand-mixers-bing-cherry-electric-stan",
-      "asin": "B001AQCTPC",
-      "title": "KitchenAid KSM150PSCY Stand Mixers, Bing Cherry: Electric Stand Mixers: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B001AQCTPC?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-09T02:01:22.414Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71jHGvF19nL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,

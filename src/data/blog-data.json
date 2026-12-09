@@ -9,10 +9,23 @@
         "Beauty",
         "Other",
         "Health",
-        "Gold Box Deal",
-        "Grocery & Food"
+        "Home & Kitchen",
+        "Gold Box Deal"
       ],
       "byCategory": {
+        "Home & Kitchen": [
+          {
+            "asin": "B001AQCTPC",
+            "slug": "kitchenaid-ksm150pscy-stand-mixers-bing-cherry-electric-stan",
+            "title": "KitchenAid KSM150PSCY Stand Mixers, Bing Cherry: Electric Stand Mixers: Home & Kitchen",
+            "price": "$279.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/71jHGvF19nL.jpg",
+            "url": "https://www.amazon.com/dp/B001AQCTPC?tag=noya0b-20"
+          }
+        ],
         "Gold Box Deal": [
           {
             "asin": "B0GC9YNNSQ",
@@ -119,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71yLe5e2AyL.jpg",
             "url": "https://www.amazon.com/dp/B07WXJV5CM?tag=noya0b-20"
           }
-        ],
-        "Grocery & Food": [
-          {
-            "asin": "B07W6TR96W",
-            "slug": "ferrero-collection-assorted-chocolate-candy-gift-box-48-ct-1",
-            "title": "\udecd️Ferrero Collection Assorted Chocolate Candy Gift Box, 48 Ct, 18.2 oz | Assorted chocolates in a box with dark chocolat",
-            "price": "$31.02",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Grocery & Food",
-            "imageUrl": "https://m.media-amazon.com/images/I/918rg8i1xqL.jpg",
-            "url": "https://www.amazon.com/dp/B07W6TR96W?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B001AQCTPC",
+          "slug": "kitchenaid-ksm150pscy-stand-mixers-bing-cherry-electric-stan",
+          "title": "KitchenAid KSM150PSCY Stand Mixers, Bing Cherry: Electric Stand Mixers: Home & Kitchen",
+          "price": "$279.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/71jHGvF19nL.jpg",
+          "url": "https://www.amazon.com/dp/B001AQCTPC?tag=noya0b-20"
+        },
         {
           "asin": "B0GC9YNNSQ",
           "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-peach-rose-han",
@@ -233,23 +244,12 @@
           "category": "Other",
           "imageUrl": "https://m.media-amazon.com/images/I/81OftXL178L.jpg",
           "url": "https://www.amazon.com/dp/B0H716NZJM?tag=noya0b-20"
-        },
-        {
-          "asin": "B07W6TR96W",
-          "slug": "ferrero-collection-assorted-chocolate-candy-gift-box-48-ct-1",
-          "title": "\udecd️Ferrero Collection Assorted Chocolate Candy Gift Box, 48 Ct, 18.2 oz | Assorted chocolates in a box with dark chocolat",
-          "price": "$31.02",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Grocery & Food",
-          "imageUrl": "https://m.media-amazon.com/images/I/918rg8i1xqL.jpg",
-          "url": "https://www.amazon.com/dp/B07W6TR96W?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 9, 2026?",
-          "a": "The best deals today include \"STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Peach Rose ...\" and 9 other hand-picked discounts. Deals span Beauty, Other, Health and are updated daily."
+          "a": "The best deals today include \"KitchenAid KSM150PSCY Stand Mixers, Bing Cherry: Electric St...\" and 9 other hand-picked discounts. Deals span Beauty, Other, Health and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-09T19:40:02.225Z",
-      "updatedAt": "2026-12-09T19:40:02.225Z"
+      "generatedAt": "2026-12-09T19:50:01.853Z",
+      "updatedAt": "2026-12-09T19:50:01.853Z"
     },
     {
       "date": "2026-12-08",
@@ -16393,5 +16393,5 @@
       "updatedAt": "2026-10-12T03:50:02.365Z"
     }
   ],
-  "generatedAt": "2026-12-09T19:40:02.231Z"
+  "generatedAt": "2026-12-09T19:50:01.858Z"
 }
