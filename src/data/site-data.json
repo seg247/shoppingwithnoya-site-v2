@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T18:40:01.968Z",
+  "generatedAt": "2026-12-09T18:50:01.022Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -358,6 +358,26 @@
       "ts": "2026-12-09T15:35:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0CBCZ49D2-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b09hztklnp-manspot-manscape-groin-body-hair-trimmer-for-men-electric-pu",
+      "asin": "B09HZTKLNP",
+      "title": "MANSPOT Manscape Groin & Body Hair Trimmer for Men, Electric Pubic Shaver | Replaceable Ceramic Blade, Ball Razors for Men, Manscape Kit with 4 Guards, IPX7 Waterproof, Wet/Dry Use, 90-Minute Shaving : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B09HZTKLNP?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-09T18:40:27.787Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71q31djwdiL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8070,22 +8090,6 @@
       "ts": "2026-11-29T09:40:58.567Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51Wy3wxQVtL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fbh7bz19-marshall-emberton-iii-portable-bluetooth-waterproof-speaker-",
-      "asin": "B0FBH7BZ19",
-      "title": "Marshall Emberton III Portable Bluetooth Waterproof Speaker - Midnight Blue | Rugged IP67 Waterproof & Dustproof Design | 32+ Hr Playtime | Loud Stereo Sound & Deep Bass | Wireless for Outdoors & Travel",
-      "url": "https://www.amazon.com/dp/B0FBH7BZ19?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-29T09:20:56.788Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81iGAYpejzL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30971,6 +30975,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-29T08:20:57.017Z",
       "archivedAt": "2026-12-09T18:10:02.077Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fbh7bz19-marshall-emberton-iii-portable-bluetooth-waterproof-speaker-",
+      "asin": "B0FBH7BZ19",
+      "title": "Marshall Emberton III Portable Bluetooth Waterproof Speaker - Midnight Blue | Rugged IP67 Waterproof & Dustproof Design | 32+ Hr Playtime | Loud Stereo Sound & Deep Bass | Wireless for Outdoors & Travel",
+      "url": "https://www.amazon.com/dp/B0FBH7BZ19?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-29T09:20:56.788Z",
+      "archivedAt": "2026-12-09T18:50:01.022Z",
       "status": "archived"
     }
   ]
