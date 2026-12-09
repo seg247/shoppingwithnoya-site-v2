@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T02:20:00.908Z",
+  "generatedAt": "2026-12-09T02:30:00.576Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -239,6 +239,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0f24zh2fb-stanley-quencher-h2-0-flow-state-tumbler-30-oz-lichen",
+      "asin": "B0F24ZH2FB",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Lichen",
+      "url": "https://www.amazon.com/dp/B0F24ZH2FB?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-09T02:20:41.886Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51ATf4o9tvL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8068,22 +8088,6 @@
       "ts": "2026-11-29T01:20:49.497Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/91DvFriJJaL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0h7z164pj-beats-studio-pro-premium-wireless-over-ear-headphones-up-to-",
-      "asin": "B0H7Z164PJ",
-      "title": "Beats Studio Pro Premium Wireless Over-Ear Headphones- Up to 40-Hour Battery Life, Active Noise Cancelling, Great for Travel & Commuting, USB-C Lossless Audio - Amazon Exclusive Light Blue",
-      "url": "https://www.amazon.com/dp/B0H7Z164PJ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-11-29T01:01:02.139Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51pggsQdaHL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30809,6 +30813,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-28T23:20:51.239Z",
       "archivedAt": "2026-12-09T00:50:01.283Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0h7z164pj-beats-studio-pro-premium-wireless-over-ear-headphones-up-to-",
+      "asin": "B0H7Z164PJ",
+      "title": "Beats Studio Pro Premium Wireless Over-Ear Headphones- Up to 40-Hour Battery Life, Active Noise Cancelling, Great for Travel & Commuting, USB-C Lossless Audio - Amazon Exclusive Light Blue",
+      "url": "https://www.amazon.com/dp/B0H7Z164PJ?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-11-29T01:01:02.139Z",
+      "archivedAt": "2026-12-09T02:30:00.576Z",
       "status": "archived"
     }
   ]
