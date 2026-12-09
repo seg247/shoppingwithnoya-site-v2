@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:20:01.270Z",
+  "generatedAt": "2026-12-09T19:30:01.725Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -358,6 +358,26 @@
       "ts": "2026-12-09T15:35:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0CBCZ49D2-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gc9ynnsq-stanley-quencher-h2-0-flow-state-tumbler-20-oz-peach-rose-ha",
+      "asin": "B0GC9YNNSQ",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Peach Rose | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0GC9YNNSQ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Gold Box Deal",
+      "ts": "2026-12-09T19:20:39.090Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51qVL4lM4pL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8078,22 +8098,6 @@
       "ts": "2026-11-29T10:40:58.429Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61-bShWropL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gpzqyztj-hydrojug-traveler-40oz-insulated-water-bottle-with-handle-ol",
-      "asin": "B0GPZQYZTJ",
-      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Olive | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
-      "url": "https://www.amazon.com/dp/B0GPZQYZTJ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-29T10:00:59.342Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51RolzVtLcL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -29532,16 +29536,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0gc9ynnsq-stanley-quencher-h2-0-flow-state-tumbler-20-oz-peach-rose-ha",
-      "asin": "B0GC9YNNSQ",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Peach Rose | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0GC9YNNSQ?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-25T19:00:32.836Z",
-      "archivedAt": "2026-12-05T10:30:03.581Z",
-      "status": "archived"
-    },
-    {
       "slug": "b07bx5pgkt-azzaro-wanted-by-night-eau-de-parfum-warm-spicy-men-s-cologn",
       "asin": "B07BX5PGKT",
       "title": "\udecd️Azzaro Wanted By Night Eau de Parfum Warm Spicy Men's Cologne - 3.3 Fl Oz | Fragrance with Cinnamon, Red Cedar & Tobac",
@@ -30989,6 +30983,16 @@
       "category": "Fashion",
       "ts": "2026-11-29T09:40:58.567Z",
       "archivedAt": "2026-12-09T19:10:02.264Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gpzqyztj-hydrojug-traveler-40oz-insulated-water-bottle-with-handle-ol",
+      "asin": "B0GPZQYZTJ",
+      "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Olive | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+      "url": "https://www.amazon.com/dp/B0GPZQYZTJ?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-29T10:00:59.342Z",
+      "archivedAt": "2026-12-09T19:30:01.725Z",
       "status": "archived"
     }
   ]
