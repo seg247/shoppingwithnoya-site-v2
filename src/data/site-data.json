@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T20:20:01.973Z",
+  "generatedAt": "2026-12-09T20:30:01.938Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -358,6 +358,26 @@
       "ts": "2026-12-09T15:35:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0CBCZ49D2-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0hb3g3j6r-christmas-pillow-covers-18x18-inch-set-of-4-double-sided-win",
+      "asin": "B0HB3G3J6R",
+      "title": "\udecd️Christmas Pillow Covers 18x18 inch Set of 4 Double‑Sided Winter Home Decor | Pillow Covers Christmas Decor Christmas D",
+      "url": "https://www.amazon.com/dp/B0HB3G3J6R?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-09T20:20:41.910Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81vwgBqcNZL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8086,22 +8106,6 @@
       "ts": "2026-11-29T12:20:59.098Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61WroF-DWbL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0h4w3lckl-hydrojug-traveler-32oz-insulated-water-bottle-with-handle-fr",
-      "asin": "B0H4W3LCKL",
-      "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Fruit Punch | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
-      "url": "https://www.amazon.com/dp/B0H4W3LCKL?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-29T11:00:58.000Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/514KNJ79wRL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -31007,6 +31011,16 @@
       "category": "Fashion",
       "ts": "2026-11-29T10:40:58.429Z",
       "archivedAt": "2026-12-09T20:10:00.543Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0h4w3lckl-hydrojug-traveler-32oz-insulated-water-bottle-with-handle-fr",
+      "asin": "B0H4W3LCKL",
+      "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Fruit Punch | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+      "url": "https://www.amazon.com/dp/B0H4W3LCKL?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-29T11:00:58.000Z",
+      "archivedAt": "2026-12-09T20:30:01.938Z",
       "status": "archived"
     }
   ]
