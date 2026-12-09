@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T16:00:00.538Z",
+  "generatedAt": "2026-12-09T16:10:00.916Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -358,6 +358,26 @@
       "ts": "2026-12-09T15:35:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0CBCZ49D2-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0h716nzjm-80-pcs-disposable-nipple-covers-for-women-hypoallergenic-adh",
+      "asin": "B0H716NZJM",
+      "title": "\udecd️80 Pcs Disposable Nipple Covers for Women | Hypoallergenic Adhesive, No-Show, Soft Satin, Breast Petals Stickers",
+      "url": "https://www.amazon.com/dp/B0H716NZJM?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-09T16:00:24.626Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81OftXL178L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8046,22 +8066,6 @@
       "ts": "2026-11-29T07:20:57.429Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61jgxdGYgEL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fy6vf3q5-playstation-dualsense-wireless-controller-cosmic-red-for-ps5",
-      "asin": "B0FY6VF3Q5",
-      "title": "PlayStation DualSense™ Wireless Controller – Cosmic Red - for PS5, PC, MAC & Mobile",
-      "url": "https://www.amazon.com/dp/B0FY6VF3Q5?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gaming",
-      "ts": "2026-11-29T07:01:00.369Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51Gz5hqpewL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30897,6 +30901,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-29T06:40:57.478Z",
       "archivedAt": "2026-12-09T15:50:02.046Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fy6vf3q5-playstation-dualsense-wireless-controller-cosmic-red-for-ps5",
+      "asin": "B0FY6VF3Q5",
+      "title": "PlayStation DualSense™ Wireless Controller – Cosmic Red - for PS5, PC, MAC & Mobile",
+      "url": "https://www.amazon.com/dp/B0FY6VF3Q5?tag=noya0b-20",
+      "category": "Gaming",
+      "ts": "2026-11-29T07:01:00.369Z",
+      "archivedAt": "2026-12-09T16:10:00.916Z",
       "status": "archived"
     }
   ]
