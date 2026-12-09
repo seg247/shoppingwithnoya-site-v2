@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:40:01.054Z",
+  "generatedAt": "2026-12-09T17:50:02.010Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -358,6 +358,26 @@
       "ts": "2026-12-09T15:35:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0CBCZ49D2-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b09ql63gsk-amazon-essentials-women-s-oversized-teddy-sherpa-shirt-jacke",
+      "asin": "B09QL63GSK",
+      "title": "\udecd️Amazon Essentials Women's Oversized Teddy Sherpa Shirt Jacket, Beige Ivory Buffalo Plaid, XX-Large",
+      "url": "https://www.amazon.com/dp/B09QL63GSK?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-09T17:40:19.497Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81SCf+kw+gL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8062,22 +8082,6 @@
       "ts": "2026-11-29T08:20:57.017Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51Ai-xPHP9L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dqy7lp4h-stanley-quencher-h2-0-flow-state-tumbler-14-oz-rose-quartz-2",
-      "asin": "B0DQY7LP4H",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Rose Quartz 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DQY7LP4H?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-29T08:00:59.272Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51tgu-gU8zL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30943,6 +30947,16 @@
       "category": "Gaming",
       "ts": "2026-11-29T07:41:09.983Z",
       "archivedAt": "2026-12-09T17:30:00.297Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dqy7lp4h-stanley-quencher-h2-0-flow-state-tumbler-14-oz-rose-quartz-2",
+      "asin": "B0DQY7LP4H",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Rose Quartz 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DQY7LP4H?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-29T08:00:59.272Z",
+      "archivedAt": "2026-12-09T17:50:02.010Z",
       "status": "archived"
     }
   ]
