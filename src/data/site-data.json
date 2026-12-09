@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T15:40:00.473Z",
+  "generatedAt": "2026-12-09T15:50:02.046Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -358,6 +358,26 @@
       "ts": "2026-12-09T15:35:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0CBCZ49D2-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b07w6tr96w-ferrero-collection-assorted-chocolate-candy-gift-box-48-ct-1",
+      "asin": "B07W6TR96W",
+      "title": "\udecd️Ferrero Collection Assorted Chocolate Candy Gift Box, 48 Ct, 18.2 oz | Assorted chocolates in a box with dark chocolat",
+      "url": "https://www.amazon.com/dp/B07W6TR96W?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-09T15:40:33.711Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/918rg8i1xqL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8042,22 +8062,6 @@
       "ts": "2026-11-29T07:01:00.369Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51Gz5hqpewL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0hf59xwb3-hydrojug-traveler-32oz-insulated-water-bottle-with-handle-la",
-      "asin": "B0HF59XWB3",
-      "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Latte | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
-      "url": "https://www.amazon.com/dp/B0HF59XWB3?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-29T06:40:57.478Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51Xsm2DumwL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30883,6 +30887,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-29T05:01:02.482Z",
       "archivedAt": "2026-12-09T15:35:44.327Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0hf59xwb3-hydrojug-traveler-32oz-insulated-water-bottle-with-handle-la",
+      "asin": "B0HF59XWB3",
+      "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Latte | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+      "url": "https://www.amazon.com/dp/B0HF59XWB3?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-29T06:40:57.478Z",
+      "archivedAt": "2026-12-09T15:50:02.046Z",
       "status": "archived"
     }
   ]
