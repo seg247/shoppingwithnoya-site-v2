@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T14:40:00.396Z",
+  "generatedAt": "2026-12-09T14:50:02.120Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -253,6 +253,26 @@
       "ts": "2026-12-09T14:39:13.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0F3J6Z6XK-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b079kpr67l-melissa-doug-stainless-steel-pretend-play-tea-set-and-storag",
+      "asin": "B079KPR67L",
+      "title": "\udecd️Melissa & Doug Stainless Steel Pretend Play Tea Set and Storage Rack for Kids (11 pcs)",
+      "url": "https://www.amazon.com/dp/B079KPR67L?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-09T14:40:23.913Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61YbEl5LidL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8009,22 +8029,6 @@
       "ts": "2026-11-29T04:40:59.125Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71uq6raLm3L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0ggrsmxkn-amazon-com-roborock-2026-new-qrevo-s-pro-robot-vacuum-and-mo",
-      "asin": "B0GGRSMXKN",
-      "title": "Amazon.com - roborock 2026 New Qrevo S Pro Robot Vacuum and Mop, 18,500Pa Suction | Multifunctional Dock with 167℉ Mop Self-Cleaning, Smart Obstacle Avoidance, Anti-Tangle Brush, Liftable Spinning Mop, Black",
-      "url": "https://www.amazon.com/dp/B0GGRSMXKN?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-29T04:00:59.205Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/615KW-IyiHL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30780,6 +30784,16 @@
       "category": "Electronics",
       "ts": "2026-11-29T03:01:00.895Z",
       "archivedAt": "2026-12-09T14:20:01.596Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0ggrsmxkn-amazon-com-roborock-2026-new-qrevo-s-pro-robot-vacuum-and-mo",
+      "asin": "B0GGRSMXKN",
+      "title": "Amazon.com - roborock 2026 New Qrevo S Pro Robot Vacuum and Mop, 18,500Pa Suction | Multifunctional Dock with 167℉ Mop Self-Cleaning, Smart Obstacle Avoidance, Anti-Tangle Brush, Liftable Spinning Mop, Black",
+      "url": "https://www.amazon.com/dp/B0GGRSMXKN?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-11-29T04:00:59.205Z",
+      "archivedAt": "2026-12-09T14:50:02.120Z",
       "status": "archived"
     }
   ]
