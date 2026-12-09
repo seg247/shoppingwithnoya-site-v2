@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T17:00:02.313Z",
+  "generatedAt": "2026-12-09T17:10:00.521Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -358,6 +358,26 @@
       "ts": "2026-12-09T15:35:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0CBCZ49D2-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dhk8zz8q-maskiss-under-eye-patches-8-pairs-caffeine-eye-masks-for-dar",
+      "asin": "B0DHK8ZZ8Q",
+      "title": "\udecd️Maskiss Under Eye Patches (8 Pairs), Caffeine Eye Masks for Dark Circles Puffy Eyes Undereye Bags, Collagen Eye Patche",
+      "url": "https://www.amazon.com/dp/B0DHK8ZZ8Q?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-09T17:00:23.678Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71-r64h-SXL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8054,22 +8074,6 @@
       "ts": "2026-11-29T07:41:09.983Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71+ZNNNb5GL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0cqkl27gn-playstation-dualsense-wireless-controller-galactic-purple",
-      "asin": "B0CQKL27GN",
-      "title": "PlayStation DualSense® Wireless Controller - Galactic Purple",
-      "url": "https://www.amazon.com/dp/B0CQKL27GN?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gaming",
-      "ts": "2026-11-29T07:20:57.429Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61jgxdGYgEL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30915,6 +30919,16 @@
       "category": "Gaming",
       "ts": "2026-11-29T07:01:00.369Z",
       "archivedAt": "2026-12-09T16:10:00.916Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0cqkl27gn-playstation-dualsense-wireless-controller-galactic-purple",
+      "asin": "B0CQKL27GN",
+      "title": "PlayStation DualSense® Wireless Controller - Galactic Purple",
+      "url": "https://www.amazon.com/dp/B0CQKL27GN?tag=noya0b-20",
+      "category": "Gaming",
+      "ts": "2026-11-29T07:20:57.429Z",
+      "archivedAt": "2026-12-09T17:10:00.521Z",
       "status": "archived"
     }
   ]
