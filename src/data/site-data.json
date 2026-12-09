@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T00:40:02.075Z",
+  "generatedAt": "2026-12-09T00:50:01.283Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -239,6 +239,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gzjczd9g-stanley-quencher-h2-0-flow-state-tumbler-30-oz-chili-red-fir",
+      "asin": "B0GZJCZD9G",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Chili Red Fireworks | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0GZJCZD9G?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Gold Box Deal",
+      "ts": "2026-12-09T00:41:43.125Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/518tHlPaX3L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -534,11 +554,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71+nFDsUk3L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8060,22 +8076,6 @@
       "ts": "2026-11-29T00:41:10.715Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51tSqtvb52L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b07yd3kq5s-dawn-powerwash-spray-dish-soap-dishwashing-liquid-fresh-1-st",
-      "asin": "B07YD3KQ5S",
-      "title": "\udecd️Dawn Powerwash Spray, Dish Soap, Dishwashing Liquid, Fresh, 1 Starter Kit + 3 Refills, 4x16 Fl Oz",
-      "url": "https://www.amazon.com/dp/B07YD3KQ5S/ref=cmswrasglapiglidl_M4GBMJ5YCD4DYD8Q0K2S?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-11-28T23:20:51.239Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81eWpX+xOfL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30801,6 +30801,16 @@
       "category": "Beauty",
       "ts": "2026-11-28T23:00:20.948Z",
       "archivedAt": "2026-12-08T23:30:01.432Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b07yd3kq5s-dawn-powerwash-spray-dish-soap-dishwashing-liquid-fresh-1-st",
+      "asin": "B07YD3KQ5S",
+      "title": "\udecd️Dawn Powerwash Spray, Dish Soap, Dishwashing Liquid, Fresh, 1 Starter Kit + 3 Refills, 4x16 Fl Oz",
+      "url": "https://www.amazon.com/dp/B07YD3KQ5S/ref=cmswrasglapiglidl_M4GBMJ5YCD4DYD8Q0K2S?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-11-28T23:20:51.239Z",
+      "archivedAt": "2026-12-09T00:50:01.283Z",
       "status": "archived"
     }
   ]
