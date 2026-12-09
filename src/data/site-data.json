@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T19:00:01.725Z",
+  "generatedAt": "2026-12-09T19:10:02.264Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -358,6 +358,26 @@
       "ts": "2026-12-09T15:35:20.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0CBCZ49D2-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b089w5fn7d-waterproof-full-coverage-concealer-with-primer-sponge-set-sm",
+      "asin": "B089W5FN7D",
+      "title": "Waterproof Full Coverage Concealer With Primer Sponge Set, Smooth Matte Flawless Creamy Liquid Foundation Corrector Makeup Kit for Face Eye Dark Circles Spot Acne Scar Cover (0.2Fl, Light Natural) : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B089W5FN7D?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-09T19:00:35.788Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71OwruXcQBL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8074,22 +8094,6 @@
       "ts": "2026-11-29T10:00:59.342Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51RolzVtLcL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gxgrszg3-carhartt-men-s-iconic-k288-logo-sweatshirt-homestead-red-x-s",
-      "asin": "B0GXGRSZG3",
-      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Homestead Red, X-Small at Amazon Men’s Clothing store",
-      "url": "https://www.amazon.com/dp/B0GXGRSZG3?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-29T09:40:58.567Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51Wy3wxQVtL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28218,16 +28222,6 @@
       "status": "archived"
     },
     {
-      "slug": "b089w5fn7d-waterproof-full-coverage-concealer-with-primer-sponge-set-sm",
-      "asin": "B089W5FN7D",
-      "title": "Waterproof Full Coverage Concealer With Primer Sponge Set, Smooth Matte Flawless Creamy Liquid Foundation Corrector Makeup Kit for Face Eye Dark Circles Spot Acne Scar Cover (0.2Fl, Natural) : Beauty & Personal Care",
-      "url": "https://www.amazon.com/dp/B089W5FN7D?tag=noya0b-20",
-      "category": "Beauty",
-      "ts": "2026-11-21T15:20:43.617Z",
-      "archivedAt": "2026-12-01T21:10:04.285Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0fqc2wf3v-chef-power-non-stick-ceramic-frying-pans-8-9-11-skillet-blac",
       "asin": "B0FQC2WF3V",
       "title": "\udecd️Chef Power Non Stick Ceramic Frying Pans, 8'', 9'', 11'' Skillet, Black | Stainless Steel Handle, 5Pcs Non-toxic Pan S",
@@ -30985,6 +30979,16 @@
       "category": "Electronics",
       "ts": "2026-11-29T09:20:56.788Z",
       "archivedAt": "2026-12-09T18:50:01.022Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gxgrszg3-carhartt-men-s-iconic-k288-logo-sweatshirt-homestead-red-x-s",
+      "asin": "B0GXGRSZG3",
+      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Homestead Red, X-Small at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B0GXGRSZG3?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-29T09:40:58.567Z",
+      "archivedAt": "2026-12-09T19:10:02.264Z",
       "status": "archived"
     }
   ]
