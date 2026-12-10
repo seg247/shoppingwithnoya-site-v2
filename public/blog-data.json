@@ -13,6 +13,41 @@
         "Pet Supplies"
       ],
       "byCategory": {
+        "Home & Kitchen": [
+          {
+            "asin": "B0H91STC61",
+            "slug": "hydrojug-ease2o-32oz-insulated-water-bottle-straw-chug-lid-p",
+            "title": "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Pixie | Pressure-vented lid, leak-resistant, stainless steel, vacuum insulated, water-level window, cup holder friendly, BPA-free: Home & Kitchen",
+            "price": "$20.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/51G-7WD3QIL.jpg",
+            "url": "https://www.amazon.com/dp/B0H91STC61?tag=noya0b-20"
+          },
+          {
+            "asin": "B0DVF5V7J2",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-cornflower-cab",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Cornflower Cabana Gloss | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+            "price": "$41.20",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/51e97lTZbML.jpg",
+            "url": "https://www.amazon.com/dp/B0DVF5V7J2?tag=noya0b-20"
+          },
+          {
+            "asin": "B0FSNZRV96",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-toasted-almond",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Toasted Almond | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+            "price": "$35.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/41ObyKJ7FTL.jpg",
+            "url": "https://www.amazon.com/dp/B0FSNZRV96?tag=noya0b-20"
+          }
+        ],
         "Electronics": [
           {
             "asin": "B0GY7C9Y3P",
@@ -59,41 +94,6 @@
             "url": "https://www.amazon.com/dp/B0DGWQYNY8?tag=noya0b-20"
           }
         ],
-        "Home & Kitchen": [
-          {
-            "asin": "B0DVF5V7J2",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-cornflower-cab",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Cornflower Cabana Gloss | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$41.20",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/51e97lTZbML.jpg",
-            "url": "https://www.amazon.com/dp/B0DVF5V7J2?tag=noya0b-20"
-          },
-          {
-            "asin": "B0FSNZRV96",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-toasted-almond",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Toasted Almond | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$35.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/41ObyKJ7FTL.jpg",
-            "url": "https://www.amazon.com/dp/B0FSNZRV96?tag=noya0b-20"
-          },
-          {
-            "asin": "B0GNDD57HZ",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-frost-sprinkle",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Frost Sprinkle | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$40.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/51ao7FcD3QL.jpg",
-            "url": "https://www.amazon.com/dp/B0GNDD57HZ?tag=noya0b-20"
-          }
-        ],
         "Gold Box Deal": [
           {
             "asin": "B0CCZC9J1V",
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0H91STC61",
+          "slug": "hydrojug-ease2o-32oz-insulated-water-bottle-straw-chug-lid-p",
+          "title": "HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Lid, Pixie | Pressure-vented lid, leak-resistant, stainless steel, vacuum insulated, water-level window, cup holder friendly, BPA-free: Home & Kitchen",
+          "price": "$20.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/51G-7WD3QIL.jpg",
+          "url": "https://www.amazon.com/dp/B0H91STC61?tag=noya0b-20"
+        },
         {
           "asin": "B0GY7C9Y3P",
           "slug": "miracase-silicone-for-iphone-se-2022se-202078-casepatina-gre",
@@ -233,23 +244,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/41ObyKJ7FTL.jpg",
           "url": "https://www.amazon.com/dp/B0FSNZRV96?tag=noya0b-20"
-        },
-        {
-          "asin": "B0GNDD57HZ",
-          "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-frost-sprinkle",
-          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Frost Sprinkle | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-          "price": "$40.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/51ao7FcD3QL.jpg",
-          "url": "https://www.amazon.com/dp/B0GNDD57HZ?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 10, 2026?",
-          "a": "The best deals today include \"Miracase Silicone for iPhone SE 2022/SE 2020/7/8 Case,Patina...\" and 9 other hand-picked discounts. Deals span Electronics, Home & Kitchen, Gold Box Deal and are updated daily."
+          "a": "The best deals today include \"HydroJug Ease2o 32oz Insulated Water Bottle, Straw & Chug Li...\" and 9 other hand-picked discounts. Deals span Electronics, Home & Kitchen, Gold Box Deal and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-10T10:20:02.394Z",
-      "updatedAt": "2026-12-10T10:20:02.394Z"
+      "generatedAt": "2026-12-10T10:30:02.402Z",
+      "updatedAt": "2026-12-10T10:30:02.402Z"
     },
     {
       "date": "2026-12-09",
@@ -16396,5 +16396,5 @@
       "updatedAt": "2026-10-13T03:50:04.653Z"
     }
   ],
-  "generatedAt": "2026-12-10T10:20:02.400Z"
+  "generatedAt": "2026-12-10T10:30:02.410Z"
 }
