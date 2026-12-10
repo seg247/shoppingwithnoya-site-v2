@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T15:10:01.144Z",
+  "generatedAt": "2026-12-10T15:10:45.519Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -361,6 +361,26 @@
         "key": "new",
         "label": "✨ Just added",
         "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "gfc-ngwhome-20261210-home-depot-egift",
+      "asin": "GFC-NGWHOME-20261210",
+      "title": "Home Depot eGift",
+      "url": "https://mavely.app.link/FjOqaXg6K8b",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-10T15:10:45.728Z",
+      "type": "deal",
+      "imageUrl": "https://www.giftcards.com/adobe/dynamicmedia/deliver/dm-aid--14134f06-59ec-4961-8f1f-e2327d0cc5b5/07675006328-84926-master.png?quality=90&width=1000",
+      "expiresAt": "2026-12-12",
+      "promoCode": "NGWHOME",
+      "badge": {
+        "key": "coupon",
+        "label": "🎟️ Coupon",
+        "tone": "coupon"
       },
       "feedStatus": "active"
     },
@@ -8071,22 +8091,6 @@
       "ts": "2026-11-30T08:00:46.573Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61hv26Li8nL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0f2k27lj8-heydude-men-s-wally-canvas-slip-on-loafer-canvas-black-oyste",
-      "asin": "B0F2K27LJ8",
-      "title": "HEYDUDE Men's Wally Canvas Slip On Loafer, Canvas Black Oyster Size 8 | Breathable Textile Upper, Elastic Laces, Cushioned Ankle Collar, Removable Foam Insole, Flexible EVA Outsole, Travel Ready | Loafers & Slip-Ons",
-      "url": "https://www.amazon.com/dp/B0F2K27LJ8?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-30T07:40:49.250Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71+yPxZfZwL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -31242,6 +31246,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-30T07:20:46.747Z",
       "archivedAt": "2026-12-10T15:10:01.144Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0f2k27lj8-heydude-men-s-wally-canvas-slip-on-loafer-canvas-black-oyste",
+      "asin": "B0F2K27LJ8",
+      "title": "HEYDUDE Men's Wally Canvas Slip On Loafer, Canvas Black Oyster Size 8 | Breathable Textile Upper, Elastic Laces, Cushioned Ankle Collar, Removable Foam Insole, Flexible EVA Outsole, Travel Ready | Loafers & Slip-Ons",
+      "url": "https://www.amazon.com/dp/B0F2K27LJ8?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-30T07:40:49.250Z",
+      "archivedAt": "2026-12-10T15:10:45.519Z",
       "status": "archived"
     }
   ]
