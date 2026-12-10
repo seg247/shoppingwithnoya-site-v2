@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T04:00:02.053Z",
+  "generatedAt": "2026-12-10T04:10:01.022Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -341,6 +341,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b07dl1tz29-kitchenaid-ksm150psap-artisan-stand-mixer-5-quart-apple-cide",
+      "asin": "B07DL1TZ29",
+      "title": "KitchenAid KSM150PSAP Artisan Stand Mixer, 5 quart, Apple Cider: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B07DL1TZ29?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-10T04:00:44.372Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81FMML4EFsL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -736,11 +756,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71+E2Q0kcBL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8086,22 +8102,6 @@
       "ts": "2026-11-29T19:00:22.487Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81DosoMTz6L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fwgcktyq-kate-spade-new-york-3d-faux-fur-sheep-keyfob-clothing-shoes-",
-      "asin": "B0FWGCKTYQ",
-      "title": "kate spade new york 3D Faux Fur Sheep Keyfob : Clothing, Shoes & Jewelry",
-      "url": "https://www.amazon.com/dp/B0FWGCKTYQ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-29T18:00:58.927Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/6172RhJ9g7L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -26480,16 +26480,6 @@
       "status": "archived"
     },
     {
-      "slug": "b07dl1tz29-kitchenaid-ksm150psap-artisan-stand-mixer-5-quart-apple-cide",
-      "asin": "B07DL1TZ29",
-      "title": "KitchenAid KSM150PSAP Artisan Stand Mixer, 5 quart, Apple Cider: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B07DL1TZ29?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-15T22:21:20.478Z",
-      "archivedAt": "2026-11-26T05:52:56.252Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0d3ykb5q1-hioasis-175-pcs-clear-green-plates-for-party-green-party-pla",
       "asin": "B0D3YKB5Q1",
       "title": "\udecd️Hioasis 175 Pcs Clear Green Plates for Party | Green Party Plates Set for 25 Guests, Includes 50 Heavy-duty Plates, 25",
@@ -31117,6 +31107,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-29T17:40:13.809Z",
       "archivedAt": "2026-12-10T03:30:01.774Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fwgcktyq-kate-spade-new-york-3d-faux-fur-sheep-keyfob-clothing-shoes-",
+      "asin": "B0FWGCKTYQ",
+      "title": "kate spade new york 3D Faux Fur Sheep Keyfob : Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B0FWGCKTYQ?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-29T18:00:58.927Z",
+      "archivedAt": "2026-12-10T04:10:01.022Z",
       "status": "archived"
     }
   ]
