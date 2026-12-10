@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:39:59.658Z",
+  "generatedAt": "2026-12-10T20:50:00.672Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -355,6 +355,42 @@
       "ts": "2026-12-10T14:49:11.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B08SSNMXZM-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gxlj9n66-meta-glasses-adventurer-ai-glasses-gen-3-tech-adjustable-nos",
+      "asin": "B0GXLJ9N66",
+      "title": "Meta Glasses, Adventurer AI Glasses | Gen 3 tech, Adjustable Nose Pads and temple tips, Meta AI, 12MP Camera, 3K Video, Make Calls, Send Messages, Listen to Music",
+      "url": "https://www.amazon.com/dp/B0GXLJ9N66?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-10T20:40:31.873Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51Y019lqRgL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b07hb7yr32-kitchenaid-ksm150psfl-artisan-stand-mixers-5-quart-matte-fre",
+      "asin": "B07HB7YR32",
+      "title": "KitchenAid KSM150PSFL Artisan Stand Mixers, 5 quart, Matte Fresh Linen: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B07HB7YR32?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-10T20:40:31.646Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71cwzLbbzBL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -717,11 +753,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/713nsilKbAL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8067,38 +8099,6 @@
       "ts": "2026-11-30T16:00:13.449Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81OzoiHGV3S.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gd8l8rrs-playmonster-the-original-hacky-sack-footbag-core-70s-80s-foo",
-      "asin": "B0GD8L8RRS",
-      "title": "\udecd️PlayMonster The Original Hacky Sack Footbag Core 70s/80s, Foot Bag Kick Sack, Indoor & Outdoor, Kids & Adults, Ages 8+",
-      "url": "https://www.amazon.com/dp/B0GD8L8RRS?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Toys & Kids",
-      "ts": "2026-11-30T14:40:29.872Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61prnm43fBL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0b1tjkd54-uarehiby-mothers-day-cow-themed-gifts-for-mom-best-idea-gift",
-      "asin": "B0B1TJKD54",
-      "title": "\udecd️UAREHIBY Mothers Day Cow Themed Gifts for Mom,Best Idea Gift- Cute 20 OZ Wine Tumbler and Socks for Women,Cosmetic Bag",
-      "url": "https://www.amazon.com/dp/B0B1TJKD54?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-30T14:20:26.372Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71Vp-qsVmvL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -31354,6 +31354,26 @@
       "category": "Fashion",
       "ts": "2026-11-30T14:00:14.733Z",
       "archivedAt": "2026-12-10T20:30:05.690Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gd8l8rrs-playmonster-the-original-hacky-sack-footbag-core-70s-80s-foo",
+      "asin": "B0GD8L8RRS",
+      "title": "\udecd️PlayMonster The Original Hacky Sack Footbag Core 70s/80s, Foot Bag Kick Sack, Indoor & Outdoor, Kids & Adults, Ages 8+",
+      "url": "https://www.amazon.com/dp/B0GD8L8RRS?tag=noya0b-20",
+      "category": "Toys & Kids",
+      "ts": "2026-11-30T14:40:29.872Z",
+      "archivedAt": "2026-12-10T20:50:00.672Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0b1tjkd54-uarehiby-mothers-day-cow-themed-gifts-for-mom-best-idea-gift",
+      "asin": "B0B1TJKD54",
+      "title": "\udecd️UAREHIBY Mothers Day Cow Themed Gifts for Mom,Best Idea Gift- Cute 20 OZ Wine Tumbler and Socks for Women,Cosmetic Bag",
+      "url": "https://www.amazon.com/dp/B0B1TJKD54?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-30T14:20:26.372Z",
+      "archivedAt": "2026-12-10T20:50:00.672Z",
       "status": "archived"
     }
   ]
