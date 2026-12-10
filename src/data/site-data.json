@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T23:10:02.249Z",
+  "generatedAt": "2026-12-10T23:10:09.314Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -393,6 +393,27 @@
       "ts": "2026-12-10T23:03:41.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B097F49QYH-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b079qnb17v-bliss-eye-do-all-things-hydrating-eye-gel-0-7-fl-oz",
+      "asin": "B079QNB17V",
+      "title": "Bliss Eye Do All Things Hydrating Eye Gel, 0.7 fl oz",
+      "description": "Cooling rollerball eye gel with caffeine and cucumber extract in a lightweight, fast absorbing formula that layers easily under makeup.",
+      "url": "https://www.amazon.com/dp/B079QNB17V?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-10T23:10:08.000Z",
+      "type": "deal",
+      "imageUrl": "https://deals.shoppingwithnoya.com/images/B079QNB17V-product.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8093,22 +8114,6 @@
       "ts": "2026-11-30T19:00:25.458Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81OpwH28IHL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0ctc25796-beauty-of-joseon-revive-eye-serum-with-retinal-niacinamide-2",
-      "asin": "B0CTC25796",
-      "title": "\udecd️Beauty of Joseon Revive Eye Serum with Retinal Niacinamide (2 Pack) | Refreshes the Under-Eye Area, Minimizes the Appe",
-      "url": "https://www.amazon.com/dp/B0CTC25796/ref=cmswrasglapiglidl_ZCYW2FNK50Y0Y92FXZK1?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-30T18:40:16.151Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61uHYhyZWLL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -31434,6 +31439,16 @@
       "category": "Health",
       "ts": "2026-11-30T18:20:31.341Z",
       "archivedAt": "2026-12-10T23:03:42.045Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0ctc25796-beauty-of-joseon-revive-eye-serum-with-retinal-niacinamide-2",
+      "asin": "B0CTC25796",
+      "title": "\udecd️Beauty of Joseon Revive Eye Serum with Retinal Niacinamide (2 Pack) | Refreshes the Under-Eye Area, Minimizes the Appe",
+      "url": "https://www.amazon.com/dp/B0CTC25796/ref=cmswrasglapiglidl_ZCYW2FNK50Y0Y92FXZK1?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-30T18:40:16.151Z",
+      "archivedAt": "2026-12-10T23:10:09.314Z",
       "status": "archived"
     }
   ]
