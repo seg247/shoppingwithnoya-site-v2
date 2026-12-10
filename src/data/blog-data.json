@@ -4,17 +4,27 @@
       "date": "2026-12-09",
       "slug": "2026-12-09",
       "title": "🔥 Best Deals Today — December 9, 2026",
-      "intro": "Today's best online deals for Wednesday, December 9, 2026 — 10 hand-picked discounts across Home & Kitchen, Electronics, Women's Fashion and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Wednesday, December 9, 2026 — 10 hand-picked discounts across Home & Kitchen, Fashion, Electronics and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Home & Kitchen",
+        "Fashion",
         "Electronics",
         "Women's Fashion",
-        "Grocery & Food",
-        "Other",
-        "Toys & Kids"
+        "Grocery & Food"
       ],
       "byCategory": {
         "Home & Kitchen": [
+          {
+            "asin": "B076CQB745",
+            "slug": "kitchenaid-ksm150psgu-artisan-series-5-qt-stand-mixers-143-x",
+            "title": "KitchenAid KSM150PSGU Artisan Series 5-Qt. Stand Mixers, 14.3 x 9.3 x 14, Guava Glaze: Home & Kitchen",
+            "price": "$479.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/71m1yckRTIL.jpg",
+            "url": "https://www.amazon.com/dp/B076CQB745?tag=noya0b-20"
+          },
           {
             "asin": "B0GC9YNNSQ",
             "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-peach-rose-han",
@@ -71,6 +81,19 @@
             "url": "https://www.amazon.com/dp/B0F8HHQQ4C?tag=noya0b-20"
           }
         ],
+        "Fashion": [
+          {
+            "asin": "B0F21FGJQP",
+            "slug": "canvas-tote-bag-women-crossbody-shoulder-multi-pocket-work-t",
+            "title": "Canvas Tote Bag Women Crossbody Shoulder Multi Pocket Work Travel Bag | Large canvas tote with multi pockets secure zipper and versatile daily use : Clothing, Shoes & Jewelry",
+            "price": "$10.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/71A-T6hOarL.jpg",
+            "url": "https://www.amazon.com/dp/B0F21FGJQP?tag=noya0b-20"
+          }
+        ],
         "Electronics": [
           {
             "asin": "B00UJ9LNDK",
@@ -109,35 +132,31 @@
             "imageUrl": "https://m.media-amazon.com/images/I/81fJh5xe52L.jpg",
             "url": "https://www.amazon.com/dp/B00ME8PH4U?tag=noya0b-20"
           }
-        ],
-        "Other": [
-          {
-            "asin": "B0B7NQDL3D",
-            "slug": "infrared-thermometer-non-contact-laser-temperature-gun-58f-t",
-            "title": "\udecd️Infrared Thermometer Non-Contact Laser Temperature Gun, -58°F to 932°F | Digital Temp Gun for Cooking, Pizza Oven, Gri",
-            "price": "$21.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71a9UqANpkL.jpg",
-            "url": "https://www.amazon.com/dp/B0B7NQDL3D?tag=noya0b-20"
-          }
-        ],
-        "Toys & Kids": [
-          {
-            "asin": "B0FJX3KSBK",
-            "slug": "magnetic-blocks-kids-travel-toys-with-portable-metal-tin-mon",
-            "title": "\udecd️Magnetic Blocks Kids Travel Toys with Portable Metal Tin Montessori Toys | Building Blocks STEM Magnet Magnetic Tiles ",
-            "price": "$16.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Toys & Kids",
-            "imageUrl": "https://m.media-amazon.com/images/I/81NDvfuwylL.jpg",
-            "url": "https://www.amazon.com/dp/B0FJX3KSBK?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B076CQB745",
+          "slug": "kitchenaid-ksm150psgu-artisan-series-5-qt-stand-mixers-143-x",
+          "title": "KitchenAid KSM150PSGU Artisan Series 5-Qt. Stand Mixers, 14.3 x 9.3 x 14, Guava Glaze: Home & Kitchen",
+          "price": "$479.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/71m1yckRTIL.jpg",
+          "url": "https://www.amazon.com/dp/B076CQB745?tag=noya0b-20"
+        },
+        {
+          "asin": "B0F21FGJQP",
+          "slug": "canvas-tote-bag-women-crossbody-shoulder-multi-pocket-work-t",
+          "title": "Canvas Tote Bag Women Crossbody Shoulder Multi Pocket Work Travel Bag | Large canvas tote with multi pockets secure zipper and versatile daily use : Clothing, Shoes & Jewelry",
+          "price": "$10.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/71A-T6hOarL.jpg",
+          "url": "https://www.amazon.com/dp/B0F21FGJQP?tag=noya0b-20"
+        },
         {
           "asin": "B0GC9YNNSQ",
           "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-peach-rose-han",
@@ -225,34 +244,12 @@
           "category": "Grocery & Food",
           "imageUrl": "https://m.media-amazon.com/images/I/81fJh5xe52L.jpg",
           "url": "https://www.amazon.com/dp/B00ME8PH4U?tag=noya0b-20"
-        },
-        {
-          "asin": "B0B7NQDL3D",
-          "slug": "infrared-thermometer-non-contact-laser-temperature-gun-58f-t",
-          "title": "\udecd️Infrared Thermometer Non-Contact Laser Temperature Gun, -58°F to 932°F | Digital Temp Gun for Cooking, Pizza Oven, Gri",
-          "price": "$21.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/71a9UqANpkL.jpg",
-          "url": "https://www.amazon.com/dp/B0B7NQDL3D?tag=noya0b-20"
-        },
-        {
-          "asin": "B0FJX3KSBK",
-          "slug": "magnetic-blocks-kids-travel-toys-with-portable-metal-tin-mon",
-          "title": "\udecd️Magnetic Blocks Kids Travel Toys with Portable Metal Tin Montessori Toys | Building Blocks STEM Magnet Magnetic Tiles ",
-          "price": "$16.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Toys & Kids",
-          "imageUrl": "https://m.media-amazon.com/images/I/81NDvfuwylL.jpg",
-          "url": "https://www.amazon.com/dp/B0FJX3KSBK?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 9, 2026?",
-          "a": "The best deals today include \"STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Peach Rose ...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Electronics, Women's Fashion and are updated daily."
+          "a": "The best deals today include \"KitchenAid KSM150PSGU Artisan Series 5-Qt. Stand Mixers, 14....\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Fashion, Electronics and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-10T03:00:02.764Z",
-      "updatedAt": "2026-12-10T03:00:02.765Z"
+      "generatedAt": "2026-12-10T03:10:03.006Z",
+      "updatedAt": "2026-12-10T03:10:03.006Z"
     },
     {
       "date": "2026-12-08",
@@ -16396,5 +16393,5 @@
       "updatedAt": "2026-10-12T03:50:02.365Z"
     }
   ],
-  "generatedAt": "2026-12-10T03:00:02.771Z"
+  "generatedAt": "2026-12-10T03:10:03.023Z"
 }
