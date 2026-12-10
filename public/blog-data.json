@@ -4,15 +4,28 @@
       "date": "2026-12-10",
       "slug": "2026-12-10",
       "title": "🔥 Best Deals Today — December 10, 2026",
-      "intro": "Today's best online deals for Thursday, December 10, 2026 — 10 hand-picked discounts across Home & Kitchen, Electronics, Pet Supplies and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Thursday, December 10, 2026 — 10 hand-picked discounts across Home & Kitchen, Electronics, Smart Home and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Home & Kitchen",
         "Electronics",
+        "Smart Home",
         "Pet Supplies",
-        "Garden & Outdoor",
-        "Sports"
+        "Garden & Outdoor"
       ],
       "byCategory": {
+        "Smart Home": [
+          {
+            "asin": "B0CL9CG87N",
+            "slug": "amazon-basics-smart-plug-with-timer-function-voice-control-w",
+            "title": "Amazon Basics Smart Plug with Timer Function, Voice Control, WiFi Outlet, Works with Alexa Only, Schedule, APP Control, 2.4 GHz Wi-Fi, No Hub Required, 2-Pack, White",
+            "price": "$15.19",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Smart Home",
+            "imageUrl": "https://m.media-amazon.com/images/I/51Az+NTb+JL.jpg",
+            "url": "https://www.amazon.com/dp/B0CL9CG87N?tag=noya0b-20"
+          }
+        ],
         "Electronics": [
           {
             "asin": "B0H2HMXXKK",
@@ -119,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/61gsgEE0vKL.jpg",
             "url": "https://www.amazon.com/dp/B0FYCRSSVX?tag=noya0b-20"
           }
-        ],
-        "Sports": [
-          {
-            "asin": "b09mwjktms",
-            "slug": "portable-all-in-one-home-gym-exercise-resistance-bands-with",
-            "title": "Portable, All-in-One Home Gym! Exercise Resistance Bands with Handles. Yoga Mat, Foam Roller, 2 Therapy Balls, Resistance Band Set, Easy to use, No Assembly Required. Ships Same/Next Day! : Sports & Outdoors",
-            "price": "$79.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Sports",
-            "imageUrl": "https://m.media-amazon.com/images/I/91+3Tot9ZuL.jpg",
-            "url": "https://www.amazon.com/dp/b09mwjktms?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0CL9CG87N",
+          "slug": "amazon-basics-smart-plug-with-timer-function-voice-control-w",
+          "title": "Amazon Basics Smart Plug with Timer Function, Voice Control, WiFi Outlet, Works with Alexa Only, Schedule, APP Control, 2.4 GHz Wi-Fi, No Hub Required, 2-Pack, White",
+          "price": "$15.19",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Smart Home",
+          "imageUrl": "https://m.media-amazon.com/images/I/51Az+NTb+JL.jpg",
+          "url": "https://www.amazon.com/dp/B0CL9CG87N?tag=noya0b-20"
+        },
         {
           "asin": "B0H2HMXXKK",
           "slug": "miracase-magnetic-for-iphone-18-pro-case-silicone-ocean-ambe",
@@ -233,23 +244,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/51wlSfdMOUL.jpg",
           "url": "https://www.amazon.com/dp/B0DQYBMGPM?tag=noya0b-20"
-        },
-        {
-          "asin": "b09mwjktms",
-          "slug": "portable-all-in-one-home-gym-exercise-resistance-bands-with",
-          "title": "Portable, All-in-One Home Gym! Exercise Resistance Bands with Handles. Yoga Mat, Foam Roller, 2 Therapy Balls, Resistance Band Set, Easy to use, No Assembly Required. Ships Same/Next Day! : Sports & Outdoors",
-          "price": "$79.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Sports",
-          "imageUrl": "https://m.media-amazon.com/images/I/91+3Tot9ZuL.jpg",
-          "url": "https://www.amazon.com/dp/b09mwjktms?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 10, 2026?",
-          "a": "The best deals today include \"Miracase Magnetic for iPhone 18 Pro Case, Silicone, Ocean Am...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Electronics, Pet Supplies and are updated daily."
+          "a": "The best deals today include \"Amazon Basics Smart Plug with Timer Function, Voice Control,...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Electronics, Smart Home and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-10T08:40:02.213Z",
-      "updatedAt": "2026-12-10T08:40:02.213Z"
+      "generatedAt": "2026-12-10T08:50:02.189Z",
+      "updatedAt": "2026-12-10T08:50:02.189Z"
     },
     {
       "date": "2026-12-09",
@@ -16396,5 +16396,5 @@
       "updatedAt": "2026-10-13T03:50:04.653Z"
     }
   ],
-  "generatedAt": "2026-12-10T08:40:02.218Z"
+  "generatedAt": "2026-12-10T08:50:02.194Z"
 }
