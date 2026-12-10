@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:20:01.542Z",
+  "generatedAt": "2026-12-10T20:30:05.690Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -355,6 +355,26 @@
       "ts": "2026-12-10T14:49:11.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B08SSNMXZM-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dqy7lp4h-stanley-quencher-h2-0-flow-state-tumbler-14-oz-rose-quartz-2",
+      "asin": "B0DQY7LP4H",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Rose Quartz 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DQY7LP4H?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-10T20:20:37.293Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51tgu-gU8zL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8079,22 +8099,6 @@
       "ts": "2026-11-30T14:20:26.372Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71Vp-qsVmvL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dswpqm5s-kendra-scott-elisa-pendant-necklace-for-women-fashion-jewelr",
-      "asin": "B0DSWPQM5S",
-      "title": "\udecd️Kendra Scott Elisa Pendant Necklace for Women, Fashion Jewelry, Silver-Plated Brass, Carnation Kyocera Opal",
-      "url": "https://www.amazon.com/dp/B0DSWPQM5S?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-11-30T14:00:14.733Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51Rt3jfQdaL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -30843,16 +30847,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0dqy7lp4h-stanley-quencher-h2-0-flow-state-tumbler-14-oz-rose-quartz-2",
-      "asin": "B0DQY7LP4H",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Rose Quartz 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DQY7LP4H?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-29T08:00:59.272Z",
-      "archivedAt": "2026-12-09T17:50:02.010Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0hf57vyz8-hydrojug-traveler-32oz-insulated-water-bottle-with-handle-pi",
       "asin": "B0HF57VYZ8",
       "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Pixie | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
@@ -31350,6 +31344,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-30T13:20:12.436Z",
       "archivedAt": "2026-12-10T18:50:02.397Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dswpqm5s-kendra-scott-elisa-pendant-necklace-for-women-fashion-jewelr",
+      "asin": "B0DSWPQM5S",
+      "title": "\udecd️Kendra Scott Elisa Pendant Necklace for Women, Fashion Jewelry, Silver-Plated Brass, Carnation Kyocera Opal",
+      "url": "https://www.amazon.com/dp/B0DSWPQM5S?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-11-30T14:00:14.733Z",
+      "archivedAt": "2026-12-10T20:30:05.690Z",
       "status": "archived"
     }
   ]
