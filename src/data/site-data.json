@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T05:20:01.577Z",
+  "generatedAt": "2026-12-10T05:30:01.575Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -341,6 +341,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gndd57hz-stanley-quencher-h2-0-flow-state-tumbler-20-oz-frost-sprinkl",
+      "asin": "B0GNDD57HZ",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Frost Sprinkle | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0GNDD57HZ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-10T05:20:44.211Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51ao7FcD3QL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -736,11 +756,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71lwDy2thxL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8086,22 +8102,6 @@
       "ts": "2026-11-29T21:00:57.906Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61vb4NMrR4L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0flyf8ddh-meta-ray-ban-gen-2-wayfarer-large-smart-ai-glasses-polarized",
-      "asin": "B0FLYF8DDH",
-      "title": "Meta Ray-Ban (Gen 2) Wayfarer Large Smart AI Glasses, Polarized Lenses | Gen 2 Wayfarer, Matte Black Polarized Gradient Graphite, Large",
-      "url": "https://www.amazon.com/dp/B0FLYF8DDH?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-11-29T20:00:36.685Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51aLztXp3HL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -28580,16 +28580,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0gndd57hz-stanley-quencher-h2-0-flow-state-tumbler-20-oz-frost-sprinkl",
-      "asin": "B0GNDD57HZ",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Frost Sprinkle",
-      "url": "https://www.amazon.com/dp/B0GNDD57HZ?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-23T02:00:34.344Z",
-      "archivedAt": "2026-12-02T23:50:01.835Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0d7vrz31j-govee-christmas-cone-tree-lights-6-1ft-316-leds-rgbic-christ",
       "asin": "B0D7VRZ31J",
       "title": "Govee Christmas Cone Tree Lights, 6.1ft 316 LEDs RGBIC Christmas Tree Light | RGBIC Indoor Outdoor String Lights for Christmas Decorations, IP67 Waterproof, 100+ Scene Modes, Music Sync, DIY, APP Control : Patio, Lawn & Garden",
@@ -31127,6 +31117,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-11-29T19:00:22.487Z",
       "archivedAt": "2026-12-10T04:50:02.223Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0flyf8ddh-meta-ray-ban-gen-2-wayfarer-large-smart-ai-glasses-polarized",
+      "asin": "B0FLYF8DDH",
+      "title": "Meta Ray-Ban (Gen 2) Wayfarer Large Smart AI Glasses, Polarized Lenses | Gen 2 Wayfarer, Matte Black Polarized Gradient Graphite, Large",
+      "url": "https://www.amazon.com/dp/B0FLYF8DDH?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-11-29T20:00:36.685Z",
+      "archivedAt": "2026-12-10T05:30:01.575Z",
       "status": "archived"
     }
   ]
