@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T15:06:03.086Z",
+  "generatedAt": "2026-12-11T15:06:56.991Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -426,6 +426,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "gfc-ngwbuild-20261211-lego-digital-gift-card",
+      "asin": "GFC-NGWBUILD-20261211",
+      "title": "LEGO Digital Gift Card",
+      "url": "https://mavely.app.link/gwcjHt2KM8b",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Toys & Kids",
+      "ts": "2026-12-11T15:06:02.227Z",
+      "type": "deal",
+      "imageUrl": "https://www.giftcards.com/adobe/dynamicmedia/deliver/dm-aid--cb540241-c7cf-4d04-89fc-b30c5dac9ac1/07675053385-1024383-master.png?quality=70&preferwebp=true&width=1000",
+      "expiresAt": "2026-12-12",
+      "promoCode": "NGWBUILD",
+      "badge": {
+        "key": "coupon",
+        "label": "🎟️ Coupon",
+        "tone": "coupon"
+      },
       "feedStatus": "active"
     },
     {
@@ -8075,22 +8095,6 @@
       "ts": "2026-12-01T05:33:14.777Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71GDz14IZJL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0hdfzq9s7-corelle-butterfly-gold-18-piece-round-dinnerware-set-service",
-      "asin": "B0HDFZQ9S7",
-      "title": "Corelle Butterfly Gold 18-Piece Round Dinnerware Set, Service for 6 | Lightweight, Chip-Resistant Vitrelle Glass Plates and Bowls | Dishwasher, Microwave & Oven Safe | Made in USA: Dinnerware Sets",
-      "url": "https://www.amazon.com/dp/B0HDFZQ9S7?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-01T04:21:09.058Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71YbDVLu+IL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -31626,6 +31630,16 @@
       "category": "Electronics",
       "ts": "2026-12-01T03:41:08.826Z",
       "archivedAt": "2026-12-11T15:06:03.086Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0hdfzq9s7-corelle-butterfly-gold-18-piece-round-dinnerware-set-service",
+      "asin": "B0HDFZQ9S7",
+      "title": "Corelle Butterfly Gold 18-Piece Round Dinnerware Set, Service for 6 | Lightweight, Chip-Resistant Vitrelle Glass Plates and Bowls | Dishwasher, Microwave & Oven Safe | Made in USA: Dinnerware Sets",
+      "url": "https://www.amazon.com/dp/B0HDFZQ9S7?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-01T04:21:09.058Z",
+      "archivedAt": "2026-12-11T15:06:56.991Z",
       "status": "archived"
     }
   ]
