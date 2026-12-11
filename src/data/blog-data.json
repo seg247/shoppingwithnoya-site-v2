@@ -4,15 +4,53 @@
       "date": "2026-12-11",
       "slug": "2026-12-11",
       "title": "🔥 Best Deals Today — December 11, 2026",
-      "intro": "Today's best online deals for Friday, December 11, 2026 — 10 hand-picked discounts across Home & Kitchen, Garden & Outdoor, Grocery & Food and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Friday, December 11, 2026 — 10 hand-picked discounts across Home & Kitchen, Other, Gold Box Deal and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Home & Kitchen",
+        "Other",
+        "Gold Box Deal",
         "Garden & Outdoor",
-        "Grocery & Food",
         "Sports",
-        "Other"
+        "Grocery & Food"
       ],
       "byCategory": {
+        "Gold Box Deal": [
+          {
+            "asin": "B07DKXWPWY",
+            "slug": "kitchenaid-ksm150psfg-artisan-stand-mixers-5-quart-matte-gra",
+            "title": "KitchenAid KSM150PSFG Artisan Stand Mixers, 5 quart, Matte Gray",
+            "price": "$399.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/616nnjI3raL.jpg",
+            "url": "https://www.amazon.com/dp/B07DKXWPWY?tag=noya0b-20"
+          }
+        ],
+        "Other": [
+          {
+            "asin": "B01EVHWNVG",
+            "slug": "zojirushi-micom-3-cup-compact-size-multiple-settings-stainle",
+            "title": "\udecd️Zojirushi Micom 3-Cup Compact Size, Multiple Settings, Stainless Steel Made, Built-In Retractable Power Cord and Easy ",
+            "price": "$145.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": null,
+            "url": "https://www.amazon.com/dp/B01EVHWNVG/ref=cmswrasglapaglidl_3YT8SZFCQYA3VYCKETEF?tag=noya0b-20"
+          },
+          {
+            "asin": "B005DFGUUQ",
+            "slug": "ximango-yerba-mate-3527-oz-erva-mate-para-chimarro-ximango-1",
+            "title": "\udecd️Ximango Yerba Mate - 35.27 Oz - Erva-Mate para Chimarrão Ximango - 1kg…",
+            "price": "$17.64",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/81GUgHeQw3L.jpg",
+            "url": "https://www.amazon.com/Ximango-Yerba-Mate-Erva-Mate-Chimarr%C3%A3o/dp/B005DFGUUQ/ref=sr115?tag=noya0b-20"
+          }
+        ],
         "Garden & Outdoor": [
           {
             "asin": "B09ZQ5VKCQ",
@@ -24,17 +62,6 @@
             "category": "Garden & Outdoor",
             "imageUrl": "https://m.media-amazon.com/images/I/61RmdeBtnvL.jpg",
             "url": "https://www.amazon.com/dp/B09ZQ5VKCQ?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CNX6DCZV",
-            "slug": "baby-bouncer-chair-comfortable-support-for-your-little-ones",
-            "title": "Baby Bouncer Chair - Comfortable Support for Your Little One's Blissful Moments (Normal, Black)",
-            "price": "$112.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Garden & Outdoor",
-            "imageUrl": "https://m.media-amazon.com/images/I/61ZH0PYWlVL.jpg",
-            "url": "https://www.amazon.com/dp/B0CNX6DCZV?tag=noya0b-20"
           }
         ],
         "Sports": [
@@ -107,34 +134,32 @@
             "category": "Grocery & Food",
             "imageUrl": "https://m.media-amazon.com/images/I/51wuQFe1UdL.jpg",
             "url": "https://www.amazon.com/Bauducco-Wafers-Delicate-Cookies-Strawberry/dp/B0CCSRXL66/ref=sr118?tag=noya0b-20"
-          },
-          {
-            "asin": "B0C19RZCM1",
-            "slug": "espinheira-santa-tea-176-oz",
-            "title": "\udecd️Espinheira Santa Tea -1.76 oz",
-            "price": "$9.33",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Grocery & Food",
-            "imageUrl": "https://m.media-amazon.com/images/I/51-XUIIEo2L.jpg",
-            "url": "https://www.amazon.com/Generic-Nutriervas-tea-Espinheira-Santa/dp/B0C19RZCM1/ref=sr117?tag=noya0b-20"
-          }
-        ],
-        "Other": [
-          {
-            "asin": "B005DFGUUQ",
-            "slug": "ximango-yerba-mate-3527-oz-erva-mate-para-chimarro-ximango-1",
-            "title": "\udecd️Ximango Yerba Mate - 35.27 Oz - Erva-Mate para Chimarrão Ximango - 1kg…",
-            "price": "$17.64",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/81GUgHeQw3L.jpg",
-            "url": "https://www.amazon.com/Ximango-Yerba-Mate-Erva-Mate-Chimarr%C3%A3o/dp/B005DFGUUQ/ref=sr115?tag=noya0b-20"
           }
         ]
       },
       "deals": [
+        {
+          "asin": "B07DKXWPWY",
+          "slug": "kitchenaid-ksm150psfg-artisan-stand-mixers-5-quart-matte-gra",
+          "title": "KitchenAid KSM150PSFG Artisan Stand Mixers, 5 quart, Matte Gray",
+          "price": "$399.95",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Gold Box Deal",
+          "imageUrl": "https://m.media-amazon.com/images/I/616nnjI3raL.jpg",
+          "url": "https://www.amazon.com/dp/B07DKXWPWY?tag=noya0b-20"
+        },
+        {
+          "asin": "B01EVHWNVG",
+          "slug": "zojirushi-micom-3-cup-compact-size-multiple-settings-stainle",
+          "title": "\udecd️Zojirushi Micom 3-Cup Compact Size, Multiple Settings, Stainless Steel Made, Built-In Retractable Power Cord and Easy ",
+          "price": "$145.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": null,
+          "url": "https://www.amazon.com/dp/B01EVHWNVG/ref=cmswrasglapaglidl_3YT8SZFCQYA3VYCKETEF?tag=noya0b-20"
+        },
         {
           "asin": "B09ZQ5VKCQ",
           "slug": "outdoor-products-backpacking-tents-2-person-4-person-lightwe",
@@ -222,34 +247,12 @@
           "category": "Other",
           "imageUrl": "https://m.media-amazon.com/images/I/81GUgHeQw3L.jpg",
           "url": "https://www.amazon.com/Ximango-Yerba-Mate-Erva-Mate-Chimarr%C3%A3o/dp/B005DFGUUQ/ref=sr115?tag=noya0b-20"
-        },
-        {
-          "asin": "B0C19RZCM1",
-          "slug": "espinheira-santa-tea-176-oz",
-          "title": "\udecd️Espinheira Santa Tea -1.76 oz",
-          "price": "$9.33",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Grocery & Food",
-          "imageUrl": "https://m.media-amazon.com/images/I/51-XUIIEo2L.jpg",
-          "url": "https://www.amazon.com/Generic-Nutriervas-tea-Espinheira-Santa/dp/B0C19RZCM1/ref=sr117?tag=noya0b-20"
-        },
-        {
-          "asin": "B0CNX6DCZV",
-          "slug": "baby-bouncer-chair-comfortable-support-for-your-little-ones",
-          "title": "Baby Bouncer Chair - Comfortable Support for Your Little One's Blissful Moments (Normal, Black)",
-          "price": "$112.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Garden & Outdoor",
-          "imageUrl": "https://m.media-amazon.com/images/I/61ZH0PYWlVL.jpg",
-          "url": "https://www.amazon.com/dp/B0CNX6DCZV?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 11, 2026?",
-          "a": "The best deals today include \"Outdoor Products Backpacking Tents | 2 Person & 4 Person Lig...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Garden & Outdoor, Grocery & Food and are updated daily."
+          "a": "The best deals today include \"KitchenAid KSM150PSFG Artisan Stand Mixers, 5 quart, Matte G...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Gold Box Deal and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-11T20:40:03.645Z",
-      "updatedAt": "2026-12-11T20:40:03.645Z"
+      "generatedAt": "2026-12-11T20:50:06.119Z",
+      "updatedAt": "2026-12-11T20:50:06.119Z"
     },
     {
       "date": "2026-12-10",
@@ -16402,5 +16405,5 @@
       "updatedAt": "2026-10-14T03:50:03.905Z"
     }
   ],
-  "generatedAt": "2026-12-11T20:40:03.650Z"
+  "generatedAt": "2026-12-11T20:50:06.124Z"
 }
