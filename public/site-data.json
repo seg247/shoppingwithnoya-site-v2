@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-11T05:00:02.303Z",
+  "generatedAt": "2026-12-11T05:10:01.373Z",
   "total": 500,
   "activeTotal": 500,
   "posts": [
@@ -391,11 +391,7 @@
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B097F49QYH-product.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -431,6 +427,26 @@
       "ts": "2026-12-10T23:22:23.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B01F59K0KA-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b09cmv7yvj-vanmass-car-phone-holder-2026-ultimate-true-military-grade-u",
+      "asin": "B09CMV7YVJ",
+      "title": "VANMASS Car Phone Holder 2026 Ultimate True Military-Grade【Upgraded 85+LBS Strongest Suction & Clip】 Universal Cell Phone Mount for Dashboard Windshield Vent for iPhone 18 Pro Max 17 16 15 Android",
+      "url": "https://www.amazon.com/dp/B09CMV7YVJ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-11T05:01:16.007Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71erBcRAEWL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -713,11 +729,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/81MdinDfX3L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8083,22 +8095,6 @@
       "ts": "2026-11-30T22:20:19.054Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/41LFq44chnL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dzpctkf1-l-oreal-paris-faux-brow-hair-like-filling-eyebrow-pen-mahoga",
-      "asin": "B0DZPCTKF1",
-      "title": "\udecd️L'Oreal Paris Faux Brow Hair-Like Filling Eyebrow Pen, Mahogany | Brow Makeup, Double-Brush Tip, Up to 2-Day Wear, Wat",
-      "url": "https://www.amazon.com/dp/B0DZPCTKF1/ref=cmswrasglapiglidl_P2SDCQ9DFT31KCN2SQHN?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Beauty",
-      "ts": "2026-11-30T22:00:27.375Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61hjxJ+kjrL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -27677,16 +27673,6 @@
       "status": "archived"
     },
     {
-      "slug": "b09cmv7yvj-vanmass-car-phone-holder-2026-ultimate-true-military-grade-u",
-      "asin": "B09CMV7YVJ",
-      "title": "VANMASS Car Phone Holder 2026 Ultimate True Military-Grade【Upgraded Strongest Suction & Clip】 Truck Windshield Dashboard Vent Cell Phone Speaker Mounts for iPhone 18 Pro Max 17 16 15 14 Android : Cell Phones & Accessories",
-      "url": "https://www.amazon.com/dp/B09CMV7YVJ?tag=noya0b-20",
-      "category": "Electronics",
-      "ts": "2026-11-20T05:20:53.329Z",
-      "archivedAt": "2026-11-30T16:09:59.704Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0dyrr79gj-stanley-quencher-h2-0-tumbler-with-handle-and-straw-30-oz-fl",
       "asin": "B0DYRR79GJ",
       "title": "STANLEY Quencher H2.0 Tumbler with Handle and Straw 30 oz | Flowstate 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free | Fluted Wisteria Shine : Home & Kitchen",
@@ -31484,6 +31470,16 @@
       "category": "Grocery & Food",
       "ts": "2026-11-30T21:40:19.592Z",
       "archivedAt": "2026-12-11T04:30:01.542Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dzpctkf1-l-oreal-paris-faux-brow-hair-like-filling-eyebrow-pen-mahoga",
+      "asin": "B0DZPCTKF1",
+      "title": "\udecd️L'Oreal Paris Faux Brow Hair-Like Filling Eyebrow Pen, Mahogany | Brow Makeup, Double-Brush Tip, Up to 2-Day Wear, Wat",
+      "url": "https://www.amazon.com/dp/B0DZPCTKF1/ref=cmswrasglapiglidl_P2SDCQ9DFT31KCN2SQHN?tag=noya0b-20",
+      "category": "Beauty",
+      "ts": "2026-11-30T22:00:27.375Z",
+      "archivedAt": "2026-12-11T05:10:01.373Z",
       "status": "archived"
     }
   ]
