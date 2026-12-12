@@ -14,6 +14,41 @@
         "Smart Home"
       ],
       "byCategory": {
+        "Home & Kitchen": [
+          {
+            "asin": "B000VUUEN2",
+            "slug": "kitchenaid-ksm150pspn-artisan-series-5-qt-stand-mixer-with-p",
+            "title": "KitchenAid KSM150PSPN Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Persimmon: Electric Stand Mixers: Home & Kitchen",
+            "price": "$349.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/61BMAW8DVgL.jpg",
+            "url": "https://www.amazon.com/dp/B000VUUEN2?tag=noya0b-20"
+          },
+          {
+            "asin": "B0H47ZFKG9",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-champagne-hand",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+            "price": "$20.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/31XFSZ-63eL.jpg",
+            "url": "https://www.amazon.com/dp/B0H47ZFKG9?tag=noya0b-20"
+          },
+          {
+            "asin": "B0GQ5G3WVL",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-sea-glass-plum",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Sea Glass Plume | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+            "price": "$35.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/61e6u2anwCL.jpg",
+            "url": "https://www.amazon.com/dp/B0GQ5G3WVL?tag=noya0b-20"
+          }
+        ],
         "Other": [
           {
             "asin": "B0DYR87RBG",
@@ -38,41 +73,6 @@
             "category": "Beauty",
             "imageUrl": "https://m.media-amazon.com/images/I/61mYjhurXoL.jpg",
             "url": "https://www.amazon.com/dp/B01H3DF5RY?tag=noya0b-20"
-          }
-        ],
-        "Home & Kitchen": [
-          {
-            "asin": "B0H47ZFKG9",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-champagne-hand",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Champagne | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$20.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/31XFSZ-63eL.jpg",
-            "url": "https://www.amazon.com/dp/B0H47ZFKG9?tag=noya0b-20"
-          },
-          {
-            "asin": "B0GQ5G3WVL",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-sea-glass-plum",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Sea Glass Plume | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$35.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/61e6u2anwCL.jpg",
-            "url": "https://www.amazon.com/dp/B0GQ5G3WVL?tag=noya0b-20"
-          },
-          {
-            "asin": "B00006WNOZ",
-            "slug": "kitchenaid-ksm150psww-artisan-series-5-qt-stand-mixer-with-p",
-            "title": "KitchenAid KSM150PSWW Artisan Series 5-Qt. Stand Mixer with Pouring Shield - White On White: Electric Stand Mixers: Home & Kitchen",
-            "price": "$187.65",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/71kzIwCz-sL.jpg",
-            "url": "https://www.amazon.com/dp/B00006WNOZ?tag=noya0b-20"
           }
         ],
         "Gold Box Deal": [
@@ -138,6 +138,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B000VUUEN2",
+          "slug": "kitchenaid-ksm150pspn-artisan-series-5-qt-stand-mixer-with-p",
+          "title": "KitchenAid KSM150PSPN Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Persimmon: Electric Stand Mixers: Home & Kitchen",
+          "price": "$349.95",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/61BMAW8DVgL.jpg",
+          "url": "https://www.amazon.com/dp/B000VUUEN2?tag=noya0b-20"
+        },
         {
           "asin": "B0DYR87RBG",
           "slug": "stanley-quencher-h20-tumbler-with-handle-and-straw-20-oz-flo",
@@ -236,23 +247,12 @@
           "category": "Smart Home",
           "imageUrl": "https://m.media-amazon.com/images/I/51Az+NTb+JL.jpg",
           "url": "https://www.amazon.com/dp/B0CL9CG87N?tag=noya0b-20"
-        },
-        {
-          "asin": "B00006WNOZ",
-          "slug": "kitchenaid-ksm150psww-artisan-series-5-qt-stand-mixer-with-p",
-          "title": "KitchenAid KSM150PSWW Artisan Series 5-Qt. Stand Mixer with Pouring Shield - White On White: Electric Stand Mixers: Home & Kitchen",
-          "price": "$187.65",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/71kzIwCz-sL.jpg",
-          "url": "https://www.amazon.com/dp/B00006WNOZ?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 11, 2026?",
-          "a": "The best deals today include \"STANLEY Quencher H2.0 Tumbler with Handle and Straw 20 oz | ...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Gold Box Deal, Other and are updated daily."
+          "a": "The best deals today include \"KitchenAid KSM150PSPN Artisan Series 5-Qt. Stand Mixer with ...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Gold Box Deal, Other and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-12T04:40:05.840Z",
-      "updatedAt": "2026-12-12T04:40:05.840Z"
+      "generatedAt": "2026-12-12T04:50:05.067Z",
+      "updatedAt": "2026-12-12T04:50:05.067Z"
     },
     {
       "date": "2026-12-10",
@@ -16405,5 +16405,5 @@
       "updatedAt": "2026-10-14T03:50:03.905Z"
     }
   ],
-  "generatedAt": "2026-12-12T04:40:05.845Z"
+  "generatedAt": "2026-12-12T04:50:05.073Z"
 }
