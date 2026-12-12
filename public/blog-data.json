@@ -4,16 +4,30 @@
       "date": "2026-12-12",
       "slug": "2026-12-12",
       "title": "🔥 Best Deals Today — December 12, 2026",
-      "intro": "Today's best online deals for Saturday, December 12, 2026 — 10 hand-picked discounts across Other, Pet Supplies, Sports and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Saturday, December 12, 2026 — 10 hand-picked discounts across Other, Pet Supplies, Electronics and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Other",
         "Pet Supplies",
-        "Sports",
+        "Electronics",
         "Home & Kitchen",
         "Gold Box Deal",
-        "Tools"
+        "Tools",
+        "Sports"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B0DGWQYNY8",
+            "slug": "phone-holder-mount-bonus",
+            "title": "Phone Holder Mount Bonus",
+            "price": "$12.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61iyozf7KLL.jpg",
+            "url": "https://www.amazon.com/dp/B0DGWQYNY8?tag=noya0b-20"
+          }
+        ],
         "Pet Supplies": [
           {
             "asin": "B0B873Z5MQ",
@@ -123,21 +137,21 @@
             "category": "Sports",
             "imageUrl": "https://m.media-amazon.com/images/I/61b3MxL1R1L.jpg",
             "url": "https://www.amazon.com/dp/B0DFPKL8CH?tag=noya0b-20"
-          },
-          {
-            "asin": "b09mwjktms",
-            "slug": "portable-all-in-one-home-gym-exercise-resistance-bands-with",
-            "title": "Portable, All-in-One Home Gym! Exercise Resistance Bands with Handles. Yoga Mat, Foam Roller, 2 Therapy Balls, Resistance Band Set, Easy to use, No Assembly Required. Ships Same/Next Day! : Sports & Outdoors",
-            "price": "$79.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Sports",
-            "imageUrl": "https://m.media-amazon.com/images/I/91+3Tot9ZuL.jpg",
-            "url": "https://www.amazon.com/dp/b09mwjktms?tag=noya0b-20"
           }
         ]
       },
       "deals": [
+        {
+          "asin": "B0DGWQYNY8",
+          "slug": "phone-holder-mount-bonus",
+          "title": "Phone Holder Mount Bonus",
+          "price": "$12.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/61iyozf7KLL.jpg",
+          "url": "https://www.amazon.com/dp/B0DGWQYNY8?tag=noya0b-20"
+        },
         {
           "asin": "B0B873Z5MQ",
           "slug": "dog-harness-and-leash-set-adjustable-dog-harness-dog-leash-n",
@@ -236,23 +250,12 @@
           "category": "Sports",
           "imageUrl": "https://m.media-amazon.com/images/I/61b3MxL1R1L.jpg",
           "url": "https://www.amazon.com/dp/B0DFPKL8CH?tag=noya0b-20"
-        },
-        {
-          "asin": "b09mwjktms",
-          "slug": "portable-all-in-one-home-gym-exercise-resistance-bands-with",
-          "title": "Portable, All-in-One Home Gym! Exercise Resistance Bands with Handles. Yoga Mat, Foam Roller, 2 Therapy Balls, Resistance Band Set, Easy to use, No Assembly Required. Ships Same/Next Day! : Sports & Outdoors",
-          "price": "$79.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Sports",
-          "imageUrl": "https://m.media-amazon.com/images/I/91+3Tot9ZuL.jpg",
-          "url": "https://www.amazon.com/dp/b09mwjktms?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 12, 2026?",
-          "a": "The best deals today include \"Dog Harness and Leash Set, Adjustable Dog Harness, Dog Leash...\" and 9 other hand-picked discounts. Deals span Other, Pet Supplies, Sports and are updated daily."
+          "a": "The best deals today include \"Phone Holder Mount Bonus...\" and 9 other hand-picked discounts. Deals span Other, Pet Supplies, Electronics and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +274,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-12T17:40:03.764Z",
-      "updatedAt": "2026-12-12T17:40:03.764Z"
+      "generatedAt": "2026-12-12T17:50:04.482Z",
+      "updatedAt": "2026-12-12T17:50:04.482Z"
     },
     {
       "date": "2026-12-11",
@@ -16411,5 +16414,5 @@
       "updatedAt": "2026-10-15T03:50:02.592Z"
     }
   ],
-  "generatedAt": "2026-12-12T17:40:03.769Z"
+  "generatedAt": "2026-12-12T17:50:04.487Z"
 }
