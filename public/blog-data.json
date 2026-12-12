@@ -13,6 +13,41 @@
         "Electronics"
       ],
       "byCategory": {
+        "Fashion": [
+          {
+            "asin": "B085S7W87S",
+            "slug": "mintegra-women-shoulder-handbag-roomy-multiple-pockets-bag-l",
+            "title": "MINTEGRA Women Shoulder Handbag Roomy Multiple Pockets Bag Ladies Crossbody Purse Fashion Tote Top Handle Satchel",
+            "price": "$32.39",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/61mkAdhVeOL.jpg",
+            "url": "https://www.amazon.com/dp/B085S7W87S?tag=noya0b-20"
+          },
+          {
+            "asin": "B0928VV93N",
+            "slug": "pearlclub-beaded-chunky-statement-necklace-earring-and-brace",
+            "title": "PEARL&CLUB Beaded Chunky Statement Necklace Earring and Bracelet Set Silver Metal Bead Fashion Jewelry Set Mothers’ Day Gifts for Women (Black): Clothing, Shoes & Jewelry",
+            "price": "$14.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/61PEHWjzzPL.jpg",
+            "url": "https://www.amazon.com/dp/B0928VV93N?tag=noya0b-20"
+          },
+          {
+            "asin": "B0DDGWVW9B",
+            "slug": "anrabess-women-long-sleeve-shirts-ribbed-fitted-topsbrownxs",
+            "title": "ANRABESS Women Long Sleeve Shirts Ribbed Fitted Tops,Brown,XS | Slim Basic Tee,2026 Fall Outfits,Lightweight Knit T-Shirt,Soft Underscrub,Winter Layer Clothing,Casual Work & Everyday Wear at Amazon Women’s Clothing store",
+            "price": "$11.98",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/71ZwXSJfxyL.jpg",
+            "url": "https://www.amazon.com/dp/B0DDGWVW9B?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0CN1L7ZPV",
@@ -57,41 +92,6 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/51dXrNUEn3L.jpg",
             "url": "https://www.amazon.com/dp/B0G78P8ZCP?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CN672YQH",
-            "slug": "nonstick-pots-and-pans-set-5-piece-cookware-set-with-detacha",
-            "title": "Nonstick Pots and Pans Set, 5 Piece Cookware Set with Detachable Handle，Ceramic Non Stick Pot 5-Piece Set, Frying Pan, Soup Pot Set, Stove Universal: Home & Kitchen",
-            "price": "$529.53",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/61cGP9UhhmL.jpg",
-            "url": "https://www.amazon.com/dp/B0CN672YQH?tag=noya0b-20"
-          }
-        ],
-        "Fashion": [
-          {
-            "asin": "B0928VV93N",
-            "slug": "pearlclub-beaded-chunky-statement-necklace-earring-and-brace",
-            "title": "PEARL&CLUB Beaded Chunky Statement Necklace Earring and Bracelet Set Silver Metal Bead Fashion Jewelry Set Mothers’ Day Gifts for Women (Black): Clothing, Shoes & Jewelry",
-            "price": "$14.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61PEHWjzzPL.jpg",
-            "url": "https://www.amazon.com/dp/B0928VV93N?tag=noya0b-20"
-          },
-          {
-            "asin": "B0DDGWVW9B",
-            "slug": "anrabess-women-long-sleeve-shirts-ribbed-fitted-topsbrownxs",
-            "title": "ANRABESS Women Long Sleeve Shirts Ribbed Fitted Tops,Brown,XS | Slim Basic Tee,2026 Fall Outfits,Lightweight Knit T-Shirt,Soft Underscrub,Winter Layer Clothing,Casual Work & Everyday Wear at Amazon Women’s Clothing store",
-            "price": "$11.98",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/71ZwXSJfxyL.jpg",
-            "url": "https://www.amazon.com/dp/B0DDGWVW9B?tag=noya0b-20"
           }
         ],
         "Other": [
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B085S7W87S",
+          "slug": "mintegra-women-shoulder-handbag-roomy-multiple-pockets-bag-l",
+          "title": "MINTEGRA Women Shoulder Handbag Roomy Multiple Pockets Bag Ladies Crossbody Purse Fashion Tote Top Handle Satchel",
+          "price": "$32.39",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/61mkAdhVeOL.jpg",
+          "url": "https://www.amazon.com/dp/B085S7W87S?tag=noya0b-20"
+        },
         {
           "asin": "B0CN1L7ZPV",
           "slug": "stanley-quencher-h2o-flowstate-tumbler-40-oz-black-gloss-dec",
@@ -233,23 +244,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/51dXrNUEn3L.jpg",
           "url": "https://www.amazon.com/dp/B0G78P8ZCP?tag=noya0b-20"
-        },
-        {
-          "asin": "B0CN672YQH",
-          "slug": "nonstick-pots-and-pans-set-5-piece-cookware-set-with-detacha",
-          "title": "Nonstick Pots and Pans Set, 5 Piece Cookware Set with Detachable Handle，Ceramic Non Stick Pot 5-Piece Set, Frying Pan, Soup Pot Set, Stove Universal: Home & Kitchen",
-          "price": "$529.53",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/61cGP9UhhmL.jpg",
-          "url": "https://www.amazon.com/dp/B0CN672YQH?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 12, 2026?",
-          "a": "The best deals today include \"Stanley Quencher H2.O FlowState™ Tumbler 40 oz Black Gloss D...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Fashion, Other and are updated daily."
+          "a": "The best deals today include \"MINTEGRA Women Shoulder Handbag Roomy Multiple Pockets Bag L...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Fashion, Other and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-12T10:40:04.815Z",
-      "updatedAt": "2026-12-12T10:40:04.815Z"
+      "generatedAt": "2026-12-12T10:50:04.949Z",
+      "updatedAt": "2026-12-12T10:50:04.949Z"
     },
     {
       "date": "2026-12-11",
@@ -16408,5 +16408,5 @@
       "updatedAt": "2026-10-15T03:50:02.592Z"
     }
   ],
-  "generatedAt": "2026-12-12T10:40:04.820Z"
+  "generatedAt": "2026-12-12T10:50:04.953Z"
 }
