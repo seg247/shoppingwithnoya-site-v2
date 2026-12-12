@@ -4,15 +4,28 @@
       "date": "2026-12-11",
       "slug": "2026-12-11",
       "title": "🔥 Best Deals Today — December 11, 2026",
-      "intro": "Today's best online deals for Friday, December 11, 2026 — 10 hand-picked discounts across Electronics, Home & Kitchen, Pet Supplies and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Friday, December 11, 2026 — 10 hand-picked discounts across Electronics, Home & Kitchen, Smart Home and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Electronics",
         "Home & Kitchen",
+        "Smart Home",
         "Pet Supplies",
-        "Gold Box Deal",
-        "Other"
+        "Gold Box Deal"
       ],
       "byCategory": {
+        "Smart Home": [
+          {
+            "asin": "B0CL9CG87N",
+            "slug": "amazon-basics-smart-plug-with-timer-function-voice-control-w",
+            "title": "Amazon Basics Smart Plug with Timer Function, Voice Control, WiFi Outlet, Works with Alexa Only, Schedule, APP Control, 2.4 GHz Wi-Fi, No Hub Required, 2-Pack, White",
+            "price": "$15.19",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Smart Home",
+            "imageUrl": "https://m.media-amazon.com/images/I/51Az+NTb+JL.jpg",
+            "url": "https://www.amazon.com/dp/B0CL9CG87N?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B00006WNOZ",
@@ -119,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/514aYTw7P7L.jpg",
             "url": "https://www.amazon.com/dp/B0CRMY5BMK?tag=noya0b-20"
           }
-        ],
-        "Other": [
-          {
-            "asin": "B010FKK9P0",
-            "slug": "o-boticario-lily-classic-hydrating-body-cream-88-oz-luxuriou",
-            "title": "\udecd️O BOTICARIO Lily Classic Hydrating Body Cream, 8.8 oz | Luxurious whipped shea butter texture for 48-hour hydration. R",
-            "price": "$44.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/51jW+68x6nL.jpg",
-            "url": "https://www.amazon.com/dp/B010FKK9P0/ref=cmswrasglapiglidl_6WYPKA9KSKWZYJP1SQW2?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0CL9CG87N",
+          "slug": "amazon-basics-smart-plug-with-timer-function-voice-control-w",
+          "title": "Amazon Basics Smart Plug with Timer Function, Voice Control, WiFi Outlet, Works with Alexa Only, Schedule, APP Control, 2.4 GHz Wi-Fi, No Hub Required, 2-Pack, White",
+          "price": "$15.19",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Smart Home",
+          "imageUrl": "https://m.media-amazon.com/images/I/51Az+NTb+JL.jpg",
+          "url": "https://www.amazon.com/dp/B0CL9CG87N?tag=noya0b-20"
+        },
         {
           "asin": "B00006WNOZ",
           "slug": "kitchenaid-ksm150psww-artisan-series-5-qt-stand-mixer-with-p",
@@ -233,23 +244,12 @@
           "category": "Gold Box Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/514aYTw7P7L.jpg",
           "url": "https://www.amazon.com/dp/B0CRMY5BMK?tag=noya0b-20"
-        },
-        {
-          "asin": "B010FKK9P0",
-          "slug": "o-boticario-lily-classic-hydrating-body-cream-88-oz-luxuriou",
-          "title": "\udecd️O BOTICARIO Lily Classic Hydrating Body Cream, 8.8 oz | Luxurious whipped shea butter texture for 48-hour hydration. R",
-          "price": "$44.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/51jW+68x6nL.jpg",
-          "url": "https://www.amazon.com/dp/B010FKK9P0/ref=cmswrasglapiglidl_6WYPKA9KSKWZYJP1SQW2?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 11, 2026?",
-          "a": "The best deals today include \"KitchenAid KSM150PSWW Artisan Series 5-Qt. Stand Mixer with ...\" and 9 other hand-picked discounts. Deals span Electronics, Home & Kitchen, Pet Supplies and are updated daily."
+          "a": "The best deals today include \"Amazon Basics Smart Plug with Timer Function, Voice Control,...\" and 9 other hand-picked discounts. Deals span Electronics, Home & Kitchen, Smart Home and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-12T01:00:06.573Z",
-      "updatedAt": "2026-12-12T01:00:06.573Z"
+      "generatedAt": "2026-12-12T01:10:04.986Z",
+      "updatedAt": "2026-12-12T01:10:04.986Z"
     },
     {
       "date": "2026-12-10",
@@ -16402,5 +16402,5 @@
       "updatedAt": "2026-10-14T03:50:03.905Z"
     }
   ],
-  "generatedAt": "2026-12-12T01:00:06.580Z"
+  "generatedAt": "2026-12-12T01:10:04.991Z"
 }
