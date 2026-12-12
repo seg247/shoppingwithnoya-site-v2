@@ -4,15 +4,49 @@
       "date": "2026-12-12",
       "slug": "2026-12-12",
       "title": "🔥 Best Deals Today — December 12, 2026",
-      "intro": "Today's best online deals for Saturday, December 12, 2026 — 10 hand-picked discounts across Other, Home & Kitchen, Electronics and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Saturday, December 12, 2026 — 10 hand-picked discounts across Electronics, Other, Home & Kitchen and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
+        "Electronics",
         "Other",
         "Home & Kitchen",
-        "Electronics",
-        "Pet Supplies",
-        "Gold Box Deal"
+        "Pet Supplies"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B0F5FH77TT",
+            "slug": "amazon-kids-tablet-11-newest-model-ages-6-12-includes-books",
+            "title": "Amazon Kids Tablet 11 (newest model), Ages 6-12, Includes books, apps and videos for STEM and hobbies; add popular school apps to support homework; with Aquatic slim hard case : Everything Else",
+            "price": "$199.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/71nRzCGyf9L.jpg",
+            "url": "https://www.amazon.com/dp/B0F5FH77TT?tag=noya0b-20"
+          },
+          {
+            "asin": "B0C2D21HBX",
+            "slug": "bluetooth-headphones-premium-active-noise-cancelling-wireles",
+            "title": "Bluetooth Headphones, Premium Active Noise Cancelling Wireless Headphones Over Ear, 50H Playtime, Hi-Res Audio, Deep Bass, Memory Foam Ear Cups for Travel, Home Office",
+            "price": "$39.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61RahTQtAqL.jpg",
+            "url": "https://www.amazon.com/dp/B0C2D21HBX?tag=noya0b-20"
+          },
+          {
+            "asin": "B0DGWQYNY8",
+            "slug": "phone-holder-mount-bonus",
+            "title": "Phone Holder Mount Bonus",
+            "price": "$12.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61iyozf7KLL.jpg",
+            "url": "https://www.amazon.com/dp/B0DGWQYNY8?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0DQY7NS8S",
@@ -35,30 +69,6 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/71U4lv7ChwL.jpg",
             "url": "https://www.amazon.com/dp/B0CPPVH7KF?tag=noya0b-20"
-          }
-        ],
-        "Electronics": [
-          {
-            "asin": "B0C2D21HBX",
-            "slug": "bluetooth-headphones-premium-active-noise-cancelling-wireles",
-            "title": "Bluetooth Headphones, Premium Active Noise Cancelling Wireless Headphones Over Ear, 50H Playtime, Hi-Res Audio, Deep Bass, Memory Foam Ear Cups for Travel, Home Office",
-            "price": "$39.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61RahTQtAqL.jpg",
-            "url": "https://www.amazon.com/dp/B0C2D21HBX?tag=noya0b-20"
-          },
-          {
-            "asin": "B0DGWQYNY8",
-            "slug": "phone-holder-mount-bonus",
-            "title": "Phone Holder Mount Bonus",
-            "price": "$12.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61iyozf7KLL.jpg",
-            "url": "https://www.amazon.com/dp/B0DGWQYNY8?tag=noya0b-20"
           }
         ],
         "Pet Supplies": [
@@ -119,22 +129,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/717T+LrLyqL.jpg",
             "url": "https://www.amazon.com/dp/B0GQY4T8KQ?tag=noya0b-20"
           }
-        ],
-        "Gold Box Deal": [
-          {
-            "asin": "B0HM9NMZ5Y",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-popsicle-peppe",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Popsicle Peppermint Stripe",
-            "price": "$24.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/51Qq+oYcFDL.jpg",
-            "url": "https://www.amazon.com/dp/B0HM9NMZ5Y?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0F5FH77TT",
+          "slug": "amazon-kids-tablet-11-newest-model-ages-6-12-includes-books",
+          "title": "Amazon Kids Tablet 11 (newest model), Ages 6-12, Includes books, apps and videos for STEM and hobbies; add popular school apps to support homework; with Aquatic slim hard case : Everything Else",
+          "price": "$199.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/71nRzCGyf9L.jpg",
+          "url": "https://www.amazon.com/dp/B0F5FH77TT?tag=noya0b-20"
+        },
         {
           "asin": "B0DQY7NS8S",
           "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-meadow-handle",
@@ -233,27 +241,16 @@
           "category": "Pet Supplies",
           "imageUrl": "https://www.giftcards.com/content/dam/bhn/live/nam/us/en/catalog-assets/product-images/07675054401/07675054401_1023305_master.png/_jcr_content/renditions/webp-thumbnail-319-319.webp",
           "url": "https://mavely.app.link/HQTpuTMpO8b"
-        },
-        {
-          "asin": "B0HM9NMZ5Y",
-          "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-popsicle-peppe",
-          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Popsicle Peppermint Stripe",
-          "price": "$24.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Gold Box Deal",
-          "imageUrl": "https://m.media-amazon.com/images/I/51Qq+oYcFDL.jpg",
-          "url": "https://www.amazon.com/dp/B0HM9NMZ5Y?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 12, 2026?",
-          "a": "The best deals today include \"STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Meadow | Ha...\" and 9 other hand-picked discounts. Deals span Other, Home & Kitchen, Electronics and are updated daily."
+          "a": "The best deals today include \"Amazon Kids Tablet 11 (newest model), Ages 6-12, Includes bo...\" and 9 other hand-picked discounts. Deals span Electronics, Other, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
-          "a": "Today's deals include special prices across Other and more categories. All deals are hand-curated and updated daily."
+          "a": "Today's deals include special prices across Electronics and more categories. All deals are hand-curated and updated daily."
         },
         {
           "q": "Where can I find the best daily deals online?",
@@ -268,8 +265,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-12T18:40:03.516Z",
-      "updatedAt": "2026-12-12T18:40:03.516Z"
+      "generatedAt": "2026-12-12T18:50:04.930Z",
+      "updatedAt": "2026-12-12T18:50:04.930Z"
     },
     {
       "date": "2026-12-11",
@@ -16408,5 +16405,5 @@
       "updatedAt": "2026-10-15T03:50:02.592Z"
     }
   ],
-  "generatedAt": "2026-12-12T18:40:03.521Z"
+  "generatedAt": "2026-12-12T18:50:04.935Z"
 }
