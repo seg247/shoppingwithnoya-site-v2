@@ -9,10 +9,23 @@
         "Beauty",
         "Home & Kitchen",
         "Electronics",
-        "Other",
-        "Fashion"
+        "Gold Box Deal",
+        "Other"
       ],
       "byCategory": {
+        "Gold Box Deal": [
+          {
+            "asin": "B0DHJNRMDW",
+            "slug": "twin-3-piece-boho-botanical-floral-sheet-set-soft-cooling-ro",
+            "title": "Twin 3 Piece Boho Botanical Floral Sheet Set - Soft & Cooling - Rosebud",
+            "price": "$32.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/61A3bYEXAWL.jpg",
+            "url": "https://www.amazon.com/dp/B0DHJNRMDW?tag=noya0b-20"
+          }
+        ],
         "Beauty": [
           {
             "asin": "B0BWNPQB6M",
@@ -119,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/417Rx0Y+LGL.jpg",
             "url": "https://www.amazon.com/dp/B0FLYLGZ8K?tag=noya0b-20"
           }
-        ],
-        "Fashion": [
-          {
-            "asin": "B0FLF6H7RJ",
-            "slug": "jansport-26l-cross-town-plus-backpack-pop-art-pansies-digita",
-            "title": "\udecd️JanSport 26L Cross Town Plus Backpack, Pop Art Pansies Digital Fuchsia/Multi",
-            "price": "$40.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/91FENmLkcQL.jpg",
-            "url": "https://www.amazon.com/dp/B0FLF6H7RJ?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0DHJNRMDW",
+          "slug": "twin-3-piece-boho-botanical-floral-sheet-set-soft-cooling-ro",
+          "title": "Twin 3 Piece Boho Botanical Floral Sheet Set - Soft & Cooling - Rosebud",
+          "price": "$32.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Gold Box Deal",
+          "imageUrl": "https://m.media-amazon.com/images/I/61A3bYEXAWL.jpg",
+          "url": "https://www.amazon.com/dp/B0DHJNRMDW?tag=noya0b-20"
+        },
         {
           "asin": "B0BWNPQB6M",
           "slug": "hair-treatment-kit-for-damaged-hair-travel-shampoo-hair-mask",
@@ -233,23 +244,12 @@
           "category": "Beauty",
           "imageUrl": "https://m.media-amazon.com/images/I/617im543bBL.jpg",
           "url": "https://www.amazon.com/dp/B0CJDJ6GV7?tag=noya0b-20"
-        },
-        {
-          "asin": "B0FLF6H7RJ",
-          "slug": "jansport-26l-cross-town-plus-backpack-pop-art-pansies-digita",
-          "title": "\udecd️JanSport 26L Cross Town Plus Backpack, Pop Art Pansies Digital Fuchsia/Multi",
-          "price": "$40.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/91FENmLkcQL.jpg",
-          "url": "https://www.amazon.com/dp/B0FLF6H7RJ?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 12, 2026?",
-          "a": "The best deals today include \"Hair Treatment Kit for Damaged Hair, Travel Shampoo, Hair Ma...\" and 9 other hand-picked discounts. Deals span Beauty, Home & Kitchen, Electronics and are updated daily."
+          "a": "The best deals today include \"Twin 3 Piece Boho Botanical Floral Sheet Set - Soft & Coolin...\" and 9 other hand-picked discounts. Deals span Beauty, Home & Kitchen, Electronics and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-13T01:20:03.218Z",
-      "updatedAt": "2026-12-13T01:20:03.218Z"
+      "generatedAt": "2026-12-13T01:30:03.575Z",
+      "updatedAt": "2026-12-13T01:30:03.575Z"
     },
     {
       "date": "2026-12-11",
@@ -16408,5 +16408,5 @@
       "updatedAt": "2026-10-15T03:50:02.592Z"
     }
   ],
-  "generatedAt": "2026-12-13T01:20:03.224Z"
+  "generatedAt": "2026-12-13T01:30:03.580Z"
 }
