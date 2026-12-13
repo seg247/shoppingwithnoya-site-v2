@@ -9,11 +9,24 @@
         "Electronics",
         "Home & Kitchen",
         "Fashion",
+        "Smart Home",
         "Pet Supplies",
-        "Garden & Outdoor",
-        "Sports"
+        "Garden & Outdoor"
       ],
       "byCategory": {
+        "Smart Home": [
+          {
+            "asin": "B0CL9CG87N",
+            "slug": "amazon-basics-smart-plug-with-timer-function-voice-control-w",
+            "title": "Amazon Basics Smart Plug with Timer Function, Voice Control, WiFi Outlet, Works with Alexa Only, Schedule, APP Control, 2.4 GHz Wi-Fi, No Hub Required, 2-Pack, White",
+            "price": "$15.19",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Smart Home",
+            "imageUrl": "https://m.media-amazon.com/images/I/51Az+NTb+JL.jpg",
+            "url": "https://www.amazon.com/dp/B0CL9CG87N?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B083TY64MY",
@@ -122,22 +135,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/61RmdeBtnvL.jpg",
             "url": "https://www.amazon.com/dp/B09ZQ5VKCQ?tag=noya0b-20"
           }
-        ],
-        "Sports": [
-          {
-            "asin": "B0DS6JLDQ5",
-            "slug": "yoga-mat-set-4-pack-of-resistance-bands-for-working-out-with",
-            "title": "Yoga Mat Set - 4-Pack of Resistance Bands for Working Out with 1/2-Inch Workout Mat - Home Gym Starter Kit - Exercise Equipment by Wakeman (Black) : Sports & Outdoors",
-            "price": "$22.61",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Sports",
-            "imageUrl": "https://m.media-amazon.com/images/I/419TIJcxUHL.jpg",
-            "url": "https://www.amazon.com/dp/B0DS6JLDQ5?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0CL9CG87N",
+          "slug": "amazon-basics-smart-plug-with-timer-function-voice-control-w",
+          "title": "Amazon Basics Smart Plug with Timer Function, Voice Control, WiFi Outlet, Works with Alexa Only, Schedule, APP Control, 2.4 GHz Wi-Fi, No Hub Required, 2-Pack, White",
+          "price": "$15.19",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Smart Home",
+          "imageUrl": "https://m.media-amazon.com/images/I/51Az+NTb+JL.jpg",
+          "url": "https://www.amazon.com/dp/B0CL9CG87N?tag=noya0b-20"
+        },
         {
           "asin": "B083TY64MY",
           "slug": "songmics-trash-bags-for-8-gallon-30-l-trash-can-1-rolls-45-c",
@@ -236,23 +247,12 @@
           "category": "Garden & Outdoor",
           "imageUrl": "https://m.media-amazon.com/images/I/61RmdeBtnvL.jpg",
           "url": "https://www.amazon.com/dp/B09ZQ5VKCQ?tag=noya0b-20"
-        },
-        {
-          "asin": "B0DS6JLDQ5",
-          "slug": "yoga-mat-set-4-pack-of-resistance-bands-for-working-out-with",
-          "title": "Yoga Mat Set - 4-Pack of Resistance Bands for Working Out with 1/2-Inch Workout Mat - Home Gym Starter Kit - Exercise Equipment by Wakeman (Black) : Sports & Outdoors",
-          "price": "$22.61",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Sports",
-          "imageUrl": "https://m.media-amazon.com/images/I/419TIJcxUHL.jpg",
-          "url": "https://www.amazon.com/dp/B0DS6JLDQ5?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 13, 2026?",
-          "a": "The best deals today include \"\udecd️SONGMICS Trash Bags, for 8-Gallon (30 L) Trash Can, 1 Roll...\" and 9 other hand-picked discounts. Deals span Electronics, Home & Kitchen, Fashion and are updated daily."
+          "a": "The best deals today include \"Amazon Basics Smart Plug with Timer Function, Voice Control,...\" and 9 other hand-picked discounts. Deals span Electronics, Home & Kitchen, Fashion and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-13T13:00:03.930Z",
-      "updatedAt": "2026-12-13T13:00:03.930Z"
+      "generatedAt": "2026-12-13T13:10:03.762Z",
+      "updatedAt": "2026-12-13T13:10:03.762Z"
     },
     {
       "date": "2026-12-12",
@@ -16408,5 +16408,5 @@
       "updatedAt": "2026-10-16T03:50:03.475Z"
     }
   ],
-  "generatedAt": "2026-12-13T13:00:03.935Z"
+  "generatedAt": "2026-12-13T13:10:03.767Z"
 }
