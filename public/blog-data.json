@@ -10,10 +10,55 @@
         "Home & Kitchen",
         "Fashion",
         "Smart Home",
-        "Pet Supplies",
-        "Garden & Outdoor"
+        "Pet Supplies"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B0D7VG4754",
+            "slug": "aeac-smart-watch-for-women-amoled-ultra-clear-screen-activit",
+            "title": "aeac Smart Watch for Women, AMOLED Ultra-Clear Screen Activity Trackers with Heart Rate/Sleep/SpO2 Monitor, Smartwatch for iPhone/Samsung/Android, 110+ Sport Modes (Rose Gold, S/M/L, Rose Gold)",
+            "price": "$47.43",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/71zBoAewXiL.jpg",
+            "url": "https://www.amazon.com/dp/B0D7VG4754?tag=noya0b-20"
+          },
+          {
+            "asin": "B0C2D21HBX",
+            "slug": "bluetooth-headphones-premium-active-noise-cancelling-wireles",
+            "title": "Bluetooth Headphones, Premium Active Noise Cancelling Wireless Headphones Over Ear, 50H Playtime, Hi-Res Audio, Deep Bass, Memory Foam Ear Cups for Travel, Home Office",
+            "price": "$39.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61RahTQtAqL.jpg",
+            "url": "https://www.amazon.com/dp/B0C2D21HBX?tag=noya0b-20"
+          },
+          {
+            "asin": "B0CBVFXTH9",
+            "slug": "acrotor-dash-cam-mountuniversal-car-camera-mount-phone-holde",
+            "title": "ACROTOR Dash Cam Mount,Universal Car Camera Mount Phone Holder",
+            "price": "$5.83",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/51ruy-r9f0L.jpg",
+            "url": "https://www.amazon.com/dp/B0CBVFXTH9?tag=noya0b-20"
+          },
+          {
+            "asin": "B0CZPHPJLN",
+            "slug": "beats-solo-4-on-ear-headphones-50-hours-battery-life-slate-b",
+            "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
+            "price": "$99.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/51ullEjK3TL.jpg",
+            "url": "https://www.amazon.com/dp/B0CZPHPJLN?tag=noya0b-20"
+          }
+        ],
         "Smart Home": [
           {
             "asin": "B0CL9CG87N",
@@ -75,41 +120,6 @@
             "url": "https://www.amazon.com/dp/B096J1WQCC?tag=noya0b-20"
           }
         ],
-        "Electronics": [
-          {
-            "asin": "B0C2D21HBX",
-            "slug": "bluetooth-headphones-premium-active-noise-cancelling-wireles",
-            "title": "Bluetooth Headphones, Premium Active Noise Cancelling Wireless Headphones Over Ear, 50H Playtime, Hi-Res Audio, Deep Bass, Memory Foam Ear Cups for Travel, Home Office",
-            "price": "$39.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61RahTQtAqL.jpg",
-            "url": "https://www.amazon.com/dp/B0C2D21HBX?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CBVFXTH9",
-            "slug": "acrotor-dash-cam-mountuniversal-car-camera-mount-phone-holde",
-            "title": "ACROTOR Dash Cam Mount,Universal Car Camera Mount Phone Holder",
-            "price": "$5.83",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/51ruy-r9f0L.jpg",
-            "url": "https://www.amazon.com/dp/B0CBVFXTH9?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CZPHPJLN",
-            "slug": "beats-solo-4-on-ear-headphones-50-hours-battery-life-slate-b",
-            "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
-            "price": "$99.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/51ullEjK3TL.jpg",
-            "url": "https://www.amazon.com/dp/B0CZPHPJLN?tag=noya0b-20"
-          }
-        ],
         "Pet Supplies": [
           {
             "asin": "B0CK28GDSM",
@@ -122,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/718CCs6aFHL.jpg",
             "url": "https://www.amazon.com/dp/B0CK28GDSM?tag=noya0b-20"
           }
-        ],
-        "Garden & Outdoor": [
-          {
-            "asin": "B09ZQ5VKCQ",
-            "slug": "outdoor-products-backpacking-tents-2-person-4-person-lightwe",
-            "title": "Outdoor Products Backpacking Tents | 2 Person & 4 Person Lightweight Backpacking Tents for Hiking & Camping (Gray 2 Person) : Sports & Outdoors",
-            "price": "$179.98",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Garden & Outdoor",
-            "imageUrl": "https://m.media-amazon.com/images/I/61RmdeBtnvL.jpg",
-            "url": "https://www.amazon.com/dp/B09ZQ5VKCQ?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0D7VG4754",
+          "slug": "aeac-smart-watch-for-women-amoled-ultra-clear-screen-activit",
+          "title": "aeac Smart Watch for Women, AMOLED Ultra-Clear Screen Activity Trackers with Heart Rate/Sleep/SpO2 Monitor, Smartwatch for iPhone/Samsung/Android, 110+ Sport Modes (Rose Gold, S/M/L, Rose Gold)",
+          "price": "$47.43",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/71zBoAewXiL.jpg",
+          "url": "https://www.amazon.com/dp/B0D7VG4754?tag=noya0b-20"
+        },
         {
           "asin": "B0CL9CG87N",
           "slug": "amazon-basics-smart-plug-with-timer-function-voice-control-w",
@@ -236,23 +244,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/711vCRqaXNL.jpg",
           "url": "https://www.amazon.com/dp/B096J1WQCC?tag=noya0b-20"
-        },
-        {
-          "asin": "B09ZQ5VKCQ",
-          "slug": "outdoor-products-backpacking-tents-2-person-4-person-lightwe",
-          "title": "Outdoor Products Backpacking Tents | 2 Person & 4 Person Lightweight Backpacking Tents for Hiking & Camping (Gray 2 Person) : Sports & Outdoors",
-          "price": "$179.98",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Garden & Outdoor",
-          "imageUrl": "https://m.media-amazon.com/images/I/61RmdeBtnvL.jpg",
-          "url": "https://www.amazon.com/dp/B09ZQ5VKCQ?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 13, 2026?",
-          "a": "The best deals today include \"Amazon Basics Smart Plug with Timer Function, Voice Control,...\" and 9 other hand-picked discounts. Deals span Electronics, Home & Kitchen, Fashion and are updated daily."
+          "a": "The best deals today include \"aeac Smart Watch for Women, AMOLED Ultra-Clear Screen Activi...\" and 9 other hand-picked discounts. Deals span Electronics, Home & Kitchen, Fashion and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-13T13:20:03.929Z",
-      "updatedAt": "2026-12-13T13:20:03.929Z"
+      "generatedAt": "2026-12-13T13:30:02.766Z",
+      "updatedAt": "2026-12-13T13:30:02.767Z"
     },
     {
       "date": "2026-12-12",
@@ -16408,5 +16405,5 @@
       "updatedAt": "2026-10-16T03:50:03.475Z"
     }
   ],
-  "generatedAt": "2026-12-13T13:20:03.934Z"
+  "generatedAt": "2026-12-13T13:30:02.771Z"
 }
