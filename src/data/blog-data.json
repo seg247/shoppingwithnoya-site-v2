@@ -8,37 +8,21 @@
       "categories": [
         "Home & Kitchen",
         "Women's Fashion",
-        "Electronics",
-        "Gold Box Deal"
+        "Electronics"
       ],
       "byCategory": {
-        "Women's Fashion": [
-          {
-            "asin": "B0F93MYDQN",
-            "slug": "automet-womens-long-sleeve-shirts-fall-sweaters-business-cas",
-            "title": "AUTOMET Womens Long Sleeve Shirts Fall Sweaters Business Casual Tops Blouse",
-            "price": "$14.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Women's Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/71QLU3sm3CL.jpg",
-            "url": "https://www.amazon.com/dp/B0F93MYDQN?tag=noya0b-20"
-          }
-        ],
-        "Electronics": [
-          {
-            "asin": "B0CKYFSKNN",
-            "slug": "viofo-a229-pro-4k-hdr-dash-cam-front-and-rear-dual-starvis-2",
-            "title": "VIOFO A229 Pro 4K HDR Dash Cam Front and Rear, Dual STARVIS 2 Sensors | 4K Front and 2K Rear, IMX678 & IMX675 sensors, 5GHz Wi-Fi, GPS, Voice Control, Buffered 24H Parking Mode, Night Vision 2.0",
-            "price": "$230.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/717rmTFtSNL.jpg",
-            "url": "https://www.amazon.com/dp/B0CKYFSKNN?tag=noya0b-20"
-          }
-        ],
         "Home & Kitchen": [
+          {
+            "asin": "B002NJTJLM",
+            "slug": "kitchenaid-ksm150psacs-5-qt-architect-series-with-pouring-sh",
+            "title": "KitchenAid KSM150PSACS 5-Qt. Architect Series with Pouring Shield - Cocoa Silver: Electric Stand Mixers: Home & Kitchen",
+            "price": "$339.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/61n9a6--kuL.jpg",
+            "url": "https://www.amazon.com/dp/B002NJTJLM?tag=noya0b-20"
+          },
           {
             "asin": "B0CX83ZCMJ",
             "slug": "smart-cutting-board-and-knife-setself-cleaning-cutting-board",
@@ -117,21 +101,45 @@
             "url": "https://www.amazon.com/dp/B00FLYWNYQ?tag=noya0b-20"
           }
         ],
-        "Gold Box Deal": [
+        "Women's Fashion": [
           {
-            "asin": "B0DHJNRMDW",
-            "slug": "twin-3-piece-boho-botanical-floral-sheet-set-soft-cooling-ro",
-            "title": "Twin 3 Piece Boho Botanical Floral Sheet Set - Soft & Cooling - Rosebud",
-            "price": "$32.99",
+            "asin": "B0F93MYDQN",
+            "slug": "automet-womens-long-sleeve-shirts-fall-sweaters-business-cas",
+            "title": "AUTOMET Womens Long Sleeve Shirts Fall Sweaters Business Casual Tops Blouse",
+            "price": "$14.99",
             "discount": 0,
             "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/61A3bYEXAWL.jpg",
-            "url": "https://www.amazon.com/dp/B0DHJNRMDW?tag=noya0b-20"
+            "category": "Women's Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/71QLU3sm3CL.jpg",
+            "url": "https://www.amazon.com/dp/B0F93MYDQN?tag=noya0b-20"
+          }
+        ],
+        "Electronics": [
+          {
+            "asin": "B0CKYFSKNN",
+            "slug": "viofo-a229-pro-4k-hdr-dash-cam-front-and-rear-dual-starvis-2",
+            "title": "VIOFO A229 Pro 4K HDR Dash Cam Front and Rear, Dual STARVIS 2 Sensors | 4K Front and 2K Rear, IMX678 & IMX675 sensors, 5GHz Wi-Fi, GPS, Voice Control, Buffered 24H Parking Mode, Night Vision 2.0",
+            "price": "$230.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/717rmTFtSNL.jpg",
+            "url": "https://www.amazon.com/dp/B0CKYFSKNN?tag=noya0b-20"
           }
         ]
       },
       "deals": [
+        {
+          "asin": "B002NJTJLM",
+          "slug": "kitchenaid-ksm150psacs-5-qt-architect-series-with-pouring-sh",
+          "title": "KitchenAid KSM150PSACS 5-Qt. Architect Series with Pouring Shield - Cocoa Silver: Electric Stand Mixers: Home & Kitchen",
+          "price": "$339.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/61n9a6--kuL.jpg",
+          "url": "https://www.amazon.com/dp/B002NJTJLM?tag=noya0b-20"
+        },
         {
           "asin": "B0F93MYDQN",
           "slug": "automet-womens-long-sleeve-shirts-fall-sweaters-business-cas",
@@ -230,23 +238,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/71Z401LjFFL.jpg",
           "url": "https://www.amazon.com/dp/B00FLYWNYQ?tag=noya0b-20"
-        },
-        {
-          "asin": "B0DHJNRMDW",
-          "slug": "twin-3-piece-boho-botanical-floral-sheet-set-soft-cooling-ro",
-          "title": "Twin 3 Piece Boho Botanical Floral Sheet Set - Soft & Cooling - Rosebud",
-          "price": "$32.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Gold Box Deal",
-          "imageUrl": "https://m.media-amazon.com/images/I/61A3bYEXAWL.jpg",
-          "url": "https://www.amazon.com/dp/B0DHJNRMDW?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 12, 2026?",
-          "a": "The best deals today include \"AUTOMET Womens Long Sleeve Shirts Fall Sweaters Business Cas...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Women's Fashion, Electronics and are updated daily."
+          "a": "The best deals today include \"KitchenAid KSM150PSACS 5-Qt. Architect Series with Pouring S...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Women's Fashion, Electronics and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -265,8 +262,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-13T04:40:04.299Z",
-      "updatedAt": "2026-12-13T04:40:04.299Z"
+      "generatedAt": "2026-12-13T04:50:04.012Z",
+      "updatedAt": "2026-12-13T04:50:04.012Z"
     },
     {
       "date": "2026-12-11",
@@ -16405,5 +16402,5 @@
       "updatedAt": "2026-10-15T03:50:02.592Z"
     }
   ],
-  "generatedAt": "2026-12-13T04:40:04.304Z"
+  "generatedAt": "2026-12-13T04:50:04.017Z"
 }
