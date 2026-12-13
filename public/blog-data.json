@@ -13,31 +13,18 @@
         "Fashion"
       ],
       "byCategory": {
-        "Home & Kitchen": [
-          {
-            "asin": "B0000635XB",
-            "slug": "kitchenaid-ksm150pslv-artisan-series-5-quart-mixer-lavender",
-            "title": "KitchenAid KSM150PSLV Artisan Series 5-Quart Mixer, Lavender: Electric Stand Mixers: Home & Kitchen",
-            "price": "$279.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/41N614XQR7L.jpg",
-            "url": "https://www.amazon.com/dp/B0000635XB?tag=noya0b-20"
-          },
-          {
-            "asin": "B076CQB745",
-            "slug": "kitchenaid-ksm150psgu-artisan-series-5-qt-stand-mixers-143-x",
-            "title": "KitchenAid KSM150PSGU Artisan Series 5-Qt. Stand Mixers, 14.3 x 9.3 x 14, Guava Glaze: Home & Kitchen",
-            "price": "$349.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/71m1yckRTIL.jpg",
-            "url": "https://www.amazon.com/dp/B076CQB745?tag=noya0b-20"
-          }
-        ],
         "Beauty": [
+          {
+            "asin": "B0BWNPQB6M",
+            "slug": "hair-treatment-kit-for-damaged-hair-travel-shampoo-hair-mask",
+            "title": "Hair Treatment Kit for Damaged Hair, Travel Shampoo, Hair Mask & Leave-In | 3-Piece Travel Hair Care Set with Shampoo, Deep Conditioning Hair Treatment Mask and Leave-In Conditioner for Damaged Hair : Beauty & Personal Care",
+            "price": "$19.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/71KLLFl0EaL.jpg",
+            "url": "https://www.amazon.com/dp/B0BWNPQB6M?tag=noya0b-20"
+          },
           {
             "asin": "B0C1MT3L8C",
             "slug": "3-pack-electric-shaver-holder-adhesive-wall-mount-electric-r",
@@ -70,17 +57,30 @@
             "category": "Beauty",
             "imageUrl": "https://m.media-amazon.com/images/I/617im543bBL.jpg",
             "url": "https://www.amazon.com/dp/B0CJDJ6GV7?tag=noya0b-20"
-          },
+          }
+        ],
+        "Home & Kitchen": [
           {
-            "asin": "B0FP2DDDCM",
-            "slug": "wrangler-mini-clear-makeup-bag-organizer-travel-toiletry-bag",
-            "title": "\udecd️Wrangler Mini Clear Makeup Bag Organizer Travel Toiletry Bag for Women | Portable Cosmetic Bag Make Up Skincare Pouch ",
-            "price": "$22.99",
+            "asin": "B0000635XB",
+            "slug": "kitchenaid-ksm150pslv-artisan-series-5-quart-mixer-lavender",
+            "title": "KitchenAid KSM150PSLV Artisan Series 5-Quart Mixer, Lavender: Electric Stand Mixers: Home & Kitchen",
+            "price": "$279.99",
             "discount": 0,
             "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/71e15x3iNOL.jpg",
-            "url": "https://www.amazon.com/dp/B0FP2DDDCM?tag=noya0b-20"
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/41N614XQR7L.jpg",
+            "url": "https://www.amazon.com/dp/B0000635XB?tag=noya0b-20"
+          },
+          {
+            "asin": "B076CQB745",
+            "slug": "kitchenaid-ksm150psgu-artisan-series-5-qt-stand-mixers-143-x",
+            "title": "KitchenAid KSM150PSGU Artisan Series 5-Qt. Stand Mixers, 14.3 x 9.3 x 14, Guava Glaze: Home & Kitchen",
+            "price": "$349.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/71m1yckRTIL.jpg",
+            "url": "https://www.amazon.com/dp/B076CQB745?tag=noya0b-20"
           }
         ],
         "Electronics": [
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0BWNPQB6M",
+          "slug": "hair-treatment-kit-for-damaged-hair-travel-shampoo-hair-mask",
+          "title": "Hair Treatment Kit for Damaged Hair, Travel Shampoo, Hair Mask & Leave-In | 3-Piece Travel Hair Care Set with Shampoo, Deep Conditioning Hair Treatment Mask and Leave-In Conditioner for Damaged Hair : Beauty & Personal Care",
+          "price": "$19.95",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Beauty",
+          "imageUrl": "https://m.media-amazon.com/images/I/71KLLFl0EaL.jpg",
+          "url": "https://www.amazon.com/dp/B0BWNPQB6M?tag=noya0b-20"
+        },
         {
           "asin": "B0000635XB",
           "slug": "kitchenaid-ksm150pslv-artisan-series-5-quart-mixer-lavender",
@@ -233,23 +244,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/91FENmLkcQL.jpg",
           "url": "https://www.amazon.com/dp/B0FLF6H7RJ?tag=noya0b-20"
-        },
-        {
-          "asin": "B0FP2DDDCM",
-          "slug": "wrangler-mini-clear-makeup-bag-organizer-travel-toiletry-bag",
-          "title": "\udecd️Wrangler Mini Clear Makeup Bag Organizer Travel Toiletry Bag for Women | Portable Cosmetic Bag Make Up Skincare Pouch ",
-          "price": "$22.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Beauty",
-          "imageUrl": "https://m.media-amazon.com/images/I/71e15x3iNOL.jpg",
-          "url": "https://www.amazon.com/dp/B0FP2DDDCM?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 12, 2026?",
-          "a": "The best deals today include \"KitchenAid KSM150PSLV Artisan Series 5-Quart Mixer, Lavender...\" and 9 other hand-picked discounts. Deals span Beauty, Home & Kitchen, Electronics and are updated daily."
+          "a": "The best deals today include \"Hair Treatment Kit for Damaged Hair, Travel Shampoo, Hair Ma...\" and 9 other hand-picked discounts. Deals span Beauty, Home & Kitchen, Electronics and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-13T01:00:04.622Z",
-      "updatedAt": "2026-12-13T01:00:04.622Z"
+      "generatedAt": "2026-12-13T01:10:03.554Z",
+      "updatedAt": "2026-12-13T01:10:03.554Z"
     },
     {
       "date": "2026-12-11",
@@ -16408,5 +16408,5 @@
       "updatedAt": "2026-10-15T03:50:02.592Z"
     }
   ],
-  "generatedAt": "2026-12-13T01:00:04.633Z"
+  "generatedAt": "2026-12-13T01:10:03.559Z"
 }
