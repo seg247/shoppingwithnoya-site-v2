@@ -9,48 +9,21 @@
         "Beauty",
         "Electronics",
         "Other",
-        "Fashion",
-        "Gold Box Deal"
+        "Fashion"
       ],
       "byCategory": {
-        "Electronics": [
-          {
-            "asin": "B0002E4Z8M",
-            "slug": "shure-sm7b-dynamic-vocal-microphone-for-podcasting-streaming",
-            "title": "Shure SM7B Dynamic Vocal Microphone for Podcasting & Streaming",
-            "price": "$369.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/71LYHO3+wnL.jpg",
-            "url": "https://www.amazon.com/dp/B0002E4Z8M?tag=noya0b-20"
-          },
-          {
-            "asin": "B07X9SD5JR",
-            "slug": "donner-dep-20-beginner-digital-piano-88-key-full-size-weight",
-            "title": "\udecd️Donner DEP-20 Beginner Digital Piano 88 Key Full Size Weighted Keyboard, Portable Electric Piano with Sustain Pedal, P",
-            "price": "$399.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/716QYaLZrNL.jpg",
-            "url": "https://www.amazon.com/dp/B07X9SD5JR?tag=noya0b-20"
-          }
-        ],
-        "Other": [
-          {
-            "asin": "B0FLYLGZ8K",
-            "slug": "meta-ray-ban-gen-2-wayfarer-ai-glasses-camera-audio-meta-ai",
-            "title": "Meta Ray-Ban (Gen 2), Wayfarer AI Glasses | Camera, audio & Meta AI built in. Clear/Sapphire lens. Lightweight durable frame. Color code 6628MF, lens width 53mm.",
-            "price": "$12.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/417Rx0Y+LGL.jpg",
-            "url": "https://www.amazon.com/dp/B0FLYLGZ8K?tag=noya0b-20"
-          }
-        ],
         "Beauty": [
+          {
+            "asin": "B0C1MT3L8C",
+            "slug": "3-pack-electric-shaver-holder-adhesive-wall-mount-electric-r",
+            "title": "3 Pack Electric Shaver Holder Adhesive Wall Mount Electric Razor Holder Hanger Electric Toothbrush Holder for Rechargeable Wet Dry Shaver Beauty Shavers Hair Trimmer Bathroom Counter Organizer",
+            "price": "$6.97",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/41AroRzphyL.jpg",
+            "url": "https://www.amazon.com/dp/B0C1MT3L8C?tag=noya0b-20"
+          },
           {
             "asin": "B0G13GZKPS",
             "slug": "high-speed-ionic-hair-dryer-110000-rpm-low-noise-thermo-cont",
@@ -107,6 +80,43 @@
             "url": "https://www.amazon.com/dp/B0CCF4KQTF?tag=noya0b-20"
           }
         ],
+        "Electronics": [
+          {
+            "asin": "B0002E4Z8M",
+            "slug": "shure-sm7b-dynamic-vocal-microphone-for-podcasting-streaming",
+            "title": "Shure SM7B Dynamic Vocal Microphone for Podcasting & Streaming",
+            "price": "$369.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/71LYHO3+wnL.jpg",
+            "url": "https://www.amazon.com/dp/B0002E4Z8M?tag=noya0b-20"
+          },
+          {
+            "asin": "B07X9SD5JR",
+            "slug": "donner-dep-20-beginner-digital-piano-88-key-full-size-weight",
+            "title": "\udecd️Donner DEP-20 Beginner Digital Piano 88 Key Full Size Weighted Keyboard, Portable Electric Piano with Sustain Pedal, P",
+            "price": "$399.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/716QYaLZrNL.jpg",
+            "url": "https://www.amazon.com/dp/B07X9SD5JR?tag=noya0b-20"
+          }
+        ],
+        "Other": [
+          {
+            "asin": "B0FLYLGZ8K",
+            "slug": "meta-ray-ban-gen-2-wayfarer-ai-glasses-camera-audio-meta-ai",
+            "title": "Meta Ray-Ban (Gen 2), Wayfarer AI Glasses | Camera, audio & Meta AI built in. Clear/Sapphire lens. Lightweight durable frame. Color code 6628MF, lens width 53mm.",
+            "price": "$12.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/417Rx0Y+LGL.jpg",
+            "url": "https://www.amazon.com/dp/B0FLYLGZ8K?tag=noya0b-20"
+          }
+        ],
         "Fashion": [
           {
             "asin": "B0FLF6H7RJ",
@@ -119,22 +129,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/91FENmLkcQL.jpg",
             "url": "https://www.amazon.com/dp/B0FLF6H7RJ?tag=noya0b-20"
           }
-        ],
-        "Gold Box Deal": [
-          {
-            "asin": "B0BS29Z483",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-citron-handle",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Citron | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$38.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/51Wc06G95EL.jpg",
-            "url": "https://www.amazon.com/dp/B0BS29Z483?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0C1MT3L8C",
+          "slug": "3-pack-electric-shaver-holder-adhesive-wall-mount-electric-r",
+          "title": "3 Pack Electric Shaver Holder Adhesive Wall Mount Electric Razor Holder Hanger Electric Toothbrush Holder for Rechargeable Wet Dry Shaver Beauty Shavers Hair Trimmer Bathroom Counter Organizer",
+          "price": "$6.97",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Beauty",
+          "imageUrl": "https://m.media-amazon.com/images/I/41AroRzphyL.jpg",
+          "url": "https://www.amazon.com/dp/B0C1MT3L8C?tag=noya0b-20"
+        },
         {
           "asin": "B0002E4Z8M",
           "slug": "shure-sm7b-dynamic-vocal-microphone-for-podcasting-streaming",
@@ -233,23 +241,12 @@
           "category": "Beauty",
           "imageUrl": "https://m.media-amazon.com/images/I/81-rBFjrIbL.jpg",
           "url": "https://www.amazon.com/dp/B0CCF4KQTF?tag=noya0b-20"
-        },
-        {
-          "asin": "B0BS29Z483",
-          "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-citron-handle",
-          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Citron | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-          "price": "$38.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Gold Box Deal",
-          "imageUrl": "https://m.media-amazon.com/images/I/51Wc06G95EL.jpg",
-          "url": "https://www.amazon.com/dp/B0BS29Z483?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 12, 2026?",
-          "a": "The best deals today include \"Shure SM7B Dynamic Vocal Microphone for Podcasting & Streami...\" and 9 other hand-picked discounts. Deals span Beauty, Electronics, Other and are updated daily."
+          "a": "The best deals today include \"3 Pack Electric Shaver Holder Adhesive Wall Mount Electric R...\" and 9 other hand-picked discounts. Deals span Beauty, Electronics, Other and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +265,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-13T00:00:04.188Z",
-      "updatedAt": "2026-12-13T00:00:04.188Z"
+      "generatedAt": "2026-12-13T00:10:03.926Z",
+      "updatedAt": "2026-12-13T00:10:03.926Z"
     },
     {
       "date": "2026-12-11",
@@ -16408,5 +16405,5 @@
       "updatedAt": "2026-10-15T03:50:02.592Z"
     }
   ],
-  "generatedAt": "2026-12-13T00:00:04.194Z"
+  "generatedAt": "2026-12-13T00:10:03.932Z"
 }
