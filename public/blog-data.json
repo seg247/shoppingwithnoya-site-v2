@@ -13,6 +13,52 @@
         "Pet Supplies"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B0CZPGX972",
+            "slug": "beats-solo-4-on-ear-headphones-50-hours-battery-life-cloud-p",
+            "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Cloud Pink | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
+            "price": "$99.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/51JNqP2C4rL.jpg",
+            "url": "https://www.amazon.com/dp/B0CZPGX972?tag=noya0b-20"
+          },
+          {
+            "asin": "B0D7VG4754",
+            "slug": "aeac-smart-watch-for-women-amoled-ultra-clear-screen-activit",
+            "title": "aeac Smart Watch for Women, AMOLED Ultra-Clear Screen Activity Trackers with Heart Rate/Sleep/SpO2 Monitor, Smartwatch for iPhone/Samsung/Android, 110+ Sport Modes (Rose Gold, S/M/L, Rose Gold)",
+            "price": "$47.43",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/71zBoAewXiL.jpg",
+            "url": "https://www.amazon.com/dp/B0D7VG4754?tag=noya0b-20"
+          },
+          {
+            "asin": "B0C2D21HBX",
+            "slug": "bluetooth-headphones-premium-active-noise-cancelling-wireles",
+            "title": "Bluetooth Headphones, Premium Active Noise Cancelling Wireless Headphones Over Ear, 50H Playtime, Hi-Res Audio, Deep Bass, Memory Foam Ear Cups for Travel, Home Office",
+            "price": "$39.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61RahTQtAqL.jpg",
+            "url": "https://www.amazon.com/dp/B0C2D21HBX?tag=noya0b-20"
+          },
+          {
+            "asin": "B0CBVFXTH9",
+            "slug": "acrotor-dash-cam-mountuniversal-car-camera-mount-phone-holde",
+            "title": "ACROTOR Dash Cam Mount,Universal Car Camera Mount Phone Holder",
+            "price": "$5.83",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/51ruy-r9f0L.jpg",
+            "url": "https://www.amazon.com/dp/B0CBVFXTH9?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0DHJNGKQF",
@@ -46,52 +92,6 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/61nwGZWvTrL.jpg",
             "url": "https://www.amazon.com/dp/B0DJCJVP17?tag=noya0b-20"
-          }
-        ],
-        "Electronics": [
-          {
-            "asin": "B0D7VG4754",
-            "slug": "aeac-smart-watch-for-women-amoled-ultra-clear-screen-activit",
-            "title": "aeac Smart Watch for Women, AMOLED Ultra-Clear Screen Activity Trackers with Heart Rate/Sleep/SpO2 Monitor, Smartwatch for iPhone/Samsung/Android, 110+ Sport Modes (Rose Gold, S/M/L, Rose Gold)",
-            "price": "$47.43",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/71zBoAewXiL.jpg",
-            "url": "https://www.amazon.com/dp/B0D7VG4754?tag=noya0b-20"
-          },
-          {
-            "asin": "B0C2D21HBX",
-            "slug": "bluetooth-headphones-premium-active-noise-cancelling-wireles",
-            "title": "Bluetooth Headphones, Premium Active Noise Cancelling Wireless Headphones Over Ear, 50H Playtime, Hi-Res Audio, Deep Bass, Memory Foam Ear Cups for Travel, Home Office",
-            "price": "$39.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61RahTQtAqL.jpg",
-            "url": "https://www.amazon.com/dp/B0C2D21HBX?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CBVFXTH9",
-            "slug": "acrotor-dash-cam-mountuniversal-car-camera-mount-phone-holde",
-            "title": "ACROTOR Dash Cam Mount,Universal Car Camera Mount Phone Holder",
-            "price": "$5.83",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/51ruy-r9f0L.jpg",
-            "url": "https://www.amazon.com/dp/B0CBVFXTH9?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CZPHPJLN",
-            "slug": "beats-solo-4-on-ear-headphones-50-hours-battery-life-slate-b",
-            "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
-            "price": "$99.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/51ullEjK3TL.jpg",
-            "url": "https://www.amazon.com/dp/B0CZPHPJLN?tag=noya0b-20"
           }
         ],
         "Smart Home": [
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0CZPGX972",
+          "slug": "beats-solo-4-on-ear-headphones-50-hours-battery-life-cloud-p",
+          "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Cloud Pink | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
+          "price": "$99.95",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/51JNqP2C4rL.jpg",
+          "url": "https://www.amazon.com/dp/B0CZPGX972?tag=noya0b-20"
+        },
         {
           "asin": "B0DHJNGKQF",
           "slug": "twin-xl-sheets-set-3-pieces-16-deep-pocket-hotel-luxury-bed",
@@ -233,23 +244,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/61nwGZWvTrL.jpg",
           "url": "https://www.amazon.com/dp/B0DJCJVP17?tag=noya0b-20"
-        },
-        {
-          "asin": "B0CZPHPJLN",
-          "slug": "beats-solo-4-on-ear-headphones-50-hours-battery-life-slate-b",
-          "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
-          "price": "$99.95",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/51ullEjK3TL.jpg",
-          "url": "https://www.amazon.com/dp/B0CZPHPJLN?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 13, 2026?",
-          "a": "The best deals today include \"Twin XL Sheets Set, 3 Pieces 16\" Deep Pocket Hotel Luxury Be...\" and 9 other hand-picked discounts. Deals span Electronics, Home & Kitchen, Smart Home and are updated daily."
+          "a": "The best deals today include \"Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Clou...\" and 9 other hand-picked discounts. Deals span Electronics, Home & Kitchen, Smart Home and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-13T14:20:03.664Z",
-      "updatedAt": "2026-12-13T14:20:03.665Z"
+      "generatedAt": "2026-12-13T14:30:03.961Z",
+      "updatedAt": "2026-12-13T14:30:03.961Z"
     },
     {
       "date": "2026-12-12",
@@ -16405,5 +16405,5 @@
       "updatedAt": "2026-10-16T03:50:03.475Z"
     }
   ],
-  "generatedAt": "2026-12-13T14:20:03.673Z"
+  "generatedAt": "2026-12-13T14:30:03.967Z"
 }
