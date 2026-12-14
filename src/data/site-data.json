@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T21:40:01.587Z",
+  "generatedAt": "2026-12-14T21:50:01.480Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -442,11 +442,7 @@
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0B985XMVH-product.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -461,6 +457,26 @@
       "ts": "2026-12-14T16:06:46.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B087NK4RMV-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fqh82674-nike-brasilia-backpack-x-large-black-black-white-misc",
+      "asin": "B0FQH82674",
+      "title": "\udecd️Nike Brasilia Backpack (X-Large), Black/Black/White, MISC",
+      "url": "https://www.amazon.com/dp/B0FQH82674/ref=cmswrasglapaglidl_HY9PJXG3AAGY4W63SVX0?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-14T21:40:22.349Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71moz3r6vdL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -803,11 +819,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71DnnGEYwLL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8105,22 +8117,6 @@
       "ts": "2026-12-03T23:20:26.883Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/815tyRxJcxL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fft8n5c8-fauson-1-pair-winter-gloves-women-men-ski-snow-gloves-liner-",
-      "asin": "B0FFT8N5C8",
-      "title": "\udecd️fauson 1 Pair Winter Gloves Women Men Ski Snow Gloves Liner Thermal Warm Touch Screen",
-      "url": "https://www.amazon.com/dp/B0FFT8N5C8?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-12-03T23:00:23.048Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81Q8ags-X3L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -32646,6 +32642,16 @@
       "category": "Pet Supplies",
       "ts": "2026-12-03T22:40:21.167Z",
       "archivedAt": "2026-12-14T21:30:01.926Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fft8n5c8-fauson-1-pair-winter-gloves-women-men-ski-snow-gloves-liner-",
+      "asin": "B0FFT8N5C8",
+      "title": "\udecd️fauson 1 Pair Winter Gloves Women Men Ski Snow Gloves Liner Thermal Warm Touch Screen",
+      "url": "https://www.amazon.com/dp/B0FFT8N5C8?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-12-03T23:00:23.048Z",
+      "archivedAt": "2026-12-14T21:50:01.480Z",
       "status": "archived"
     }
   ]
