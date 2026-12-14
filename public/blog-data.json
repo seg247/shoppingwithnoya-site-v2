@@ -11,10 +11,55 @@
         "Fashion",
         "Electronics",
         "Home & Kitchen",
-        "Tools & Hardware",
-        "Other"
+        "Tools & Hardware"
       ],
       "byCategory": {
+        "Beauty": [
+          {
+            "asin": "B004CCSKCW",
+            "slug": "schick-intuition-razors-for-women-with-sensitive-skin-1-razo",
+            "title": "\udecd️Schick Intuition Razors for Women with Sensitive Skin | 1 Razor & 2 Intuition Razor Blades Refill with Organic Aloe",
+            "price": "$14.49",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/61h9pf4UoGL.jpg",
+            "url": "https://www.amazon.com/dp/B004CCSKCW?tag=noya0b-20"
+          },
+          {
+            "asin": "B08SL72G3P",
+            "slug": "vitamins-keratin-hair-treatment-kit-deep-conditioner-mask-an",
+            "title": "Vitamins Keratin Hair Treatment Kit - Deep Conditioner Mask and Protein Shampoo for Fine, Dry, Damaged, Color-Treated Hair : Beauty & Personal Care",
+            "price": "$38.18",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/713nsilKbAL.jpg",
+            "url": "https://www.amazon.com/dp/B08SL72G3P?tag=noya0b-20"
+          },
+          {
+            "asin": "B0D8W1YVBX",
+            "slug": "eqqualberry-vitamin-c-serum-with-niacinamide-txa-30ml101-flo",
+            "title": "\udecd️EQQUALBERRY Vitamin C Serum with Niacinamide & TXA (30ml/1.01 fl.oz) | Illuminating Vitamin C Face & Body Serum for Da",
+            "price": "$24.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/61gTlZ8B-tL.jpg",
+            "url": "https://www.amazon.com/dp/B0D8W1YVBX/ref=cmswrasglapaglidl_QRPK0S507Q9TJSH5VKDK?tag=noya0b-20"
+          },
+          {
+            "asin": "B0DGPSZVW3",
+            "slug": "medicube-collagen-jelly-cream-moisturizing-cream-for-plump-s",
+            "title": "\udecd️medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 1.69fl.oz | medicube Collagen Jelly Cream for Skin B",
+            "price": "$14.90",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/61aDluwKSxL.jpg",
+            "url": "https://www.amazon.com/dp/B0DGPSZVW3?tag=noya0b-20"
+          }
+        ],
         "Fashion": [
           {
             "asin": "B0FQH82674",
@@ -54,41 +99,6 @@
             "url": "https://www.amazon.com/dp/B0CRMZHDG8?tag=noya0b-20"
           }
         ],
-        "Beauty": [
-          {
-            "asin": "B08SL72G3P",
-            "slug": "vitamins-keratin-hair-treatment-kit-deep-conditioner-mask-an",
-            "title": "Vitamins Keratin Hair Treatment Kit - Deep Conditioner Mask and Protein Shampoo for Fine, Dry, Damaged, Color-Treated Hair : Beauty & Personal Care",
-            "price": "$38.18",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/713nsilKbAL.jpg",
-            "url": "https://www.amazon.com/dp/B08SL72G3P?tag=noya0b-20"
-          },
-          {
-            "asin": "B0D8W1YVBX",
-            "slug": "eqqualberry-vitamin-c-serum-with-niacinamide-txa-30ml101-flo",
-            "title": "\udecd️EQQUALBERRY Vitamin C Serum with Niacinamide & TXA (30ml/1.01 fl.oz) | Illuminating Vitamin C Face & Body Serum for Da",
-            "price": "$24.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/61gTlZ8B-tL.jpg",
-            "url": "https://www.amazon.com/dp/B0D8W1YVBX/ref=cmswrasglapaglidl_QRPK0S507Q9TJSH5VKDK?tag=noya0b-20"
-          },
-          {
-            "asin": "B0DGPSZVW3",
-            "slug": "medicube-collagen-jelly-cream-moisturizing-cream-for-plump-s",
-            "title": "\udecd️medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 1.69fl.oz | medicube Collagen Jelly Cream for Skin B",
-            "price": "$14.90",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/61aDluwKSxL.jpg",
-            "url": "https://www.amazon.com/dp/B0DGPSZVW3?tag=noya0b-20"
-          }
-        ],
         "Grocery & Food": [
           {
             "asin": "B0CSTBQMJG",
@@ -125,22 +135,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/715+r4lU6mL.jpg",
             "url": "https://www.amazon.com/dp/B0C3TGRLLM/ref=cmswrasglapiglidl_SW5CH0407PDX63AY09TX?tag=noya0b-20"
           }
-        ],
-        "Other": [
-          {
-            "asin": "B0014D5NVS",
-            "slug": "glad-pressn-seal-food-plastic-wrap-70-square-foot-roll-packa",
-            "title": "\udecd️Glad Press'N Seal Food Plastic Wrap, 70 Square Foot Roll (Package May Vary)",
-            "price": "$7.84",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/61CKGg30hpL.jpg",
-            "url": "https://www.amazon.com/dp/B0014D5NVS?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B004CCSKCW",
+          "slug": "schick-intuition-razors-for-women-with-sensitive-skin-1-razo",
+          "title": "\udecd️Schick Intuition Razors for Women with Sensitive Skin | 1 Razor & 2 Intuition Razor Blades Refill with Organic Aloe",
+          "price": "$14.49",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Beauty",
+          "imageUrl": "https://m.media-amazon.com/images/I/61h9pf4UoGL.jpg",
+          "url": "https://www.amazon.com/dp/B004CCSKCW?tag=noya0b-20"
+        },
         {
           "asin": "B0FQH82674",
           "slug": "nike-brasilia-backpack-x-large-blackblackwhite-misc",
@@ -239,23 +247,12 @@
           "category": "Grocery & Food",
           "imageUrl": "https://m.media-amazon.com/images/I/8105UqS1DHL.jpg",
           "url": "https://www.amazon.com/dp/B0CDCRL8F7/ref=cmswrasglapaglidl_DA9S85V91T2SN3VYA983?tag=noya0b-20"
-        },
-        {
-          "asin": "B0014D5NVS",
-          "slug": "glad-pressn-seal-food-plastic-wrap-70-square-foot-roll-packa",
-          "title": "\udecd️Glad Press'N Seal Food Plastic Wrap, 70 Square Foot Roll (Package May Vary)",
-          "price": "$7.84",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/61CKGg30hpL.jpg",
-          "url": "https://www.amazon.com/dp/B0014D5NVS?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 14, 2026?",
-          "a": "The best deals today include \"\udecd️Nike Brasilia Backpack (X-Large), Black/Black/White, MISC...\" and 9 other hand-picked discounts. Deals span Beauty, Grocery & Food, Fashion and are updated daily."
+          "a": "The best deals today include \"\udecd️Schick Intuition Razors for Women with Sensitive Skin | 1 ...\" and 9 other hand-picked discounts. Deals span Beauty, Grocery & Food, Fashion and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -274,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-14T22:00:02.854Z",
-      "updatedAt": "2026-12-14T22:00:02.854Z"
+      "generatedAt": "2026-12-14T22:10:02.592Z",
+      "updatedAt": "2026-12-14T22:10:02.592Z"
     },
     {
       "date": "2026-12-13",
@@ -16405,5 +16402,5 @@
       "updatedAt": "2026-10-17T03:50:02.460Z"
     }
   ],
-  "generatedAt": "2026-12-14T22:00:02.861Z"
+  "generatedAt": "2026-12-14T22:10:02.598Z"
 }
