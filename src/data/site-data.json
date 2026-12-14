@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T19:20:02.230Z",
+  "generatedAt": "2026-12-14T19:30:01.765Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -461,6 +461,26 @@
       "ts": "2026-12-14T16:06:46.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B087NK4RMV-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0dgpszvw3-medicube-collagen-jelly-cream-moisturizing-cream-for-plump-s",
+      "asin": "B0DGPSZVW3",
+      "title": "\udecd️medicube Collagen Jelly Cream, Moisturizing Cream for Plump Skin, 1.69fl.oz | medicube Collagen Jelly Cream for Skin B",
+      "url": "https://www.amazon.com/dp/B0DGPSZVW3?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-14T19:20:43.429Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61aDluwKSxL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8105,22 +8125,6 @@
       "ts": "2026-12-03T21:40:26.030Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61UYwgg7giL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0f2fd9yh1-adidas-men-s-grand-court-3-0-white-black-white-9",
-      "asin": "B0F2FD9YH1",
-      "title": "\udecd️adidas Men's Grand Court 3.0, White/Black/White, 9",
-      "url": "https://www.amazon.com/adidas-Grand-Court-White-Black/dp/B0F2FD9YH1?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-12-03T21:20:17.244Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/41jPYwt2IcL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -32596,6 +32600,16 @@
       "category": "Grocery & Food",
       "ts": "2026-12-03T21:00:47.393Z",
       "archivedAt": "2026-12-14T19:10:01.813Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0f2fd9yh1-adidas-men-s-grand-court-3-0-white-black-white-9",
+      "asin": "B0F2FD9YH1",
+      "title": "\udecd️adidas Men's Grand Court 3.0, White/Black/White, 9",
+      "url": "https://www.amazon.com/adidas-Grand-Court-White-Black/dp/B0F2FD9YH1?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-12-03T21:20:17.244Z",
+      "archivedAt": "2026-12-14T19:30:01.765Z",
       "status": "archived"
     }
   ]
