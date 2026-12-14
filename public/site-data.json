@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T17:50:02.318Z",
+  "generatedAt": "2026-12-14T18:00:01.686Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -461,6 +461,26 @@
       "ts": "2026-12-14T16:06:46.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B087NK4RMV-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0hhfs2w36-christmas-dog-toys-3-pack-plush-squeaky-chew-toys-santa-rein",
+      "asin": "B0HHFS2W36",
+      "title": "\udecd️Christmas Dog Toys 3 Pack, Plush Squeaky Chew Toys, Santa, Reindeer & Tree | Crinkle Paper and Built-in squeakers Enco",
+      "url": "https://www.amazon.com/dp/B0HHFS2W36?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Toys & Kids",
+      "ts": "2026-12-14T17:51:02.941Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71Jv1jVmm8L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8101,22 +8121,6 @@
       "ts": "2026-12-03T20:20:17.398Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61oRGU+ZhyL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gxgpxdfb-carhartt-men-s-iconic-k288-logo-sweatshirt-deep-workwear-blu",
-      "asin": "B0GXGPXDFB",
-      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Deep Workwear Blue, X-Small at Amazon Men’s Clothing store",
-      "url": "https://www.amazon.com/dp/B0GXGPXDFB?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-12-03T19:20:52.811Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/51kw2ZT1ZbL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -32552,6 +32556,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-12-03T19:00:52.394Z",
       "archivedAt": "2026-12-14T17:30:01.715Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gxgpxdfb-carhartt-men-s-iconic-k288-logo-sweatshirt-deep-workwear-blu",
+      "asin": "B0GXGPXDFB",
+      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Deep Workwear Blue, X-Small at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B0GXGPXDFB?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-12-03T19:20:52.811Z",
+      "archivedAt": "2026-12-14T18:00:01.686Z",
       "status": "archived"
     }
   ]
