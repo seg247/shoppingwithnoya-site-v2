@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-14T16:20:03.956Z",
+  "generatedAt": "2026-12-14T16:30:01.489Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -461,6 +461,26 @@
       "ts": "2026-12-14T16:06:46.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B087NK4RMV-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cccllzc6-yusongirl-winter-women-scarf-gloves-beanie-ear-muffs-socks-s",
+      "asin": "B0CCCLLZC6",
+      "title": "\udecd️Yusongirl Winter Women Scarf Gloves Beanie Ear Muffs Socks Set Cold Weather Warm Knit Hat Fleece Long Neck Warmer 5 in",
+      "url": "https://www.amazon.com/dp/B0CCCLLZC6?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-14T16:20:31.008Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71coJAScdzL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8097,22 +8117,6 @@
       "ts": "2026-12-03T19:00:52.394Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/91i96zqBudL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0h2vwqy28-reoria-womens-cowl-neck-ribbed-knit-long-bell-sleeve-going-o",
-      "asin": "B0H2VWQY28",
-      "title": "\udecd️REORIA Womens Cowl Neck Ribbed Knit Long Bell Sleeve Going Out Top Latte L | Elegant Cowl Neck Design, Soft Ribbed Str",
-      "url": "https://www.amazon.com/dp/B0H2VWQY28?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-12-03T18:40:33.571Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71DKp8I0MbL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -32528,6 +32532,16 @@
       "category": "Fashion",
       "ts": "2026-12-03T17:40:22.131Z",
       "archivedAt": "2026-12-14T16:06:47.578Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0h2vwqy28-reoria-womens-cowl-neck-ribbed-knit-long-bell-sleeve-going-o",
+      "asin": "B0H2VWQY28",
+      "title": "\udecd️REORIA Womens Cowl Neck Ribbed Knit Long Bell Sleeve Going Out Top Latte L | Elegant Cowl Neck Design, Soft Ribbed Str",
+      "url": "https://www.amazon.com/dp/B0H2VWQY28?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-12-03T18:40:33.571Z",
+      "archivedAt": "2026-12-14T16:30:01.489Z",
       "status": "archived"
     }
   ]
