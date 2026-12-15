@@ -13,33 +13,18 @@
         "Cleaning Supplies"
       ],
       "byCategory": {
-        "Gold Box Deal": [
-          {
-            "asin": "B0DWJV7Q62",
-            "slug": "ringconn-gen-2-air-ultra-thin-smart-ringsize-9-dune-gold",
-            "title": "RingConn Gen 2 Air Ultra-Thin Smart Ring(Size 9, Dune Gold)",
-            "price": "$169.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/61x-7Dv63fL.jpg",
-            "url": "https://www.amazon.com/dp/B0DWJV7Q62?tag=noya0b-20"
-          }
-        ],
-        "Electronics": [
-          {
-            "asin": "B0CZPLV566",
-            "slug": "beats-solo-4-on-ear-headphones-50-hours-battery-life-matte-b",
-            "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
-            "price": "$99.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/515FE+S4yLL.jpg",
-            "url": "https://www.amazon.com/dp/B0CZPLV566?tag=noya0b-20"
-          }
-        ],
         "Other": [
+          {
+            "asin": "B0HTQ7KF9V",
+            "slug": "nawahev-baby-bedside-bassinet-for-newborn-adjustable-height",
+            "title": "\udecd️Nawahev Baby Bedside Bassinet for Newborn, Adjustable Height Bedside Sleeper with Lockable Wheels, Storage Basket, Por",
+            "price": "$119.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/61tt1Ff3wqL.jpg",
+            "url": "https://www.amazon.com/dp/B0HTQ7KF9V?tag=noya0b-20"
+          },
           {
             "asin": "B0HDCQR89C",
             "slug": "womens-plaid-quilted-jackets-zip-up-cropped-warm-puffer-jack",
@@ -72,17 +57,32 @@
             "category": "Other",
             "imageUrl": "https://m.media-amazon.com/images/I/51qaSrkIHVL.jpg",
             "url": "https://www.amazon.com/dp/B0H47SZYT8?tag=noya0b-20"
-          },
+          }
+        ],
+        "Gold Box Deal": [
           {
-            "asin": "B0HDW41TZ7",
-            "slug": "dyson-airstrait-straightener-wet-to-dry-hair-straightener-no",
-            "title": "Dyson Airstrait™ Straightener, Wet to Dry Hair Straightener, No Heat Damage, No hot Plates, All Hair Types",
-            "price": "$399.00",
+            "asin": "B0DWJV7Q62",
+            "slug": "ringconn-gen-2-air-ultra-thin-smart-ringsize-9-dune-gold",
+            "title": "RingConn Gen 2 Air Ultra-Thin Smart Ring(Size 9, Dune Gold)",
+            "price": "$169.00",
             "discount": 0,
             "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/51tI9SC0osL.jpg",
-            "url": "https://www.amazon.com/dp/B0HDW41TZ7?tag=noya0b-20"
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/61x-7Dv63fL.jpg",
+            "url": "https://www.amazon.com/dp/B0DWJV7Q62?tag=noya0b-20"
+          }
+        ],
+        "Electronics": [
+          {
+            "asin": "B0CZPLV566",
+            "slug": "beats-solo-4-on-ear-headphones-50-hours-battery-life-matte-b",
+            "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Matte Black | Rich, Bass-Forward Sound Quality, Spatial Audio, USB-C Fast Fuel Charging, Compatible with Apple & Android Devices",
+            "price": "$99.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/515FE+S4yLL.jpg",
+            "url": "https://www.amazon.com/dp/B0CZPLV566?tag=noya0b-20"
           }
         ],
         "Home & Kitchen": [
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0HTQ7KF9V",
+          "slug": "nawahev-baby-bedside-bassinet-for-newborn-adjustable-height",
+          "title": "\udecd️Nawahev Baby Bedside Bassinet for Newborn, Adjustable Height Bedside Sleeper with Lockable Wheels, Storage Basket, Por",
+          "price": "$119.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/61tt1Ff3wqL.jpg",
+          "url": "https://www.amazon.com/dp/B0HTQ7KF9V?tag=noya0b-20"
+        },
         {
           "asin": "B0DWJV7Q62",
           "slug": "ringconn-gen-2-air-ultra-thin-smart-ringsize-9-dune-gold",
@@ -233,23 +244,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/61JWaq-JFDL.jpg",
           "url": "https://www.amazon.com/dp/B075CWJ3T8?tag=noya0b-20"
-        },
-        {
-          "asin": "B0HDW41TZ7",
-          "slug": "dyson-airstrait-straightener-wet-to-dry-hair-straightener-no",
-          "title": "Dyson Airstrait™ Straightener, Wet to Dry Hair Straightener, No Heat Damage, No hot Plates, All Hair Types",
-          "price": "$399.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/51tI9SC0osL.jpg",
-          "url": "https://www.amazon.com/dp/B0HDW41TZ7?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 15, 2026?",
-          "a": "The best deals today include \"RingConn Gen 2 Air Ultra-Thin Smart Ring(Size 9, Dune Gold)...\" and 9 other hand-picked discounts. Deals span Other, Home & Kitchen, Gold Box Deal and are updated daily."
+          "a": "The best deals today include \"\udecd️Nawahev Baby Bedside Bassinet for Newborn, Adjustable Heig...\" and 9 other hand-picked discounts. Deals span Other, Home & Kitchen, Gold Box Deal and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-15T22:40:01.623Z",
-      "updatedAt": "2026-12-15T22:40:01.623Z"
+      "generatedAt": "2026-12-15T22:50:04.402Z",
+      "updatedAt": "2026-12-15T22:50:04.402Z"
     },
     {
       "date": "2026-12-14",
@@ -16396,5 +16396,5 @@
       "updatedAt": "2026-10-18T03:50:02.272Z"
     }
   ],
-  "generatedAt": "2026-12-15T22:40:01.631Z"
+  "generatedAt": "2026-12-15T22:50:04.414Z"
 }
