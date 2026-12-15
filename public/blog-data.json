@@ -11,37 +11,21 @@
         "Health",
         "Beauty",
         "Other",
-        "Electronics",
-        "Pet Supplies"
+        "Electronics"
       ],
       "byCategory": {
-        "Health": [
-          {
-            "asin": "B00MQ17A04",
-            "slug": "skinception-kollagen-intensiv-anti-aging-wrinkle-cream-reduc",
-            "title": "Skinception Kollagen Intensiv Anti-Aging Wrinkle Cream – Reduces Fine Lines & Crow’s Feet, Evens Skin, Boosts Collagen for Youthful Skin, 2 fl oz (60 ml) : Beauty & Personal Care",
-            "price": "$29.97",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Health",
-            "imageUrl": "https://m.media-amazon.com/images/I/61z54g7JSkL.jpg",
-            "url": "https://www.amazon.com/dp/B00MQ17A04?tag=noya0b-20"
-          }
-        ],
-        "Beauty": [
-          {
-            "asin": "B0FY7R1TQ3",
-            "slug": "luxury-perfume-for-women-gift-set-24-exquisite-fragrances-in",
-            "title": "Luxury Perfume for Women Gift Set – 24 Exquisite Fragrances in Gold Gift Box – Advent Beauty Calendar Holiday Countdown Set",
-            "price": "$112.50",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/91mvMt9U6XL.jpg",
-            "url": "https://www.amazon.com/dp/B0FY7R1TQ3?tag=noya0b-20"
-          }
-        ],
         "Gold Box Deal": [
+          {
+            "asin": "B0GZZFLDVR",
+            "slug": "odoly-genuine-suede-clogs-for-women-men-comfort-cork-footbed",
+            "title": "ODOLY Genuine Suede Clogs for Women Men Comfort Cork Footbed Potato Shoes | Unisex Lightweight Slip-On Leather Mules with Arch Support, Adjustable Buckle, Indoor Outdoor Footwear Chocolate 36 | Mules & Clogs",
+            "price": "$39.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/71k90XB-t5L.jpg",
+            "url": "https://www.amazon.com/dp/B0GZZFLDVR?tag=noya0b-20"
+          },
           {
             "asin": "B0DWRBVDN6",
             "slug": "kindle-scribe-colorsoft-thin-light-powerful",
@@ -74,6 +58,32 @@
             "category": "Gold Box Deal",
             "imageUrl": "https://m.media-amazon.com/images/I/51CD6PifibL.jpg",
             "url": "https://www.amazon.com/dp/B0BQZBPY2L?tag=noya0b-20"
+          }
+        ],
+        "Health": [
+          {
+            "asin": "B00MQ17A04",
+            "slug": "skinception-kollagen-intensiv-anti-aging-wrinkle-cream-reduc",
+            "title": "Skinception Kollagen Intensiv Anti-Aging Wrinkle Cream – Reduces Fine Lines & Crow’s Feet, Evens Skin, Boosts Collagen for Youthful Skin, 2 fl oz (60 ml) : Beauty & Personal Care",
+            "price": "$29.97",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Health",
+            "imageUrl": "https://m.media-amazon.com/images/I/61z54g7JSkL.jpg",
+            "url": "https://www.amazon.com/dp/B00MQ17A04?tag=noya0b-20"
+          }
+        ],
+        "Beauty": [
+          {
+            "asin": "B0FY7R1TQ3",
+            "slug": "luxury-perfume-for-women-gift-set-24-exquisite-fragrances-in",
+            "title": "Luxury Perfume for Women Gift Set – 24 Exquisite Fragrances in Gold Gift Box – Advent Beauty Calendar Holiday Countdown Set",
+            "price": "$112.50",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/91mvMt9U6XL.jpg",
+            "url": "https://www.amazon.com/dp/B0FY7R1TQ3?tag=noya0b-20"
           }
         ],
         "Home & Kitchen": [
@@ -125,22 +135,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/61r0UWAWY9L.jpg",
             "url": "https://www.amazon.com/dp/B08FM6GZSY?tag=noya0b-20"
           }
-        ],
-        "Pet Supplies": [
-          {
-            "asin": "B0CK213W6G",
-            "slug": "dog-harness-and-leash-set-xxs-no-pull-adjustable-puppy-harne",
-            "title": "Dog Harness and Leash Set, XXS No Pull Adjustable Puppy Harness with Multifunction Pink Dog Leash and Dog Collar, Soft No Choke Escape Proof Pet Harness Vest for Small Dogs and Cats (Pink, XXS)",
-            "price": "$22.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Pet Supplies",
-            "imageUrl": "https://m.media-amazon.com/images/I/71BkkUU+vGL.jpg",
-            "url": "https://www.amazon.com/dp/B0CK213W6G?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0GZZFLDVR",
+          "slug": "odoly-genuine-suede-clogs-for-women-men-comfort-cork-footbed",
+          "title": "ODOLY Genuine Suede Clogs for Women Men Comfort Cork Footbed Potato Shoes | Unisex Lightweight Slip-On Leather Mules with Arch Support, Adjustable Buckle, Indoor Outdoor Footwear Chocolate 36 | Mules & Clogs",
+          "price": "$39.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Gold Box Deal",
+          "imageUrl": "https://m.media-amazon.com/images/I/71k90XB-t5L.jpg",
+          "url": "https://www.amazon.com/dp/B0GZZFLDVR?tag=noya0b-20"
+        },
         {
           "asin": "B00MQ17A04",
           "slug": "skinception-kollagen-intensiv-anti-aging-wrinkle-cream-reduc",
@@ -239,23 +247,12 @@
           "category": "Electronics",
           "imageUrl": "https://m.media-amazon.com/images/I/61r0UWAWY9L.jpg",
           "url": "https://www.amazon.com/dp/B08FM6GZSY?tag=noya0b-20"
-        },
-        {
-          "asin": "B0CK213W6G",
-          "slug": "dog-harness-and-leash-set-xxs-no-pull-adjustable-puppy-harne",
-          "title": "Dog Harness and Leash Set, XXS No Pull Adjustable Puppy Harness with Multifunction Pink Dog Leash and Dog Collar, Soft No Choke Escape Proof Pet Harness Vest for Small Dogs and Cats (Pink, XXS)",
-          "price": "$22.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Pet Supplies",
-          "imageUrl": "https://m.media-amazon.com/images/I/71BkkUU+vGL.jpg",
-          "url": "https://www.amazon.com/dp/B0CK213W6G?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 15, 2026?",
-          "a": "The best deals today include \"Skinception Kollagen Intensiv Anti-Aging Wrinkle Cream – Red...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Home & Kitchen, Health and are updated daily."
+          "a": "The best deals today include \"ODOLY Genuine Suede Clogs for Women Men Comfort Cork Footbed...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Home & Kitchen, Health and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -274,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-15T10:40:01.145Z",
-      "updatedAt": "2026-12-15T10:40:01.145Z"
+      "generatedAt": "2026-12-15T10:50:02.842Z",
+      "updatedAt": "2026-12-15T10:50:02.842Z"
     },
     {
       "date": "2026-12-14",
@@ -16402,5 +16399,5 @@
       "updatedAt": "2026-10-18T03:50:02.272Z"
     }
   ],
-  "generatedAt": "2026-12-15T10:40:01.151Z"
+  "generatedAt": "2026-12-15T10:50:02.848Z"
 }
