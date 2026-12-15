@@ -9,11 +9,37 @@
         "Home & Kitchen",
         "Beauty",
         "Grocery & Food",
-        "Kitchen & Dining",
+        "Other",
         "Fashion",
-        "Other"
+        "Kitchen & Dining"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B0HDW41TZ7",
+            "slug": "dyson-airstrait-straightener-wet-to-dry-hair-straightener-no",
+            "title": "Dyson Airstrait™ Straightener, Wet to Dry Hair Straightener, No Heat Damage, No hot Plates, All Hair Types",
+            "price": "$399.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/51tI9SC0osL.jpg",
+            "url": "https://www.amazon.com/dp/B0HDW41TZ7?tag=noya0b-20"
+          }
+        ],
+        "Fashion": [
+          {
+            "asin": "B0DJTJLF3G",
+            "slug": "under-armour-mens-velocity-20-short-sleeve-t-shirt-290-brown",
+            "title": "\udecd️Under Armour Men's Velocity 2.0 Short Sleeve T Shirt, 290 Brown, LG",
+            "price": "$25.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/41ZtGI3a4cL.jpg",
+            "url": "https://www.amazon.com/dp/B0DJTJLF3G?tag=noya0b-20"
+          }
+        ],
         "Beauty": [
           {
             "asin": "B0FPRBNCHS",
@@ -109,35 +135,31 @@
             "imageUrl": "https://i5.walmartimages.com/seo/Ninja-Foodi-Air-Fryer-8-Qt-DualZone-FlexBasket-4-in-1-Smart-Finish-Cook-2-Foods-2-Ways-DZ100WMWH-Dove_b1feb9f8-80ad-4094-a4c8-353b2144bac6.1962260ceddd6a17ec38fb2913ab3927.png?odnHeight=573&odnWidth=573&odnBg=FFFFFF",
             "url": "https://mavely.app.link/OPeJFaUoT8b"
           }
-        ],
-        "Fashion": [
-          {
-            "asin": "B0CV95VZY3",
-            "slug": "puma-mens-roma-24-standard-puma-white-puma-black-puma-team-g",
-            "title": "\udecd️Puma Men's Roma, 24-Standard-Puma White-Puma Black-Puma Team Gold, 10",
-            "price": "$75.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61o8Ga7AtuL.jpg",
-            "url": "https://www.amazon.com/dp/B0CV95VZY3/ref=cmswrasglapigli5Y77EW1G75HWTPWS7P49?tag=noya0b-20"
-          }
-        ],
-        "Other": [
-          {
-            "asin": "B0GK6FKT9C",
-            "slug": "dream-loom-wreath-sash-for-front-door-12pcs-white-sash-blank",
-            "title": "\udecd️Dream Loom Wreath Sash for Front Door, 12pcs White Sash Blank DIY Ribbon Bows for Weddings, Christmas & Farmhouse Deco",
-            "price": "$29.02",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71HulNnYyHL.jpg",
-            "url": "https://www.amazon.com/dp/B0GK6FKT9C?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0HDW41TZ7",
+          "slug": "dyson-airstrait-straightener-wet-to-dry-hair-straightener-no",
+          "title": "Dyson Airstrait™ Straightener, Wet to Dry Hair Straightener, No Heat Damage, No hot Plates, All Hair Types",
+          "price": "$399.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/51tI9SC0osL.jpg",
+          "url": "https://www.amazon.com/dp/B0HDW41TZ7?tag=noya0b-20"
+        },
+        {
+          "asin": "B0DJTJLF3G",
+          "slug": "under-armour-mens-velocity-20-short-sleeve-t-shirt-290-brown",
+          "title": "\udecd️Under Armour Men's Velocity 2.0 Short Sleeve T Shirt, 290 Brown, LG",
+          "price": "$25.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/41ZtGI3a4cL.jpg",
+          "url": "https://www.amazon.com/dp/B0DJTJLF3G?tag=noya0b-20"
+        },
         {
           "asin": "B0FPRBNCHS",
           "slug": "foundation-stick-2-in-1-concealer-foundation-stick-built-in",
@@ -225,34 +247,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/71sH0m+moHL.jpg",
           "url": "https://www.amazon.com/dp/B0H8B9F9MT?tag=noya0b-20"
-        },
-        {
-          "asin": "B0CV95VZY3",
-          "slug": "puma-mens-roma-24-standard-puma-white-puma-black-puma-team-g",
-          "title": "\udecd️Puma Men's Roma, 24-Standard-Puma White-Puma Black-Puma Team Gold, 10",
-          "price": "$75.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/61o8Ga7AtuL.jpg",
-          "url": "https://www.amazon.com/dp/B0CV95VZY3/ref=cmswrasglapigli5Y77EW1G75HWTPWS7P49?tag=noya0b-20"
-        },
-        {
-          "asin": "B0GK6FKT9C",
-          "slug": "dream-loom-wreath-sash-for-front-door-12pcs-white-sash-blank",
-          "title": "\udecd️Dream Loom Wreath Sash for Front Door, 12pcs White Sash Blank DIY Ribbon Bows for Weddings, Christmas & Farmhouse Deco",
-          "price": "$29.02",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/71HulNnYyHL.jpg",
-          "url": "https://www.amazon.com/dp/B0GK6FKT9C?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 15, 2026?",
-          "a": "The best deals today include \"Foundation Stick 2 in 1 Concealer Foundation Stick Built-in ...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Beauty, Grocery & Food and are updated daily."
+          "a": "The best deals today include \"Dyson Airstrait™ Straightener, Wet to Dry Hair Straightener,...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Beauty, Grocery & Food and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-15T17:40:01.709Z",
-      "updatedAt": "2026-12-15T17:40:01.709Z"
+      "generatedAt": "2026-12-15T17:50:01.514Z",
+      "updatedAt": "2026-12-15T17:50:01.514Z"
     },
     {
       "date": "2026-12-14",
@@ -16399,5 +16399,5 @@
       "updatedAt": "2026-10-18T03:50:02.272Z"
     }
   ],
-  "generatedAt": "2026-12-15T17:40:01.715Z"
+  "generatedAt": "2026-12-15T17:50:01.521Z"
 }
