@@ -4,14 +4,49 @@
       "date": "2026-12-16",
       "slug": "2026-12-16",
       "title": "🔥 Best Deals Today — December 16, 2026",
-      "intro": "Today's best online deals for Wednesday, December 16, 2026 — 10 hand-picked discounts across Other, Home & Kitchen, Beauty and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Wednesday, December 16, 2026 — 10 hand-picked discounts across Home & Kitchen, Other, Beauty and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
-        "Other",
         "Home & Kitchen",
+        "Other",
         "Beauty",
         "Gold Box Deal"
       ],
       "byCategory": {
+        "Home & Kitchen": [
+          {
+            "asin": "B0GR9JX8S3",
+            "slug": "bedsure-heated-blanket-twin-size-electric-blanket-with-prehe",
+            "title": "Bedsure Heated Blanket Twin Size, Electric Blanket with Preheat, Burgundy",
+            "price": "$57.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/81A41yszVYL.jpg",
+            "url": "https://www.amazon.com/dp/B0GR9JX8S3?tag=noya0b-20"
+          },
+          {
+            "asin": "B0FCMNKFFX",
+            "slug": "breville-bov900btr-smart-oven-air-fryer-pro-black-truffle",
+            "title": "Breville BOV900BTR Smart Oven Air Fryer Pro, Black Truffle",
+            "price": "$299.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/71CZfU0lS+L.jpg",
+            "url": "https://www.amazon.com/dp/B0FCMNKFFX?tag=noya0b-20"
+          },
+          {
+            "asin": "B092MXJFNS",
+            "slug": "contigo-cortland-chill-20-stainless-steel-water-bottle-laven",
+            "title": "\udecd️Contigo Cortland Chill 2.0 Stainless Steel Water Bottle, Lavender, 24oz | Spill-Proof AUTOSEAL Lid, Vacuum-Insulated, ",
+            "price": "$28.49",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/41l8nPMuY+L.jpg",
+            "url": "https://www.amazon.com/dp/B092MXJFNS/ref=cmswrasglapiglidl_D5MRQHN0ZMXK4QED6915?tag=noya0b-20"
+          }
+        ],
         "Other": [
           {
             "asin": "B0D2YG91F2",
@@ -45,41 +80,6 @@
             "category": "Other",
             "imageUrl": "https://m.media-amazon.com/images/I/61n2aOEHyWL.jpg",
             "url": "https://www.amazon.com/dp/B0CV64341S?tag=noya0b-20"
-          }
-        ],
-        "Home & Kitchen": [
-          {
-            "asin": "B0FCMNKFFX",
-            "slug": "breville-bov900btr-smart-oven-air-fryer-pro-black-truffle",
-            "title": "Breville BOV900BTR Smart Oven Air Fryer Pro, Black Truffle",
-            "price": "$299.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/71CZfU0lS+L.jpg",
-            "url": "https://www.amazon.com/dp/B0FCMNKFFX?tag=noya0b-20"
-          },
-          {
-            "asin": "B092MXJFNS",
-            "slug": "contigo-cortland-chill-20-stainless-steel-water-bottle-laven",
-            "title": "\udecd️Contigo Cortland Chill 2.0 Stainless Steel Water Bottle, Lavender, 24oz | Spill-Proof AUTOSEAL Lid, Vacuum-Insulated, ",
-            "price": "$28.49",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/41l8nPMuY+L.jpg",
-            "url": "https://www.amazon.com/dp/B092MXJFNS/ref=cmswrasglapiglidl_D5MRQHN0ZMXK4QED6915?tag=noya0b-20"
-          },
-          {
-            "asin": "B0FH7F521H",
-            "slug": "simple-modern-water-bottle-with-straw-handle-30oz-blue-mesa",
-            "title": "Simple Modern Water Bottle with Straw & Handle | 30oz | Blue | Mesa Loop Insulated Water Bottle for School, Sports, Travel | Leak Proof, Stainless Steel | Deep Dune : Sports & Outdoors",
-            "price": "$18.89",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/61-B4v0wkXL.jpg",
-            "url": "https://www.amazon.com/dp/B0FH7F521H?tag=noya0b-20"
           }
         ],
         "Gold Box Deal": [
@@ -132,6 +132,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0GR9JX8S3",
+          "slug": "bedsure-heated-blanket-twin-size-electric-blanket-with-prehe",
+          "title": "Bedsure Heated Blanket Twin Size, Electric Blanket with Preheat, Burgundy",
+          "price": "$57.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/81A41yszVYL.jpg",
+          "url": "https://www.amazon.com/dp/B0GR9JX8S3?tag=noya0b-20"
+        },
         {
           "asin": "B0D2YG91F2",
           "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-vivid-violet",
@@ -230,27 +241,16 @@
           "category": "Beauty",
           "imageUrl": "https://m.media-amazon.com/images/I/41UsAM1r9bL.jpg",
           "url": "https://www.amazon.com/dp/B0BT7KY271?tag=noya0b-20"
-        },
-        {
-          "asin": "B0FH7F521H",
-          "slug": "simple-modern-water-bottle-with-straw-handle-30oz-blue-mesa",
-          "title": "Simple Modern Water Bottle with Straw & Handle | 30oz | Blue | Mesa Loop Insulated Water Bottle for School, Sports, Travel | Leak Proof, Stainless Steel | Deep Dune : Sports & Outdoors",
-          "price": "$18.89",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/61-B4v0wkXL.jpg",
-          "url": "https://www.amazon.com/dp/B0FH7F521H?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 16, 2026?",
-          "a": "The best deals today include \"STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Vivid Viole...\" and 9 other hand-picked discounts. Deals span Other, Home & Kitchen, Beauty and are updated daily."
+          "a": "The best deals today include \"Bedsure Heated Blanket Twin Size, Electric Blanket with Preh...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Beauty and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
-          "a": "Today's deals include special prices across Other and more categories. All deals are hand-curated and updated daily."
+          "a": "Today's deals include special prices across Home & Kitchen and more categories. All deals are hand-curated and updated daily."
         },
         {
           "q": "Where can I find the best daily deals online?",
@@ -265,8 +265,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-16T14:40:02.748Z",
-      "updatedAt": "2026-12-16T14:40:02.748Z"
+      "generatedAt": "2026-12-16T14:50:02.370Z",
+      "updatedAt": "2026-12-16T14:50:02.370Z"
     },
     {
       "date": "2026-12-15",
@@ -16390,5 +16390,5 @@
       "updatedAt": "2026-10-19T03:50:02.937Z"
     }
   ],
-  "generatedAt": "2026-12-16T14:40:02.754Z"
+  "generatedAt": "2026-12-16T14:50:02.377Z"
 }
