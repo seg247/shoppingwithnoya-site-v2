@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T03:00:01.496Z",
+  "generatedAt": "2026-12-16T03:10:01.647Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -474,6 +474,26 @@
       "ts": "2026-12-15T22:38:53.000Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B012WE77UM-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b072z3qpw3-kitchenaid-ksm150pspi-artisan-series-5-qt-stand-mixer-with-p",
+      "asin": "B072Z3QPW3",
+      "title": "KitchenAid KSM150PSPI Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Matte Pistachio: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B072Z3QPW3?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-16T03:01:01.105Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/41K0A3xAI8L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8074,22 +8094,6 @@
       "ts": "2026-12-05T12:00:43.838Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51leH+g8RNL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0hkyh3msp-hydrojug-traveler-32oz-insulated-water-bottle-with-handle-ro",
-      "asin": "B0HKYH3MSP",
-      "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Rosewood | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
-      "url": "https://www.amazon.com/dp/B0HKYH3MSP?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-12-05T10:21:02.130Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/518YzaE5eML.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -26218,16 +26222,6 @@
       "status": "archived"
     },
     {
-      "slug": "b072z3qpw3-kitchenaid-ksm150pspi-artisan-series-5-qt-stand-mixer-with-p",
-      "asin": "B072Z3QPW3",
-      "title": "KitchenAid KSM150PSPI Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Matte Pistachio: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B072Z3QPW3?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-15T10:00:31.960Z",
-      "archivedAt": "2026-11-25T20:50:02.189Z",
-      "status": "archived"
-    },
-    {
       "slug": "b07qslv6rp-levi-s-men-s-505-regular-fit-jeans-also-available-in-big-tal",
       "asin": "B07QSLV6RP",
       "title": "Levi's Men's 505 Regular Fit Jeans | (Also Available in Big & Tall), Shooting Star Stonewash (Stretch), 29W x 30L at Amazon Men’s Clothing store",
@@ -33085,6 +33079,16 @@
       "category": "Women's Fashion",
       "ts": "2026-12-05T09:40:53.761Z",
       "archivedAt": "2026-12-16T02:50:00.592Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0hkyh3msp-hydrojug-traveler-32oz-insulated-water-bottle-with-handle-ro",
+      "asin": "B0HKYH3MSP",
+      "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, Rosewood | Ceramic-lined, triple wall insulated, flip straw lid, leak-resistant, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+      "url": "https://www.amazon.com/dp/B0HKYH3MSP?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-12-05T10:21:02.130Z",
+      "archivedAt": "2026-12-16T03:10:01.647Z",
       "status": "archived"
     }
   ]
