@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T10:20:01.426Z",
+  "generatedAt": "2026-12-16T10:30:01.772Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -477,6 +477,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b096szrhgb-columbia-men-s-steens-mountain-full-zip-2-0",
+      "asin": "B096SZRHGB",
+      "title": "Columbia Men's Steens Mountain Full Zip 2.0",
+      "url": "https://www.amazon.com/dp/B096SZRHGB?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Other",
+      "ts": "2026-12-16T10:21:09.282Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71kbteR8GZL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8082,22 +8102,6 @@
       "ts": "2026-12-06T00:20:54.562Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51zjCLdId+L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gxgpp5vc-carhartt-men-s-iconic-k288-logo-sweatshirt-night-fatigue-x-s",
-      "asin": "B0GXGPP5VC",
-      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Night Fatigue, X-Small at Amazon Men’s Clothing store",
-      "url": "https://www.amazon.com/dp/B0GXGPP5VC?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-12-06T00:00:44.385Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71GhQg5CqyL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -33203,6 +33207,16 @@
       "category": "Sports & Fitness",
       "ts": "2026-12-05T23:40:45.001Z",
       "archivedAt": "2026-12-16T10:10:01.855Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gxgpp5vc-carhartt-men-s-iconic-k288-logo-sweatshirt-night-fatigue-x-s",
+      "asin": "B0GXGPP5VC",
+      "title": "Carhartt Men's Iconic K288 Logo Sweatshirt, Night Fatigue, X-Small at Amazon Men’s Clothing store",
+      "url": "https://www.amazon.com/dp/B0GXGPP5VC?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-12-06T00:00:44.385Z",
+      "archivedAt": "2026-12-16T10:30:01.772Z",
       "status": "archived"
     }
   ]
