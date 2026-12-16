@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T06:40:01.498Z",
+  "generatedAt": "2026-12-16T06:50:01.750Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -477,6 +477,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0hm9hpdhy-stanley-quencher-h2-0-flow-state-tumbler-20-oz-popsicle-plai",
+      "asin": "B0HM9HPDHY",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Popsicle Plaid",
+      "url": "https://www.amazon.com/dp/B0HM9HPDHY?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-16T06:40:46.328Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61SH-vvgmBL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8070,22 +8090,6 @@
       "ts": "2026-12-05T20:20:49.304Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/41wrJeo45hL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b07fdxdb3w-blavor-solar-power-bank-10-000mah-portable-wireless-charger-",
-      "asin": "B07FDXDB3W",
-      "title": "\udecd️BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones | 20W USB-C battery pack, battery bank, IP",
-      "url": "https://www.amazon.com/dp/B07FDXDB3W?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-12-05T16:40:37.651Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81+a8VjhdyL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -33111,6 +33115,16 @@
       "category": "Fashion",
       "ts": "2026-12-05T16:21:03.604Z",
       "archivedAt": "2026-12-16T06:30:01.855Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b07fdxdb3w-blavor-solar-power-bank-10-000mah-portable-wireless-charger-",
+      "asin": "B07FDXDB3W",
+      "title": "\udecd️BLAVOR Solar Power Bank 10,000mAh Portable Wireless Charger for Cell Phones | 20W USB-C battery pack, battery bank, IP",
+      "url": "https://www.amazon.com/dp/B07FDXDB3W?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-12-05T16:40:37.651Z",
+      "archivedAt": "2026-12-16T06:50:01.750Z",
       "status": "archived"
     }
   ]
