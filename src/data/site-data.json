@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T12:40:02.217Z",
+  "generatedAt": "2026-12-16T12:50:01.541Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -480,6 +480,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b001axcy6e-carmex-lip-balm-jar-0-25-oz",
+      "asin": "B001AXCY6E",
+      "title": "\udecd️Carmex Lip Balm Jar, 0.25 Oz",
+      "url": "https://www.amazon.com/dp/B001AXCY6E?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-16T12:40:24.561Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/719ccOVP1KL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b092mxjfns-contigo-cortland-chill-2-0-stainless-steel-water-bottle-lave",
       "asin": "B092MXJFNS",
       "title": "\udecd️Contigo Cortland Chill 2.0 Stainless Steel Water Bottle, Lavender, 24oz | Spill-Proof AUTOSEAL Lid, Vacuum-Insulated, ",
@@ -812,11 +832,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61SH-vvgmBL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8094,22 +8110,6 @@
       "ts": "2026-12-06T06:40:43.349Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51l0rePVuAL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b001l3ai0m-kitchenaid-ksm150psbk-artisan-series-tilt-head-stand-mixer-i",
-      "asin": "B001L3AI0M",
-      "title": "KitchenAid KSM150PSBK Artisan Series Tilt-Head Stand Mixer Imperial Black: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B001L3AI0M?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-06T05:01:22.642Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81TNqnuA26L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -33275,6 +33275,16 @@
       "category": "Electronics",
       "ts": "2026-12-06T04:41:19.258Z",
       "archivedAt": "2026-12-16T12:30:01.942Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b001l3ai0m-kitchenaid-ksm150psbk-artisan-series-tilt-head-stand-mixer-i",
+      "asin": "B001L3AI0M",
+      "title": "KitchenAid KSM150PSBK Artisan Series Tilt-Head Stand Mixer Imperial Black: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B001L3AI0M?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-06T05:01:22.642Z",
+      "archivedAt": "2026-12-16T12:50:01.541Z",
       "status": "archived"
     }
   ]
