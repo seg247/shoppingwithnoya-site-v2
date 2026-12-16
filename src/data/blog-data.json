@@ -9,9 +9,23 @@
         "Home & Kitchen",
         "Other",
         "Beauty",
+        "Grocery & Food",
         "Gold Box Deal"
       ],
       "byCategory": {
+        "Grocery & Food": [
+          {
+            "asin": "B00FZGYYDS",
+            "slug": "coca-cola-zero-sugar-soda-soft-drink-bottles-12-fl-oz-8-pack",
+            "title": "\udecd️Coca-Cola Zero Sugar Soda Soft Drink Bottles, 12 fl oz, 8 Pack | Carbonated cola soda pop with zero calories",
+            "price": "$5.52",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Grocery & Food",
+            "imageUrl": "https://m.media-amazon.com/images/I/81+SRfDMwBL.jpg",
+            "url": "https://www.amazon.com/dp/B00FZGYYDS?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0CN1MVGWK",
@@ -80,17 +94,6 @@
             "category": "Other",
             "imageUrl": "https://m.media-amazon.com/images/I/71-f+lMX5QL.jpg",
             "url": "https://www.amazon.com/dp/B0BRNZKT4H/ref=cmswrasglapiglidl_EADVNNF13JPZM0CY1X8X?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CV64341S",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-nectarine",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Nectarine",
-            "price": "$30.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/61n2aOEHyWL.jpg",
-            "url": "https://www.amazon.com/dp/B0CV64341S?tag=noya0b-20"
           }
         ],
         "Gold Box Deal": [
@@ -132,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B00FZGYYDS",
+          "slug": "coca-cola-zero-sugar-soda-soft-drink-bottles-12-fl-oz-8-pack",
+          "title": "\udecd️Coca-Cola Zero Sugar Soda Soft Drink Bottles, 12 fl oz, 8 Pack | Carbonated cola soda pop with zero calories",
+          "price": "$5.52",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Grocery & Food",
+          "imageUrl": "https://m.media-amazon.com/images/I/81+SRfDMwBL.jpg",
+          "url": "https://www.amazon.com/dp/B00FZGYYDS?tag=noya0b-20"
+        },
         {
           "asin": "B0CN1MVGWK",
           "slug": "stanley-quencher-h2o-flowstate-tumbler-40-oz-forrest-gloss-d",
@@ -230,23 +244,12 @@
           "category": "Other",
           "imageUrl": "https://m.media-amazon.com/images/I/71-f+lMX5QL.jpg",
           "url": "https://www.amazon.com/dp/B0BRNZKT4H/ref=cmswrasglapiglidl_EADVNNF13JPZM0CY1X8X?tag=noya0b-20"
-        },
-        {
-          "asin": "B0CV64341S",
-          "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-nectarine",
-          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Nectarine",
-          "price": "$30.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/61n2aOEHyWL.jpg",
-          "url": "https://www.amazon.com/dp/B0CV64341S?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 16, 2026?",
-          "a": "The best deals today include \"Stanley Quencher H2.O FlowState™ Tumbler 40 oz Forrest Gloss...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Beauty and are updated daily."
+          "a": "The best deals today include \"\udecd️Coca-Cola Zero Sugar Soda Soft Drink Bottles, 12 fl oz, 8 ...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Beauty and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -265,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-16T15:20:03.003Z",
-      "updatedAt": "2026-12-16T15:20:03.003Z"
+      "generatedAt": "2026-12-16T15:30:02.954Z",
+      "updatedAt": "2026-12-16T15:30:02.954Z"
     },
     {
       "date": "2026-12-15",
@@ -16390,5 +16393,5 @@
       "updatedAt": "2026-10-19T03:50:02.937Z"
     }
   ],
-  "generatedAt": "2026-12-16T15:20:03.009Z"
+  "generatedAt": "2026-12-16T15:30:02.961Z"
 }
