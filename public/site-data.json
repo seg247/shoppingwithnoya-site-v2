@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T23:40:02.109Z",
+  "generatedAt": "2026-12-17T23:50:02.619Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -491,6 +491,26 @@
       "ts": "2026-12-17T20:53:04.010Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0G2SZQS1C-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b00klldgxg-kitchenaid-artisan-series-5-quart-tilt-head-stand-mixer-with",
+      "asin": "B00KLLDGXG",
+      "title": "KitchenAid Artisan Series 5 Quart Tilt Head Stand Mixer with Pouring Shield KSM150PS, Lavender Cream: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B00KLLDGXG?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-17T23:40:47.387Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71bdA43JPyL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8055,22 +8075,6 @@
       "ts": "2026-12-08T00:40:31.905Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81ahsu2FhwL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dgg8fv3k-men-s-3-in-1-waterproof-winter-jackets-ski-warm-snow-rain-co",
-      "asin": "B0DGG8FV3K",
-      "title": "\udecd️Men's 3 in 1 Waterproof Winter Jackets Ski Warm Snow Rain Coat Puffer Liner Hood Windbreaker Grey L",
-      "url": "https://www.amazon.com/dp/B0DGG8FV3K?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-12-08T00:00:24.817Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81UBjtltOyL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -33706,6 +33710,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-12-07T23:40:29.452Z",
       "archivedAt": "2026-12-17T22:50:02.383Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dgg8fv3k-men-s-3-in-1-waterproof-winter-jackets-ski-warm-snow-rain-co",
+      "asin": "B0DGG8FV3K",
+      "title": "\udecd️Men's 3 in 1 Waterproof Winter Jackets Ski Warm Snow Rain Coat Puffer Liner Hood Windbreaker Grey L",
+      "url": "https://www.amazon.com/dp/B0DGG8FV3K?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-12-08T00:00:24.817Z",
+      "archivedAt": "2026-12-17T23:50:02.619Z",
       "status": "archived"
     }
   ]
