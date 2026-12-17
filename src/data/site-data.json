@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T22:20:02.728Z",
+  "generatedAt": "2026-12-17T22:30:02.214Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -491,6 +491,26 @@
       "ts": "2026-12-17T20:53:04.010Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0G2SZQS1C-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b08pq2kwhs-instant-pot-pro-6-qt-10-in-1-electric-pressure-cooker-black-",
+      "asin": "B08PQ2KWHS",
+      "title": "Instant Pot Pro 6 Qt 10-in-1 Electric Pressure Cooker, Black | Slow cooks, makes rice and grains, steams, sautés, cooks sous vide, makes yogurt, keeps food warm and sterilizes.: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B08PQ2KWHS?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-17T22:20:49.826Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71crmdgrhpL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -7911,22 +7931,6 @@
       "ts": "2026-12-08T10:01:41.738Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61Vz8O1TNxL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b08pq2kwhs-instant-pot-pro-6-qt-10-in-1-electric-pressure-cooker-black",
-      "asin": "B08PQ2KWHS",
-      "title": "Instant Pot Pro 6 Qt 10-in-1 Electric Pressure Cooker, Black",
-      "url": "https://www.amazon.com/dp/B08PQ2KWHS?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-08T09:40:56.772Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71crmdgrhpL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -25259,16 +25263,6 @@
       "status": "archived"
     },
     {
-      "slug": "b08pq2kwhs-instant-pot-pro-6-qt-10-in-1-electric-pressure-cooker-black-",
-      "asin": "B08PQ2KWHS",
-      "title": "Instant Pot Pro 6 Qt 10-in-1 Electric Pressure Cooker, Black | Slow cooks, makes rice and grains, steams, sautés, cooks sous vide, makes yogurt, keeps food warm and sterilizes.: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B08PQ2KWHS?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-11-12T02:00:28.827Z",
-      "archivedAt": "2026-11-23T05:10:07.774Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0dxm9y8j1-ring-indoor-cam-plus-newest-model-white",
       "asin": "B0DXM9Y8J1",
       "title": "Ring Indoor Cam Plus (newest model) | White",
@@ -33696,6 +33690,16 @@
       "category": "Fashion",
       "ts": "2026-12-07T23:20:36.386Z",
       "archivedAt": "2026-12-17T21:10:02.149Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b08pq2kwhs-instant-pot-pro-6-qt-10-in-1-electric-pressure-cooker-black",
+      "asin": "B08PQ2KWHS",
+      "title": "Instant Pot Pro 6 Qt 10-in-1 Electric Pressure Cooker, Black",
+      "url": "https://www.amazon.com/dp/B08PQ2KWHS?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-08T09:40:56.772Z",
+      "archivedAt": "2026-12-17T22:30:02.214Z",
       "status": "archived"
     }
   ]
