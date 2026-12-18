@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T00:00:02.025Z",
+  "generatedAt": "2026-12-18T00:10:01.988Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -491,6 +491,26 @@
       "ts": "2026-12-17T20:53:04.010Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0G2SZQS1C-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0h6cssrmt-food-processor-and-blender-combo-88-oz-food-chopper-1000w-ki",
+      "asin": "B0H6CSSRMT",
+      "title": "Food Processor and Blender Combo, 88 oz Food Chopper, 1000W | Kitchen Appliance for Meat Vegetable and Dough, 70oz 1000W Glass Jar Blender with 2 Speeds and Pulse for Smoothie : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0H6CSSRMT?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-18T00:00:46.346Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/814SFYyaoLL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8059,22 +8079,6 @@
       "ts": "2026-12-08T04:01:33.227Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/41SJCfukzlL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gggmtzr1-novilla-106-modular-sectional-sofa-l-shape-convertible-secti",
-      "asin": "B0GGGMTZR1",
-      "title": "\udecd️Novilla 106\" Modular Sectional Sofa, L Shape Convertible Sectional Couch, Modern Cloud Design with Smarts Coil® Suppor",
-      "url": "https://www.amazon.com/dp/B0GGGMTZR1?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-12-08T00:40:31.905Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81ahsu2FhwL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -32483,16 +32487,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0h6cssrmt-food-processor-and-blender-combo-88-oz-food-chopper-1000w-ki",
-      "asin": "B0H6CSSRMT",
-      "title": "Food Processor and Blender Combo, 88 oz Food Chopper, 1000W | Kitchen Appliance for Meat Vegetable and Dough, 70oz 1000W Glass Jar Blender with 2 Speeds and Pulse for Smoothie : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0H6CSSRMT?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-04T09:40:36.376Z",
-      "archivedAt": "2026-12-15T07:50:00.848Z",
-      "status": "archived"
-    },
-    {
       "slug": "b085zv98jm-90l-large-storage-bags-6-pack-clothes-storage-bins-closet-or",
       "asin": "B085ZV98JM",
       "title": "90L Large Storage Bags, 6 Pack Clothes Storage Bins Closet Organizers | Foldable Storage Containers, with Reinforced Handle, for Clothing, Blanket, Comforters, Bed Sheets, Pillows and Toys,Gray",
@@ -33720,6 +33714,16 @@
       "category": "Fashion",
       "ts": "2026-12-08T00:00:24.817Z",
       "archivedAt": "2026-12-17T23:50:02.619Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gggmtzr1-novilla-106-modular-sectional-sofa-l-shape-convertible-secti",
+      "asin": "B0GGGMTZR1",
+      "title": "\udecd️Novilla 106\" Modular Sectional Sofa, L Shape Convertible Sectional Couch, Modern Cloud Design with Smarts Coil® Suppor",
+      "url": "https://www.amazon.com/dp/B0GGGMTZR1?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-12-08T00:40:31.905Z",
+      "archivedAt": "2026-12-18T00:10:01.988Z",
       "status": "archived"
     }
   ]
