@@ -9,37 +9,21 @@
         "Home & Kitchen",
         "Gold Box Deal",
         "Fashion",
-        "Sports & Fitness",
-        "Other"
+        "Sports & Fitness"
       ],
       "byCategory": {
-        "Gold Box Deal": [
-          {
-            "asin": "B0FLYD7G7D",
-            "slug": "meta-ray-ban-gen-2-wayfarer-large-smart-ai-glasses-black-cle",
-            "title": "Meta Ray-Ban (Gen 2) Wayfarer Large Smart AI Glasses, Black, Clear Lenses | Classic, 12MP Camera, 3K UHD Video, 5-Mic Array, Men, Women, 15+ Colors, Lens Options, Sunglasses, Tech : Electronics",
-            "price": "$284.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/51YGHoZOjfL.jpg",
-            "url": "https://www.amazon.com/dp/B0FLYD7G7D?tag=noya0b-20"
-          }
-        ],
-        "Fashion": [
-          {
-            "asin": "B0FRYJ4W3L",
-            "slug": "us-polo-assn-mens-uspa-full-zip-sherpa-hoodie-black-x-large",
-            "title": "U.S. POLO ASSN. Men's USPA Full Zip Sherpa Hoodie Black X-Large : Clothing, Shoes & Jewelry",
-            "price": "$39.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61RmFf1Tl2L.jpg",
-            "url": "https://www.amazon.com/dp/B0FRYJ4W3L?tag=noya0b-20"
-          }
-        ],
         "Home & Kitchen": [
+          {
+            "asin": "B000P9GWGW",
+            "slug": "kitchenaid-ksm150psby-artisan-series-5-qt-stand-mixer-with-p",
+            "title": "KitchenAid KSM150PSBY Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Boysenberry: Electric Stand Mixers: Home & Kitchen",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/61IKCkJ4ZQL.jpg",
+            "url": "https://www.amazon.com/dp/B000P9GWGW?tag=noya0b-20"
+          },
           {
             "asin": "B0D526SYJH",
             "slug": "hydrojug-sport-32-oz-insulated-stainless-steel-water-bottle",
@@ -107,6 +91,32 @@
             "url": "https://www.amazon.com/dp/B08PQ2KWHS?tag=noya0b-20"
           }
         ],
+        "Gold Box Deal": [
+          {
+            "asin": "B0FLYD7G7D",
+            "slug": "meta-ray-ban-gen-2-wayfarer-large-smart-ai-glasses-black-cle",
+            "title": "Meta Ray-Ban (Gen 2) Wayfarer Large Smart AI Glasses, Black, Clear Lenses | Classic, 12MP Camera, 3K UHD Video, 5-Mic Array, Men, Women, 15+ Colors, Lens Options, Sunglasses, Tech : Electronics",
+            "price": "$284.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/51YGHoZOjfL.jpg",
+            "url": "https://www.amazon.com/dp/B0FLYD7G7D?tag=noya0b-20"
+          }
+        ],
+        "Fashion": [
+          {
+            "asin": "B0FRYJ4W3L",
+            "slug": "us-polo-assn-mens-uspa-full-zip-sherpa-hoodie-black-x-large",
+            "title": "U.S. POLO ASSN. Men's USPA Full Zip Sherpa Hoodie Black X-Large : Clothing, Shoes & Jewelry",
+            "price": "$39.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/61RmFf1Tl2L.jpg",
+            "url": "https://www.amazon.com/dp/B0FRYJ4W3L?tag=noya0b-20"
+          }
+        ],
         "Sports & Fitness": [
           {
             "asin": "B09MFPNGLL",
@@ -119,22 +129,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/714D9pQn98L.jpg",
             "url": "https://www.amazon.com/dp/B09MFPNGLL?tag=noya0b-20"
           }
-        ],
-        "Other": [
-          {
-            "asin": "B01ARMUZ1E",
-            "slug": "bic-4-color-original-retractable-ball-pens-12-count-in-assor",
-            "title": "\udecd️BIC 4-Color Original Retractable Ball Pens, 12-Count in Assorted Ink | holiday Stocking Stuffers, Four Ink Colors, 1.0",
-            "price": "$14.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71FEKPZV76L.jpg",
-            "url": "https://www.amazon.com/dp/B01ARMUZ1E?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B000P9GWGW",
+          "slug": "kitchenaid-ksm150psby-artisan-series-5-qt-stand-mixer-with-p",
+          "title": "KitchenAid KSM150PSBY Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Boysenberry: Electric Stand Mixers: Home & Kitchen",
+          "price": null,
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/61IKCkJ4ZQL.jpg",
+          "url": "https://www.amazon.com/dp/B000P9GWGW?tag=noya0b-20"
+        },
         {
           "asin": "B0FLYD7G7D",
           "slug": "meta-ray-ban-gen-2-wayfarer-large-smart-ai-glasses-black-cle",
@@ -233,23 +241,12 @@
           "category": "Sports & Fitness",
           "imageUrl": "https://m.media-amazon.com/images/I/714D9pQn98L.jpg",
           "url": "https://www.amazon.com/dp/B09MFPNGLL?tag=noya0b-20"
-        },
-        {
-          "asin": "B01ARMUZ1E",
-          "slug": "bic-4-color-original-retractable-ball-pens-12-count-in-assor",
-          "title": "\udecd️BIC 4-Color Original Retractable Ball Pens, 12-Count in Assorted Ink | holiday Stocking Stuffers, Four Ink Colors, 1.0",
-          "price": "$14.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/71FEKPZV76L.jpg",
-          "url": "https://www.amazon.com/dp/B01ARMUZ1E?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 17, 2026?",
-          "a": "The best deals today include \"Meta Ray-Ban (Gen 2) Wayfarer Large Smart AI Glasses, Black,...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Gold Box Deal, Fashion and are updated daily."
+          "a": "The best deals today include \"KitchenAid KSM150PSBY Artisan Series 5-Qt. Stand Mixer with ...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Gold Box Deal, Fashion and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +265,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-18T03:40:02.832Z",
-      "updatedAt": "2026-12-18T03:40:02.832Z"
+      "generatedAt": "2026-12-18T03:50:02.458Z",
+      "updatedAt": "2026-12-18T03:50:02.458Z"
     },
     {
       "date": "2026-12-16",
@@ -16387,5 +16384,5 @@
       "updatedAt": "2026-10-20T03:50:04.159Z"
     }
   ],
-  "generatedAt": "2026-12-18T03:40:02.839Z"
+  "generatedAt": "2026-12-18T03:50:02.464Z"
 }
