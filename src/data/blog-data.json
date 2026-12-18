@@ -4,53 +4,27 @@
       "date": "2026-12-18",
       "slug": "2026-12-18",
       "title": "🔥 Best Deals Today — December 18, 2026",
-      "intro": "Today's best online deals for Friday, December 18, 2026 — 10 hand-picked discounts across Home & Kitchen, Other, Beauty and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Friday, December 18, 2026 — 10 hand-picked discounts across Home & Kitchen, Beauty, Other and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Home & Kitchen",
-        "Other",
         "Beauty",
+        "Other",
         "Fashion",
         "Gold Box Deal"
       ],
       "byCategory": {
-        "Other": [
-          {
-            "asin": "B0FH4WKBYV",
-            "slug": "promedix-p-black-disposable-nitrile-gloves-6mil-100-pcs-food",
-            "title": "\udecd️PROMEDIX P Black Disposable Nitrile Gloves, 6Mil 100 Pcs Food Safe Cooking Gloves Latex Free Rubber Gloves for Cleanin",
-            "price": "$19.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71G-rdI7r0L.jpg",
-            "url": "https://www.amazon.com/dp/B0FH4WKBYV/ref=cmswrasglapiglidl_EJRFE46A8HDJT8H7DXJ8?tag=noya0b-20"
-          },
-          {
-            "asin": "B0HPJ7GTND",
-            "slug": "ray-ban-meta-gen-2-wayfarer-large-shiny-black-green-lenses-g",
-            "title": "Ray-Ban Meta (Gen 2) Wayfarer, Large Shiny Black, Green lenses | Gen 2 Wayfarer, Shiny Black Green, Large (Pack of 4)",
-            "price": "$1136.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/61TynVgReiL.jpg",
-            "url": "https://www.amazon.com/dp/B0HPJ7GTND?tag=noya0b-20"
-          }
-        ],
-        "Fashion": [
-          {
-            "asin": "B0CMQDNHT7",
-            "slug": "zigzagger-mens-slip-on-moccasin-slippers-outdoor-camouflage",
-            "title": "Zigzagger Men's Slip On Moccasin Slippers Outdoor ,Camouflage Black,11-12 | Gifts for Men,Memory Foam Cushioned,Relaxed Fit,Warm,Fuzzy,Comfy,Christmas Gift,Machine Washable,Hard Sole,Roomy Toe Box | Slippers",
-            "price": "$36.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/71iCkh+JuqL.jpg",
-            "url": "https://www.amazon.com/dp/B0CMQDNHT7?tag=noya0b-20"
-          }
-        ],
         "Home & Kitchen": [
+          {
+            "asin": "B0GZJCZD9G",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-chili-red-fire",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Chili Red Fireworks | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+            "price": "$36.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/518tHlPaX3L.jpg",
+            "url": "https://www.amazon.com/dp/B0GZJCZD9G?tag=noya0b-20"
+          },
           {
             "asin": "B0GSH9KSZX",
             "slug": "hydrojug-traveler-32oz-insulated-water-bottle-with-handle-am",
@@ -96,6 +70,32 @@
             "url": "https://www.amazon.com/dp/B0FB7P1P7B?tag=noya0b-20"
           }
         ],
+        "Other": [
+          {
+            "asin": "B0FH4WKBYV",
+            "slug": "promedix-p-black-disposable-nitrile-gloves-6mil-100-pcs-food",
+            "title": "\udecd️PROMEDIX P Black Disposable Nitrile Gloves, 6Mil 100 Pcs Food Safe Cooking Gloves Latex Free Rubber Gloves for Cleanin",
+            "price": "$19.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71G-rdI7r0L.jpg",
+            "url": "https://www.amazon.com/dp/B0FH4WKBYV/ref=cmswrasglapiglidl_EJRFE46A8HDJT8H7DXJ8?tag=noya0b-20"
+          }
+        ],
+        "Fashion": [
+          {
+            "asin": "B0CMQDNHT7",
+            "slug": "zigzagger-mens-slip-on-moccasin-slippers-outdoor-camouflage",
+            "title": "Zigzagger Men's Slip On Moccasin Slippers Outdoor ,Camouflage Black,11-12 | Gifts for Men,Memory Foam Cushioned,Relaxed Fit,Warm,Fuzzy,Comfy,Christmas Gift,Machine Washable,Hard Sole,Roomy Toe Box | Slippers",
+            "price": "$36.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/71iCkh+JuqL.jpg",
+            "url": "https://www.amazon.com/dp/B0CMQDNHT7?tag=noya0b-20"
+          }
+        ],
         "Beauty": [
           {
             "asin": "B0DZGKNPRB",
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0GZJCZD9G",
+          "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-chili-red-fire",
+          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Chili Red Fireworks | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+          "price": "$36.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/518tHlPaX3L.jpg",
+          "url": "https://www.amazon.com/dp/B0GZJCZD9G?tag=noya0b-20"
+        },
         {
           "asin": "B0FH4WKBYV",
           "slug": "promedix-p-black-disposable-nitrile-gloves-6mil-100-pcs-food",
@@ -233,23 +244,12 @@
           "category": "Gold Box Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/718sNp9dY2L.jpg",
           "url": "https://www.amazon.com/dp/B00DS4767K?tag=noya0b-20"
-        },
-        {
-          "asin": "B0HPJ7GTND",
-          "slug": "ray-ban-meta-gen-2-wayfarer-large-shiny-black-green-lenses-g",
-          "title": "Ray-Ban Meta (Gen 2) Wayfarer, Large Shiny Black, Green lenses | Gen 2 Wayfarer, Shiny Black Green, Large (Pack of 4)",
-          "price": "$1136.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/61TynVgReiL.jpg",
-          "url": "https://www.amazon.com/dp/B0HPJ7GTND?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 18, 2026?",
-          "a": "The best deals today include \"\udecd️PROMEDIX P Black Disposable Nitrile Gloves, 6Mil 100 Pcs F...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Beauty and are updated daily."
+          "a": "The best deals today include \"STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Chili Red F...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Beauty, Other and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-18T13:00:03.470Z",
-      "updatedAt": "2026-12-18T13:00:03.470Z"
+      "generatedAt": "2026-12-18T13:10:01.811Z",
+      "updatedAt": "2026-12-18T13:10:01.811Z"
     },
     {
       "date": "2026-12-17",
@@ -16384,5 +16384,5 @@
       "updatedAt": "2026-10-21T03:50:02.111Z"
     }
   ],
-  "generatedAt": "2026-12-18T13:00:03.482Z"
+  "generatedAt": "2026-12-18T13:10:01.817Z"
 }
