@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-18T02:40:01.948Z",
+  "generatedAt": "2026-12-18T02:50:02.164Z",
   "total": 500,
   "activeTotal": 496,
   "posts": [
@@ -491,6 +491,26 @@
       "ts": "2026-12-17T20:53:04.010Z",
       "type": "deal",
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0G2SZQS1C-product.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fryj4w3l-u-s-polo-assn-men-s-uspa-full-zip-sherpa-hoodie-black-x-larg",
+      "asin": "B0FRYJ4W3L",
+      "title": "U.S. POLO ASSN. Men's USPA Full Zip Sherpa Hoodie Black X-Large : Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B0FRYJ4W3L?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2026-12-18T02:40:44.195Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61RmFf1Tl2L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": {
@@ -8059,22 +8079,6 @@
       "ts": "2026-12-08T05:01:50.036Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51QRQQy7eeL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dhk6dydx-twin-4-piece-boho-botanical-floral-sheet-set-breathable-cool",
-      "asin": "B0DHK6DYDX",
-      "title": "Twin 4 Piece Boho Botanical Floral Sheet Set - Breathable & Cooling - Posy | 1 Flat, 1 Fitted & 2 Pillowcases w/ Deep Pockets, Boho Floral Bedding for Women, Men, Kids & Teens, Breathable & Cooling : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DHK6DYDX?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-08T04:21:40.697Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61utrHvK1JL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -33730,6 +33734,16 @@
       "category": "Grocery & Food",
       "ts": "2026-12-08T04:01:33.227Z",
       "archivedAt": "2026-12-18T01:50:02.999Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dhk6dydx-twin-4-piece-boho-botanical-floral-sheet-set-breathable-cool",
+      "asin": "B0DHK6DYDX",
+      "title": "Twin 4 Piece Boho Botanical Floral Sheet Set - Breathable & Cooling - Posy | 1 Flat, 1 Fitted & 2 Pillowcases w/ Deep Pockets, Boho Floral Bedding for Women, Men, Kids & Teens, Breathable & Cooling : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DHK6DYDX?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-08T04:21:40.697Z",
+      "archivedAt": "2026-12-18T02:50:02.164Z",
       "status": "archived"
     }
   ]
