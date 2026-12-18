@@ -13,31 +13,18 @@
         "Fashion"
       ],
       "byCategory": {
-        "Gold Box Deal": [
-          {
-            "asin": "B0F5FHFSTT",
-            "slug": "amazon-kids-tablet-11-newest-model-ages-6-12-includes-books",
-            "title": "Amazon Kids Tablet 11 (newest model), Ages 6-12, Includes books, apps and videos for STEM and hobbies; add popular school apps to support homework; with Stellar Swirl slim hard case : Everything Else",
-            "price": "$199.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/71Q0I7KOlrL.jpg",
-            "url": "https://www.amazon.com/dp/B0F5FHFSTT?tag=noya0b-20"
-          },
-          {
-            "asin": "B0DQY7Y43C",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-dried-pine",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Dried Pine",
-            "price": "$20.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/611f4EDscTL.jpg",
-            "url": "https://www.amazon.com/dp/B0DQY7Y43C?tag=noya0b-20"
-          }
-        ],
         "Home & Kitchen": [
+          {
+            "asin": "B019EEUQ2O",
+            "slug": "amazon-basics-porcelain-dinnerware-set-microwave-and-dishwas",
+            "title": "\udecd️Amazon Basics Porcelain Dinnerware Set, Microwave and Dishwasher Safe, Service for 6, 18-Piece, Plates, Bowls, White",
+            "price": "$54.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/61zDJSyz9FL.jpg",
+            "url": "https://www.amazon.com/dp/B019EEUQ2O?tag=noya0b-20"
+          },
           {
             "asin": "B077PMH82M",
             "slug": "smeg-50s-retro-style-electric-water-kettle-with-automatic-sh",
@@ -70,17 +57,30 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/518tHlPaX3L.jpg",
             "url": "https://www.amazon.com/dp/B0GZJCZD9G?tag=noya0b-20"
-          },
+          }
+        ],
+        "Gold Box Deal": [
           {
-            "asin": "B0GSH9KSZX",
-            "slug": "hydrojug-traveler-32oz-insulated-water-bottle-with-handle-am",
-            "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, American Honey | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
-            "price": "$23.99",
+            "asin": "B0F5FHFSTT",
+            "slug": "amazon-kids-tablet-11-newest-model-ages-6-12-includes-books",
+            "title": "Amazon Kids Tablet 11 (newest model), Ages 6-12, Includes books, apps and videos for STEM and hobbies; add popular school apps to support homework; with Stellar Swirl slim hard case : Everything Else",
+            "price": "$199.99",
             "discount": 0,
             "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/71FSrwEo0nL.jpg",
-            "url": "https://www.amazon.com/dp/B0GSH9KSZX?tag=noya0b-20"
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/71Q0I7KOlrL.jpg",
+            "url": "https://www.amazon.com/dp/B0F5FHFSTT?tag=noya0b-20"
+          },
+          {
+            "asin": "B0DQY7Y43C",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-dried-pine",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Dried Pine",
+            "price": "$20.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/611f4EDscTL.jpg",
+            "url": "https://www.amazon.com/dp/B0DQY7Y43C?tag=noya0b-20"
           }
         ],
         "Electronics": [
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B019EEUQ2O",
+          "slug": "amazon-basics-porcelain-dinnerware-set-microwave-and-dishwas",
+          "title": "\udecd️Amazon Basics Porcelain Dinnerware Set, Microwave and Dishwasher Safe, Service for 6, 18-Piece, Plates, Bowls, White",
+          "price": "$54.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/61zDJSyz9FL.jpg",
+          "url": "https://www.amazon.com/dp/B019EEUQ2O?tag=noya0b-20"
+        },
         {
           "asin": "B0F5FHFSTT",
           "slug": "amazon-kids-tablet-11-newest-model-ages-6-12-includes-books",
@@ -233,23 +244,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/71iCkh+JuqL.jpg",
           "url": "https://www.amazon.com/dp/B0CMQDNHT7?tag=noya0b-20"
-        },
-        {
-          "asin": "B0GSH9KSZX",
-          "slug": "hydrojug-traveler-32oz-insulated-water-bottle-with-handle-am",
-          "title": "HydroJug Traveler 32oz, Insulated Water Bottle with Handle, American Honey | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
-          "price": "$23.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/71FSrwEo0nL.jpg",
-          "url": "https://www.amazon.com/dp/B0GSH9KSZX?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 18, 2026?",
-          "a": "The best deals today include \"Amazon Kids Tablet 11 (newest model), Ages 6-12, Includes bo...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Gold Box Deal, Electronics and are updated daily."
+          "a": "The best deals today include \"\udecd️Amazon Basics Porcelain Dinnerware Set, Microwave and Dish...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Gold Box Deal, Electronics and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-18T16:40:01.325Z",
-      "updatedAt": "2026-12-18T16:40:01.325Z"
+      "generatedAt": "2026-12-18T16:50:01.520Z",
+      "updatedAt": "2026-12-18T16:50:01.520Z"
     },
     {
       "date": "2026-12-17",
@@ -16384,5 +16384,5 @@
       "updatedAt": "2026-10-21T03:50:02.111Z"
     }
   ],
-  "generatedAt": "2026-12-18T16:40:01.331Z"
+  "generatedAt": "2026-12-18T16:50:01.528Z"
 }
