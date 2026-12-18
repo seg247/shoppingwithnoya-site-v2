@@ -9,10 +9,44 @@
         "Beauty",
         "Other",
         "Gold Box Deal",
-        "Toys & Kids",
-        "Electronics"
+        "Toys & Kids"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B0H6RQLKJ9",
+            "slug": "garvee-christmas-area-rug-4x6-washable-christmas-rugs-for-li",
+            "title": "\udecd️Garvee Christmas Area Rug 4x6 Washable Christmas Rugs for Living Room | Christmas Red Low Pile Faux Wool Non Slip Back",
+            "price": "$25.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/91zPJREWVmL.jpg",
+            "url": "https://www.amazon.com/dp/B0H6RQLKJ9/ref=cmswrasglapagliAPAVX2TSFWQ0DP3AQTZY?tag=noya0b-20"
+          },
+          {
+            "asin": "B09TR9SD6P",
+            "slug": "sakeyr-super-golden-metallic-paint-markers-12-colors-sparkle",
+            "title": "\udecd️SAKEYR Super Golden Metallic Paint Markers, 12 Colors Sparkle Metallic Glitter Marker Pens for Rock Painting, Glass, W",
+            "price": "$13.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/81n9Q3qHocL.jpg",
+            "url": "https://www.amazon.com/dp/B09TR9SD6P?tag=noya0b-20"
+          },
+          {
+            "asin": "B074MH432L",
+            "slug": "amazon-basics-mechanics-socket-tool-set-with-case-metric-siz",
+            "title": "\udecd️Amazon Basics Mechanic's Socket Tool Set With Case, Metric Sizes, 145-Piece",
+            "price": "$82.19",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/81QfuFsMfEL.jpg",
+            "url": "https://www.amazon.com/dp/B074MH432L/ref=cmswrasglapiglidl_FMTN7PZPWAQ3EF84JY67?tag=noya0b-20"
+          }
+        ],
         "Beauty": [
           {
             "asin": "B0F384Y1KR",
@@ -83,30 +117,6 @@
             "url": "https://www.amazon.com/dp/B0CDLRF9RW?tag=noya0b-20"
           }
         ],
-        "Other": [
-          {
-            "asin": "B09TR9SD6P",
-            "slug": "sakeyr-super-golden-metallic-paint-markers-12-colors-sparkle",
-            "title": "\udecd️SAKEYR Super Golden Metallic Paint Markers, 12 Colors Sparkle Metallic Glitter Marker Pens for Rock Painting, Glass, W",
-            "price": "$13.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/81n9Q3qHocL.jpg",
-            "url": "https://www.amazon.com/dp/B09TR9SD6P?tag=noya0b-20"
-          },
-          {
-            "asin": "B074MH432L",
-            "slug": "amazon-basics-mechanics-socket-tool-set-with-case-metric-siz",
-            "title": "\udecd️Amazon Basics Mechanic's Socket Tool Set With Case, Metric Sizes, 145-Piece",
-            "price": "$82.19",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/81QfuFsMfEL.jpg",
-            "url": "https://www.amazon.com/dp/B074MH432L/ref=cmswrasglapiglidl_FMTN7PZPWAQ3EF84JY67?tag=noya0b-20"
-          }
-        ],
         "Toys & Kids": [
           {
             "asin": "B0D7NKNJDG",
@@ -119,22 +129,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71fBuDYz-KL.jpg",
             "url": "https://www.amazon.com/dp/B0D7NKNJDG/ref=cmswrasglapigliXS4PJQH9DCDQYY0NCTMR?tag=noya0b-20"
           }
-        ],
-        "Electronics": [
-          {
-            "asin": "B0DT2LTRL7",
-            "slug": "beats-powerbeats-pro-2-earbuds-hr-monitor-45h-battery-electr",
-            "title": "Beats Powerbeats Pro 2 Earbuds, HR Monitor, 45H Battery - Electric Orange | Active Noise Cancelling, IPX4 Sweat & Water Resistant, Secure-Fit Earhooks, Works with Apple & Android Devices",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/51pgNpeKRfL.jpg",
-            "url": "https://www.amazon.com/dp/B0DT2LTRL7?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0H6RQLKJ9",
+          "slug": "garvee-christmas-area-rug-4x6-washable-christmas-rugs-for-li",
+          "title": "\udecd️Garvee Christmas Area Rug 4x6 Washable Christmas Rugs for Living Room | Christmas Red Low Pile Faux Wool Non Slip Back",
+          "price": "$25.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/91zPJREWVmL.jpg",
+          "url": "https://www.amazon.com/dp/B0H6RQLKJ9/ref=cmswrasglapagliAPAVX2TSFWQ0DP3AQTZY?tag=noya0b-20"
+        },
         {
           "asin": "B0F384Y1KR",
           "slug": "anua-3-step-glass-skin-beginner-kit-oil-cleanser-and-face-wa",
@@ -233,23 +241,12 @@
           "category": "Beauty",
           "imageUrl": "https://m.media-amazon.com/images/I/51ElXX5F02L.jpg",
           "url": "https://www.amazon.com/dp/B09XLK9GVS?tag=noya0b-20"
-        },
-        {
-          "asin": "B0DT2LTRL7",
-          "slug": "beats-powerbeats-pro-2-earbuds-hr-monitor-45h-battery-electr",
-          "title": "Beats Powerbeats Pro 2 Earbuds, HR Monitor, 45H Battery - Electric Orange | Active Noise Cancelling, IPX4 Sweat & Water Resistant, Secure-Fit Earhooks, Works with Apple & Android Devices",
-          "price": null,
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/51pgNpeKRfL.jpg",
-          "url": "https://www.amazon.com/dp/B0DT2LTRL7?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 18, 2026?",
-          "a": "The best deals today include \"Anua 3-Step Glass Skin Beginner Kit | Oil Cleanser and Face ...\" and 9 other hand-picked discounts. Deals span Beauty, Other, Gold Box Deal and are updated daily."
+          "a": "The best deals today include \"\udecd️Garvee Christmas Area Rug 4x6 Washable Christmas Rugs for ...\" and 9 other hand-picked discounts. Deals span Beauty, Other, Gold Box Deal and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +265,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-18T23:00:02.823Z",
-      "updatedAt": "2026-12-18T23:00:02.823Z"
+      "generatedAt": "2026-12-18T23:10:03.309Z",
+      "updatedAt": "2026-12-18T23:10:03.309Z"
     },
     {
       "date": "2026-12-17",
@@ -16384,5 +16381,5 @@
       "updatedAt": "2026-10-21T03:50:02.111Z"
     }
   ],
-  "generatedAt": "2026-12-18T23:00:02.830Z"
+  "generatedAt": "2026-12-18T23:10:03.315Z"
 }
