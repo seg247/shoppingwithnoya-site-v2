@@ -10,48 +10,21 @@
         "Electronics",
         "Gold Box Deal",
         "Other",
-        "Fashion",
-        "Beauty"
+        "Fashion"
       ],
       "byCategory": {
-        "Gold Box Deal": [
-          {
-            "asin": "B0DQY7Y43C",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-dried-pine",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Dried Pine",
-            "price": "$20.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/611f4EDscTL.jpg",
-            "url": "https://www.amazon.com/dp/B0DQY7Y43C?tag=noya0b-20"
-          }
-        ],
-        "Electronics": [
-          {
-            "asin": "B0CGCLXH4H",
-            "slug": "wiim-amp-streaming-amplifier-for-passive-speakers-with-hdmi",
-            "title": "WiiM Amp Streaming Amplifier for Passive Speakers with HDMI ARC, Space Gray | Upgrade Your Passive Speakers with Hi-Fi Streaming, HDMI ARC TV Audio, RoomFit & Smart Control in One Compact Amplifier",
-            "price": "$263.20",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/51kVMK82mvL.jpg",
-            "url": "https://www.amazon.com/dp/B0CGCLXH4H?tag=noya0b-20"
-          },
-          {
-            "asin": "B0B4SV2MDF",
-            "slug": "carmount-f1-dashboard-car-mount-2-pack-magnetic-phone-holder",
-            "title": "CARMOUNT F1 Dashboard Car Mount (2-Pack) | Magnetic Phone Holder for Car, Ultra Strong 8X N52 Magnets, 360° Rotation, Universal Dash Mount for All Phones and Tablets | Car Mount Magnet for iPad : Cell Phones & Accessories",
-            "price": "$44.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/71vhCgVDetL.jpg",
-            "url": "https://www.amazon.com/dp/B0B4SV2MDF?tag=noya0b-20"
-          }
-        ],
         "Home & Kitchen": [
+          {
+            "asin": "B077PMH82M",
+            "slug": "smeg-50s-retro-style-electric-water-kettle-with-automatic-sh",
+            "title": "\udecd️SMEG 50's Retro Style Electric Water Kettle with Automatic Shutoff, Removable Base, and Water Indicator, KLF03RDUS, Re",
+            "price": "$229.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/51377eLkCEL.jpg",
+            "url": "https://www.amazon.com/dp/B077PMH82M/ref=cmswrasglapigliC56EBDMA62GRM7HBVA6Q?tag=noya0b-20"
+          },
           {
             "asin": "B07FKX3H1H",
             "slug": "furinno-just-toolless-3-tier-side-table-open-shelf-columbia",
@@ -97,6 +70,43 @@
             "url": "https://www.amazon.com/dp/B0DZQ9GZNS?tag=noya0b-20"
           }
         ],
+        "Gold Box Deal": [
+          {
+            "asin": "B0DQY7Y43C",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-dried-pine",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Dried Pine",
+            "price": "$20.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/611f4EDscTL.jpg",
+            "url": "https://www.amazon.com/dp/B0DQY7Y43C?tag=noya0b-20"
+          }
+        ],
+        "Electronics": [
+          {
+            "asin": "B0CGCLXH4H",
+            "slug": "wiim-amp-streaming-amplifier-for-passive-speakers-with-hdmi",
+            "title": "WiiM Amp Streaming Amplifier for Passive Speakers with HDMI ARC, Space Gray | Upgrade Your Passive Speakers with Hi-Fi Streaming, HDMI ARC TV Audio, RoomFit & Smart Control in One Compact Amplifier",
+            "price": "$263.20",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/51kVMK82mvL.jpg",
+            "url": "https://www.amazon.com/dp/B0CGCLXH4H?tag=noya0b-20"
+          },
+          {
+            "asin": "B0B4SV2MDF",
+            "slug": "carmount-f1-dashboard-car-mount-2-pack-magnetic-phone-holder",
+            "title": "CARMOUNT F1 Dashboard Car Mount (2-Pack) | Magnetic Phone Holder for Car, Ultra Strong 8X N52 Magnets, 360° Rotation, Universal Dash Mount for All Phones and Tablets | Car Mount Magnet for iPad : Cell Phones & Accessories",
+            "price": "$44.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/71vhCgVDetL.jpg",
+            "url": "https://www.amazon.com/dp/B0B4SV2MDF?tag=noya0b-20"
+          }
+        ],
         "Other": [
           {
             "asin": "B0FH4WKBYV",
@@ -122,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71iCkh+JuqL.jpg",
             "url": "https://www.amazon.com/dp/B0CMQDNHT7?tag=noya0b-20"
           }
-        ],
-        "Beauty": [
-          {
-            "asin": "B0DZGKNPRB",
-            "slug": "beauty-of-joseon-glow-serum-propolis-and-niacinamide-hydrati",
-            "title": "Beauty of Joseon Glow Serum Propolis and Niacinamide Hydrating Facial Serum | Helps Smooth the Skin and Even Out the Look of Skin Tone, Korean Skin Care, 30ml, 2.02 fl.oz : Beauty & Personal Care",
-            "price": "$17.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/516fOKVrTIL.jpg",
-            "url": "https://www.amazon.com/dp/B0DZGKNPRB?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B077PMH82M",
+          "slug": "smeg-50s-retro-style-electric-water-kettle-with-automatic-sh",
+          "title": "\udecd️SMEG 50's Retro Style Electric Water Kettle with Automatic Shutoff, Removable Base, and Water Indicator, KLF03RDUS, Re",
+          "price": "$229.95",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/51377eLkCEL.jpg",
+          "url": "https://www.amazon.com/dp/B077PMH82M/ref=cmswrasglapigliC56EBDMA62GRM7HBVA6Q?tag=noya0b-20"
+        },
         {
           "asin": "B0DQY7Y43C",
           "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-dried-pine",
@@ -236,23 +244,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/51wYp3IprKL.jpg",
           "url": "https://www.amazon.com/dp/B0DZQ9GZNS?tag=noya0b-20"
-        },
-        {
-          "asin": "B0DZGKNPRB",
-          "slug": "beauty-of-joseon-glow-serum-propolis-and-niacinamide-hydrati",
-          "title": "Beauty of Joseon Glow Serum Propolis and Niacinamide Hydrating Facial Serum | Helps Smooth the Skin and Even Out the Look of Skin Tone, Korean Skin Care, 30ml, 2.02 fl.oz : Beauty & Personal Care",
-          "price": "$17.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Beauty",
-          "imageUrl": "https://m.media-amazon.com/images/I/516fOKVrTIL.jpg",
-          "url": "https://www.amazon.com/dp/B0DZGKNPRB?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 18, 2026?",
-          "a": "The best deals today include \"STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Dried Pine...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Electronics, Gold Box Deal and are updated daily."
+          "a": "The best deals today include \"\udecd️SMEG 50's Retro Style Electric Water Kettle with Automatic...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Electronics, Gold Box Deal and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-18T15:40:01.744Z",
-      "updatedAt": "2026-12-18T15:40:01.744Z"
+      "generatedAt": "2026-12-18T15:50:03.086Z",
+      "updatedAt": "2026-12-18T15:50:03.086Z"
     },
     {
       "date": "2026-12-17",
@@ -16387,5 +16384,5 @@
       "updatedAt": "2026-10-21T03:50:02.111Z"
     }
   ],
-  "generatedAt": "2026-12-18T15:40:01.750Z"
+  "generatedAt": "2026-12-18T15:50:03.092Z"
 }
