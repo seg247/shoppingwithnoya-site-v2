@@ -9,11 +9,25 @@
         "Grocery & Food",
         "Fashion",
         "Home & Kitchen",
-        "Gold Box Deal",
+        "Electronics",
         "Beauty",
-        "Toys & Kids"
+        "Toys & Kids",
+        "Gold Box Deal"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B0GZ83MCMP",
+            "slug": "acer-nitro-v-gaming-laptop-intel-core-7-processor-240h-nvidi",
+            "title": "Acer Nitro V Gaming Laptop | Intel Core 7 Processor 240H | NVIDIA GeForce RTX 5050 Laptop GPU | 16\" WUXGA IPS 165Hz Display | 16GB DDR5 | 1TB Gen 4 SSD | Wi-Fi 6 | Backlit Keyboard | ANV16-I31-73JB",
+            "price": "$1499.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/713cIvQJVpL.jpg",
+            "url": "https://www.amazon.com/dp/B0GZ83MCMP?tag=noya0b-20"
+          }
+        ],
         "Grocery & Food": [
           {
             "asin": "B0HCBHCSQT",
@@ -123,21 +137,21 @@
             "category": "Gold Box Deal",
             "imageUrl": "https://m.media-amazon.com/images/I/81XHCKho2ML.jpg",
             "url": "https://www.amazon.com/dp/B0CTNMJL8G?tag=noya0b-20"
-          },
-          {
-            "asin": "B0GS1NN68W",
-            "slug": "skin1004-tea-trica-travel-kit-korean-skin-care-startars-beau",
-            "title": "SKIN1004 Tea-Trica Travel Kit, Korean Skin Care Startars, Beauty Gift Set | Travel Essentials for Blemish & Redness-Prone Skin with Centella Asiatica & Tea Tree, 4-Step Skin Care Set, Stocking Stuffers : Beauty & Personal Care",
-            "price": "$15.40",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/81cx-o-ZycL.jpg",
-            "url": "https://www.amazon.com/dp/B0GS1NN68W?tag=noya0b-20"
           }
         ]
       },
       "deals": [
+        {
+          "asin": "B0GZ83MCMP",
+          "slug": "acer-nitro-v-gaming-laptop-intel-core-7-processor-240h-nvidi",
+          "title": "Acer Nitro V Gaming Laptop | Intel Core 7 Processor 240H | NVIDIA GeForce RTX 5050 Laptop GPU | 16\" WUXGA IPS 165Hz Display | 16GB DDR5 | 1TB Gen 4 SSD | Wi-Fi 6 | Backlit Keyboard | ANV16-I31-73JB",
+          "price": "$1499.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/713cIvQJVpL.jpg",
+          "url": "https://www.amazon.com/dp/B0GZ83MCMP?tag=noya0b-20"
+        },
         {
           "asin": "B0HCBHCSQT",
           "slug": "pantasy-christmas-train-building-set-for-adults-festive-stea",
@@ -236,23 +250,12 @@
           "category": "Grocery & Food",
           "imageUrl": "https://m.media-amazon.com/images/I/71PeJjzStUL.jpg",
           "url": "https://www.amazon.com/dp/B000VO3GPG?tag=noya0b-20"
-        },
-        {
-          "asin": "B0GS1NN68W",
-          "slug": "skin1004-tea-trica-travel-kit-korean-skin-care-startars-beau",
-          "title": "SKIN1004 Tea-Trica Travel Kit, Korean Skin Care Startars, Beauty Gift Set | Travel Essentials for Blemish & Redness-Prone Skin with Centella Asiatica & Tea Tree, 4-Step Skin Care Set, Stocking Stuffers : Beauty & Personal Care",
-          "price": "$15.40",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Gold Box Deal",
-          "imageUrl": "https://m.media-amazon.com/images/I/81cx-o-ZycL.jpg",
-          "url": "https://www.amazon.com/dp/B0GS1NN68W?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 19, 2026?",
-          "a": "The best deals today include \"\udecd️PANTASY Christmas Train Building Set for Adults, Festive S...\" and 9 other hand-picked discounts. Deals span Grocery & Food, Fashion, Home & Kitchen and are updated daily."
+          "a": "The best deals today include \"Acer Nitro V Gaming Laptop | Intel Core 7 Processor 240H | N...\" and 9 other hand-picked discounts. Deals span Grocery & Food, Fashion, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +274,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-19T22:00:03.122Z",
-      "updatedAt": "2026-12-19T22:00:03.123Z"
+      "generatedAt": "2026-12-19T22:10:02.389Z",
+      "updatedAt": "2026-12-19T22:10:02.389Z"
     },
     {
       "date": "2026-12-18",
@@ -16387,5 +16390,5 @@
       "updatedAt": "2026-10-22T03:50:01.843Z"
     }
   ],
-  "generatedAt": "2026-12-19T22:00:03.129Z"
+  "generatedAt": "2026-12-19T22:10:02.395Z"
 }
