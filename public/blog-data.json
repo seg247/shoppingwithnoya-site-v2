@@ -9,11 +9,24 @@
         "Gold Box Deal",
         "Beauty",
         "Electronics",
+        "Other",
         "Home & Kitchen",
-        "Sports",
-        "Baby Care"
+        "Sports"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B0BS1T2HCJ",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-tigerlily",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Tigerlily",
+            "price": "$46.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/51zbtx95-7L.jpg",
+            "url": "https://www.amazon.com/dp/B0BS1T2HCJ?tag=noya0b-20"
+          }
+        ],
         "Gold Box Deal": [
           {
             "asin": "B0DYRGSDDR",
@@ -122,22 +135,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/41jlctrYqcL.jpg",
             "url": "https://www.amazon.com/dp/B0CX5LPQSG?tag=noya0b-20"
           }
-        ],
-        "Baby Care": [
-          {
-            "asin": "B07HML1BT5",
-            "slug": "doona-car-seat-stroller-nitro-black",
-            "title": "Doona + Car Seat & Stroller, Nitro Black",
-            "price": "$550.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Baby Care",
-            "imageUrl": "https://m.media-amazon.com/images/I/61B2I-mnkoL.jpg",
-            "url": "https://www.amazon.com/dp/B07HML1BT5?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0BS1T2HCJ",
+          "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-tigerlily",
+          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Tigerlily",
+          "price": "$46.95",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/51zbtx95-7L.jpg",
+          "url": "https://www.amazon.com/dp/B0BS1T2HCJ?tag=noya0b-20"
+        },
         {
           "asin": "B0DYRGSDDR",
           "slug": "stanley-quencher-h20-tumbler-with-handle-and-straw-30-oz-flo",
@@ -236,23 +247,12 @@
           "category": "Sports",
           "imageUrl": "https://m.media-amazon.com/images/I/41jlctrYqcL.jpg",
           "url": "https://www.amazon.com/dp/B0CX5LPQSG?tag=noya0b-20"
-        },
-        {
-          "asin": "B07HML1BT5",
-          "slug": "doona-car-seat-stroller-nitro-black",
-          "title": "Doona + Car Seat & Stroller, Nitro Black",
-          "price": "$550.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Baby Care",
-          "imageUrl": "https://m.media-amazon.com/images/I/61B2I-mnkoL.jpg",
-          "url": "https://www.amazon.com/dp/B07HML1BT5?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 19, 2026?",
-          "a": "The best deals today include \"STANLEY Quencher H2.0 Tumbler with Handle and Straw 30 oz | ...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Beauty, Electronics and are updated daily."
+          "a": "The best deals today include \"STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Tigerlily...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Beauty, Electronics and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-19T11:00:02.843Z",
-      "updatedAt": "2026-12-19T11:00:02.844Z"
+      "generatedAt": "2026-12-19T11:10:03.104Z",
+      "updatedAt": "2026-12-19T11:10:03.104Z"
     },
     {
       "date": "2026-12-18",
@@ -16387,5 +16387,5 @@
       "updatedAt": "2026-10-22T03:50:01.843Z"
     }
   ],
-  "generatedAt": "2026-12-19T11:00:02.850Z"
+  "generatedAt": "2026-12-19T11:10:03.110Z"
 }
