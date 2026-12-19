@@ -9,11 +9,24 @@
         "Gold Box Deal",
         "Beauty",
         "Home & Kitchen",
+        "Other",
         "Fashion",
-        "Electronics",
-        "Other"
+        "Electronics"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B0GMZN1TBM",
+            "slug": "avidlove-womens-sheer-polyester-capelet-shawl",
+            "title": "Avidlove Women's Sheer Polyester Capelet Shawl",
+            "price": "$5",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71CaPGQWuiL.jpg",
+            "url": "https://www.amazon.com/dp/B0GMZN1TBM?tag=noya0b-20"
+          }
+        ],
         "Beauty": [
           {
             "asin": "B0D54G6811",
@@ -122,22 +135,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/617cdlhLjyL.jpg",
             "url": "https://www.amazon.com/dp/B09MZTP44L?tag=noya0b-20"
           }
-        ],
-        "Other": [
-          {
-            "asin": "B0H6RQLKJ9",
-            "slug": "garvee-christmas-area-rug-4x6-washable-christmas-rugs-for-li",
-            "title": "\udecd️Garvee Christmas Area Rug 4x6 Washable Christmas Rugs for Living Room | Christmas Red Low Pile Faux Wool Non Slip Back",
-            "price": "$25.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/91zPJREWVmL.jpg",
-            "url": "https://www.amazon.com/dp/B0H6RQLKJ9/ref=cmswrasglapagliAPAVX2TSFWQ0DP3AQTZY?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0GMZN1TBM",
+          "slug": "avidlove-womens-sheer-polyester-capelet-shawl",
+          "title": "Avidlove Women's Sheer Polyester Capelet Shawl",
+          "price": "$5",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/71CaPGQWuiL.jpg",
+          "url": "https://www.amazon.com/dp/B0GMZN1TBM?tag=noya0b-20"
+        },
         {
           "asin": "B0D54G6811",
           "slug": "anua-rice-ceramide-7-hydrating-barrier-serum-169-fl-oz-moist",
@@ -236,23 +247,12 @@
           "category": "Beauty",
           "imageUrl": "https://m.media-amazon.com/images/I/51quefrKvJL.jpg",
           "url": "https://www.amazon.com/dp/B09DLFCB69?tag=noya0b-20"
-        },
-        {
-          "asin": "B0H6RQLKJ9",
-          "slug": "garvee-christmas-area-rug-4x6-washable-christmas-rugs-for-li",
-          "title": "\udecd️Garvee Christmas Area Rug 4x6 Washable Christmas Rugs for Living Room | Christmas Red Low Pile Faux Wool Non Slip Back",
-          "price": "$25.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/91zPJREWVmL.jpg",
-          "url": "https://www.amazon.com/dp/B0H6RQLKJ9/ref=cmswrasglapagliAPAVX2TSFWQ0DP3AQTZY?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 18, 2026?",
-          "a": "The best deals today include \"Anua Rice Ceramide 7 Hydrating Barrier Serum, 1.69 fl oz | M...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Beauty, Home & Kitchen and are updated daily."
+          "a": "The best deals today include \"Avidlove Women's Sheer Polyester Capelet Shawl...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Beauty, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-19T02:40:02.336Z",
-      "updatedAt": "2026-12-19T02:40:02.336Z"
+      "generatedAt": "2026-12-19T02:50:02.414Z",
+      "updatedAt": "2026-12-19T02:50:02.414Z"
     },
     {
       "date": "2026-12-17",
@@ -16387,5 +16387,5 @@
       "updatedAt": "2026-10-21T03:50:02.111Z"
     }
   ],
-  "generatedAt": "2026-12-19T02:40:02.345Z"
+  "generatedAt": "2026-12-19T02:50:02.419Z"
 }
