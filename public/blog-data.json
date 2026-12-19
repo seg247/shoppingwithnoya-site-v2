@@ -12,10 +12,55 @@
         "Fashion",
         "Health",
         "Gaming",
-        "Toys & Kids",
-        "Gold Box Deal"
+        "Toys & Kids"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B0F9PZ6SM4",
+            "slug": "shark-flexfusion-ceramic-air-styler-straightener-metallic-mi",
+            "title": "\udecd️Shark FlexFusion Ceramic Air Styler, Straightener, Metallic Mist, HD651S | Style-Safe Tech: Zero Hot Tool Damage, Scal",
+            "price": "$429.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71xjTl9wV8L.jpg",
+            "url": "https://www.amazon.com/dp/B0F9PZ6SM4?tag=noya0b-20"
+          },
+          {
+            "asin": "B0FLYC222N",
+            "slug": "meta-ray-ban-gen-2-wayfarer-large-smart-ai-glasses-transitio",
+            "title": "Meta Ray-Ban (Gen 2) Wayfarer Large Smart AI Glasses, Transitions® Green | Gen 2 Wayfarer, Shiny Black Green, Large",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/51IK2l2msBL.jpg",
+            "url": "https://www.amazon.com/dp/B0FLYC222N?tag=noya0b-20"
+          },
+          {
+            "asin": "B0CK1L9M12",
+            "slug": "nativa-spa-brazilian-body-oil-67-oz-moisturizing-firming-orc",
+            "title": "\udecd️Nativa SPA Brazilian Body Oil - 6.7 oz, Moisturizing & Firming Orchid Noire | Hydrating Body Oil for Dry Skin & Revita",
+            "price": "$29.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/515HJ5FDToL.jpg",
+            "url": "https://www.amazon.com/dp/B0CK1L9M12/ref=cmswrasglapigliV3MKRTNPWQ0D2BST48MN?tag=noya0b-20"
+          },
+          {
+            "asin": "B009LA2DAU",
+            "slug": "national-tree-company-75ft-unlit-kingswood-fir-slim-christma",
+            "title": "\udecd️National Tree Company 7.5ft Unlit Kingswood Fir Slim Christmas Tree | 1,075 Tips, Includes Stand, Artificial, Green",
+            "price": "$169.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/81q9hR-3bsL.jpg",
+            "url": "https://www.amazon.com/dp/B009LA2DAU/ref=cmswrasglapiglidl_29REAMGYBNBMFZ0A27YP?tag=noya0b-20"
+          }
+        ],
         "Beauty": [
           {
             "asin": "DYSON-AIRWRAP-ID-49230401-20261219",
@@ -81,41 +126,6 @@
             "url": "https://www.amazon.com/dp/B0GK2MJZD7?tag=noya0b-20"
           }
         ],
-        "Other": [
-          {
-            "asin": "B0FLYC222N",
-            "slug": "meta-ray-ban-gen-2-wayfarer-large-smart-ai-glasses-transitio",
-            "title": "Meta Ray-Ban (Gen 2) Wayfarer Large Smart AI Glasses, Transitions® Green | Gen 2 Wayfarer, Shiny Black Green, Large",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/51IK2l2msBL.jpg",
-            "url": "https://www.amazon.com/dp/B0FLYC222N?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CK1L9M12",
-            "slug": "nativa-spa-brazilian-body-oil-67-oz-moisturizing-firming-orc",
-            "title": "\udecd️Nativa SPA Brazilian Body Oil - 6.7 oz, Moisturizing & Firming Orchid Noire | Hydrating Body Oil for Dry Skin & Revita",
-            "price": "$29.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/515HJ5FDToL.jpg",
-            "url": "https://www.amazon.com/dp/B0CK1L9M12/ref=cmswrasglapigliV3MKRTNPWQ0D2BST48MN?tag=noya0b-20"
-          },
-          {
-            "asin": "B009LA2DAU",
-            "slug": "national-tree-company-75ft-unlit-kingswood-fir-slim-christma",
-            "title": "\udecd️National Tree Company 7.5ft Unlit Kingswood Fir Slim Christmas Tree | 1,075 Tips, Includes Stand, Artificial, Green",
-            "price": "$169.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/81q9hR-3bsL.jpg",
-            "url": "https://www.amazon.com/dp/B009LA2DAU/ref=cmswrasglapiglidl_29REAMGYBNBMFZ0A27YP?tag=noya0b-20"
-          }
-        ],
         "Toys & Kids": [
           {
             "asin": "B0DJ5RPZY2",
@@ -128,22 +138,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71ULfEFQV9L.jpg",
             "url": "https://www.amazon.com/dp/B0DJ5RPZY2?tag=noya0b-20"
           }
-        ],
-        "Gold Box Deal": [
-          {
-            "asin": "B0H6QNR3QL",
-            "slug": "kidmi-genuine-suede-clogs-for-women-men-cork-footbed-mules-p",
-            "title": "KIDMI Genuine Suede Clogs for Women Men Cork Footbed Mules Potato Shoes | Unisex Leather Slip-On Fall Shoes with Arch Support and Adjustable Buckle, Comfortable Indoor Outdoor Casual Footwear | Mules & Clogs",
-            "price": "$44.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/81V5JfL-QxL.jpg",
-            "url": "https://www.amazon.com/dp/B0H6QNR3QL?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0F9PZ6SM4",
+          "slug": "shark-flexfusion-ceramic-air-styler-straightener-metallic-mi",
+          "title": "\udecd️Shark FlexFusion Ceramic Air Styler, Straightener, Metallic Mist, HD651S | Style-Safe Tech: Zero Hot Tool Damage, Scal",
+          "price": "$429.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/71xjTl9wV8L.jpg",
+          "url": "https://www.amazon.com/dp/B0F9PZ6SM4?tag=noya0b-20"
+        },
         {
           "asin": "DYSON-AIRWRAP-ID-49230401-20261219",
           "slug": "dyson-airwrap-id-straightwavy-plum-and-copper",
@@ -242,23 +250,12 @@
           "category": "Toys & Kids",
           "imageUrl": "https://m.media-amazon.com/images/I/71ULfEFQV9L.jpg",
           "url": "https://www.amazon.com/dp/B0DJ5RPZY2?tag=noya0b-20"
-        },
-        {
-          "asin": "B0H6QNR3QL",
-          "slug": "kidmi-genuine-suede-clogs-for-women-men-cork-footbed-mules-p",
-          "title": "KIDMI Genuine Suede Clogs for Women Men Cork Footbed Mules Potato Shoes | Unisex Leather Slip-On Fall Shoes with Arch Support and Adjustable Buckle, Comfortable Indoor Outdoor Casual Footwear | Mules & Clogs",
-          "price": "$44.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Gold Box Deal",
-          "imageUrl": "https://m.media-amazon.com/images/I/81V5JfL-QxL.jpg",
-          "url": "https://www.amazon.com/dp/B0H6QNR3QL?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 19, 2026?",
-          "a": "The best deals today include \"Dyson Airwrap i.d. Straight+Wavy, Plum and Copper...\" and 9 other hand-picked discounts. Deals span Other, Beauty, Home & Kitchen and are updated daily."
+          "a": "The best deals today include \"\udecd️Shark FlexFusion Ceramic Air Styler, Straightener, Metalli...\" and 9 other hand-picked discounts. Deals span Other, Beauty, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -277,8 +274,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-19T15:40:02.845Z",
-      "updatedAt": "2026-12-19T15:40:02.845Z"
+      "generatedAt": "2026-12-19T15:50:02.825Z",
+      "updatedAt": "2026-12-19T15:50:02.825Z"
     },
     {
       "date": "2026-12-18",
@@ -16393,5 +16390,5 @@
       "updatedAt": "2026-10-22T03:50:01.843Z"
     }
   ],
-  "generatedAt": "2026-12-19T15:40:02.850Z"
+  "generatedAt": "2026-12-19T15:50:02.831Z"
 }
