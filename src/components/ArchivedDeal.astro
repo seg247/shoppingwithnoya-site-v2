@@ -2,7 +2,8 @@
 import { archiveCategoryLink, amazonProductAsin } from '../lib/deal-archive.mjs';
 const { deal, posts } = Astro.props;
 const categoryLink=archiveCategoryLink(deal.category,posts);
-const current=posts.find(p=>p.asin===deal.asin && amazonProductAsin(p.url)===deal.asin);
+const partner=!amazonProductAsin(deal.url);
+const current=!partner && posts.find(p=>p.asin===deal.asin && amazonProductAsin(p.url)===deal.asin);
 const posted=new Date(deal.ts).toLocaleDateString('en-US',{month:'long',day:'numeric',year:'numeric',timeZone:'America/New_York'});
 ---
 <article class="archived-deal">
@@ -10,12 +11,12 @@ const posted=new Date(deal.ts).toLocaleDateString('en-US',{month:'long',day:'num
   <h1>{deal.title}</h1>
   <div class="archive-notice">
     <strong>Older listing — this offer has not been rechecked.</strong>
-    <p>The original discount may no longer be available. Check the current price, seller, availability and any conditions at Amazon before buying.</p>
+    <p>The original discount may no longer be available. Check the current price, seller, availability and any conditions at the retailer before buying.</p>
   </div>
   <p class="posted">Originally posted {posted}. This is the posting date, not a price-check date.</p>
-  <p>Product ID (ASIN): <code>{deal.asin}</code></p>
-  <a class="archive-retailer" href={deal.url} target="_blank" rel="sponsored nofollow noopener">Check current price at Amazon</a>
-  <p class="disclosure">#ad — As an Amazon Associate, I earn from qualifying purchases.</p>
+  {!partner && <p>Product ID (ASIN): <code>{deal.asin}</code></p>}
+  <a class="archive-retailer" href={deal.url} target="_blank" rel="sponsored nofollow noopener">{partner ? 'Check current availability at the retailer' : 'Check current price at Amazon'}</a>
+  <p class="disclosure">{partner ? '#ad | As an affiliate, I earn from qualifying purchases.' : '#ad — As an Amazon Associate, I earn from qualifying purchases.'}</p>
   <section class="alternatives" aria-labelledby="archive-options">
     <h2 id="archive-options">Looking for current offers?</h2>
     <ul>

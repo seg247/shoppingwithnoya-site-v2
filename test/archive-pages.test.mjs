@@ -21,7 +21,7 @@ test('archived exact URLs render useful noindex pages without old offer claims',
   assert.ok(!article.querySelector('img,.badge-price,.badge-discount,.badge-rating'));
   assert.ok(!article.textContent.includes('Grab This Deal'));
   assert.equal(article.querySelector('.archive-retailer').href,p.url);
-  assert.equal(article.querySelector('.archive-retailer').textContent.trim(),'Check current price at Amazon');
+  assert.equal(article.querySelector('.archive-retailer').textContent.trim(),p.url.startsWith('https://mavely.app.link/') ? 'Check current availability at the retailer' : 'Check current price at Amazon');
   assert.ok(article.querySelector('a[href="/guides/"]'));
   for(const a of article.querySelectorAll('a[href^="/"]'))assert.ok(existsSync(new URL('../dist'+a.getAttribute('href')+'index.html',import.meta.url)));
   for(const s of d.querySelectorAll('script[type="application/ld+json"]'))assert.ok(!/"@type"\s*:\s*"(?:Product|Offer|AggregateOffer)"/.test(s.textContent));
