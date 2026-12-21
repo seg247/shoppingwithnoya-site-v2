@@ -4,15 +4,50 @@
       "date": "2026-12-21",
       "slug": "2026-12-21",
       "title": "🔥 Best Deals Today — December 21, 2026",
-      "intro": "Today's best online deals for Monday, December 21, 2026 — 10 hand-picked discounts across Home & Kitchen, Other, Gold Box Deal and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Monday, December 21, 2026 — 10 hand-picked discounts across Home & Kitchen, Other, Cleaning Supplies and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Home & Kitchen",
         "Other",
-        "Gold Box Deal",
         "Cleaning Supplies",
-        "Fashion"
+        "Fashion",
+        "Gold Box Deal"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B0H7JX3JDP",
+            "slug": "lyaner-womens-round-neck-half-sleeve-cute-mini-dress",
+            "title": "\udecd️LYANER Women's Round Neck Half Sleeve Cute Mini Dress",
+            "price": "$16.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71-F3I9C7CL.jpg",
+            "url": "https://www.amazon.com/dp/B0H7JX3JDP/?tag=noya0b-20"
+          },
+          {
+            "asin": "B0FB59FN5M",
+            "slug": "amazoncom-shark-powerpro-reveal-plus-cordless-vacuum-cleaner",
+            "title": "Amazon.com - Shark PowerPro Reveal Plus Cordless Vacuum Cleaner - Charcoal - IZ376H | Lightweight Vacuum for Hardwood Floors and Carpet, Handheld Stick Design, Upholstery and Crevice Tools, 40-Min Runtime",
+            "price": "$199.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71BSpB-pRaL.jpg",
+            "url": "https://www.amazon.com/dp/B0FB59FN5M?tag=noya0b-20"
+          },
+          {
+            "asin": "B0GNDD57HZ",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-frost-sprinkle",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Frost Sprinkle",
+            "price": "$30.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/51ao7FcD3QL.jpg",
+            "url": "https://www.amazon.com/dp/B0GNDD57HZ?tag=noya0b-20"
+          }
+        ],
         "Cleaning Supplies": [
           {
             "asin": "B093CKHPKK",
@@ -85,30 +120,6 @@
             "url": "https://www.amazon.com/dp/B0CP9ZX49N?tag=noya0b-20"
           }
         ],
-        "Other": [
-          {
-            "asin": "B0FB59FN5M",
-            "slug": "amazoncom-shark-powerpro-reveal-plus-cordless-vacuum-cleaner",
-            "title": "Amazon.com - Shark PowerPro Reveal Plus Cordless Vacuum Cleaner - Charcoal - IZ376H | Lightweight Vacuum for Hardwood Floors and Carpet, Handheld Stick Design, Upholstery and Crevice Tools, 40-Min Runtime",
-            "price": "$199.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71BSpB-pRaL.jpg",
-            "url": "https://www.amazon.com/dp/B0FB59FN5M?tag=noya0b-20"
-          },
-          {
-            "asin": "B0GNDD57HZ",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-frost-sprinkle",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Frost Sprinkle",
-            "price": "$30.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/51ao7FcD3QL.jpg",
-            "url": "https://www.amazon.com/dp/B0GNDD57HZ?tag=noya0b-20"
-          }
-        ],
         "Gold Box Deal": [
           {
             "asin": "B0G773CCF1",
@@ -120,21 +131,21 @@
             "category": "Gold Box Deal",
             "imageUrl": "https://m.media-amazon.com/images/I/51Bsi858YhL.jpg",
             "url": "https://www.amazon.com/dp/B0G773CCF1?tag=noya0b-20"
-          },
-          {
-            "asin": "B0BS1XH3YG",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-stainless-stee",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Stainless Steel Shale",
-            "price": "$35.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/51fupwNaRqL.jpg",
-            "url": "https://www.amazon.com/dp/B0BS1XH3YG?tag=noya0b-20"
           }
         ]
       },
       "deals": [
+        {
+          "asin": "B0H7JX3JDP",
+          "slug": "lyaner-womens-round-neck-half-sleeve-cute-mini-dress",
+          "title": "\udecd️LYANER Women's Round Neck Half Sleeve Cute Mini Dress",
+          "price": "$16.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/71-F3I9C7CL.jpg",
+          "url": "https://www.amazon.com/dp/B0H7JX3JDP/?tag=noya0b-20"
+        },
         {
           "asin": "B093CKHPKK",
           "slug": "scott-1000-trusted-clean-toilet-paper-32-rolls-1000-sheets-p",
@@ -233,23 +244,12 @@
           "category": "Gold Box Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/51Bsi858YhL.jpg",
           "url": "https://www.amazon.com/dp/B0G773CCF1?tag=noya0b-20"
-        },
-        {
-          "asin": "B0BS1XH3YG",
-          "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-stainless-stee",
-          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Stainless Steel Shale",
-          "price": "$35.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Gold Box Deal",
-          "imageUrl": "https://m.media-amazon.com/images/I/51fupwNaRqL.jpg",
-          "url": "https://www.amazon.com/dp/B0BS1XH3YG?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 21, 2026?",
-          "a": "The best deals today include \"\udecd️Scott 1000 Trusted Clean Toilet Paper, 32 Rolls, 1000 Shee...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Gold Box Deal and are updated daily."
+          "a": "The best deals today include \"\udecd️LYANER Women's Round Neck Half Sleeve Cute Mini Dress...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Cleaning Supplies and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-21T13:00:02.443Z",
-      "updatedAt": "2026-12-21T13:00:02.443Z"
+      "generatedAt": "2026-12-21T13:10:02.221Z",
+      "updatedAt": "2026-12-21T13:10:02.221Z"
     },
     {
       "date": "2026-12-20",
@@ -16387,5 +16387,5 @@
       "updatedAt": "2026-10-24T03:50:01.977Z"
     }
   ],
-  "generatedAt": "2026-12-21T13:00:02.449Z"
+  "generatedAt": "2026-12-21T13:10:02.226Z"
 }
