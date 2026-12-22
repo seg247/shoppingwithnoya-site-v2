@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-22T13:00:01.751Z",
+  "generatedAt": "2026-12-22T13:10:02.240Z",
   "total": 500,
-  "activeTotal": 498,
+  "activeTotal": 499,
   "posts": [
     {
       "slug": "b0g2t44sk9-lego-botanicals-cosmos-flowers-11514",
@@ -736,6 +736,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0f6nv7ngb-dolce-gabbana-new-light-blue-eau-de-toilette-spray-for-women",
+      "asin": "B0F6NV7NGB",
+      "title": "\udecd️Dolce&Gabbana New Light Blue, Eau De Toilette Spray, For Women - 200 ml / 6.7 fl.oz",
+      "url": "https://www.amazon.com/dp/B0F6NV7NGB/ref=cmswrasglapiglidl_RWK9K3ZSE9F43V6TRT4J?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-22T13:00:21.662Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51Z40+lfY6L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8093,26 +8113,6 @@
       "promoCode": null,
       "badge": null,
       "feedStatus": "active"
-    },
-    {
-      "slug": "gfc-buildabear-holiday10-20261213-build-a-bear-digital-gift-card",
-      "asin": "GFC-BUILDABEAR-HOLIDAY10-20261213",
-      "title": "Build A Bear Digital Gift Card",
-      "url": "https://mavely.app.link/W87OJvL4P8b",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Toys & Kids",
-      "ts": "2026-12-13T15:05:21.439Z",
-      "type": "deal",
-      "imageUrl": "https://www.giftcards.com/content/dam/bhn/live/nam/us/en/catalog-assets/product-images/07675006391/07675006391_80231_master.png/_jcr_content/renditions/webp-thumbnail-319-319.webp",
-      "expiresAt": "2026-12-19",
-      "promoCode": "HOLIDAY10",
-      "badge": {
-        "key": "coupon",
-        "label": "🎟️ Coupon",
-        "tone": "coupon"
-      },
-      "feedStatus": "expired"
     }
   ],
   "archivedPosts": [
@@ -35314,6 +35314,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-12-13T15:00:54.924Z",
       "archivedAt": "2026-12-22T12:30:01.748Z",
+      "status": "archived"
+    },
+    {
+      "slug": "gfc-buildabear-holiday10-20261213-build-a-bear-digital-gift-card",
+      "asin": "GFC-BUILDABEAR-HOLIDAY10-20261213",
+      "title": "Build A Bear Digital Gift Card",
+      "url": "https://mavely.app.link/W87OJvL4P8b",
+      "category": "Toys & Kids",
+      "ts": "2026-12-13T15:05:21.439Z",
+      "archivedAt": "2026-12-22T13:10:02.240Z",
       "status": "archived"
     }
   ]
