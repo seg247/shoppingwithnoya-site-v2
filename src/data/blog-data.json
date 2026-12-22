@@ -13,6 +13,41 @@
         "Grocery & Food"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B0H6XXMF3P",
+            "slug": "heating-padelectric-heating-padheating-pad-for-backlight-gra",
+            "title": "\udecd️Heating Pad,Electric Heating Pad,Heating Pad for Back,Light Gray,24x12Inch | Christmas Gift for Women Men,Heating Pad ",
+            "price": "$16.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/81pkLZ5VK8L.jpg",
+            "url": "https://www.amazon.com/Heating-Electric-24x12Inch-Christmas-Shoulder/dp/B0H6XXMF3P?tag=noya0b-20"
+          },
+          {
+            "asin": "B000FZX93K",
+            "slug": "stanley-heritage-classic-vacuum-11-qt-bottle-with-handle-ham",
+            "title": "\udecd️STANLEY Heritage Classic Vacuum 1.1 qt Bottle with Handle, Hammertone Green | Insulated Stainless Steel Thermal Bottle",
+            "price": "$27.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/51N2qVDsS8L.jpg",
+            "url": "https://www.amazon.com/dp/B000FZX93K/ref=cmswrasglapagliM1QWT3VVH95QV49TT3CF?tag=noya0b-20"
+          },
+          {
+            "asin": "B0H28RFS24",
+            "slug": "ugly-christmas-stainless-steel-slider-tumbler-with-handle-40",
+            "title": "\udecd️Ugly Christmas Stainless Steel Slider Tumbler with Handle 40 Ounces with Lid, Travel Cup, Insulated Bottles for Girls ",
+            "price": "$24.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/61mCue29JWL.jpg",
+            "url": "https://www.amazon.com/dp/B0H28RFS24/ref=cmswrasglapagliNV1DPFX3WGZFEV86REC0?tag=noya0b-20"
+          }
+        ],
         "Gold Box Deal": [
           {
             "asin": "B072YVWBXH",
@@ -57,41 +92,6 @@
             "category": "Gold Box Deal",
             "imageUrl": "https://m.media-amazon.com/images/I/61KemCIdsLL.jpg",
             "url": "https://www.amazon.com/dp/B0G4SYJK4G?tag=noya0b-20"
-          },
-          {
-            "asin": "B0BBYF2SXX",
-            "slug": "marshall-acton-iii-bluetooth-home-speaker-cream-loud-stereo",
-            "title": "Marshall Acton III Bluetooth Home Speaker - Cream | Loud Stereo Sound with Bass and Treble Controls | Plug-in Powered | 3.5mm Aux Input : Electronics",
-            "price": "$149.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/910OcKeMw1L.jpg",
-            "url": "https://www.amazon.com/dp/B0BBYF2SXX?tag=noya0b-20"
-          }
-        ],
-        "Other": [
-          {
-            "asin": "B000FZX93K",
-            "slug": "stanley-heritage-classic-vacuum-11-qt-bottle-with-handle-ham",
-            "title": "\udecd️STANLEY Heritage Classic Vacuum 1.1 qt Bottle with Handle, Hammertone Green | Insulated Stainless Steel Thermal Bottle",
-            "price": "$27.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/51N2qVDsS8L.jpg",
-            "url": "https://www.amazon.com/dp/B000FZX93K/ref=cmswrasglapagliM1QWT3VVH95QV49TT3CF?tag=noya0b-20"
-          },
-          {
-            "asin": "B0H28RFS24",
-            "slug": "ugly-christmas-stainless-steel-slider-tumbler-with-handle-40",
-            "title": "\udecd️Ugly Christmas Stainless Steel Slider Tumbler with Handle 40 Ounces with Lid, Travel Cup, Insulated Bottles for Girls ",
-            "price": "$24.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/61mCue29JWL.jpg",
-            "url": "https://www.amazon.com/dp/B0H28RFS24/ref=cmswrasglapagliNV1DPFX3WGZFEV86REC0?tag=noya0b-20"
           }
         ],
         "Garden & Outdoor": [
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0H6XXMF3P",
+          "slug": "heating-padelectric-heating-padheating-pad-for-backlight-gra",
+          "title": "\udecd️Heating Pad,Electric Heating Pad,Heating Pad for Back,Light Gray,24x12Inch | Christmas Gift for Women Men,Heating Pad ",
+          "price": "$16.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/81pkLZ5VK8L.jpg",
+          "url": "https://www.amazon.com/Heating-Electric-24x12Inch-Christmas-Shoulder/dp/B0H6XXMF3P?tag=noya0b-20"
+        },
         {
           "asin": "B072YVWBXH",
           "slug": "aquasonic-black-series-ultra-whitening-toothbrush-ada-accept",
@@ -233,23 +244,12 @@
           "category": "Gold Box Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/61KemCIdsLL.jpg",
           "url": "https://www.amazon.com/dp/B0G4SYJK4G?tag=noya0b-20"
-        },
-        {
-          "asin": "B0BBYF2SXX",
-          "slug": "marshall-acton-iii-bluetooth-home-speaker-cream-loud-stereo",
-          "title": "Marshall Acton III Bluetooth Home Speaker - Cream | Loud Stereo Sound with Bass and Treble Controls | Plug-in Powered | 3.5mm Aux Input : Electronics",
-          "price": "$149.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Gold Box Deal",
-          "imageUrl": "https://m.media-amazon.com/images/I/910OcKeMw1L.jpg",
-          "url": "https://www.amazon.com/dp/B0BBYF2SXX?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 22, 2026?",
-          "a": "The best deals today include \"Aquasonic Black Series Ultra Whitening Toothbrush – ADA Acce...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Other, Garden & Outdoor and are updated daily."
+          "a": "The best deals today include \"\udecd️Heating Pad,Electric Heating Pad,Heating Pad for Back,Ligh...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Other, Garden & Outdoor and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-22T20:00:03.251Z",
-      "updatedAt": "2026-12-22T20:00:03.251Z"
+      "generatedAt": "2026-12-22T20:10:01.886Z",
+      "updatedAt": "2026-12-22T20:10:01.886Z"
     },
     {
       "date": "2026-12-21",
@@ -16387,5 +16387,5 @@
       "updatedAt": "2026-10-25T03:50:02.356Z"
     }
   ],
-  "generatedAt": "2026-12-22T20:00:03.256Z"
+  "generatedAt": "2026-12-22T20:10:01.892Z"
 }
