@@ -13,10 +13,44 @@
         "Other",
         "Toys & Kids",
         "Home & Kitchen",
-        "Fashion",
-        "Automotive"
+        "Fashion"
       ],
       "byCategory": {
+        "Gold Box Deal": [
+          {
+            "asin": "B0DWRBVDN6",
+            "slug": "kindle-scribe-colorsoft-thin-light-powerful",
+            "title": "Kindle Scribe Colorsoft | Thin, light, powerful",
+            "price": "$529.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/610-3hoXdYL.jpg",
+            "url": "https://www.amazon.com/dp/B0DWRBVDN6?tag=noya0b-20"
+          },
+          {
+            "asin": "B0G4SYJK4G",
+            "slug": "samsung-galaxy-s26-unlocked-android-smartphone-256gb-white-p",
+            "title": "Samsung Galaxy S26, Unlocked Android Smartphone, 256GB, White | Powerful Processor, Galaxy AI, Immersive Viewing, Durable Battery, 2026, US 1 Year Warranty : Cell Phones & Accessories",
+            "price": "$849.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/61KemCIdsLL.jpg",
+            "url": "https://www.amazon.com/dp/B0G4SYJK4G?tag=noya0b-20"
+          },
+          {
+            "asin": "B0BBYF2SXX",
+            "slug": "marshall-acton-iii-bluetooth-home-speaker-cream-loud-stereo",
+            "title": "Marshall Acton III Bluetooth Home Speaker - Cream | Loud Stereo Sound with Bass and Treble Controls | Plug-in Powered | 3.5mm Aux Input : Electronics",
+            "price": "$149.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/910OcKeMw1L.jpg",
+            "url": "https://www.amazon.com/dp/B0BBYF2SXX?tag=noya0b-20"
+          }
+        ],
         "Personal Care": [
           {
             "asin": "B07DQWT15Y",
@@ -41,30 +75,6 @@
             "category": "Grocery & Food",
             "imageUrl": "https://m.media-amazon.com/images/I/61gmF53uA9L.jpg",
             "url": "https://www.amazon.com/dp/B0DB1ZKR69/ref=cmswrasglapigliY218GYFZYT1Q3V4PZFQB?tag=noya0b-20"
-          }
-        ],
-        "Gold Box Deal": [
-          {
-            "asin": "B0G4SYJK4G",
-            "slug": "samsung-galaxy-s26-unlocked-android-smartphone-256gb-white-p",
-            "title": "Samsung Galaxy S26, Unlocked Android Smartphone, 256GB, White | Powerful Processor, Galaxy AI, Immersive Viewing, Durable Battery, 2026, US 1 Year Warranty : Cell Phones & Accessories",
-            "price": "$849.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/61KemCIdsLL.jpg",
-            "url": "https://www.amazon.com/dp/B0G4SYJK4G?tag=noya0b-20"
-          },
-          {
-            "asin": "B0BBYF2SXX",
-            "slug": "marshall-acton-iii-bluetooth-home-speaker-cream-loud-stereo",
-            "title": "Marshall Acton III Bluetooth Home Speaker - Cream | Loud Stereo Sound with Bass and Treble Controls | Plug-in Powered | 3.5mm Aux Input : Electronics",
-            "price": "$149.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/910OcKeMw1L.jpg",
-            "url": "https://www.amazon.com/dp/B0BBYF2SXX?tag=noya0b-20"
           }
         ],
         "Beauty": [
@@ -131,22 +141,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/61h6kuwf9nL.jpg",
             "url": "https://www.amazon.com/dp/B0F4WTK2PC?tag=noya0b-20"
           }
-        ],
-        "Automotive": [
-          {
-            "asin": "B001U04NCA",
-            "slug": "stanley-j309-600-amp-jump-starter-portable-power-station-31a",
-            "title": "\udecd️STANLEY J309 600 Amp Jump Starter | Portable Power Station 3.1A USB Ports",
-            "price": "$93.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Automotive",
-            "imageUrl": "https://m.media-amazon.com/images/I/814EbTUlBNL.jpg",
-            "url": "https://www.amazon.com/dp/B001U04NCA?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0DWRBVDN6",
+          "slug": "kindle-scribe-colorsoft-thin-light-powerful",
+          "title": "Kindle Scribe Colorsoft | Thin, light, powerful",
+          "price": "$529.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Gold Box Deal",
+          "imageUrl": "https://m.media-amazon.com/images/I/610-3hoXdYL.jpg",
+          "url": "https://www.amazon.com/dp/B0DWRBVDN6?tag=noya0b-20"
+        },
         {
           "asin": "B07DQWT15Y",
           "slug": "amazon-basics-small-digital-oval-alarm-clock-with-led-displa",
@@ -245,23 +253,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/61h6kuwf9nL.jpg",
           "url": "https://www.amazon.com/dp/B0F4WTK2PC?tag=noya0b-20"
-        },
-        {
-          "asin": "B001U04NCA",
-          "slug": "stanley-j309-600-amp-jump-starter-portable-power-station-31a",
-          "title": "\udecd️STANLEY J309 600 Amp Jump Starter | Portable Power Station 3.1A USB Ports",
-          "price": "$93.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Automotive",
-          "imageUrl": "https://m.media-amazon.com/images/I/814EbTUlBNL.jpg",
-          "url": "https://www.amazon.com/dp/B001U04NCA?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 22, 2026?",
-          "a": "The best deals today include \"\udecd️Amazon Basics Small Digital Oval Alarm Clock with LED Disp...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Personal Care, Grocery & Food and are updated daily."
+          "a": "The best deals today include \"Kindle Scribe Colorsoft | Thin, light, powerful...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Personal Care, Grocery & Food and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -280,8 +277,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-22T17:20:03.173Z",
-      "updatedAt": "2026-12-22T17:20:03.173Z"
+      "generatedAt": "2026-12-22T17:30:03.168Z",
+      "updatedAt": "2026-12-22T17:30:03.168Z"
     },
     {
       "date": "2026-12-21",
@@ -16399,5 +16396,5 @@
       "updatedAt": "2026-10-25T03:50:02.356Z"
     }
   ],
-  "generatedAt": "2026-12-22T17:20:03.179Z"
+  "generatedAt": "2026-12-22T17:30:03.175Z"
 }
