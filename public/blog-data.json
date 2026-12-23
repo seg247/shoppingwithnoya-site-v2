@@ -9,12 +9,25 @@
         "Gold Box Deal",
         "Electronics",
         "Home & Kitchen",
+        "Sports",
         "Appliances",
         "Garden & Outdoor",
-        "Fashion",
-        "Other"
+        "Fashion"
       ],
       "byCategory": {
+        "Sports": [
+          {
+            "asin": "B0DB7LP889",
+            "slug": "resistance-bands-professional-exercise-bands-physical-therap",
+            "title": "Resistance Bands, Professional Exercise Bands, Physical Therapy Bands for Strength Training, Yoga, Pilates, Stretching, Recovery, Stretch Elastic Band for Working Out, Workout Bands for Home Gym",
+            "price": "$5.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Sports",
+            "imageUrl": "https://m.media-amazon.com/images/I/71aXzocSNKL.jpg",
+            "url": "https://www.amazon.com/dp/B0DB7LP889?tag=noya0b-20"
+          }
+        ],
         "Gold Box Deal": [
           {
             "asin": "B001L3AI0M",
@@ -125,22 +138,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71MNQPaAa1L.jpg",
             "url": "https://www.amazon.com/dp/B085S7W87S?tag=noya0b-20"
           }
-        ],
-        "Other": [
-          {
-            "asin": "B0G615HBG7",
-            "slug": "skylight-calendar-2-15-touchscreen-digital-calendar-classic",
-            "title": "Skylight Calendar 2 – 15\" Touchscreen Digital Calendar, Classic, Black",
-            "price": "$269.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/81hgZZSeoNL.jpg",
-            "url": "https://www.amazon.com/dp/B0G615HBG7?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0DB7LP889",
+          "slug": "resistance-bands-professional-exercise-bands-physical-therap",
+          "title": "Resistance Bands, Professional Exercise Bands, Physical Therapy Bands for Strength Training, Yoga, Pilates, Stretching, Recovery, Stretch Elastic Band for Working Out, Workout Bands for Home Gym",
+          "price": "$5.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Sports",
+          "imageUrl": "https://m.media-amazon.com/images/I/71aXzocSNKL.jpg",
+          "url": "https://www.amazon.com/dp/B0DB7LP889?tag=noya0b-20"
+        },
         {
           "asin": "B001L3AI0M",
           "slug": "kitchenaid-ksm150psbk-artisan-series-tilt-head-stand-mixer-i",
@@ -239,23 +250,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/71MNQPaAa1L.jpg",
           "url": "https://www.amazon.com/dp/B085S7W87S?tag=noya0b-20"
-        },
-        {
-          "asin": "B0G615HBG7",
-          "slug": "skylight-calendar-2-15-touchscreen-digital-calendar-classic",
-          "title": "Skylight Calendar 2 – 15\" Touchscreen Digital Calendar, Classic, Black",
-          "price": "$269.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/81hgZZSeoNL.jpg",
-          "url": "https://www.amazon.com/dp/B0G615HBG7?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 22, 2026?",
-          "a": "The best deals today include \"KitchenAid KSM150PSBK Artisan Series Tilt-Head Stand Mixer I...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Electronics, Home & Kitchen and are updated daily."
+          "a": "The best deals today include \"Resistance Bands, Professional Exercise Bands, Physical Ther...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Electronics, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -274,8 +274,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-23T04:00:01.127Z",
-      "updatedAt": "2026-12-23T04:00:01.127Z"
+      "generatedAt": "2026-12-23T04:10:02.168Z",
+      "updatedAt": "2026-12-23T04:10:02.168Z"
     },
     {
       "date": "2026-12-21",
@@ -16393,5 +16393,5 @@
       "updatedAt": "2026-10-25T03:50:02.356Z"
     }
   ],
-  "generatedAt": "2026-12-23T04:00:01.132Z"
+  "generatedAt": "2026-12-23T04:10:02.173Z"
 }
