@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T01:20:01.798Z",
+  "generatedAt": "2026-12-23T01:30:01.448Z",
   "total": 500,
   "activeTotal": 499,
   "posts": [
@@ -101,11 +101,7 @@
       "imageUrl": "https://deals.shoppingwithnoya.com/images/B0H27GM347-product.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -841,6 +837,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0fn7tpnsg-xgimi-horizon-20-pro-4k-rgb-triple-laser-home-projector-4100",
+      "asin": "B0FN7TPNSG",
+      "title": "XGIMI HORIZON 20 Pro 4K RGB Triple Laser Home Projector, 4100 ISO Lumens | Google TV with Licensed Netflix, Optical Zoom & Lens Shift, IMAX Enhanced, Dolby Vision, 20,000:1 Contrast, 1ms Input Lag : Office Products",
+      "url": "https://www.amazon.com/dp/B0FN7TPNSG?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Gold Box Deal",
+      "ts": "2026-12-23T01:20:58.877Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71DQ3u4mBdL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8122,22 +8138,6 @@
       "ts": "2026-12-14T08:40:42.393Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51RFz7m69aL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dqy78q7h-stanley-quencher-h2-0-flow-state-tumbler-14-oz-cream-2-0-han",
-      "asin": "B0DQY78Q7H",
-      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Cream 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0DQY78Q7H?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-14T08:00:58.029Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/517Fs5cbR0L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -35633,6 +35633,16 @@
       "category": "Electronics",
       "ts": "2026-12-14T07:40:35.789Z",
       "archivedAt": "2026-12-23T01:10:01.358Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dqy78q7h-stanley-quencher-h2-0-flow-state-tumbler-14-oz-cream-2-0-han",
+      "asin": "B0DQY78Q7H",
+      "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Cream 2.0 | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0DQY78Q7H?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-14T08:00:58.029Z",
+      "archivedAt": "2026-12-23T01:30:01.448Z",
       "status": "archived"
     }
   ]
