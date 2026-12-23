@@ -9,11 +9,22 @@
         "Home & Kitchen",
         "Beauty",
         "Gold Box Deal",
-        "Electronics",
-        "Other"
+        "Other",
+        "Electronics"
       ],
       "byCategory": {
         "Home & Kitchen": [
+          {
+            "asin": "B0HL9MR2T8",
+            "slug": "hydrojug-sport-20-oz-insulated-stainless-steel-water-bottle",
+            "title": "HydroJug Sport 20 oz Insulated Stainless Steel Water Bottle, Flannel",
+            "price": "$27.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/61eQswb5qLL.jpg",
+            "url": "https://www.amazon.com/dp/B0HL9MR2T8?tag=noya0b-20"
+          },
           {
             "asin": "B0HL9MZM31",
             "slug": "hydrojug-sport-20-oz-insulated-stainless-steel-water-bottle",
@@ -120,21 +131,21 @@
             "category": "Electronics",
             "imageUrl": "https://m.media-amazon.com/images/I/61RahTQtAqL.jpg",
             "url": "https://www.amazon.com/dp/B0C2D21HBX?tag=noya0b-20"
-          },
-          {
-            "asin": "B08FM6GZSY",
-            "slug": "yaokeep-360rotating-car-phone-holder-mount-for-dashboard-rea",
-            "title": "YAOKEEP 360°Rotating Car Phone Holder Mount for Dashboard Rearview Mirror | Universal Multifunctional Clip Car Phone Mount, Car Mount for iPhone, Samsung, Android, and 4 to 7\" Smartphones : Cell Phones & Accessories",
-            "price": "$15.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61r0UWAWY9L.jpg",
-            "url": "https://www.amazon.com/dp/B08FM6GZSY?tag=noya0b-20"
           }
         ]
       },
       "deals": [
+        {
+          "asin": "B0HL9MR2T8",
+          "slug": "hydrojug-sport-20-oz-insulated-stainless-steel-water-bottle",
+          "title": "HydroJug Sport 20 oz Insulated Stainless Steel Water Bottle, Flannel",
+          "price": "$27.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/61eQswb5qLL.jpg",
+          "url": "https://www.amazon.com/dp/B0HL9MR2T8?tag=noya0b-20"
+        },
         {
           "asin": "B0HL9MZM31",
           "slug": "hydrojug-sport-20-oz-insulated-stainless-steel-water-bottle",
@@ -233,17 +244,6 @@
           "category": "Electronics",
           "imageUrl": "https://m.media-amazon.com/images/I/61RahTQtAqL.jpg",
           "url": "https://www.amazon.com/dp/B0C2D21HBX?tag=noya0b-20"
-        },
-        {
-          "asin": "B08FM6GZSY",
-          "slug": "yaokeep-360rotating-car-phone-holder-mount-for-dashboard-rea",
-          "title": "YAOKEEP 360°Rotating Car Phone Holder Mount for Dashboard Rearview Mirror | Universal Multifunctional Clip Car Phone Mount, Car Mount for iPhone, Samsung, Android, and 4 to 7\" Smartphones : Cell Phones & Accessories",
-          "price": "$15.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/61r0UWAWY9L.jpg",
-          "url": "https://www.amazon.com/dp/B08FM6GZSY?tag=noya0b-20"
         }
       ],
       "faq": [
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-23T10:40:02.083Z",
-      "updatedAt": "2026-12-23T10:40:02.083Z"
+      "generatedAt": "2026-12-23T10:50:02.837Z",
+      "updatedAt": "2026-12-23T10:50:02.837Z"
     },
     {
       "date": "2026-12-22",
@@ -16393,5 +16393,5 @@
       "updatedAt": "2026-10-26T03:50:02.537Z"
     }
   ],
-  "generatedAt": "2026-12-23T10:40:02.087Z"
+  "generatedAt": "2026-12-23T10:50:02.842Z"
 }
