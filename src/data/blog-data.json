@@ -4,16 +4,50 @@
       "date": "2026-12-23",
       "slug": "2026-12-23",
       "title": "🔥 Best Deals Today — December 23, 2026",
-      "intro": "Today's best online deals for Wednesday, December 23, 2026 — 10 hand-picked discounts across Electronics, Gold Box Deal, Home & Kitchen and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Wednesday, December 23, 2026 — 10 hand-picked discounts across Gold Box Deal, Electronics, Home & Kitchen and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
-        "Electronics",
         "Gold Box Deal",
+        "Electronics",
         "Home & Kitchen",
         "Personal Care",
-        "Other",
-        "Fashion"
+        "Other"
       ],
       "byCategory": {
+        "Gold Box Deal": [
+          {
+            "asin": "B095PL2MPZ",
+            "slug": "amazon-basics-multipurpose-drawstring-trash-bags-30-gallon-5",
+            "title": "Amazon Basics Multipurpose Drawstring Trash Bags, 30 Gallon, 50 Count, Packaging May Vary : Health & Household",
+            "price": "$8.70",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/71z5zo81shL.jpg",
+            "url": "https://www.amazon.com/dp/B095PL2MPZ?tag=noya0b-20"
+          },
+          {
+            "asin": "B09GLGC9DG",
+            "slug": "physicians-choice-60-billion-probiotic-10-strains-digestive",
+            "title": "Physician's CHOICE 60 Billion Probiotic, 10 Strains, Digestive Health, 60ct",
+            "price": "$33.12",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/81upeFKQqaL.jpg",
+            "url": "https://www.amazon.com/dp/B09GLGC9DG?tag=noya0b-20"
+          },
+          {
+            "asin": "B000JCCT9Y",
+            "slug": "energizer-max-d-batteries-premium-alkaline-d-cell-batteries",
+            "title": "Energizer Max D Batteries, Premium Alkaline D Cell Batteries (8 Battery Count) - Packaging May Vary",
+            "price": "$14.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/71ljpL+UNTL.jpg",
+            "url": "https://www.amazon.com/dp/B000JCCT9Y?tag=noya0b-20"
+          }
+        ],
         "Electronics": [
           {
             "asin": "B0H5X2GC1Y",
@@ -62,30 +96,6 @@
             "url": "https://www.amazon.com/dp/B0GTMNC3YG?tag=noya0b-20"
           }
         ],
-        "Gold Box Deal": [
-          {
-            "asin": "B09GLGC9DG",
-            "slug": "physicians-choice-60-billion-probiotic-10-strains-digestive",
-            "title": "Physician's CHOICE 60 Billion Probiotic, 10 Strains, Digestive Health, 60ct",
-            "price": "$33.12",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/81upeFKQqaL.jpg",
-            "url": "https://www.amazon.com/dp/B09GLGC9DG?tag=noya0b-20"
-          },
-          {
-            "asin": "B000JCCT9Y",
-            "slug": "energizer-max-d-batteries-premium-alkaline-d-cell-batteries",
-            "title": "Energizer Max D Batteries, Premium Alkaline D Cell Batteries (8 Battery Count) - Packaging May Vary",
-            "price": "$14.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/71ljpL+UNTL.jpg",
-            "url": "https://www.amazon.com/dp/B000JCCT9Y?tag=noya0b-20"
-          }
-        ],
         "Home & Kitchen": [
           {
             "asin": "B09XXMPDHR",
@@ -122,22 +132,20 @@
             "imageUrl": "https://www.giftcards.com/content/dam/bhn/live/nam/us/en/catalog-assets/product-images/07675020681/07675020681_83719_master.png/_jcr_content/renditions/webp-zoom-2048-2048.webp",
             "url": "https://mavely.app.link/57bEfkZF68b"
           }
-        ],
-        "Fashion": [
-          {
-            "asin": "B0CQTQPRTV",
-            "slug": "andrew-marc-sport-womens-heritage-striped-stretch-terry-long",
-            "title": "\udecd️Andrew Marc Sport Women's Heritage Striped Stretch Terry Long Sleeve Lace Up Hoodie, Black/White Combo, X-Large",
-            "price": "$11.09",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/91Lnc1mJuPL.jpg",
-            "url": "https://www.amazon.com/dp/B0CQTQPRTV?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B095PL2MPZ",
+          "slug": "amazon-basics-multipurpose-drawstring-trash-bags-30-gallon-5",
+          "title": "Amazon Basics Multipurpose Drawstring Trash Bags, 30 Gallon, 50 Count, Packaging May Vary : Health & Household",
+          "price": "$8.70",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Gold Box Deal",
+          "imageUrl": "https://m.media-amazon.com/images/I/71z5zo81shL.jpg",
+          "url": "https://www.amazon.com/dp/B095PL2MPZ?tag=noya0b-20"
+        },
         {
           "asin": "B0H5X2GC1Y",
           "slug": "dell-156-laptop-fhd-intel-core-3-100u-8gb-ram-windows-11-hom",
@@ -236,27 +244,16 @@
           "category": "Other",
           "imageUrl": "https://www.giftcards.com/content/dam/bhn/live/nam/us/en/catalog-assets/product-images/07675020681/07675020681_83719_master.png/_jcr_content/renditions/webp-zoom-2048-2048.webp",
           "url": "https://mavely.app.link/57bEfkZF68b"
-        },
-        {
-          "asin": "B0CQTQPRTV",
-          "slug": "andrew-marc-sport-womens-heritage-striped-stretch-terry-long",
-          "title": "\udecd️Andrew Marc Sport Women's Heritage Striped Stretch Terry Long Sleeve Lace Up Hoodie, Black/White Combo, X-Large",
-          "price": "$11.09",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/91Lnc1mJuPL.jpg",
-          "url": "https://www.amazon.com/dp/B0CQTQPRTV?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 23, 2026?",
-          "a": "The best deals today include \"Dell 15.6 Laptop, FHD, Intel Core 3 100U, 8GB RAM, Windows 1...\" and 9 other hand-picked discounts. Deals span Electronics, Gold Box Deal, Home & Kitchen and are updated daily."
+          "a": "The best deals today include \"Amazon Basics Multipurpose Drawstring Trash Bags, 30 Gallon,...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Electronics, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
-          "a": "Today's deals include special prices across Electronics and more categories. All deals are hand-curated and updated daily."
+          "a": "Today's deals include special prices across Gold Box Deal and more categories. All deals are hand-curated and updated daily."
         },
         {
           "q": "Where can I find the best daily deals online?",
@@ -271,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-23T18:00:02.563Z",
-      "updatedAt": "2026-12-23T18:00:02.563Z"
+      "generatedAt": "2026-12-23T18:10:02.562Z",
+      "updatedAt": "2026-12-23T18:10:02.562Z"
     },
     {
       "date": "2026-12-22",
@@ -16396,5 +16393,5 @@
       "updatedAt": "2026-10-26T03:50:02.537Z"
     }
   ],
-  "generatedAt": "2026-12-23T18:00:02.568Z"
+  "generatedAt": "2026-12-23T18:10:02.568Z"
 }
