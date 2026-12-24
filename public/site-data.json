@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T07:00:01.651Z",
+  "generatedAt": "2026-12-24T07:10:01.785Z",
   "total": 500,
   "activeTotal": 499,
   "posts": [
@@ -821,6 +821,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0hfb8n519-sony-wh-1000xm4c-m4-2nd-gen-wireless-noise-cancelling-headph",
+      "asin": "B0HFB8N519",
+      "title": "Sony WH-1000XM4C (M4 2nd Gen) Wireless Noise Cancelling Headphones, Black",
+      "url": "https://www.amazon.com/dp/B0HFB8N519?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-24T07:00:55.435Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61j8fZkKeoL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8123,22 +8143,6 @@
       "ts": "2026-12-15T16:20:24.274Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71Uwx-wD7wL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b000t9wm62-coca-cola-soda-soft-drink-bottles-16-9-fl-oz-6-pack-carbonat",
-      "asin": "B000T9WM62",
-      "title": "\udecd️Coca-Cola Soda Soft Drink Bottles, 16.9 fl oz, 6 Pack | Carbonated drink with classic cola flavor",
-      "url": "https://www.amazon.com/dp/B000T9WM62?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-12-15T16:00:36.422Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/810oePg5nBL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -36174,6 +36178,16 @@
       "category": "Other",
       "ts": "2026-12-15T15:40:20.040Z",
       "archivedAt": "2026-12-24T06:50:00.667Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b000t9wm62-coca-cola-soda-soft-drink-bottles-16-9-fl-oz-6-pack-carbonat",
+      "asin": "B000T9WM62",
+      "title": "\udecd️Coca-Cola Soda Soft Drink Bottles, 16.9 fl oz, 6 Pack | Carbonated drink with classic cola flavor",
+      "url": "https://www.amazon.com/dp/B000T9WM62?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-12-15T16:00:36.422Z",
+      "archivedAt": "2026-12-24T07:10:01.785Z",
       "status": "archived"
     }
   ]
