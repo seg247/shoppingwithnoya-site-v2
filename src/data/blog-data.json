@@ -4,16 +4,51 @@
       "date": "2026-12-23",
       "slug": "2026-12-23",
       "title": "🔥 Best Deals Today — December 23, 2026",
-      "intro": "Today's best online deals for Wednesday, December 23, 2026 — 10 hand-picked discounts across Electronics, Beauty, Personal Care and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Wednesday, December 23, 2026 — 10 hand-picked discounts across Beauty, Electronics, Personal Care and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
-        "Electronics",
         "Beauty",
+        "Electronics",
         "Personal Care",
         "Gold Box Deal",
         "Gaming",
         "Home & Kitchen"
       ],
       "byCategory": {
+        "Beauty": [
+          {
+            "asin": "B0F1P4RZMK",
+            "slug": "philips-norelco-i9000-prestige-ultra-electric-shaver-dark-sl",
+            "title": "Philips Norelco i9000 Prestige Ultra Electric Shaver, Dark Slate | 360° Rotating NanoTech Precision Blades, SenseIQ Pro, 5 Shave Modes, Pressure & Motion Sensor, Quick Clean Pod, XP9402/86 : Beauty & Personal Care",
+            "price": "$274.96",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/814pj-jPGoL.jpg",
+            "url": "https://www.amazon.com/dp/B0F1P4RZMK?tag=noya0b-20"
+          },
+          {
+            "asin": "B0002JVJ2C",
+            "slug": "armani-beauty-acqua-di-gi-eau-de-toilette-fresh-aquatic-mens",
+            "title": "Armani Beauty Acqua di Giò Eau de Toilette - Fresh Aquatic Mens Cologne | Fragrance with Bergamot, Marine Notes & Cedarwood - Long Lasting Clean & Citrusy Mens Scent - Perfect for Everyday Wear : Beauty & Personal Care",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/51DpfV3dkVL.jpg",
+            "url": "https://www.amazon.com/dp/B0002JVJ2C?tag=noya0b-20"
+          },
+          {
+            "asin": "B07WZ2YTDP",
+            "slug": "torriden-dive-in-hyaluronic-acid-serum-for-deep-hydration-ko",
+            "title": "Torriden DIVE IN Hyaluronic Acid Serum for Deep Hydration | Korean K-Beauty Glass Skin Plump Glow | Lightweight Fast-Absorbing Face Serum 50ml (1.69 fl.oz.) : Beauty & Personal Care",
+            "price": "$18.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/51IhsMajjFL.jpg",
+            "url": "https://www.amazon.com/dp/B07WZ2YTDP?tag=noya0b-20"
+          }
+        ],
         "Electronics": [
           {
             "asin": "B0FJ2WLQFK",
@@ -47,17 +82,6 @@
             "category": "Electronics",
             "imageUrl": "https://m.media-amazon.com/images/I/71WECNkEtcL.jpg",
             "url": "https://www.amazon.com/dp/B0HJH9HH4H/ref=cmswrasglapigliC9D88HGZ0DKJ9632DE7G?tag=noya0b-20"
-          },
-          {
-            "asin": "B0F9DQ68XW",
-            "slug": "fancybean-2-pack-portable-charger-with-built-in-cables-10000",
-            "title": "\udecd️FancyBean 2-Pack Portable Charger with Built-in Cables, 10000mAh Power Bank | Family Travel Essential — One for You, O",
-            "price": "$25.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61JyoKvd30L.jpg",
-            "url": "https://www.amazon.com/dp/B0F9DQ68XW?tag=noya0b-20"
           }
         ],
         "Personal Care": [
@@ -71,30 +95,6 @@
             "category": "Personal Care",
             "imageUrl": "https://m.media-amazon.com/images/I/714QpgbN7TL.jpg",
             "url": "https://www.amazon.com/dp/B0G24BRMS4?tag=noya0b-20"
-          }
-        ],
-        "Beauty": [
-          {
-            "asin": "B0002JVJ2C",
-            "slug": "armani-beauty-acqua-di-gi-eau-de-toilette-fresh-aquatic-mens",
-            "title": "Armani Beauty Acqua di Giò Eau de Toilette - Fresh Aquatic Mens Cologne | Fragrance with Bergamot, Marine Notes & Cedarwood - Long Lasting Clean & Citrusy Mens Scent - Perfect for Everyday Wear : Beauty & Personal Care",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/51DpfV3dkVL.jpg",
-            "url": "https://www.amazon.com/dp/B0002JVJ2C?tag=noya0b-20"
-          },
-          {
-            "asin": "B07WZ2YTDP",
-            "slug": "torriden-dive-in-hyaluronic-acid-serum-for-deep-hydration-ko",
-            "title": "Torriden DIVE IN Hyaluronic Acid Serum for Deep Hydration | Korean K-Beauty Glass Skin Plump Glow | Lightweight Fast-Absorbing Face Serum 50ml (1.69 fl.oz.) : Beauty & Personal Care",
-            "price": "$18.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/51IhsMajjFL.jpg",
-            "url": "https://www.amazon.com/dp/B07WZ2YTDP?tag=noya0b-20"
           }
         ],
         "Gold Box Deal": [
@@ -138,6 +138,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0F1P4RZMK",
+          "slug": "philips-norelco-i9000-prestige-ultra-electric-shaver-dark-sl",
+          "title": "Philips Norelco i9000 Prestige Ultra Electric Shaver, Dark Slate | 360° Rotating NanoTech Precision Blades, SenseIQ Pro, 5 Shave Modes, Pressure & Motion Sensor, Quick Clean Pod, XP9402/86 : Beauty & Personal Care",
+          "price": "$274.96",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Beauty",
+          "imageUrl": "https://m.media-amazon.com/images/I/814pj-jPGoL.jpg",
+          "url": "https://www.amazon.com/dp/B0F1P4RZMK?tag=noya0b-20"
+        },
         {
           "asin": "B0FJ2WLQFK",
           "slug": "sony-inzone-e9-wired-in-ear-monitor-for-gaming-sound-isolati",
@@ -236,27 +247,16 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/813ZuycJTbL.jpg",
           "url": "https://www.amazon.com/dp/B0G2XZ6JG1?tag=noya0b-20"
-        },
-        {
-          "asin": "B0F9DQ68XW",
-          "slug": "fancybean-2-pack-portable-charger-with-built-in-cables-10000",
-          "title": "\udecd️FancyBean 2-Pack Portable Charger with Built-in Cables, 10000mAh Power Bank | Family Travel Essential — One for You, O",
-          "price": "$25.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/61JyoKvd30L.jpg",
-          "url": "https://www.amazon.com/dp/B0F9DQ68XW?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 23, 2026?",
-          "a": "The best deals today include \"Sony INZONE E9 Wired in-Ear Monitor for Gaming, Sound Isolat...\" and 9 other hand-picked discounts. Deals span Electronics, Beauty, Personal Care and are updated daily."
+          "a": "The best deals today include \"Philips Norelco i9000 Prestige Ultra Electric Shaver, Dark S...\" and 9 other hand-picked discounts. Deals span Beauty, Electronics, Personal Care and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
-          "a": "Today's deals include special prices across Electronics and more categories. All deals are hand-curated and updated daily."
+          "a": "Today's deals include special prices across Beauty and more categories. All deals are hand-curated and updated daily."
         },
         {
           "q": "Where can I find the best daily deals online?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-24T00:20:03.031Z",
-      "updatedAt": "2026-12-24T00:20:03.031Z"
+      "generatedAt": "2026-12-24T00:30:02.504Z",
+      "updatedAt": "2026-12-24T00:30:02.504Z"
     },
     {
       "date": "2026-12-22",
@@ -16396,5 +16396,5 @@
       "updatedAt": "2026-10-26T03:50:02.537Z"
     }
   ],
-  "generatedAt": "2026-12-24T00:20:03.036Z"
+  "generatedAt": "2026-12-24T00:30:02.509Z"
 }

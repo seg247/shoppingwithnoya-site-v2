@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T00:20:02.276Z",
+  "generatedAt": "2026-12-24T00:30:01.788Z",
   "total": 500,
   "activeTotal": 499,
   "posts": [
@@ -821,6 +821,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0f1p4rzmk-philips-norelco-i9000-prestige-ultra-electric-shaver-dark-sl",
+      "asin": "B0F1P4RZMK",
+      "title": "Philips Norelco i9000 Prestige Ultra Electric Shaver, Dark Slate | 360° Rotating NanoTech Precision Blades, SenseIQ Pro, 5 Shave Modes, Pressure & Motion Sensor, Quick Clean Pod, XP9402/86 : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B0F1P4RZMK?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-24T00:20:52.980Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/814pj-jPGoL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8103,22 +8123,6 @@
       "ts": "2026-12-15T10:00:55.757Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/91mvMt9U6XL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b09zbf3856-hexclad-6pc-hybrid-nonstick-frying-pans-set-with-lids-8-10-1",
-      "asin": "B09ZBF3856",
-      "title": "HexClad 6pc Hybrid Nonstick Frying Pans Set with Lids, 8, 10 & 12\" Pans | Stay-Cool Handles, Dishwasher and Oven Safe up to 900°F, Compatible with All Cooktops: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B09ZBF3856?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-15T09:00:38.184Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81C6ld1g0rL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -36004,6 +36008,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-12-15T08:40:40.318Z",
       "archivedAt": "2026-12-24T00:10:01.483Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b09zbf3856-hexclad-6pc-hybrid-nonstick-frying-pans-set-with-lids-8-10-1",
+      "asin": "B09ZBF3856",
+      "title": "HexClad 6pc Hybrid Nonstick Frying Pans Set with Lids, 8, 10 & 12\" Pans | Stay-Cool Handles, Dishwasher and Oven Safe up to 900°F, Compatible with All Cooktops: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B09ZBF3856?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-15T09:00:38.184Z",
+      "archivedAt": "2026-12-24T00:30:01.788Z",
       "status": "archived"
     }
   ]
