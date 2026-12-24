@@ -12,24 +12,21 @@
         "Grocery & Food",
         "Toys & Kids",
         "Home & Kitchen",
-        "Fashion",
-        "Electronics"
+        "Fashion"
       ],
       "byCategory": {
-        "Gold Box Deal": [
+        "Other": [
           {
-            "asin": "B0H1YHRJ7J",
+            "asin": "B0H1YSCM8R",
             "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
-            "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat, Indoor Mats for Entryway, Machine Washable Pet Rug, Sand 2ft x 4ft",
+            "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat, Indoor Mats for Entryway, Machine Washable Pet Rug, Army Green 2ft x 4ft",
             "price": "$42.45",
             "discount": 0,
             "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/71QPs-tB-PL.jpg",
-            "url": "https://www.amazon.com/dp/B0H1YHRJ7J?tag=noya0b-20"
-          }
-        ],
-        "Other": [
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71Q+X0W5sjL.jpg",
+            "url": "https://www.amazon.com/dp/B0H1YSCM8R?tag=noya0b-20"
+          },
           {
             "asin": "B0016HF5GK",
             "slug": "bissell-little-green-multi-purpose-portable-carpet-cleaner-1",
@@ -51,6 +48,19 @@
             "category": "Other",
             "imageUrl": "https://m.media-amazon.com/images/I/5102UAfkhjL.jpg",
             "url": "https://www.amazon.com/dp/B0BZZDPPRX?tag=noya0b-20"
+          }
+        ],
+        "Gold Box Deal": [
+          {
+            "asin": "B0H1YHRJ7J",
+            "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
+            "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat, Indoor Mats for Entryway, Machine Washable Pet Rug, Sand 2ft x 4ft",
+            "price": "$42.45",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/71QPs-tB-PL.jpg",
+            "url": "https://www.amazon.com/dp/B0H1YHRJ7J?tag=noya0b-20"
           }
         ],
         "Grocery & Food": [
@@ -128,22 +138,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/61aUZQs50XL.jpg",
             "url": "https://www.amazon.com/dp/B0BB7RY58Z?tag=noya0b-20"
           }
-        ],
-        "Electronics": [
-          {
-            "asin": "B0HFBKF243",
-            "slug": "sony-wh-ch530-wireless-on-ear-bluetooth-headphones-with-micr",
-            "title": "Sony WH-CH530 Wireless On-Ear Bluetooth Headphones with Microphone, Cobalt | Comfortable Lightweight Design, Up to 55 Hrs Battery with Quick Charging, Multipoint Connection, Clear Calls, Swivel Design",
-            "price": "$38.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61Pi-HKqkFL.jpg",
-            "url": "https://www.amazon.com/dp/B0HFBKF243?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0H1YSCM8R",
+          "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
+          "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat, Indoor Mats for Entryway, Machine Washable Pet Rug, Army Green 2ft x 4ft",
+          "price": "$42.45",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/71Q+X0W5sjL.jpg",
+          "url": "https://www.amazon.com/dp/B0H1YSCM8R?tag=noya0b-20"
+        },
         {
           "asin": "B0H1YHRJ7J",
           "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
@@ -242,17 +250,6 @@
           "category": "Other",
           "imageUrl": "https://m.media-amazon.com/images/I/5102UAfkhjL.jpg",
           "url": "https://www.amazon.com/dp/B0BZZDPPRX?tag=noya0b-20"
-        },
-        {
-          "asin": "B0HFBKF243",
-          "slug": "sony-wh-ch530-wireless-on-ear-bluetooth-headphones-with-micr",
-          "title": "Sony WH-CH530 Wireless On-Ear Bluetooth Headphones with Microphone, Cobalt | Comfortable Lightweight Design, Up to 55 Hrs Battery with Quick Charging, Multipoint Connection, Clear Calls, Swivel Design",
-          "price": "$38.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/61Pi-HKqkFL.jpg",
-          "url": "https://www.amazon.com/dp/B0HFBKF243?tag=noya0b-20"
         }
       ],
       "faq": [
@@ -277,8 +274,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-24T17:00:03.007Z",
-      "updatedAt": "2026-12-24T17:00:03.007Z"
+      "generatedAt": "2026-12-24T17:10:02.333Z",
+      "updatedAt": "2026-12-24T17:10:02.334Z"
     },
     {
       "date": "2026-12-23",
@@ -16396,5 +16393,5 @@
       "updatedAt": "2026-10-27T03:50:02.721Z"
     }
   ],
-  "generatedAt": "2026-12-24T17:00:03.014Z"
+  "generatedAt": "2026-12-24T17:10:02.339Z"
 }
