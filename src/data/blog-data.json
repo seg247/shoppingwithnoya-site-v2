@@ -4,14 +4,42 @@
       "date": "2026-12-24",
       "slug": "2026-12-24",
       "title": "🔥 Best Deals Today — December 24, 2026",
-      "intro": "Today's best online deals for Thursday, December 24, 2026 — 10 hand-picked discounts across Other, Home & Kitchen, Fashion and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Thursday, December 24, 2026 — 10 hand-picked discounts across Other, Fashion, Toys & Kids and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Other",
-        "Home & Kitchen",
         "Fashion",
+        "Toys & Kids",
+        "Beauty",
+        "Home & Kitchen",
         "Electronics"
       ],
       "byCategory": {
+        "Toys & Kids": [
+          {
+            "asin": "LEGO-10353-20261224",
+            "slug": "lego-icons-williams-racing-fw14b-and-nigel-mansell-10353",
+            "title": "LEGO Icons Williams Racing FW14B and Nigel Mansell 10353",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Toys & Kids",
+            "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blte94c63168e761c74/10353_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=1500&height=1500&dpr=1",
+            "url": "https://mavely.app.link/UEPQZeTk88b"
+          }
+        ],
+        "Beauty": [
+          {
+            "asin": "B0H26ZN3PG",
+            "slug": "ogee-sculpted-face-stick-certified-organic-blush-stick-rose",
+            "title": "Ogee Sculpted Face Stick - Certified Organic Blush Stick (Rose Quartz) | ROSE BLUSH Certified Organic Blush Stick, Multi-Use Cream Blush Stick for Cheeks, Lips & Face : Beauty & Personal Care",
+            "price": "$29.40",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/51zy58uI1yL.jpg",
+            "url": "https://www.amazon.com/dp/B0H26ZN3PG?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B004P2NG0K",
@@ -23,17 +51,6 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/71kvTVtnrRL.jpg",
             "url": "https://www.amazon.com/dp/B004P2NG0K?tag=noya0b-20"
-          },
-          {
-            "asin": "B0H48P8N36",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-blue-dream-sto",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Blue Dream Stone | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$17.50",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/51VTLcFcH7L.jpg",
-            "url": "https://www.amazon.com/dp/B0H48P8N36?tag=noya0b-20"
           }
         ],
         "Fashion": [
@@ -117,21 +134,32 @@
             "category": "Electronics",
             "imageUrl": "https://m.media-amazon.com/images/I/61Pi-HKqkFL.jpg",
             "url": "https://www.amazon.com/dp/B0HFBKF243?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CZPHPJLN",
-            "slug": "beats-solo-4-on-ear-headphones-50-hours-battery-life-slate-b",
-            "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue",
-            "price": "$99.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/51ullEjK3TL.jpg",
-            "url": "https://www.amazon.com/dp/B0CZPHPJLN?tag=noya0b-20"
           }
         ]
       },
       "deals": [
+        {
+          "asin": "LEGO-10353-20261224",
+          "slug": "lego-icons-williams-racing-fw14b-and-nigel-mansell-10353",
+          "title": "LEGO Icons Williams Racing FW14B and Nigel Mansell 10353",
+          "price": null,
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Toys & Kids",
+          "imageUrl": "https://www.lego.com/cdn/cs/set/assets/blte94c63168e761c74/10353_Prod_en-gb.png?fit=bounds&format=jpg&quality=80&width=1500&height=1500&dpr=1",
+          "url": "https://mavely.app.link/UEPQZeTk88b"
+        },
+        {
+          "asin": "B0H26ZN3PG",
+          "slug": "ogee-sculpted-face-stick-certified-organic-blush-stick-rose",
+          "title": "Ogee Sculpted Face Stick - Certified Organic Blush Stick (Rose Quartz) | ROSE BLUSH Certified Organic Blush Stick, Multi-Use Cream Blush Stick for Cheeks, Lips & Face : Beauty & Personal Care",
+          "price": "$29.40",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Beauty",
+          "imageUrl": "https://m.media-amazon.com/images/I/51zy58uI1yL.jpg",
+          "url": "https://www.amazon.com/dp/B0H26ZN3PG?tag=noya0b-20"
+        },
         {
           "asin": "B004P2NG0K",
           "slug": "crock-pot-6-quart-cook-carry-programmable-slow-cooker-with-d",
@@ -219,34 +247,12 @@
           "category": "Other",
           "imageUrl": "https://m.media-amazon.com/images/I/51CEmOYlQaL.jpg",
           "url": "https://www.amazon.com/dp/B081Q1R92B/ref=cmswrasglapiglidl_JT97EC8WM8GTDRSJ1P62?tag=noya0b-20"
-        },
-        {
-          "asin": "B0H48P8N36",
-          "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-blue-dream-sto",
-          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Blue Dream Stone | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-          "price": "$17.50",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/51VTLcFcH7L.jpg",
-          "url": "https://www.amazon.com/dp/B0H48P8N36?tag=noya0b-20"
-        },
-        {
-          "asin": "B0CZPHPJLN",
-          "slug": "beats-solo-4-on-ear-headphones-50-hours-battery-life-slate-b",
-          "title": "Beats Solo 4 On-Ear Headphones, 50 Hours Battery Life - Slate Blue",
-          "price": "$99.95",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/51ullEjK3TL.jpg",
-          "url": "https://www.amazon.com/dp/B0CZPHPJLN?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 24, 2026?",
-          "a": "The best deals today include \"Crock-Pot 6 Quart Cook & Carry Programmable Slow Cooker with...\" and 9 other hand-picked discounts. Deals span Other, Home & Kitchen, Fashion and are updated daily."
+          "a": "The best deals today include \"LEGO Icons Williams Racing FW14B and Nigel Mansell 10353...\" and 9 other hand-picked discounts. Deals span Other, Fashion, Toys & Kids and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -265,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-24T15:00:02.618Z",
-      "updatedAt": "2026-12-24T15:00:02.619Z"
+      "generatedAt": "2026-12-24T15:08:11.420Z",
+      "updatedAt": "2026-12-24T15:08:11.420Z"
     },
     {
       "date": "2026-12-23",
@@ -16384,5 +16390,5 @@
       "updatedAt": "2026-10-27T03:50:02.721Z"
     }
   ],
-  "generatedAt": "2026-12-24T15:00:02.624Z"
+  "generatedAt": "2026-12-24T15:08:11.425Z"
 }
