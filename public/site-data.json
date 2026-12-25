@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-25T20:40:02.209Z",
+  "generatedAt": "2026-12-25T20:50:02.021Z",
   "total": 500,
   "activeTotal": 499,
   "posts": [
@@ -185,11 +185,7 @@
       "imageUrl": "https://deals.shoppingwithnoya.com/images/walmart-tree-clearance-20261225.png",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -1081,6 +1077,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b0h9b4w7mw-sony-wh-1000xm6-the-best-noise-cancelling-wireless-headphone",
+      "asin": "B0H9B4W7MW",
+      "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Olive Gray | HD NC Processor QN3, 12 Microphones, Adaptive NC Optimizer, Mastered by Engineers, Studio-Quality, Up to 30 Hrs of Battery : Electronics",
+      "url": "https://www.amazon.com/dp/B0H9B4W7MW?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Gold Box Deal",
+      "ts": "2026-12-25T20:40:56.237Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61CXwMugbUL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b0gl22n4gy-dr-reju-all-advanced-pdrn-rejuvenating-lip-serum-0-3-fl-oz-h",
       "asin": "B0GL22N4GY",
       "title": "Dr.Reju-All Advanced PDRN Rejuvenating Lip Serum 0.3 Fl Oz | Hydrating Lip Balm, Lipozip PDRN for Glowy, Dewy Lips, Gentle Exfoliating Lip Moisturizer, With Hibiscus & Lactic Acid : Beauty & Personal Care",
@@ -1394,11 +1410,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/51CD6PifibL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8162,22 +8174,6 @@
       "ts": "2026-12-18T00:00:46.346Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/814SFYyaoLL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b00klldgxg-kitchenaid-artisan-series-5-quart-tilt-head-stand-mixer-with",
-      "asin": "B00KLLDGXG",
-      "title": "KitchenAid Artisan Series 5 Quart Tilt Head Stand Mixer with Pouring Shield KSM150PS, Lavender Cream: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B00KLLDGXG?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-17T23:40:47.387Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71bdA43JPyL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -26276,16 +26272,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0h9b4w7mw-sony-wh-1000xm6-the-best-noise-cancelling-wireless-headphone",
-      "asin": "B0H9B4W7MW",
-      "title": "Sony WH-1000XM6 The Best Noise Cancelling Wireless Headphones, Olive Gray | HD NC Processor QN3, 12 Microphones, Adaptive NC Optimizer, Mastered by Engineers, Studio-Quality, Up to 30 Hrs of Battery : Electronics",
-      "url": "https://www.amazon.com/dp/B0H9B4W7MW?tag=noya0b-20",
-      "category": "Electronics",
-      "ts": "2026-11-15T21:00:58.951Z",
-      "archivedAt": "2026-11-26T06:05:18.839Z",
-      "status": "archived"
-    },
-    {
       "slug": "b01ir7r6x6-levi-s-men-s-505-regular-fit-jeans-also-available-in-big-tal",
       "asin": "B01IR7R6X6",
       "title": "Levi's Men's 505 Regular Fit Jeans | (Also Available in Big & Tall), Caraway (Stretch), 29W x 30L at Amazon Men’s Clothing store",
@@ -37133,6 +37119,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-12-17T22:41:10.187Z",
       "archivedAt": "2026-12-25T20:32:17.060Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b00klldgxg-kitchenaid-artisan-series-5-quart-tilt-head-stand-mixer-with",
+      "asin": "B00KLLDGXG",
+      "title": "KitchenAid Artisan Series 5 Quart Tilt Head Stand Mixer with Pouring Shield KSM150PS, Lavender Cream: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B00KLLDGXG?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-17T23:40:47.387Z",
+      "archivedAt": "2026-12-25T20:50:02.021Z",
       "status": "archived"
     }
   ]
