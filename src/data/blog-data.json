@@ -4,14 +4,59 @@
       "date": "2026-12-25",
       "slug": "2026-12-25",
       "title": "🔥 Best Deals Today — December 25, 2026",
-      "intro": "Today's best online deals for Friday, December 25, 2026 — 10 hand-picked discounts across Gold Box Deal, Fashion, Beauty and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Friday, December 25, 2026 — 10 hand-picked discounts across Fashion, Gold Box Deal, Beauty and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
-        "Gold Box Deal",
         "Fashion",
-        "Beauty",
-        "Home & Kitchen"
+        "Gold Box Deal",
+        "Beauty"
       ],
       "byCategory": {
+        "Fashion": [
+          {
+            "asin": "B0FXNL2Q8V",
+            "slug": "under-armour-mens-tech-20-short-sleeve-t-shirt-993-green-xs",
+            "title": "Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt, 993 Green, XS : Clothing, Shoes & Jewelry",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/51qYn9kT-3L.jpg",
+            "url": "https://www.amazon.com/dp/B0FXNL2Q8V?tag=noya0b-20"
+          },
+          {
+            "asin": "B0CDBPHQFJ",
+            "slug": "moerdeng-womens-warm-winter-puffer-coat-long-down-jacket-thi",
+            "title": "MOERDENG Women's Warm Winter Puffer Coat Long Down Jacket | Thicken Fleece Lined Outerwear Faux Fur Detachable Hooded Parka : Clothing, Shoes & Jewelry",
+            "price": "$59.49",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/61c6z4z9uoL.jpg",
+            "url": "https://www.amazon.com/dp/B0CDBPHQFJ?tag=noya0b-20"
+          },
+          {
+            "asin": "B0815H798Q",
+            "slug": "columbia-womens-benton-springs-full-zip-winter-mauve-petite",
+            "title": "Columbia Women's Benton Springs Full Zip, Winter Mauve, Petite X-Small : Clothing, Shoes & Jewelry",
+            "price": "$45.35",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/61HT26wtr9L.jpg",
+            "url": "https://www.amazon.com/dp/B0815H798Q?tag=noya0b-20"
+          },
+          {
+            "asin": "B0815H6XRS",
+            "slug": "columbia-womens-benton-springs-full-zip-jacket-soft-fleece-w",
+            "title": "Columbia Women's Benton Springs Full Zip Jacket, Soft Fleece with Classic Fit : Clothing, Shoes & Jewelry",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/61jj8NEX37L.jpg",
+            "url": "https://www.amazon.com/dp/B0815H6XRS?tag=noya0b-20"
+          }
+        ],
         "Gold Box Deal": [
           {
             "asin": "B0FYJXB645",
@@ -58,41 +103,6 @@
             "url": "https://www.amazon.com/dp/B0D2Z7WG2H?tag=noya0b-20"
           }
         ],
-        "Fashion": [
-          {
-            "asin": "B0CDBPHQFJ",
-            "slug": "moerdeng-womens-warm-winter-puffer-coat-long-down-jacket-thi",
-            "title": "MOERDENG Women's Warm Winter Puffer Coat Long Down Jacket | Thicken Fleece Lined Outerwear Faux Fur Detachable Hooded Parka : Clothing, Shoes & Jewelry",
-            "price": "$59.49",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61c6z4z9uoL.jpg",
-            "url": "https://www.amazon.com/dp/B0CDBPHQFJ?tag=noya0b-20"
-          },
-          {
-            "asin": "B0815H798Q",
-            "slug": "columbia-womens-benton-springs-full-zip-winter-mauve-petite",
-            "title": "Columbia Women's Benton Springs Full Zip, Winter Mauve, Petite X-Small : Clothing, Shoes & Jewelry",
-            "price": "$45.35",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61HT26wtr9L.jpg",
-            "url": "https://www.amazon.com/dp/B0815H798Q?tag=noya0b-20"
-          },
-          {
-            "asin": "B0815H6XRS",
-            "slug": "columbia-womens-benton-springs-full-zip-jacket-soft-fleece-w",
-            "title": "Columbia Women's Benton Springs Full Zip Jacket, Soft Fleece with Classic Fit : Clothing, Shoes & Jewelry",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61jj8NEX37L.jpg",
-            "url": "https://www.amazon.com/dp/B0815H6XRS?tag=noya0b-20"
-          }
-        ],
         "Beauty": [
           {
             "asin": "B0FMXH8STX",
@@ -116,22 +126,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/51oirkFaycL.jpg",
             "url": "https://www.amazon.com/dp/B00BEG9QXG?tag=noya0b-20"
           }
-        ],
-        "Home & Kitchen": [
-          {
-            "asin": "B0CN1MVGWK",
-            "slug": "stanley-quencher-h2o-flowstate-tumbler-40-oz-forrest-gloss-d",
-            "title": "Stanley Quencher H2.O FlowState™ Tumbler 40 oz Forrest Gloss Deco | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$89.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/61dwh0Z7E5L.jpg",
-            "url": "https://www.amazon.com/dp/B0CN1MVGWK?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0FXNL2Q8V",
+          "slug": "under-armour-mens-tech-20-short-sleeve-t-shirt-993-green-xs",
+          "title": "Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt, 993 Green, XS : Clothing, Shoes & Jewelry",
+          "price": null,
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/51qYn9kT-3L.jpg",
+          "url": "https://www.amazon.com/dp/B0FXNL2Q8V?tag=noya0b-20"
+        },
         {
           "asin": "B0FYJXB645",
           "slug": "columbia-mens-steens-mountain-20-full-zip-fleece-jacket-flee",
@@ -230,27 +238,16 @@
           "category": "Gold Box Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/61A9khp8P9L.jpg",
           "url": "https://www.amazon.com/dp/B0D2Z7WG2H?tag=noya0b-20"
-        },
-        {
-          "asin": "B0CN1MVGWK",
-          "slug": "stanley-quencher-h2o-flowstate-tumbler-40-oz-forrest-gloss-d",
-          "title": "Stanley Quencher H2.O FlowState™ Tumbler 40 oz Forrest Gloss Deco | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-          "price": "$89.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/61dwh0Z7E5L.jpg",
-          "url": "https://www.amazon.com/dp/B0CN1MVGWK?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 25, 2026?",
-          "a": "The best deals today include \"Columbia Men's Steens Mountain 2.0 Full Zip Fleece Jacket | ...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Fashion, Beauty and are updated daily."
+          "a": "The best deals today include \"Under Armour Men's Tech 2.0 Short-Sleeve T-Shirt, 993 Green,...\" and 9 other hand-picked discounts. Deals span Fashion, Gold Box Deal, Beauty and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
-          "a": "Today's deals include special prices across Gold Box Deal and more categories. All deals are hand-curated and updated daily."
+          "a": "Today's deals include special prices across Fashion and more categories. All deals are hand-curated and updated daily."
         },
         {
           "q": "Where can I find the best daily deals online?",
@@ -265,8 +262,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-25T14:20:02.826Z",
-      "updatedAt": "2026-12-25T14:20:02.826Z"
+      "generatedAt": "2026-12-25T14:30:02.527Z",
+      "updatedAt": "2026-12-25T14:30:02.527Z"
     },
     {
       "date": "2026-12-24",
@@ -16378,5 +16375,5 @@
       "updatedAt": "2026-10-28T03:50:02.493Z"
     }
   ],
-  "generatedAt": "2026-12-25T14:20:02.831Z"
+  "generatedAt": "2026-12-25T14:30:02.532Z"
 }
