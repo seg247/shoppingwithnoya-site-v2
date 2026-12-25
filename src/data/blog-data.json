@@ -13,33 +13,18 @@
         "Home & Kitchen"
       ],
       "byCategory": {
-        "Other": [
-          {
-            "asin": "GFC-WAYFAIR-LASTWAY-20261225",
-            "slug": "wayfair-100-dollar-digital-gift-card",
-            "title": "Wayfair 100 Dollar Digital Gift Card",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://www.giftcards.com/content/dam/bhn/live/nam/us/en/catalog-assets/product-images/07675017390/07675017390_82807_master.png/_jcr_content/renditions/webp-zoom-2048-2048.webp",
-            "url": "https://mavely.app.link/BQGSofFZ98b"
-          }
-        ],
-        "Home & Kitchen": [
-          {
-            "asin": "B0BQZBPY2L",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-40-oz-black-handle-a",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Black | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/51CD6PifibL.jpg",
-            "url": "https://www.amazon.com/dp/B0BQZBPY2L?tag=noya0b-20"
-          }
-        ],
         "Fashion": [
+          {
+            "asin": "B0084AWR1I",
+            "slug": "columbia-mens-discontinued-steens-mountain-full-zip-20-tusk",
+            "title": "Columbia Men's Discontinued Steens Mountain Full Zip 2.0, Tusk, Small : Clothing, Shoes & Jewelry",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/51d6vJ0y6IL.jpg",
+            "url": "https://www.amazon.com/dp/B0084AWR1I?tag=noya0b-20"
+          },
           {
             "asin": "B0FXNL2Q8V",
             "slug": "under-armour-mens-tech-20-short-sleeve-t-shirt-993-green-xs",
@@ -72,17 +57,32 @@
             "category": "Fashion",
             "imageUrl": "https://m.media-amazon.com/images/I/61HT26wtr9L.jpg",
             "url": "https://www.amazon.com/dp/B0815H798Q?tag=noya0b-20"
-          },
+          }
+        ],
+        "Other": [
           {
-            "asin": "B0815H6XRS",
-            "slug": "columbia-womens-benton-springs-full-zip-jacket-soft-fleece-w",
-            "title": "Columbia Women's Benton Springs Full Zip Jacket, Soft Fleece with Classic Fit : Clothing, Shoes & Jewelry",
+            "asin": "GFC-WAYFAIR-LASTWAY-20261225",
+            "slug": "wayfair-100-dollar-digital-gift-card",
+            "title": "Wayfair 100 Dollar Digital Gift Card",
             "price": null,
             "discount": 0,
             "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61jj8NEX37L.jpg",
-            "url": "https://www.amazon.com/dp/B0815H6XRS?tag=noya0b-20"
+            "category": "Other",
+            "imageUrl": "https://www.giftcards.com/content/dam/bhn/live/nam/us/en/catalog-assets/product-images/07675017390/07675017390_82807_master.png/_jcr_content/renditions/webp-zoom-2048-2048.webp",
+            "url": "https://mavely.app.link/BQGSofFZ98b"
+          }
+        ],
+        "Home & Kitchen": [
+          {
+            "asin": "B0BQZBPY2L",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-40-oz-black-handle-a",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Black | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/51CD6PifibL.jpg",
+            "url": "https://www.amazon.com/dp/B0BQZBPY2L?tag=noya0b-20"
           }
         ],
         "Gold Box Deal": [
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0084AWR1I",
+          "slug": "columbia-mens-discontinued-steens-mountain-full-zip-20-tusk",
+          "title": "Columbia Men's Discontinued Steens Mountain Full Zip 2.0, Tusk, Small : Clothing, Shoes & Jewelry",
+          "price": null,
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/51d6vJ0y6IL.jpg",
+          "url": "https://www.amazon.com/dp/B0084AWR1I?tag=noya0b-20"
+        },
         {
           "asin": "GFC-WAYFAIR-LASTWAY-20261225",
           "slug": "wayfair-100-dollar-digital-gift-card",
@@ -233,23 +244,12 @@
           "category": "Beauty",
           "imageUrl": "https://m.media-amazon.com/images/I/51oirkFaycL.jpg",
           "url": "https://www.amazon.com/dp/B00BEG9QXG?tag=noya0b-20"
-        },
-        {
-          "asin": "B0815H6XRS",
-          "slug": "columbia-womens-benton-springs-full-zip-jacket-soft-fleece-w",
-          "title": "Columbia Women's Benton Springs Full Zip Jacket, Soft Fleece with Classic Fit : Clothing, Shoes & Jewelry",
-          "price": null,
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/61jj8NEX37L.jpg",
-          "url": "https://www.amazon.com/dp/B0815H6XRS?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 25, 2026?",
-          "a": "The best deals today include \"Wayfair 100 Dollar Digital Gift Card...\" and 9 other hand-picked discounts. Deals span Fashion, Gold Box Deal, Beauty and are updated daily."
+          "a": "The best deals today include \"Columbia Men's Discontinued Steens Mountain Full Zip 2.0, Tu...\" and 9 other hand-picked discounts. Deals span Fashion, Gold Box Deal, Beauty and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-25T15:20:02.600Z",
-      "updatedAt": "2026-12-25T15:20:02.600Z"
+      "generatedAt": "2026-12-25T15:30:03.170Z",
+      "updatedAt": "2026-12-25T15:30:03.170Z"
     },
     {
       "date": "2026-12-24",
@@ -16381,5 +16381,5 @@
       "updatedAt": "2026-10-28T03:50:02.493Z"
     }
   ],
-  "generatedAt": "2026-12-25T15:20:02.605Z"
+  "generatedAt": "2026-12-25T15:30:03.179Z"
 }
