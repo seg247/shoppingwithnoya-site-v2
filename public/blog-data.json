@@ -9,10 +9,23 @@
         "Home & Kitchen",
         "Other",
         "Gold Box Deal",
-        "Grocery & Food",
-        "Electronics"
+        "Electronics",
+        "Grocery & Food"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B0D9R45FMH",
+            "slug": "sony-wf-c510-truly-wireless-bluetooth-earbud-headphones-whit",
+            "title": "Sony WF-C510 Truly Wireless Bluetooth Earbud Headphones, White | Comfortable & Compact Fit, Up to 22 Hours of Battery, Multipoint Connection, Ambient Sound Mode. IPX4 Water Resistant",
+            "price": "$48.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/51fmVuQ3CgL.jpg",
+            "url": "https://www.amazon.com/dp/B0D9R45FMH?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B09LTY6RR3",
@@ -119,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71fUfseVWkL.jpg",
             "url": "https://www.amazon.com/dp/B0DGKDQHZZ?tag=noya0b-20"
           }
-        ],
-        "Electronics": [
-          {
-            "asin": "B0DT2H17F6",
-            "slug": "beats-powerbeats-pro-2-earbuds-hr-monitor-45h-battery-quick",
-            "title": "Beats Powerbeats Pro 2 Earbuds, HR Monitor, 45H Battery - Quick Sand | Active Noise Cancelling, IPX4 Sweat & Water Resistant, Secure-Fit Earhooks, Works with Apple & Android Devices",
-            "price": "$179.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/51gfNsXzcWL.jpg",
-            "url": "https://www.amazon.com/dp/B0DT2H17F6?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0D9R45FMH",
+          "slug": "sony-wf-c510-truly-wireless-bluetooth-earbud-headphones-whit",
+          "title": "Sony WF-C510 Truly Wireless Bluetooth Earbud Headphones, White | Comfortable & Compact Fit, Up to 22 Hours of Battery, Multipoint Connection, Ambient Sound Mode. IPX4 Water Resistant",
+          "price": "$48.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/51fmVuQ3CgL.jpg",
+          "url": "https://www.amazon.com/dp/B0D9R45FMH?tag=noya0b-20"
+        },
         {
           "asin": "B09LTY6RR3",
           "slug": "kelamayi-upgrade-broom-and-dustpan-set-large-size-and-with-l",
@@ -233,23 +244,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/61U3AgGHLnL.jpg",
           "url": "https://www.amazon.com/dp/B00MUIYAHO?tag=noya0b-20"
-        },
-        {
-          "asin": "B0DT2H17F6",
-          "slug": "beats-powerbeats-pro-2-earbuds-hr-monitor-45h-battery-quick",
-          "title": "Beats Powerbeats Pro 2 Earbuds, HR Monitor, 45H Battery - Quick Sand | Active Noise Cancelling, IPX4 Sweat & Water Resistant, Secure-Fit Earhooks, Works with Apple & Android Devices",
-          "price": "$179.95",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/51gfNsXzcWL.jpg",
-          "url": "https://www.amazon.com/dp/B0DT2H17F6?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 24, 2026?",
-          "a": "The best deals today include \"kelamayi Upgrade Broom and Dustpan Set, Large Size and with ...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Gold Box Deal and are updated daily."
+          "a": "The best deals today include \"Sony WF-C510 Truly Wireless Bluetooth Earbud Headphones, Whi...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Gold Box Deal and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-25T04:40:03.807Z",
-      "updatedAt": "2026-12-25T04:40:03.807Z"
+      "generatedAt": "2026-12-25T04:50:02.090Z",
+      "updatedAt": "2026-12-25T04:50:02.090Z"
     },
     {
       "date": "2026-12-23",
@@ -16387,5 +16387,5 @@
       "updatedAt": "2026-10-27T03:50:02.721Z"
     }
   ],
-  "generatedAt": "2026-12-25T04:40:03.824Z"
+  "generatedAt": "2026-12-25T04:50:02.095Z"
 }
