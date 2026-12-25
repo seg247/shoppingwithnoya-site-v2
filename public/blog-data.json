@@ -9,9 +9,23 @@
         "Fashion",
         "Gold Box Deal",
         "Beauty",
+        "Other",
         "Home & Kitchen"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "GFC-WAYFAIR-LASTWAY-20261225",
+            "slug": "wayfair-100-dollar-digital-gift-card",
+            "title": "Wayfair 100 Dollar Digital Gift Card",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://www.giftcards.com/content/dam/bhn/live/nam/us/en/catalog-assets/product-images/07675017390/07675017390_82807_master.png/_jcr_content/renditions/webp-zoom-2048-2048.webp",
+            "url": "https://mavely.app.link/BQGSofFZ98b"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0BQZBPY2L",
@@ -93,17 +107,6 @@
             "category": "Gold Box Deal",
             "imageUrl": "https://m.media-amazon.com/images/I/61uEZUjS3CL.jpg",
             "url": "https://www.amazon.com/dp/B0DYRB4N3F?tag=noya0b-20"
-          },
-          {
-            "asin": "B0BKR4MNVR",
-            "slug": "columbia-womens-benton-springs-full-zip-aqua-haze-petite-x-s",
-            "title": "Columbia Women's Benton Springs Full Zip, Aqua Haze, Petite X-Small at Amazon Women's Coats Shop",
-            "price": "$31.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/61g537fF3tL.jpg",
-            "url": "https://www.amazon.com/dp/B0BKR4MNVR?tag=noya0b-20"
           }
         ],
         "Beauty": [
@@ -132,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "GFC-WAYFAIR-LASTWAY-20261225",
+          "slug": "wayfair-100-dollar-digital-gift-card",
+          "title": "Wayfair 100 Dollar Digital Gift Card",
+          "price": null,
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://www.giftcards.com/content/dam/bhn/live/nam/us/en/catalog-assets/product-images/07675017390/07675017390_82807_master.png/_jcr_content/renditions/webp-zoom-2048-2048.webp",
+          "url": "https://mavely.app.link/BQGSofFZ98b"
+        },
         {
           "asin": "B0BQZBPY2L",
           "slug": "stanley-quencher-h20-flow-state-tumbler-40-oz-black-handle-a",
@@ -230,23 +244,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/61jj8NEX37L.jpg",
           "url": "https://www.amazon.com/dp/B0815H6XRS?tag=noya0b-20"
-        },
-        {
-          "asin": "B0BKR4MNVR",
-          "slug": "columbia-womens-benton-springs-full-zip-aqua-haze-petite-x-s",
-          "title": "Columbia Women's Benton Springs Full Zip, Aqua Haze, Petite X-Small at Amazon Women's Coats Shop",
-          "price": "$31.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Gold Box Deal",
-          "imageUrl": "https://m.media-amazon.com/images/I/61g537fF3tL.jpg",
-          "url": "https://www.amazon.com/dp/B0BKR4MNVR?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 25, 2026?",
-          "a": "The best deals today include \"STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Black | Han...\" and 9 other hand-picked discounts. Deals span Fashion, Gold Box Deal, Beauty and are updated daily."
+          "a": "The best deals today include \"Wayfair 100 Dollar Digital Gift Card...\" and 9 other hand-picked discounts. Deals span Fashion, Gold Box Deal, Beauty and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -265,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-25T15:00:02.878Z",
-      "updatedAt": "2026-12-25T15:00:02.878Z"
+      "generatedAt": "2026-12-25T15:07:31.301Z",
+      "updatedAt": "2026-12-25T15:07:31.301Z"
     },
     {
       "date": "2026-12-24",
@@ -16378,5 +16381,5 @@
       "updatedAt": "2026-10-28T03:50:02.493Z"
     }
   ],
-  "generatedAt": "2026-12-25T15:00:02.889Z"
+  "generatedAt": "2026-12-25T15:07:31.307Z"
 }
