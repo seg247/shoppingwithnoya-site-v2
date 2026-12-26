@@ -9,10 +9,56 @@
         "Home & Kitchen",
         "Other",
         "Gold Box Deal",
-        "Fashion",
-        "Grocery & Food"
+        "Grocery & Food",
+        "Fashion"
       ],
       "byCategory": {
+        "Home & Kitchen": [
+          {
+            "asin": "B0CRMY5BMK",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-mist-handle-an",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Mist | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+            "price": "$39.65",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/514aYTw7P7L.jpg",
+            "url": "https://www.amazon.com/dp/B0CRMY5BMK?tag=noya0b-20"
+          },
+          {
+            "asin": "B0DR9PL7Y8",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-hydrangea-hand",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Hydrangea | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+            "price": "$37.86",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/51LJXeeaiVL.jpg",
+            "url": "https://www.amazon.com/dp/B0DR9PL7Y8?tag=noya0b-20"
+          },
+          {
+            "asin": "B0CQVWT2NH",
+            "slug": "hydrojug-traveler-40oz-insulated-water-bottle-with-handle-pi",
+            "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Pink Sand | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/41I8AN0RAgL.jpg",
+            "url": "https://www.amazon.com/dp/B0CQVWT2NH?tag=noya0b-20"
+          },
+          {
+            "asin": "B0C3GL93H8",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-orchid-soft-ma",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Orchid Soft Matte | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/51Xxoab0AKL.jpg",
+            "url": "https://www.amazon.com/dp/B0C3GL93H8?tag=noya0b-20"
+          }
+        ],
         "Other": [
           {
             "asin": "B00495Q5OW",
@@ -61,41 +107,6 @@
             "url": "https://www.amazon.com/dp/B01JCYVLZ2?tag=noya0b-20"
           }
         ],
-        "Home & Kitchen": [
-          {
-            "asin": "B0DR9PL7Y8",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-hydrangea-hand",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Hydrangea | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$37.86",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/51LJXeeaiVL.jpg",
-            "url": "https://www.amazon.com/dp/B0DR9PL7Y8?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CQVWT2NH",
-            "slug": "hydrojug-traveler-40oz-insulated-water-bottle-with-handle-pi",
-            "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Pink Sand | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/41I8AN0RAgL.jpg",
-            "url": "https://www.amazon.com/dp/B0CQVWT2NH?tag=noya0b-20"
-          },
-          {
-            "asin": "B0C3GL93H8",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-orchid-soft-ma",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Orchid Soft Matte | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/51Xxoab0AKL.jpg",
-            "url": "https://www.amazon.com/dp/B0C3GL93H8?tag=noya0b-20"
-          }
-        ],
         "Grocery & Food": [
           {
             "asin": "B01N05APQY",
@@ -120,21 +131,21 @@
             "category": "Fashion",
             "imageUrl": "https://m.media-amazon.com/images/I/71dw8hrKYTL.jpg",
             "url": "https://www.amazon.com/dp/B00HHOXQXU?tag=noya0b-20"
-          },
-          {
-            "asin": "B0FMMY4MKM",
-            "slug": "nike-calm-20-mens-slides-coconut-milkcoconut-milk-4-sport-sa",
-            "title": "Nike Calm 2.0 Men's Slides, Coconut Milk/Coconut Milk, 4 | Sport Sandals & Slides",
-            "price": "$70.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61PWWAXK9eL.jpg",
-            "url": "https://www.amazon.com/dp/B0FMMY4MKM?tag=noya0b-20"
           }
         ]
       },
       "deals": [
+        {
+          "asin": "B0CRMY5BMK",
+          "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-mist-handle-an",
+          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Mist | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+          "price": "$39.65",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/514aYTw7P7L.jpg",
+          "url": "https://www.amazon.com/dp/B0CRMY5BMK?tag=noya0b-20"
+        },
         {
           "asin": "B00495Q5OW",
           "slug": "listerine-total-care-anticavity-mouthwash-intense-mint-338-f",
@@ -233,23 +244,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/71dw8hrKYTL.jpg",
           "url": "https://www.amazon.com/dp/B00HHOXQXU?tag=noya0b-20"
-        },
-        {
-          "asin": "B0FMMY4MKM",
-          "slug": "nike-calm-20-mens-slides-coconut-milkcoconut-milk-4-sport-sa",
-          "title": "Nike Calm 2.0 Men's Slides, Coconut Milk/Coconut Milk, 4 | Sport Sandals & Slides",
-          "price": "$70.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/61PWWAXK9eL.jpg",
-          "url": "https://www.amazon.com/dp/B0FMMY4MKM?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 26, 2026?",
-          "a": "The best deals today include \"\udecd️Listerine Total Care Anticavity Mouthwash, Intense Mint, 3...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Gold Box Deal and are updated daily."
+          "a": "The best deals today include \"STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Mist | Hand...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Gold Box Deal and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-26T14:40:02.416Z",
-      "updatedAt": "2026-12-26T14:40:02.417Z"
+      "generatedAt": "2026-12-26T14:50:02.676Z",
+      "updatedAt": "2026-12-26T14:50:02.676Z"
     },
     {
       "date": "2026-12-25",
@@ -16369,5 +16369,5 @@
       "updatedAt": "2026-10-29T03:50:01.704Z"
     }
   ],
-  "generatedAt": "2026-12-26T14:40:02.425Z"
+  "generatedAt": "2026-12-26T14:50:02.681Z"
 }
