@@ -11,6 +11,30 @@
         "Electronics"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B0G1PJLWLZ",
+            "slug": "samsung-galaxy-buds-4-pro-2026-ai-true-wireless-bluetooth-ea",
+            "title": "Samsung Galaxy Buds 4 Pro (2026) AI True Wireless Bluetooth Earbuds, Black | Hi-Res Audio, 2-Way Speaker, ANC 2.0, Optimized Comfort, IP57, Live Translation [US Version, 2 Yr Warranty]",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/51QEHqsjzPL.jpg",
+            "url": "https://www.amazon.com/dp/B0G1PJLWLZ?tag=noya0b-20"
+          },
+          {
+            "asin": "B0CCZ26B5V",
+            "slug": "bose-quietcomfort-headphones-black-wireless-bluetooth-active",
+            "title": "Bose QuietComfort Headphones, Black | Wireless Bluetooth, Active Over Ear Noise Cancelling, With Mic, USB-C Charging, Deep Bass, Up to 24 Hours of Playtime",
+            "price": "$219.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61windvlNZL.jpg",
+            "url": "https://www.amazon.com/dp/B0CCZ26B5V?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B000P9GWGW",
@@ -55,17 +79,6 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/51HRm3dHMhL.jpg",
             "url": "https://www.amazon.com/dp/B0FB7RPM1G?tag=noya0b-20"
-          },
-          {
-            "asin": "B0DQYBMGPM",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-frost-handle-a",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Frost | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$17.50",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/51wlSfdMOUL.jpg",
-            "url": "https://www.amazon.com/dp/B0DQYBMGPM?tag=noya0b-20"
           }
         ],
         "Gold Box Deal": [
@@ -113,22 +126,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71nWM7lYvoL.jpg",
             "url": "https://www.amazon.com/dp/B0B3XH5Q3T?tag=noya0b-20"
           }
-        ],
-        "Electronics": [
-          {
-            "asin": "B0CCZ26B5V",
-            "slug": "bose-quietcomfort-headphones-black-wireless-bluetooth-active",
-            "title": "Bose QuietComfort Headphones, Black | Wireless Bluetooth, Active Over Ear Noise Cancelling, With Mic, USB-C Charging, Deep Bass, Up to 24 Hours of Playtime",
-            "price": "$219.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61windvlNZL.jpg",
-            "url": "https://www.amazon.com/dp/B0CCZ26B5V?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0G1PJLWLZ",
+          "slug": "samsung-galaxy-buds-4-pro-2026-ai-true-wireless-bluetooth-ea",
+          "title": "Samsung Galaxy Buds 4 Pro (2026) AI True Wireless Bluetooth Earbuds, Black | Hi-Res Audio, 2-Way Speaker, ANC 2.0, Optimized Comfort, IP57, Live Translation [US Version, 2 Yr Warranty]",
+          "price": null,
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/51QEHqsjzPL.jpg",
+          "url": "https://www.amazon.com/dp/B0G1PJLWLZ?tag=noya0b-20"
+        },
         {
           "asin": "B000P9GWGW",
           "slug": "kitchenaid-ksm150psby-artisan-series-5-qt-stand-mixer-with-p",
@@ -227,23 +238,12 @@
           "category": "Electronics",
           "imageUrl": "https://m.media-amazon.com/images/I/61windvlNZL.jpg",
           "url": "https://www.amazon.com/dp/B0CCZ26B5V?tag=noya0b-20"
-        },
-        {
-          "asin": "B0DQYBMGPM",
-          "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-frost-handle-a",
-          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Frost | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-          "price": "$17.50",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/51wlSfdMOUL.jpg",
-          "url": "https://www.amazon.com/dp/B0DQYBMGPM?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 25, 2026?",
-          "a": "The best deals today include \"KitchenAid KSM150PSBY Artisan Series 5-Qt. Stand Mixer with ...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Gold Box Deal, Electronics and are updated daily."
+          "a": "The best deals today include \"Samsung Galaxy Buds 4 Pro (2026) AI True Wireless Bluetooth ...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Gold Box Deal, Electronics and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -262,8 +262,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-26T04:20:02.972Z",
-      "updatedAt": "2026-12-26T04:20:02.972Z"
+      "generatedAt": "2026-12-26T04:30:02.501Z",
+      "updatedAt": "2026-12-26T04:30:02.501Z"
     },
     {
       "date": "2026-12-24",
@@ -16375,5 +16375,5 @@
       "updatedAt": "2026-10-28T03:50:02.493Z"
     }
   ],
-  "generatedAt": "2026-12-26T04:20:02.989Z"
+  "generatedAt": "2026-12-26T04:30:02.506Z"
 }
