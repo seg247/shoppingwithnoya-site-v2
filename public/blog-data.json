@@ -9,11 +9,56 @@
         "Home & Kitchen",
         "Other",
         "Gold Box Deal",
-        "Grocery & Food",
-        "Fashion"
+        "Grocery & Food"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "GFC-PFCHANGS-EOYPFC15-20261226",
+            "slug": "pf-changs-50-dollar-digital-gift-card",
+            "title": "P.F. Chang’s 50 Dollar Digital Gift Card",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://www.giftcards.com/content/dam/bhn/live/nam/us/en/catalog-assets/product-images/07675067154/07675067154_1049509_master.png/_jcr_content/renditions/webp-thumbnail-319-319.webp",
+            "url": "https://mavely.app.link/hfABEsFEb9b"
+          },
+          {
+            "asin": "B00495Q5OW",
+            "slug": "listerine-total-care-anticavity-mouthwash-intense-mint-338-f",
+            "title": "\udecd️Listerine Total Care Anticavity Mouthwash, Intense Mint, 33.8 fl. oz/1L | Fluoride Mouthwash, 6 Benefits in 1 Oral Rin",
+            "price": "$11.86",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71xPeg1Q7FL.jpg",
+            "url": "https://www.amazon.com/dp/B00495Q5OW/ref=cmswrasglapigli47Q4YZYD0M1W6WTKQB7V?tag=noya0b-20"
+          },
+          {
+            "asin": "B0H1YR4XSZ",
+            "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
+            "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat, Indoor Mats for Entryway, Machine Washable Pet Rug, Black 2ft x 4ft",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71a92FzLhML.jpg",
+            "url": "https://www.amazon.com/dp/B0H1YR4XSZ?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
+          {
+            "asin": "B0DR9PPMRP",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-40-oz-cherry-blossom",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Cherry Blossom | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/512Bj+eqStL.jpg",
+            "url": "https://www.amazon.com/dp/B0DR9PPMRP?tag=noya0b-20"
+          },
           {
             "asin": "B0CRMY5BMK",
             "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-mist-handle-an",
@@ -46,41 +91,6 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/41I8AN0RAgL.jpg",
             "url": "https://www.amazon.com/dp/B0CQVWT2NH?tag=noya0b-20"
-          },
-          {
-            "asin": "B0C3GL93H8",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-orchid-soft-ma",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Orchid Soft Matte | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/51Xxoab0AKL.jpg",
-            "url": "https://www.amazon.com/dp/B0C3GL93H8?tag=noya0b-20"
-          }
-        ],
-        "Other": [
-          {
-            "asin": "B00495Q5OW",
-            "slug": "listerine-total-care-anticavity-mouthwash-intense-mint-338-f",
-            "title": "\udecd️Listerine Total Care Anticavity Mouthwash, Intense Mint, 33.8 fl. oz/1L | Fluoride Mouthwash, 6 Benefits in 1 Oral Rin",
-            "price": "$11.86",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71xPeg1Q7FL.jpg",
-            "url": "https://www.amazon.com/dp/B00495Q5OW/ref=cmswrasglapigli47Q4YZYD0M1W6WTKQB7V?tag=noya0b-20"
-          },
-          {
-            "asin": "B0H1YR4XSZ",
-            "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
-            "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat, Indoor Mats for Entryway, Machine Washable Pet Rug, Black 2ft x 4ft",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71a92FzLhML.jpg",
-            "url": "https://www.amazon.com/dp/B0H1YR4XSZ?tag=noya0b-20"
           }
         ],
         "Gold Box Deal": [
@@ -119,22 +129,31 @@
             "imageUrl": "https://m.media-amazon.com/images/I/715720Nw5fL.jpg",
             "url": "https://www.amazon.com/dp/B01N05APQY?tag=noya0b-20"
           }
-        ],
-        "Fashion": [
-          {
-            "asin": "B00HHOXQXU",
-            "slug": "orolay-womens-thickened-down-jacket-beige-xx-large-clothing",
-            "title": "Orolay Women's Thickened Down Jacket Beige XX-Large : Clothing, Shoes & Jewelry",
-            "price": "$99.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/71dw8hrKYTL.jpg",
-            "url": "https://www.amazon.com/dp/B00HHOXQXU?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "GFC-PFCHANGS-EOYPFC15-20261226",
+          "slug": "pf-changs-50-dollar-digital-gift-card",
+          "title": "P.F. Chang’s 50 Dollar Digital Gift Card",
+          "price": null,
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://www.giftcards.com/content/dam/bhn/live/nam/us/en/catalog-assets/product-images/07675067154/07675067154_1049509_master.png/_jcr_content/renditions/webp-thumbnail-319-319.webp",
+          "url": "https://mavely.app.link/hfABEsFEb9b"
+        },
+        {
+          "asin": "B0DR9PPMRP",
+          "slug": "stanley-quencher-h20-flow-state-tumbler-40-oz-cherry-blossom",
+          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 40 oz, Cherry Blossom | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+          "price": null,
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/512Bj+eqStL.jpg",
+          "url": "https://www.amazon.com/dp/B0DR9PPMRP?tag=noya0b-20"
+        },
         {
           "asin": "B0CRMY5BMK",
           "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-mist-handle-an",
@@ -222,34 +241,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/41I8AN0RAgL.jpg",
           "url": "https://www.amazon.com/dp/B0CQVWT2NH?tag=noya0b-20"
-        },
-        {
-          "asin": "B0C3GL93H8",
-          "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-orchid-soft-ma",
-          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Orchid Soft Matte | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-          "price": null,
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/51Xxoab0AKL.jpg",
-          "url": "https://www.amazon.com/dp/B0C3GL93H8?tag=noya0b-20"
-        },
-        {
-          "asin": "B00HHOXQXU",
-          "slug": "orolay-womens-thickened-down-jacket-beige-xx-large-clothing",
-          "title": "Orolay Women's Thickened Down Jacket Beige XX-Large : Clothing, Shoes & Jewelry",
-          "price": "$99.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/71dw8hrKYTL.jpg",
-          "url": "https://www.amazon.com/dp/B00HHOXQXU?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 26, 2026?",
-          "a": "The best deals today include \"STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Mist | Hand...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Gold Box Deal and are updated daily."
+          "a": "The best deals today include \"P.F. Chang’s 50 Dollar Digital Gift Card...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Gold Box Deal and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +265,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-26T15:00:02.830Z",
-      "updatedAt": "2026-12-26T15:00:02.831Z"
+      "generatedAt": "2026-12-26T15:08:59.973Z",
+      "updatedAt": "2026-12-26T15:08:59.973Z"
     },
     {
       "date": "2026-12-25",
@@ -16369,5 +16366,5 @@
       "updatedAt": "2026-10-29T03:50:01.704Z"
     }
   ],
-  "generatedAt": "2026-12-26T15:00:02.838Z"
+  "generatedAt": "2026-12-26T15:08:59.979Z"
 }
