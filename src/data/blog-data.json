@@ -9,11 +9,24 @@
         "Gold Box Deal",
         "Fashion",
         "Other",
+        "Garden & Outdoor",
         "Beauty",
-        "Pet Supplies",
-        "Grocery & Food"
+        "Pet Supplies"
       ],
       "byCategory": {
+        "Garden & Outdoor": [
+          {
+            "asin": "B01LYR6VNZ",
+            "slug": "blackdecker-15-cup-electric-food-chopper-one-touch-pulse-150",
+            "title": "\udecd️BLACK+DECKER 1.5-Cup Electric Food Chopper, One Touch Pulse, 150W Motor, Stay-Sharp Blade, Dishwasher Safe",
+            "price": "$19.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Garden & Outdoor",
+            "imageUrl": "https://m.media-amazon.com/images/I/815Gfj8hrhL.jpg",
+            "url": "https://www.amazon.com/dp/B01LYR6VNZ?tag=noya0b-20"
+          }
+        ],
         "Fashion": [
           {
             "asin": "B08Z3MWP15",
@@ -122,22 +135,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/61bk4p5x57L.jpg",
             "url": "https://amazon.com/dp/B0CRH442K4?tag=noya0b-20"
           }
-        ],
-        "Grocery & Food": [
-          {
-            "asin": "B0H2PN1FRS",
-            "slug": "nespresso-original-ristretto-italiano-dark-roast-20-count-es",
-            "title": "\udecd️Nespresso Original, Ristretto Italiano, Dark Roast, 20-Count Espresso Pods | Dark-Roast Coffee Capsules, Powerful roas",
-            "price": "$19.80",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Grocery & Food",
-            "imageUrl": "https://m.media-amazon.com/images/I/61rjBE7pVVL.jpg",
-            "url": "https://www.amazon.com/dp/B0H2PN1FRS?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B01LYR6VNZ",
+          "slug": "blackdecker-15-cup-electric-food-chopper-one-touch-pulse-150",
+          "title": "\udecd️BLACK+DECKER 1.5-Cup Electric Food Chopper, One Touch Pulse, 150W Motor, Stay-Sharp Blade, Dishwasher Safe",
+          "price": "$19.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Garden & Outdoor",
+          "imageUrl": "https://m.media-amazon.com/images/I/815Gfj8hrhL.jpg",
+          "url": "https://www.amazon.com/dp/B01LYR6VNZ?tag=noya0b-20"
+        },
         {
           "asin": "B08Z3MWP15",
           "slug": "btfbm-summer-dresses-for-women-2026-casual-sleeveless-mini-d",
@@ -236,23 +247,12 @@
           "category": "Other",
           "imageUrl": "https://m.media-amazon.com/images/I/71e5b-TZjiL.jpg",
           "url": "https://www.amazon.com/dp/B0CLXVFZK6?tag=noya0b-20"
-        },
-        {
-          "asin": "B0H2PN1FRS",
-          "slug": "nespresso-original-ristretto-italiano-dark-roast-20-count-es",
-          "title": "\udecd️Nespresso Original, Ristretto Italiano, Dark Roast, 20-Count Espresso Pods | Dark-Roast Coffee Capsules, Powerful roas",
-          "price": "$19.80",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Grocery & Food",
-          "imageUrl": "https://m.media-amazon.com/images/I/61rjBE7pVVL.jpg",
-          "url": "https://www.amazon.com/dp/B0H2PN1FRS?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 26, 2026?",
-          "a": "The best deals today include \"\udecd️BTFBM Summer Dresses for Women 2026 Casual Sleeveless Mini...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Fashion, Other and are updated daily."
+          "a": "The best deals today include \"\udecd️BLACK+DECKER 1.5-Cup Electric Food Chopper, One Touch Puls...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Fashion, Other and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-26T22:40:06.888Z",
-      "updatedAt": "2026-12-26T22:40:06.889Z"
+      "generatedAt": "2026-12-26T22:50:04.745Z",
+      "updatedAt": "2026-12-26T22:50:04.745Z"
     },
     {
       "date": "2026-12-25",
@@ -16372,5 +16372,5 @@
       "updatedAt": "2026-10-29T03:50:01.704Z"
     }
   ],
-  "generatedAt": "2026-12-26T22:40:06.942Z"
+  "generatedAt": "2026-12-26T22:50:04.757Z"
 }
