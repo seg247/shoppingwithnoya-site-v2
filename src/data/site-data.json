@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:20:01.073Z",
+  "generatedAt": "2026-12-27T05:30:00.606Z",
   "total": 500,
   "activeTotal": 494,
   "posts": [
@@ -1076,6 +1076,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gk34hzdm-hallmark-keepsake-microsoft-halo-unsc-warthog-christmas-orna",
+      "asin": "B0GK34HZDM",
+      "title": "Hallmark Keepsake Microsoft Halo UNSC Warthog Christmas Ornament",
+      "url": "https://www.amazon.com/dp/B0GK34HZDM?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-27T05:20:54.324Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/A1fMzYrmDaL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8125,22 +8145,6 @@
       "ts": "2026-12-19T14:00:31.794Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71adfhnOF+L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0fjmldy2q-collagen-face-cream-with-retinol-hyaluronic-acid-fragrance-f",
-      "asin": "B0FJMLDY2Q",
-      "title": "Collagen Face Cream with Retinol & Hyaluronic Acid - Fragrance-Free, Women",
-      "url": "https://www.amazon.com/dp/B0FJMLDY2Q?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Health",
-      "ts": "2026-12-19T13:40:30.988Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81IAWnsuv0L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -37616,6 +37620,16 @@
       "category": "Gaming",
       "ts": "2026-12-19T13:20:37.541Z",
       "archivedAt": "2026-12-27T05:10:01.210Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0fjmldy2q-collagen-face-cream-with-retinol-hyaluronic-acid-fragrance-f",
+      "asin": "B0FJMLDY2Q",
+      "title": "Collagen Face Cream with Retinol & Hyaluronic Acid - Fragrance-Free, Women",
+      "url": "https://www.amazon.com/dp/B0FJMLDY2Q?tag=noya0b-20",
+      "category": "Health",
+      "ts": "2026-12-19T13:40:30.988Z",
+      "archivedAt": "2026-12-27T05:30:00.606Z",
       "status": "archived"
     }
   ]
