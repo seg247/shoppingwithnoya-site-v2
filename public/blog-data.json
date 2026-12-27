@@ -9,10 +9,23 @@
         "Beauty",
         "Gold Box Deal",
         "Home & Kitchen",
-        "Fashion",
-        "Grocery & Food"
+        "Other",
+        "Fashion"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B0H1YRCSF2",
+            "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
+            "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat, Indoor Mats for Entryway, Machine Washable Pet Rug, Sage 2ft x 4ft",
+            "price": "$35.46",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71ediYgsZ8L.jpg",
+            "url": "https://www.amazon.com/dp/B0H1YRCSF2?tag=noya0b-20"
+          }
+        ],
         "Gold Box Deal": [
           {
             "asin": "B0FHYPZWJ7",
@@ -119,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71Zc57KxE1L.jpg",
             "url": "https://www.amazon.com/dp/B0CLVXN38D?tag=noya0b-20"
           }
-        ],
-        "Grocery & Food": [
-          {
-            "asin": "B08MBK25TM",
-            "slug": "bohems-espresso-cups-32-ounce-small-demitasse-clear-glass-es",
-            "title": "\udecd️BOHEM'S Espresso Cups, 3.2-Ounce. Small Demitasse Clear Glass Espresso Drinkware, Set Of 2 Cups, Saucers and Stainless",
-            "price": "$19.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Grocery & Food",
-            "imageUrl": "https://m.media-amazon.com/images/I/611J33iV5sL.jpg",
-            "url": "https://www.amazon.com/dp/B08MBK25TM/ref=cmswrasglapaglidl_7N7CDHWX7VK24BR2PS0V?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0H1YRCSF2",
+          "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
+          "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug, Slip Resistant Front Door Mat, Indoor Mats for Entryway, Machine Washable Pet Rug, Sage 2ft x 4ft",
+          "price": "$35.46",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/71ediYgsZ8L.jpg",
+          "url": "https://www.amazon.com/dp/B0H1YRCSF2?tag=noya0b-20"
+        },
         {
           "asin": "B0FHYPZWJ7",
           "slug": "seed-pm-02-sleep-restore-for-adults-30-day-supply-with-jar-n",
@@ -233,23 +244,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/71Zc57KxE1L.jpg",
           "url": "https://www.amazon.com/dp/B0CLVXN38D?tag=noya0b-20"
-        },
-        {
-          "asin": "B08MBK25TM",
-          "slug": "bohems-espresso-cups-32-ounce-small-demitasse-clear-glass-es",
-          "title": "\udecd️BOHEM'S Espresso Cups, 3.2-Ounce. Small Demitasse Clear Glass Espresso Drinkware, Set Of 2 Cups, Saucers and Stainless",
-          "price": "$19.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Grocery & Food",
-          "imageUrl": "https://m.media-amazon.com/images/I/611J33iV5sL.jpg",
-          "url": "https://www.amazon.com/dp/B08MBK25TM/ref=cmswrasglapaglidl_7N7CDHWX7VK24BR2PS0V?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 27, 2026?",
-          "a": "The best deals today include \"Seed PM-02 Sleep + Restore - for Adults - 30-Day Supply with...\" and 9 other hand-picked discounts. Deals span Beauty, Gold Box Deal, Home & Kitchen and are updated daily."
+          "a": "The best deals today include \"Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfib...\" and 9 other hand-picked discounts. Deals span Beauty, Gold Box Deal, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-27T16:20:02.614Z",
-      "updatedAt": "2026-12-27T16:20:02.614Z"
+      "generatedAt": "2026-12-27T16:30:02.934Z",
+      "updatedAt": "2026-12-27T16:30:02.934Z"
     },
     {
       "date": "2026-12-26",
@@ -16369,5 +16369,5 @@
       "updatedAt": "2026-10-30T03:50:01.949Z"
     }
   ],
-  "generatedAt": "2026-12-27T16:20:02.619Z"
+  "generatedAt": "2026-12-27T16:30:02.940Z"
 }
