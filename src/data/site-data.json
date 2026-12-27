@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T05:00:00.454Z",
+  "generatedAt": "2026-12-27T05:10:01.210Z",
   "total": 500,
   "activeTotal": 494,
   "posts": [
@@ -1076,6 +1076,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b09vpk6tp8-amazon-essentials-eyelash-curler-black-previously-amazon-bas",
+      "asin": "B09VPK6TP8",
+      "title": "Amazon Essentials Eyelash Curler, Black (Previously Amazon Basics) : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B09VPK6TP8?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-27T05:00:51.178Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61oOgMb-Q4L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8121,22 +8141,6 @@
       "ts": "2026-12-19T13:40:30.988Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81IAWnsuv0L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0gk2mjzd7-monopoly-a-court-of-thorns-and-roses-special-edition-board-g",
-      "asin": "B0GK2MJZD7",
-      "title": "Monopoly: A Court of Thorns and Roses Special Edition Board Game for Adults | Officially Licensed | Ages 17+ | 2-6 Players (Amazon Exclusive)",
-      "url": "https://www.amazon.com/dp/B0GK2MJZD7?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gaming",
-      "ts": "2026-12-19T13:20:37.541Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81a1pzX4jFL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -37602,6 +37606,16 @@
       "category": "Other",
       "ts": "2026-12-19T13:00:35.316Z",
       "archivedAt": "2026-12-27T04:50:01.072Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0gk2mjzd7-monopoly-a-court-of-thorns-and-roses-special-edition-board-g",
+      "asin": "B0GK2MJZD7",
+      "title": "Monopoly: A Court of Thorns and Roses Special Edition Board Game for Adults | Officially Licensed | Ages 17+ | 2-6 Players (Amazon Exclusive)",
+      "url": "https://www.amazon.com/dp/B0GK2MJZD7?tag=noya0b-20",
+      "category": "Gaming",
+      "ts": "2026-12-19T13:20:37.541Z",
+      "archivedAt": "2026-12-27T05:10:01.210Z",
       "status": "archived"
     }
   ]
