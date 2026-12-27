@@ -9,10 +9,24 @@
         "Other",
         "Home & Kitchen",
         "Fashion",
+        "Electronics",
         "Beauty",
         "Gold Box Deal"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B09GPYL7BJ",
+            "slug": "sonos-beam-gen-2-black-soundbar-with-dolby-atmos-5-driver-ar",
+            "title": "Sonos Beam Gen 2 - Black - Soundbar with Dolby Atmos | 5-Driver Array with 3D Surround | Alexa | Works with Sonos Sub Mini & Rears | WiFi | Ethernet & AirPlay 2 | HDMI eARC",
+            "price": "$399.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/51kIR1gKWYL.jpg",
+            "url": "https://www.amazon.com/dp/B09GPYL7BJ?tag=noya0b-20"
+          }
+        ],
         "Other": [
           {
             "asin": "B0DK1SZ74C",
@@ -83,17 +97,6 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/813lgslYfoL.jpg",
             "url": "https://www.amazon.com/dp/B0CJHRS7GC?tag=noya0b-20"
-          },
-          {
-            "asin": "B0FPZR13DM",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-ponderosa-star",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Ponderosa Star | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/51gn19ImOPL.jpg",
-            "url": "https://www.amazon.com/dp/B0FPZR13DM?tag=noya0b-20"
           }
         ],
         "Fashion": [
@@ -135,6 +138,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B09GPYL7BJ",
+          "slug": "sonos-beam-gen-2-black-soundbar-with-dolby-atmos-5-driver-ar",
+          "title": "Sonos Beam Gen 2 - Black - Soundbar with Dolby Atmos | 5-Driver Array with 3D Surround | Alexa | Works with Sonos Sub Mini & Rears | WiFi | Ethernet & AirPlay 2 | HDMI eARC",
+          "price": "$399.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/51kIR1gKWYL.jpg",
+          "url": "https://www.amazon.com/dp/B09GPYL7BJ?tag=noya0b-20"
+        },
         {
           "asin": "B0DK1SZ74C",
           "slug": "vmjfbj-blue-light-glasses-for-men-women-computer-glasses-cle",
@@ -233,23 +247,12 @@
           "category": "Gold Box Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/71-bATxtOML.jpg",
           "url": "https://www.amazon.com/dp/B0H1YJ3SCM?tag=noya0b-20"
-        },
-        {
-          "asin": "B0FPZR13DM",
-          "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-ponderosa-star",
-          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Ponderosa Star | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-          "price": null,
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/51gn19ImOPL.jpg",
-          "url": "https://www.amazon.com/dp/B0FPZR13DM?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 27, 2026?",
-          "a": "The best deals today include \"VMJFBJ Blue Light Glasses For Men Women Computer Glasses Cle...\" and 9 other hand-picked discounts. Deals span Other, Home & Kitchen, Fashion and are updated daily."
+          "a": "The best deals today include \"Sonos Beam Gen 2 - Black - Soundbar with Dolby Atmos | 5-Dri...\" and 9 other hand-picked discounts. Deals span Other, Home & Kitchen, Fashion and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-27T23:40:02.987Z",
-      "updatedAt": "2026-12-27T23:40:02.988Z"
+      "generatedAt": "2026-12-27T23:50:02.436Z",
+      "updatedAt": "2026-12-27T23:50:02.436Z"
     },
     {
       "date": "2026-12-26",
@@ -16369,5 +16372,5 @@
       "updatedAt": "2026-10-30T03:50:01.949Z"
     }
   ],
-  "generatedAt": "2026-12-27T23:40:02.993Z"
+  "generatedAt": "2026-12-27T23:50:02.441Z"
 }
