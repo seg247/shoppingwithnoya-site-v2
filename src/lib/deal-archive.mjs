@@ -18,6 +18,17 @@ function validTimestamp(value) {
 }
 // Only reviewed, previously published partner destinations. Never trust an arbitrary short link.
 const reviewedPartners = new Set([
+  ["manual-walmart-gift-sets-on-clearance", null, "https://mavely.app.link/i4NjaFhra9b", "2026-12-27T15:24:08.465Z", "Walmart Gift Sets", "Home & Kitchen"],
+  ["manual-kohl-s-clearance-is-on", null, "https://mavely.app.link/OT6LmpR398b", "2026-12-25T16:08:16.389Z", "Kohl\u2019s Shopping Collection", "Fashion"],
+  ["manual-walmart-christmas-tree-clearance", null, "https://mavely.app.link/z6z0Sy0W98b", "2026-12-25T14:42:09.452Z", "Walmart Christmas Trees", "Home & Kitchen"],
+  ["gfc-crumbl-lastcrum-20261220-crumbl-50-dollar-digital-gift-card", "GFC-CRUMBL-LASTCRUM-20261220", "https://mavely.app.link/EwUEW1nH18b", "2026-12-20T18:41:41.854Z", "Crumbl 50 Dollar Digital Gift Card", "Grocery & Food"],
+  ["ulta-osea-2626617-20261227-osea-undaria-algae-body-wash-8-oz", "ULTA-OSEA-2626617-20261227", "https://mavely.app.link/ecWI5Kvjd9b", "2026-12-27T15:06:59.180Z", "OSEA Undaria Algae Body Wash 8 oz", "Beauty"],
+  ["gfc-pfchangs-eoypfc15-20261226-p-f-chang-s-50-dollar-digital-gift-card", "GFC-PFCHANGS-EOYPFC15-20261226", "https://mavely.app.link/hfABEsFEb9b", "2026-12-26T15:08:53.604Z", "P.F. Chang\u2019s 50 Dollar Digital Gift Card", "Other"],
+  ["gfc-wayfair-lastway-20261225-wayfair-100-dollar-digital-gift-card", "GFC-WAYFAIR-LASTWAY-20261225", "https://mavely.app.link/BQGSofFZ98b", "2026-12-25T15:07:29.812Z", "Wayfair 100 Dollar Digital Gift Card", "Other"],
+  ["lego-10353-20261224-lego-icons-williams-racing-fw14b-and-nigel-mansell-10353", "LEGO-10353-20261224", "https://mavely.app.link/UEPQZeTk88b", "2026-12-24T15:08:05.747Z", "LEGO Icons Williams Racing FW14B and Nigel Mansell 10353", "Toys & Kids"],
+  ["gfc-uber-lastride-20261223-uber-100-dollar-digital-gift-card", "GFC-UBER-LASTRIDE-20261223", "https://mavely.app.link/57bEfkZF68b", "2026-12-23T15:09:10.881Z", "Uber 100 Dollar Digital Gift Card", "Other"],
+  ["gfc-davebusters-lastgame-20261222-dave-and-busters-50-dollar-digital-gift-card", "GFC-DAVEBUSTERS-LASTGAME-20261222", "https://mavely.app.link/EFBa6b3048b", "2026-12-22T15:08:09.624Z", "Dave and Busters 50 Dollar Digital Gift Card", "Toys & Kids"],
+  ["gfc-bath-lastbath-20261221-bath-and-body-works-100-dollar-digital-gift-card", "GFC-BATH-LASTBATH-20261221", "https://mavely.app.link/h6nt0j2l38b", "2026-12-21T15:06:07.625Z", "Bath and Body Works 100 Dollar Digital Gift Card", "Beauty"],
   ["gfc-ngwbuild-20261211-lego-digital-gift-card", "GFC-NGWBUILD-20261211", "https://mavely.app.link/gwcjHt2KM8b", "2026-12-11T15:06:02.227Z", "LEGO Digital Gift Card", "Toys & Kids"],
   ["manual-supergoop-triple-prep-weightless-multitasking-moisturizer-sp", null, "https://mavely.app.link/g40HPDYnp8b", "2026-11-27T19:23:41.000Z", "Supergoop! Triple Prep Weightless Multitasking Moisturizer SPF 40 — 1.7 fl oz", "Beauty"],
   ["manual-tula-24-7-moisture-hydrating-day-night-cream-classic-1-5-oz", null, "https://mavely.app.link/oGXAeEdbr8b", "2026-11-30T07:27:00.000Z", "TULA 24-7 Moisture Hydrating Day & Night Cream — Classic, 1.5 oz.", "Beauty"],
