@@ -9,11 +9,24 @@
         "Gold Box Deal",
         "Home & Kitchen",
         "Grocery & Food",
+        "Beauty",
         "Electronics",
-        "Fashion",
-        "Other"
+        "Fashion"
       ],
       "byCategory": {
+        "Beauty": [
+          {
+            "asin": "B00J1FNW28",
+            "slug": "palmers-skin-therapy-face-oil-moisturizing-cocoa-butter-form",
+            "title": "\udecd️Palmer's Skin Therapy Face Oil, Moisturizing Cocoa Butter Formula (1 Fl Oz) | Hydrating Face Moisturizer, Vitamin E, C",
+            "price": "$13.49",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/71nMn2NqTfL.jpg",
+            "url": "https://www.amazon.com/dp/B00J1FNW28?tag=noya0b-20"
+          }
+        ],
         "Electronics": [
           {
             "asin": "B0HPFP4FWS",
@@ -122,22 +135,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/611f4EDscTL.jpg",
             "url": "https://www.amazon.com/dp/B0DQY7Y43C?tag=noya0b-20"
           }
-        ],
-        "Other": [
-          {
-            "asin": "B0FLYL6DBL",
-            "slug": "ray-ban-meta-gen-2-wayfarer-smart-ai-glasses-shiny-black-tra",
-            "title": "Ray-Ban Meta (Gen 2) Wayfarer Smart AI Glasses, Shiny Black, Transitions® | Gen 2 Wayfarer, Shiny Black, Transitions Graphite Green",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/51IK2l2msBL.jpg",
-            "url": "https://www.amazon.com/dp/B0FLYL6DBL?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B00J1FNW28",
+          "slug": "palmers-skin-therapy-face-oil-moisturizing-cocoa-butter-form",
+          "title": "\udecd️Palmer's Skin Therapy Face Oil, Moisturizing Cocoa Butter Formula (1 Fl Oz) | Hydrating Face Moisturizer, Vitamin E, C",
+          "price": "$13.49",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Beauty",
+          "imageUrl": "https://m.media-amazon.com/images/I/71nMn2NqTfL.jpg",
+          "url": "https://www.amazon.com/dp/B00J1FNW28?tag=noya0b-20"
+        },
         {
           "asin": "B0HPFP4FWS",
           "slug": "soopii-6-port-retractable-charging-station-for-multiple-devi",
@@ -236,23 +247,12 @@
           "category": "Grocery & Food",
           "imageUrl": "https://m.media-amazon.com/images/I/71-O2pb8ReL.jpg",
           "url": "https://www.amazon.com/dp/B01IIGQ5KG?tag=noya0b-20"
-        },
-        {
-          "asin": "B0FLYL6DBL",
-          "slug": "ray-ban-meta-gen-2-wayfarer-smart-ai-glasses-shiny-black-tra",
-          "title": "Ray-Ban Meta (Gen 2) Wayfarer Smart AI Glasses, Shiny Black, Transitions® | Gen 2 Wayfarer, Shiny Black, Transitions Graphite Green",
-          "price": null,
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/51IK2l2msBL.jpg",
-          "url": "https://www.amazon.com/dp/B0FLYL6DBL?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 28, 2026?",
-          "a": "The best deals today include \"\udecd️SooPii 6-Port Retractable Charging Station for Multiple De...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Home & Kitchen, Grocery & Food and are updated daily."
+          "a": "The best deals today include \"\udecd️Palmer's Skin Therapy Face Oil, Moisturizing Cocoa Butter ...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Home & Kitchen, Grocery & Food and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-28T11:20:03.081Z",
-      "updatedAt": "2026-12-28T11:20:03.081Z"
+      "generatedAt": "2026-12-28T11:30:03.063Z",
+      "updatedAt": "2026-12-28T11:30:03.063Z"
     },
     {
       "date": "2026-12-27",
@@ -16369,5 +16369,5 @@
       "updatedAt": "2026-10-31T03:50:02.324Z"
     }
   ],
-  "generatedAt": "2026-12-28T11:20:03.092Z"
+  "generatedAt": "2026-12-28T11:30:03.069Z"
 }
