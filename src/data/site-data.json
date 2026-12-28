@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T22:20:02.270Z",
+  "generatedAt": "2026-12-28T22:30:01.973Z",
   "rolloverRiskSlugs": [],
   "total": 500,
   "activeTotal": 495,
@@ -1128,6 +1128,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0c5j3mc76-amazon-com-upsimples-18x24-picture-frame-wall-decor-poster-f",
+      "asin": "B0C5J3MC76",
+      "title": "Amazon.com - upsimples 18x24 Picture Frame, Wall Decor Poster Frames, Black 1 Pack | 18 x 24 Frame, 16x20 Frame with Mat for Gallery Wall, Family, Baby, Dog, Dorm, Christmas",
+      "url": "https://www.amazon.com/dp/B0C5J3MC76?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Gold Box Deal",
+      "ts": "2026-12-28T22:20:52.200Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71kxzdweG2L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8142,22 +8162,6 @@
       "ts": "2026-12-21T23:00:42.314Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81Qh++ychUL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b00007it2q-kitchenaid-ksm150pscv-artisan-series-5-qt-stand-mixer-with-p",
-      "asin": "B00007IT2Q",
-      "title": "KitchenAid KSM150PSCV Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Caviar: Electric Stand Mixers: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B00007IT2Q?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gold Box Deal",
-      "ts": "2026-12-21T22:40:45.818Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61H0IzwkduL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -38543,6 +38547,16 @@
       "category": "Grocery & Food",
       "ts": "2026-12-21T22:20:20.042Z",
       "archivedAt": "2026-12-28T22:10:01.933Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b00007it2q-kitchenaid-ksm150pscv-artisan-series-5-qt-stand-mixer-with-p",
+      "asin": "B00007IT2Q",
+      "title": "KitchenAid KSM150PSCV Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Caviar: Electric Stand Mixers: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B00007IT2Q?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-12-21T22:40:45.818Z",
+      "archivedAt": "2026-12-28T22:30:01.973Z",
       "status": "archived"
     }
   ]
