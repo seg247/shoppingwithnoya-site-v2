@@ -9,35 +9,21 @@
         "Gold Box Deal",
         "Home & Kitchen",
         "Grocery & Food",
-        "Other",
-        "Electronics"
+        "Other"
       ],
       "byCategory": {
-        "Home & Kitchen": [
-          {
-            "asin": "B0CRMZ9PFR",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-fuchsia-handle",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Fuchsia | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$30.89",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/61aFG92FqLL.jpg",
-            "url": "https://www.amazon.com/dp/B0CRMZ9PFR?tag=noya0b-20"
-          },
-          {
-            "asin": "B0HM9NMZ5Y",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-popsicle-peppe",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Popsicle Peppermint Stripe | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$17.50",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/51Qq+oYcFDL.jpg",
-            "url": "https://www.amazon.com/dp/B0HM9NMZ5Y?tag=noya0b-20"
-          }
-        ],
         "Gold Box Deal": [
+          {
+            "asin": "B09RTVN5GN",
+            "slug": "energizer-alkaline-power-aaa-batteries-32-pack-long-lasting",
+            "title": "Energizer Alkaline Power AAA Batteries (32 Pack), Long-Lasting | For wireless mouse, flashlights, thermometers, smart home devices, and controllers; hold power for up to 10 years in storage : Health & Household",
+            "price": "$14.13",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/81+I1M5LVqL.jpg",
+            "url": "https://www.amazon.com/dp/B09RTVN5GN?tag=noya0b-20"
+          },
           {
             "asin": "B0BQZBPS4G",
             "slug": "stanley-quencher-h20-flow-state-tumbler-40-oz-cream-tonal-ha",
@@ -94,6 +80,30 @@
             "url": "https://www.amazon.com/dp/B0GM32FZNS?tag=noya0b-20"
           }
         ],
+        "Home & Kitchen": [
+          {
+            "asin": "B0CRMZ9PFR",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-fuchsia-handle",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Fuchsia | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+            "price": "$30.89",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/61aFG92FqLL.jpg",
+            "url": "https://www.amazon.com/dp/B0CRMZ9PFR?tag=noya0b-20"
+          },
+          {
+            "asin": "B0HM9NMZ5Y",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-popsicle-peppe",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Popsicle Peppermint Stripe | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+            "price": "$17.50",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/51Qq+oYcFDL.jpg",
+            "url": "https://www.amazon.com/dp/B0HM9NMZ5Y?tag=noya0b-20"
+          }
+        ],
         "Grocery & Food": [
           {
             "asin": "B01IIGQ5KG",
@@ -119,22 +129,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/51IK2l2msBL.jpg",
             "url": "https://www.amazon.com/dp/B0FLYL6DBL?tag=noya0b-20"
           }
-        ],
-        "Electronics": [
-          {
-            "asin": "B0DPMLQ285",
-            "slug": "supfine-magnetic-for-iphone-se-case-2022-3rd2020-2nd-iphone",
-            "title": "SUPFINE Magnetic for iPhone SE Case 2022 (3rd)/2020 (2nd), iPhone 8 Case | with Screen Protector, Translucent Matte, Compatible with MagSafe, Military Grade Drop Proof, Deep Blue : Cell Phones & Accessories",
-            "price": "$11.69",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61X6k-NJLgL.jpg",
-            "url": "https://www.amazon.com/dp/B0DPMLQ285?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B09RTVN5GN",
+          "slug": "energizer-alkaline-power-aaa-batteries-32-pack-long-lasting",
+          "title": "Energizer Alkaline Power AAA Batteries (32 Pack), Long-Lasting | For wireless mouse, flashlights, thermometers, smart home devices, and controllers; hold power for up to 10 years in storage : Health & Household",
+          "price": "$14.13",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Gold Box Deal",
+          "imageUrl": "https://m.media-amazon.com/images/I/81+I1M5LVqL.jpg",
+          "url": "https://www.amazon.com/dp/B09RTVN5GN?tag=noya0b-20"
+        },
         {
           "asin": "B0CRMZ9PFR",
           "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-fuchsia-handle",
@@ -233,23 +241,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/51Qq+oYcFDL.jpg",
           "url": "https://www.amazon.com/dp/B0HM9NMZ5Y?tag=noya0b-20"
-        },
-        {
-          "asin": "B0DPMLQ285",
-          "slug": "supfine-magnetic-for-iphone-se-case-2022-3rd2020-2nd-iphone",
-          "title": "SUPFINE Magnetic for iPhone SE Case 2022 (3rd)/2020 (2nd), iPhone 8 Case | with Screen Protector, Translucent Matte, Compatible with MagSafe, Military Grade Drop Proof, Deep Blue : Cell Phones & Accessories",
-          "price": "$11.69",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/61X6k-NJLgL.jpg",
-          "url": "https://www.amazon.com/dp/B0DPMLQ285?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 28, 2026?",
-          "a": "The best deals today include \"STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Fuchsia | H...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Home & Kitchen, Grocery & Food and are updated daily."
+          "a": "The best deals today include \"Energizer Alkaline Power AAA Batteries (32 Pack), Long-Lasti...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Home & Kitchen, Grocery & Food and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +265,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-28T09:40:02.591Z",
-      "updatedAt": "2026-12-28T09:40:02.591Z"
+      "generatedAt": "2026-12-28T09:50:02.533Z",
+      "updatedAt": "2026-12-28T09:50:02.533Z"
     },
     {
       "date": "2026-12-27",
@@ -16366,5 +16363,5 @@
       "updatedAt": "2026-10-31T03:50:02.324Z"
     }
   ],
-  "generatedAt": "2026-12-28T09:40:02.597Z"
+  "generatedAt": "2026-12-28T09:50:02.538Z"
 }
