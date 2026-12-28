@@ -10,10 +10,44 @@
         "Home & Kitchen",
         "Tools & Hardware",
         "Beauty",
-        "Electronics",
-        "Fashion"
+        "Electronics"
       ],
       "byCategory": {
+        "Home & Kitchen": [
+          {
+            "asin": "B0768LRN6T",
+            "slug": "intex-10in-twin-dura-beam-single-high-air-mattress-pump-sold",
+            "title": "\udecd️INTEX 10in Twin Dura-Beam Single-High Air Mattress, Pump Sold Separately | 64101E - Fiber-Tech Single-High Portable In",
+            "price": "$45.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/61PiLAGQWGL.jpg",
+            "url": "https://www.amazon.com/dp/B0768LRN6T/ref=cmswrasglapiglidl_TMSGP3RFRWC9E0DCYD32?tag=noya0b-20"
+          },
+          {
+            "asin": "B0G49B134M",
+            "slug": "glocusent-candle-warmer-lamp-with-timer-dimmable-fireworks",
+            "title": "\udecd️Glocusent Candle Warmer Lamp with Timer, Dimmable, (Fireworks)",
+            "price": "$25.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/71v3CbeWdIL.jpg",
+            "url": "https://www.amazon.com/dp/B0G49B134M?tag=noya0b-20"
+          },
+          {
+            "asin": "B0GY4L6W92",
+            "slug": "12-pack-macaron-craft-organizers-and-storage-box-with-compar",
+            "title": "\udecd️12 Pack Macaron Craft Organizers and Storage Box with Compartments, 4 Color | Divided Storage Tray, Plastic Caddy Box,",
+            "price": "$29.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/71iFDsZmWML.jpg",
+            "url": "https://www.amazon.com/dp/B0GY4L6W92?tag=noya0b-20"
+          }
+        ],
         "Other": [
           {
             "asin": "B0FD7LSCTD",
@@ -73,30 +107,6 @@
             "url": "https://www.amazon.com/dp/B0F91652KM/ref=cmswrasglapiglidl_3JHFVA9VTDBHR9RS4ZFW?tag=noya0b-20"
           }
         ],
-        "Home & Kitchen": [
-          {
-            "asin": "B0G49B134M",
-            "slug": "glocusent-candle-warmer-lamp-with-timer-dimmable-fireworks",
-            "title": "\udecd️Glocusent Candle Warmer Lamp with Timer, Dimmable, (Fireworks)",
-            "price": "$25.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/71v3CbeWdIL.jpg",
-            "url": "https://www.amazon.com/dp/B0G49B134M?tag=noya0b-20"
-          },
-          {
-            "asin": "B0GY4L6W92",
-            "slug": "12-pack-macaron-craft-organizers-and-storage-box-with-compar",
-            "title": "\udecd️12 Pack Macaron Craft Organizers and Storage Box with Compartments, 4 Color | Divided Storage Tray, Plastic Caddy Box,",
-            "price": "$29.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/71iFDsZmWML.jpg",
-            "url": "https://www.amazon.com/dp/B0GY4L6W92?tag=noya0b-20"
-          }
-        ],
         "Beauty": [
           {
             "asin": "B00J1FNW28",
@@ -122,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71xCIqVuGAL.jpg",
             "url": "https://www.amazon.com/dp/B0HPFP4FWS?tag=noya0b-20"
           }
-        ],
-        "Fashion": [
-          {
-            "asin": "B0GTWXF5ZS",
-            "slug": "coach-tabby-wallet-clothing-shoes-jewelry",
-            "title": "Coach Tabby Wallet : Clothing, Shoes & Jewelry",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/815fvgINvFL.jpg",
-            "url": "https://www.amazon.com/dp/B0GTWXF5ZS?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0768LRN6T",
+          "slug": "intex-10in-twin-dura-beam-single-high-air-mattress-pump-sold",
+          "title": "\udecd️INTEX 10in Twin Dura-Beam Single-High Air Mattress, Pump Sold Separately | 64101E - Fiber-Tech Single-High Portable In",
+          "price": "$45.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/61PiLAGQWGL.jpg",
+          "url": "https://www.amazon.com/dp/B0768LRN6T/ref=cmswrasglapiglidl_TMSGP3RFRWC9E0DCYD32?tag=noya0b-20"
+        },
         {
           "asin": "B0FD7LSCTD",
           "slug": "rubbermaid-easystore-containers-stackable-food-storage-neat",
@@ -236,23 +244,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/71iFDsZmWML.jpg",
           "url": "https://www.amazon.com/dp/B0GY4L6W92?tag=noya0b-20"
-        },
-        {
-          "asin": "B0GTWXF5ZS",
-          "slug": "coach-tabby-wallet-clothing-shoes-jewelry",
-          "title": "Coach Tabby Wallet : Clothing, Shoes & Jewelry",
-          "price": null,
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/815fvgINvFL.jpg",
-          "url": "https://www.amazon.com/dp/B0GTWXF5ZS?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 28, 2026?",
-          "a": "The best deals today include \"\udecd️Rubbermaid EasyStore Containers, Stackable Food Storage | ...\" and 9 other hand-picked discounts. Deals span Other, Home & Kitchen, Tools & Hardware and are updated daily."
+          "a": "The best deals today include \"\udecd️INTEX 10in Twin Dura-Beam Single-High Air Mattress, Pump S...\" and 9 other hand-picked discounts. Deals span Other, Home & Kitchen, Tools & Hardware and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-28T14:00:02.423Z",
-      "updatedAt": "2026-12-28T14:00:02.423Z"
+      "generatedAt": "2026-12-28T14:10:03.460Z",
+      "updatedAt": "2026-12-28T14:10:03.460Z"
     },
     {
       "date": "2026-12-27",
@@ -16369,5 +16366,5 @@
       "updatedAt": "2026-10-31T03:50:02.324Z"
     }
   ],
-  "generatedAt": "2026-12-28T14:00:02.428Z"
+  "generatedAt": "2026-12-28T14:10:03.484Z"
 }
