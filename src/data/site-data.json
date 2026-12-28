@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T21:40:02.641Z",
+  "generatedAt": "2026-12-28T21:50:03.000Z",
   "rolloverRiskSlugs": [],
   "total": 500,
   "activeTotal": 495,
@@ -1131,6 +1131,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b0c8rr4wn3-amazon-kindle-paperwhite-signature-edition-32gb-2024-model-a",
+      "asin": "B0C8RR4WN3",
+      "title": "Amazon Kindle Paperwhite Signature Edition 32GB (2024 model) – Auto-adjusting front light, wireless charging, and weeks of battery life – Metallic Black",
+      "url": "https://www.amazon.com/dp/B0C8RR4WN3?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Gold Box Deal",
+      "ts": "2026-12-28T21:40:45.499Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71l4ubAJ0BL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b0dvbml4b4-biolage-full-rescue-conditioner-for-fine-thinning-hair-33-8-",
       "asin": "B0DVBML4B4",
       "title": "Biolage Full Rescue Conditioner – For Fine & Thinning Hair, 33.8 fl oz | With rosemary oil, niacinamide, vegan, cruelty-free, fortifies, strengthens, for fuller-looking hair",
@@ -1443,11 +1463,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71fIZcW76ZL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8138,22 +8154,6 @@
       "ts": "2026-12-21T21:40:26.779Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71Z014JGqAL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0928vv93n-pearl-club-beaded-chunky-statement-necklace-earring-and-brac",
-      "asin": "B0928VV93N",
-      "title": "PEARL&CLUB Beaded Chunky Statement Necklace Earring and Bracelet Set Silver Metal Bead Fashion Jewelry Set Mothers’ Day Gifts for Women (Black): Clothing, Shoes & Jewelry",
-      "url": "https://www.amazon.com/dp/B0928VV93N?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-12-21T21:00:48.520Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61PEHWjzzPL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -38509,6 +38509,16 @@
       "category": "Electronics",
       "ts": "2026-12-21T20:40:44.892Z",
       "archivedAt": "2026-12-28T21:30:07.352Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0928vv93n-pearl-club-beaded-chunky-statement-necklace-earring-and-brac",
+      "asin": "B0928VV93N",
+      "title": "PEARL&CLUB Beaded Chunky Statement Necklace Earring and Bracelet Set Silver Metal Bead Fashion Jewelry Set Mothers’ Day Gifts for Women (Black): Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B0928VV93N?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-12-21T21:00:48.520Z",
+      "archivedAt": "2026-12-28T21:50:03.000Z",
       "status": "archived"
     }
   ]

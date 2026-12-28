@@ -9,10 +9,24 @@
         "Fashion",
         "Beauty",
         "Electronics",
-        "Other",
-        "Home & Kitchen"
+        "Gold Box Deal",
+        "Home & Kitchen",
+        "Other"
       ],
       "byCategory": {
+        "Gold Box Deal": [
+          {
+            "asin": "B0C8RR4WN3",
+            "slug": "amazon-kindle-paperwhite-signature-edition-32gb-2024-model-a",
+            "title": "Amazon Kindle Paperwhite Signature Edition 32GB (2024 model) – Auto-adjusting front light, wireless charging, and weeks of battery life – Metallic Black",
+            "price": "$179.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/71l4ubAJ0BL.jpg",
+            "url": "https://www.amazon.com/dp/B0C8RR4WN3?tag=noya0b-20"
+          }
+        ],
         "Beauty": [
           {
             "asin": "B0DVBML4B4",
@@ -120,21 +134,21 @@
             "category": "Other",
             "imageUrl": "https://m.media-amazon.com/images/I/51UYf5ljeIL.jpg",
             "url": "https://www.amazon.com/dp/B0F2G77BTT/ref=cmswrasglapiglidl_H45K7SHWJXD9D3ZRFN0M?tag=noya0b-20"
-          },
-          {
-            "asin": "B084JG1RNY",
-            "slug": "nuloom-outdoor-tribal-cora-area-rug-4x6-blue",
-            "title": "\udecd️nuLOOM Outdoor Tribal Cora Area Rug, 4x6, Blue",
-            "price": "$67.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/91NyXcBQIEL.jpg",
-            "url": "https://www.amazon.com/dp/B084JG1RNY?tag=noya0b-20"
           }
         ]
       },
       "deals": [
+        {
+          "asin": "B0C8RR4WN3",
+          "slug": "amazon-kindle-paperwhite-signature-edition-32gb-2024-model-a",
+          "title": "Amazon Kindle Paperwhite Signature Edition 32GB (2024 model) – Auto-adjusting front light, wireless charging, and weeks of battery life – Metallic Black",
+          "price": "$179.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Gold Box Deal",
+          "imageUrl": "https://m.media-amazon.com/images/I/71l4ubAJ0BL.jpg",
+          "url": "https://www.amazon.com/dp/B0C8RR4WN3?tag=noya0b-20"
+        },
         {
           "asin": "B0DVBML4B4",
           "slug": "biolage-full-rescue-conditioner-for-fine-thinning-hair-338-f",
@@ -233,23 +247,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/417pbLguqpL.jpg",
           "url": "https://www.amazon.com/dp/B09XMYYP32?tag=noya0b-20"
-        },
-        {
-          "asin": "B084JG1RNY",
-          "slug": "nuloom-outdoor-tribal-cora-area-rug-4x6-blue",
-          "title": "\udecd️nuLOOM Outdoor Tribal Cora Area Rug, 4x6, Blue",
-          "price": "$67.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/91NyXcBQIEL.jpg",
-          "url": "https://www.amazon.com/dp/B084JG1RNY?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 28, 2026?",
-          "a": "The best deals today include \"Biolage Full Rescue Conditioner – For Fine & Thinning Hair, ...\" and 9 other hand-picked discounts. Deals span Fashion, Beauty, Electronics and are updated daily."
+          "a": "The best deals today include \"Amazon Kindle Paperwhite Signature Edition 32GB (2024 model)...\" and 9 other hand-picked discounts. Deals span Fashion, Beauty, Electronics and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-28T21:40:04.006Z",
-      "updatedAt": "2026-12-28T21:40:04.006Z"
+      "generatedAt": "2026-12-28T21:50:05.094Z",
+      "updatedAt": "2026-12-28T21:50:05.095Z"
     },
     {
       "date": "2026-12-27",
@@ -16366,5 +16369,5 @@
       "updatedAt": "2026-10-31T03:50:02.324Z"
     }
   ],
-  "generatedAt": "2026-12-28T21:40:04.016Z"
+  "generatedAt": "2026-12-28T21:50:05.128Z"
 }
