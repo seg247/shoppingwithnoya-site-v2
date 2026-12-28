@@ -15,7 +15,14 @@ function check(d,n){
  assert.equal(banners.length,n>=15?1:0);
  assert.equal(d.querySelectorAll('.resale-banner').length,banners.length);
  assert.equal(d.querySelector('#deal-count').textContent,`${n} deals`);
- if(n>=15){const b=banners[0];assert.equal([...grid.children].indexOf(b),15);assert.equal(b.querySelector('a').getAttribute('href'),href);assert.equal(b.querySelector('a').rel,'noopener noreferrer');assert.ok(!b.matches('.deal-card'));assert.ok(!b.querySelector('button'));const img=b.querySelector('img');assert.equal(img.getAttribute('width'),'1600');assert.equal(img.getAttribute('height'),'1600');assert.equal(img.getAttribute('loading'),'lazy');assert.ok(!img.hasAttribute('fetchpriority'));assert.ok(!/\$|discount|promo code|starting at/i.test(b.textContent));}
+ if(n>=15){const b=banners[0];assert.equal([...grid.children].indexOf(b),15);
+  const links=[...b.querySelectorAll('a')];
+  assert.deepEqual(links.map(a=>a.getAttribute('href')),[href,'https://www.ebay.com/usr/noyascloset']);
+  assert.deepEqual(links.map(a=>a.textContent.trim()),['Poshmark ↗','eBay ↗']);
+  for(const link of links){assert.equal(link.rel,'noopener noreferrer');assert.equal(link.target,'_blank');}
+  assert.equal(b.querySelector('h2').textContent,'Shop Noya’s Closet');
+  assert.equal(b.querySelector('p').textContent,'Browse new and preowned clothing and accessories. Choose where to shop.');
+  assert.ok(!b.matches('.deal-card'));assert.ok(!b.querySelector('button'));const img=b.querySelector('img');assert.equal(img.getAttribute('width'),'1600');assert.equal(img.getAttribute('height'),'1600');assert.equal(img.getAttribute('loading'),'lazy');assert.ok(!img.hasAttribute('fetchpriority'));assert.ok(!/\$|discount|promo code|starting at/i.test(b.textContent));}
  return cards;
 }
 const fixture=n=>({posts:Array.from({length:n},(_,i)=>({title:`Fixture product ${i}`,asin:`B${String(i).padStart(9,'0')}`,slug:`fixture-${i}`,url:`https://example.com/product/${i}`,imageUrl:'https://example.com/product.jpg',category:i<14?'Beauty':'Fashion',promoCode:i<15?'TEST':'',discount:i,ts:new Date(Date.now()-i*60000).toISOString()}))});
