@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T12:20:01.506Z",
+  "generatedAt": "2026-12-28T12:30:01.675Z",
   "total": 500,
   "activeTotal": 494,
   "posts": [
@@ -1127,6 +1127,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gshf3crv-kate-spade-new-york-the-basket-woven-leather-box-bag",
+      "asin": "B0GSHF3CRV",
+      "title": "\udecd️kate spade new york The Basket Woven Leather Box Bag",
+      "url": "https://www.amazon.com/dp/B0GSHF3CRV?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-28T12:20:15.760Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71Bwsw4dyAL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8141,22 +8161,6 @@
       "ts": "2026-12-21T13:40:23.919Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/810iBDj1Z2L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0h8dkx19f-flexispot-book-shelf-4-cube-bookshelf-with-drawer-28-35-x-15",
-      "asin": "B0H8DKX19F",
-      "title": "\udecd️FLEXISPOT Book Shelf, 4-Cube Bookshelf with Drawer, 28.35 x 15.75 x 15.75, Easy Assembly, for Living Room, Bedroom, Ho",
-      "url": "https://www.amazon.com/dp/B0H8DKX19F?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-21T13:20:21.195Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81nFnd2zMRL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -38312,6 +38316,16 @@
       "category": "Other",
       "ts": "2026-12-21T13:00:22.460Z",
       "archivedAt": "2026-12-28T12:10:02.091Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0h8dkx19f-flexispot-book-shelf-4-cube-bookshelf-with-drawer-28-35-x-15",
+      "asin": "B0H8DKX19F",
+      "title": "\udecd️FLEXISPOT Book Shelf, 4-Cube Bookshelf with Drawer, 28.35 x 15.75 x 15.75, Easy Assembly, for Living Room, Bedroom, Ho",
+      "url": "https://www.amazon.com/dp/B0H8DKX19F?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-21T13:20:21.195Z",
+      "archivedAt": "2026-12-28T12:30:01.675Z",
       "status": "archived"
     }
   ]
