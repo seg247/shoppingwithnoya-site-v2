@@ -9,11 +9,25 @@
         "Home & Kitchen",
         "Electronics",
         "Other",
+        "Sports & Fitness",
         "Fashion",
         "Gold Box Deal",
         "Beauty"
       ],
       "byCategory": {
+        "Sports & Fitness": [
+          {
+            "asin": "B09NJPWN8N",
+            "slug": "amazon-basics-blue-recycling-trash-bags-13-gallon-60-count-p",
+            "title": "Amazon Basics Blue Recycling Trash Bags, 13 Gallon, 60 count, Pack of 1, Packaging May Vary : Health & Household",
+            "price": "$6.42",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Sports & Fitness",
+            "imageUrl": "https://m.media-amazon.com/images/I/71i3PxCv01L.jpg",
+            "url": "https://www.amazon.com/dp/B09NJPWN8N?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0CRMXP5R5",
@@ -36,17 +50,6 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/41dwk+L7CtL.jpg",
             "url": "https://www.amazon.com/dp/B0BW2LD72T?tag=noya0b-20"
-          },
-          {
-            "asin": "B089TQ82WT",
-            "slug": "ninja-foodi-smart-6-in-1-indoor-grill-air-fryer-4-qt-blackgr",
-            "title": "\udecd️Ninja Foodi Smart 6-in-1 Indoor Grill & Air Fryer, 4 Qt, Black/Grey, FG551 | Smart Cook System with built-in thermomet",
-            "price": "$279.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/81m2zZF2jnL.jpg",
-            "url": "https://www.amazon.com/dp/B089TQ82WT?tag=noya0b-20"
           }
         ],
         "Fashion": [
@@ -138,6 +141,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B09NJPWN8N",
+          "slug": "amazon-basics-blue-recycling-trash-bags-13-gallon-60-count-p",
+          "title": "Amazon Basics Blue Recycling Trash Bags, 13 Gallon, 60 count, Pack of 1, Packaging May Vary : Health & Household",
+          "price": "$6.42",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Sports & Fitness",
+          "imageUrl": "https://m.media-amazon.com/images/I/71i3PxCv01L.jpg",
+          "url": "https://www.amazon.com/dp/B09NJPWN8N?tag=noya0b-20"
+        },
         {
           "asin": "B0CRMXP5R5",
           "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-blue-spruce-ha",
@@ -236,23 +250,12 @@
           "category": "Beauty",
           "imageUrl": "https://m.media-amazon.com/images/I/61dqbggo7bL.jpg",
           "url": "https://www.amazon.com/dp/B0GYZZLK1M?tag=noya0b-20"
-        },
-        {
-          "asin": "B089TQ82WT",
-          "slug": "ninja-foodi-smart-6-in-1-indoor-grill-air-fryer-4-qt-blackgr",
-          "title": "\udecd️Ninja Foodi Smart 6-in-1 Indoor Grill & Air Fryer, 4 Qt, Black/Grey, FG551 | Smart Cook System with built-in thermomet",
-          "price": "$279.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/81m2zZF2jnL.jpg",
-          "url": "https://www.amazon.com/dp/B089TQ82WT?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 27, 2026?",
-          "a": "The best deals today include \"STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Blue Spruce...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Electronics, Other and are updated daily."
+          "a": "The best deals today include \"Amazon Basics Blue Recycling Trash Bags, 13 Gallon, 60 count...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Electronics, Other and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +274,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-28T02:40:03.256Z",
-      "updatedAt": "2026-12-28T02:40:03.256Z"
+      "generatedAt": "2026-12-28T03:00:01.739Z",
+      "updatedAt": "2026-12-28T03:00:01.739Z"
     },
     {
       "date": "2026-12-26",
@@ -16372,5 +16375,5 @@
       "updatedAt": "2026-10-30T03:50:01.949Z"
     }
   ],
-  "generatedAt": "2026-12-28T02:40:03.263Z"
+  "generatedAt": "2026-12-28T03:00:01.767Z"
 }
