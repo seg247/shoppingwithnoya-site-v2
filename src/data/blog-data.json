@@ -9,10 +9,23 @@
         "Home & Kitchen",
         "Other",
         "Beauty",
-        "Gold Box Deal",
-        "Health"
+        "Grocery & Food",
+        "Gold Box Deal"
       ],
       "byCategory": {
+        "Grocery & Food": [
+          {
+            "asin": "B0D82FXDKT",
+            "slug": "virgils-naturally-bold-handcrafted-root-beer-soda-4-pack-12",
+            "title": "\udecd️Virgil's Naturally Bold Handcrafted Root Beer Soda, 4 Pack (12 fl oz Cans)",
+            "price": "$0.62",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Grocery & Food",
+            "imageUrl": "https://m.media-amazon.com/images/I/81Mz8kggOsL.jpg",
+            "url": "https://www.amazon.com/dp/B0D82FXDKT?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0HVHJ5MVJ",
@@ -119,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/513cJ9jPxnL.jpg",
             "url": "https://www.amazon.com/dp/B00IW2AU3A?tag=noya0b-20"
           }
-        ],
-        "Health": [
-          {
-            "asin": "B0BWBY6HFD",
-            "slug": "melatonin-10mg-sleep-aid-for-adults-with-valerian-root-l-the",
-            "title": "Melatonin 10mg Sleep Aid for Adults with Valerian Root & L-Theanine 200mg | Ashwagandha, Magnesium, Chamomile, 5-HTP, GABA, Lemon Balm - Nighttime Sleeping Pills & Bedtime Supplement Capsules, 60 Count",
-            "price": "$21.20",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Health",
-            "imageUrl": "https://m.media-amazon.com/images/I/71hkXsuARgL.jpg",
-            "url": "https://www.amazon.com/dp/B0BWBY6HFD?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0D82FXDKT",
+          "slug": "virgils-naturally-bold-handcrafted-root-beer-soda-4-pack-12",
+          "title": "\udecd️Virgil's Naturally Bold Handcrafted Root Beer Soda, 4 Pack (12 fl oz Cans)",
+          "price": "$0.62",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Grocery & Food",
+          "imageUrl": "https://m.media-amazon.com/images/I/81Mz8kggOsL.jpg",
+          "url": "https://www.amazon.com/dp/B0D82FXDKT?tag=noya0b-20"
+        },
         {
           "asin": "B0HVHJ5MVJ",
           "slug": "kocwell-bamboo-silverware-drawer-organizer-with-knife-block",
@@ -233,23 +244,12 @@
           "category": "Gold Box Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/513cJ9jPxnL.jpg",
           "url": "https://www.amazon.com/dp/B00IW2AU3A?tag=noya0b-20"
-        },
-        {
-          "asin": "B0BWBY6HFD",
-          "slug": "melatonin-10mg-sleep-aid-for-adults-with-valerian-root-l-the",
-          "title": "Melatonin 10mg Sleep Aid for Adults with Valerian Root & L-Theanine 200mg | Ashwagandha, Magnesium, Chamomile, 5-HTP, GABA, Lemon Balm - Nighttime Sleeping Pills & Bedtime Supplement Capsules, 60 Count",
-          "price": "$21.20",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Health",
-          "imageUrl": "https://m.media-amazon.com/images/I/71hkXsuARgL.jpg",
-          "url": "https://www.amazon.com/dp/B0BWBY6HFD?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 29, 2026?",
-          "a": "The best deals today include \"\udecd️KOCWELL Bamboo Silverware Drawer Organizer with Knife Bloc...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Beauty and are updated daily."
+          "a": "The best deals today include \"\udecd️Virgil's Naturally Bold Handcrafted Root Beer Soda, 4 Pack...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Other, Beauty and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-29T23:20:03.102Z",
-      "updatedAt": "2026-12-29T23:20:03.102Z"
+      "generatedAt": "2026-12-29T23:30:02.786Z",
+      "updatedAt": "2026-12-29T23:30:02.786Z"
     },
     {
       "date": "2026-12-28",
@@ -16357,5 +16357,5 @@
       "updatedAt": "2026-11-01T03:50:02.585Z"
     }
   ],
-  "generatedAt": "2026-12-29T23:20:03.132Z"
+  "generatedAt": "2026-12-29T23:30:02.810Z"
 }
