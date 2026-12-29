@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:00:01.917Z",
+  "generatedAt": "2026-12-29T14:10:01.791Z",
   "rolloverRiskSlugs": [],
   "total": 500,
   "activeTotal": 495,
@@ -1128,6 +1128,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cs71j3gp-nespresso-vertuo-pop-coffee-espresso-maker-by-breville-cocon",
+      "asin": "B0CS71J3GP",
+      "title": "\udecd️Nespresso Vertuo Pop+ Coffee & Espresso Maker by Breville, Coconut White | Coconut white coffee machine with compact d",
+      "url": "https://www.amazon.com/dp/B0CS71J3GP/ref=cmswrasglapigliEDRFXCKKF3VA730WV4MD?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-29T14:00:22.685Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71YysO1uPLL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8138,22 +8158,6 @@
       "ts": "2026-12-22T12:40:40.747Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71Z401LjFFL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0ctp1xhbx-jbl-clip-5-ultra-portable-waterproof-speaker-camo",
-      "asin": "B0CTP1XHBX",
-      "title": "JBL Clip 5 - Ultra-Portable Waterproof Speaker - Camo",
-      "url": "https://www.amazon.com/dp/B0CTP1XHBX?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-12-22T12:20:40.289Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81MowyHkrJL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -38799,6 +38803,16 @@
       "category": "Toys & Kids",
       "ts": "2026-12-22T12:00:18.936Z",
       "archivedAt": "2026-12-29T13:50:01.490Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0ctp1xhbx-jbl-clip-5-ultra-portable-waterproof-speaker-camo",
+      "asin": "B0CTP1XHBX",
+      "title": "JBL Clip 5 - Ultra-Portable Waterproof Speaker - Camo",
+      "url": "https://www.amazon.com/dp/B0CTP1XHBX?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-12-22T12:20:40.289Z",
+      "archivedAt": "2026-12-29T14:10:01.791Z",
       "status": "archived"
     }
   ]
