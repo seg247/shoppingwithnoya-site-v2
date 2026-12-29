@@ -9,11 +9,35 @@
         "Other",
         "Grocery & Food",
         "Fashion",
-        "Home & Kitchen",
-        "Electronics"
+        "Electronics",
+        "Home & Kitchen"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "EKSTER-TRACKERCARD-3PK-20261229",
+            "slug": "ekster-tracker-card-three-pack",
+            "title": "Ekster Tracker Card Three Pack",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://cdn.shopify.com/s/files/1/1451/0712/files/TrackerCard-Infograph01x3Pack.png?v=1786454968",
+            "url": "https://mavely.app.link/sPeg7NnDg9b"
+          }
+        ],
         "Other": [
+          {
+            "asin": "B0DP66Y457",
+            "slug": "irisnaya-backless-bodysuits-for-women-tummy-control-lace-sha",
+            "title": "\udecd️Irisnaya Backless Bodysuits for Women Tummy Control Lace Shapewear Body Suit with Built in Bra",
+            "price": "$19.98",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71PTTh7X9FL.jpg",
+            "url": "https://www.amazon.com/dp/B0DP66Y457?tag=noya0b-20"
+          },
           {
             "asin": "B0GG8YDMFG",
             "slug": "nautica-straight-fit-stretch-performance-pant",
@@ -70,17 +94,6 @@
             "category": "Grocery & Food",
             "imageUrl": "https://m.media-amazon.com/images/I/81FSI6W9JLL.jpg",
             "url": "https://www.amazon.com/dp/B09FDXV8J8?tag=noya0b-20"
-          },
-          {
-            "asin": "B071CNPZGH",
-            "slug": "knorr-pasta-sides-for-delicious-quick-pasta-side-dishes-four",
-            "title": "\udecd️Knorr Pasta Sides For Delicious Quick Pasta Side Dishes Four Cheese Pasta No Artificial Flavors, No Preservatives, No ",
-            "price": "$10.18",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Grocery & Food",
-            "imageUrl": "https://m.media-amazon.com/images/I/816i3XIzCzL.jpg",
-            "url": "https://www.amazon.com/dp/B071CNPZGH?tag=noya0b-20"
           }
         ],
         "Home & Kitchen": [
@@ -119,22 +132,31 @@
             "imageUrl": "https://m.media-amazon.com/images/I/61EeTBWtuJL.jpg",
             "url": "https://www.amazon.com/dp/B0BYYPFB86?tag=noya0b-20"
           }
-        ],
-        "Electronics": [
-          {
-            "asin": "B0FDWXHFTT",
-            "slug": "ornarto-for-iphone-16-pro-case-liquid-siliconesky-heather-4",
-            "title": "ORNARTO for iPhone 16 Pro Case, Liquid Silicone,Sky Heather | 4-Layer Liquid Silicone, Soft Touch, Slim Shockproof Case, Raised Edges, Precise Cutouts, Anti-Scratch, Microfiber Lining : Cell Phones & Accessories",
-            "price": "$15.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Electronics",
-            "imageUrl": "https://m.media-amazon.com/images/I/61Fj-gHgFdL.jpg",
-            "url": "https://www.amazon.com/dp/B0FDWXHFTT?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "EKSTER-TRACKERCARD-3PK-20261229",
+          "slug": "ekster-tracker-card-three-pack",
+          "title": "Ekster Tracker Card Three Pack",
+          "price": null,
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://cdn.shopify.com/s/files/1/1451/0712/files/TrackerCard-Infograph01x3Pack.png?v=1786454968",
+          "url": "https://mavely.app.link/sPeg7NnDg9b"
+        },
+        {
+          "asin": "B0DP66Y457",
+          "slug": "irisnaya-backless-bodysuits-for-women-tummy-control-lace-sha",
+          "title": "\udecd️Irisnaya Backless Bodysuits for Women Tummy Control Lace Shapewear Body Suit with Built in Bra",
+          "price": "$19.98",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/71PTTh7X9FL.jpg",
+          "url": "https://www.amazon.com/dp/B0DP66Y457?tag=noya0b-20"
+        },
         {
           "asin": "B0GG8YDMFG",
           "slug": "nautica-straight-fit-stretch-performance-pant",
@@ -222,34 +244,12 @@
           "category": "Other",
           "imageUrl": "https://m.media-amazon.com/images/I/71KosKqM5gL.jpg",
           "url": "https://www.amazon.com/dp/B0DS256DZY?tag=noya0b-20"
-        },
-        {
-          "asin": "B071CNPZGH",
-          "slug": "knorr-pasta-sides-for-delicious-quick-pasta-side-dishes-four",
-          "title": "\udecd️Knorr Pasta Sides For Delicious Quick Pasta Side Dishes Four Cheese Pasta No Artificial Flavors, No Preservatives, No ",
-          "price": "$10.18",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Grocery & Food",
-          "imageUrl": "https://m.media-amazon.com/images/I/816i3XIzCzL.jpg",
-          "url": "https://www.amazon.com/dp/B071CNPZGH?tag=noya0b-20"
-        },
-        {
-          "asin": "B0FDWXHFTT",
-          "slug": "ornarto-for-iphone-16-pro-case-liquid-siliconesky-heather-4",
-          "title": "ORNARTO for iPhone 16 Pro Case, Liquid Silicone,Sky Heather | 4-Layer Liquid Silicone, Soft Touch, Slim Shockproof Case, Raised Edges, Precise Cutouts, Anti-Scratch, Microfiber Lining : Cell Phones & Accessories",
-          "price": "$15.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Electronics",
-          "imageUrl": "https://m.media-amazon.com/images/I/61Fj-gHgFdL.jpg",
-          "url": "https://www.amazon.com/dp/B0FDWXHFTT?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 29, 2026?",
-          "a": "The best deals today include \"\udecd️Nautica Straight Fit Stretch Performance Pant...\" and 9 other hand-picked discounts. Deals span Other, Grocery & Food, Fashion and are updated daily."
+          "a": "The best deals today include \"Ekster Tracker Card Three Pack...\" and 9 other hand-picked discounts. Deals span Other, Grocery & Food, Fashion and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-29T15:00:10.431Z",
-      "updatedAt": "2026-12-29T15:00:10.431Z"
+      "generatedAt": "2026-12-29T15:10:03.824Z",
+      "updatedAt": "2026-12-29T15:10:03.824Z"
     },
     {
       "date": "2026-12-28",
@@ -16357,5 +16357,5 @@
       "updatedAt": "2026-11-01T03:50:02.585Z"
     }
   ],
-  "generatedAt": "2026-12-29T15:00:10.438Z"
+  "generatedAt": "2026-12-29T15:10:03.829Z"
 }
