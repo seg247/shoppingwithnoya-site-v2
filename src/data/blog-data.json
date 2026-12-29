@@ -10,10 +10,23 @@
         "Grocery & Food",
         "Other",
         "Electronics",
-        "Cleaning Supplies",
-        "Gold Box Deal"
+        "Home & Kitchen",
+        "Cleaning Supplies"
       ],
       "byCategory": {
+        "Home & Kitchen": [
+          {
+            "asin": "B0GQ5F3RZ7",
+            "slug": "hydrojug-traveler-40oz-insulated-water-bottle-with-handle-am",
+            "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Americana | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Home & Kitchen",
+            "imageUrl": "https://m.media-amazon.com/images/I/51sllgPCSSL.jpg",
+            "url": "https://www.amazon.com/dp/B0GQ5F3RZ7?tag=noya0b-20"
+          }
+        ],
         "Fashion": [
           {
             "asin": "B0GWXRX9L8",
@@ -122,22 +135,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/614wnCTA1hL.jpg",
             "url": "https://www.amazon.com/dp/B09NQGR39K?tag=noya0b-20"
           }
-        ],
-        "Gold Box Deal": [
-          {
-            "asin": "B0DGHJ9DMY",
-            "slug": "hydrojug-sport-32-oz-insulated-stainless-steel-water-bottle",
-            "title": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Lime Rickey | Triple wall insulated, circular flip straw, leak-resistant, swivel handle, BPA-free, dishwasher safe : Sports & Outdoors",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/3172X0MbCVL.jpg",
-            "url": "https://www.amazon.com/dp/B0DGHJ9DMY?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0GQ5F3RZ7",
+          "slug": "hydrojug-traveler-40oz-insulated-water-bottle-with-handle-am",
+          "title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Americana | Triple wall insulated, flip straw lid, leak-resistant, stainless steel, cup holder friendly, BPA-free, dishwasher safe: Tumblers & Water Glasses",
+          "price": null,
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Home & Kitchen",
+          "imageUrl": "https://m.media-amazon.com/images/I/51sllgPCSSL.jpg",
+          "url": "https://www.amazon.com/dp/B0GQ5F3RZ7?tag=noya0b-20"
+        },
         {
           "asin": "B0GWXRX9L8",
           "slug": "gold-bow-earrings-for-womenhypoallergenic-christmas-jewelry",
@@ -236,23 +247,12 @@
           "category": "Electronics",
           "imageUrl": "https://m.media-amazon.com/images/I/51wdkkmRPRL.jpg",
           "url": "https://www.amazon.com/dp/B08FR3HN42?tag=noya0b-20"
-        },
-        {
-          "asin": "B0DGHJ9DMY",
-          "slug": "hydrojug-sport-32-oz-insulated-stainless-steel-water-bottle",
-          "title": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Lime Rickey | Triple wall insulated, circular flip straw, leak-resistant, swivel handle, BPA-free, dishwasher safe : Sports & Outdoors",
-          "price": null,
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Gold Box Deal",
-          "imageUrl": "https://m.media-amazon.com/images/I/3172X0MbCVL.jpg",
-          "url": "https://www.amazon.com/dp/B0DGHJ9DMY?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 29, 2026?",
-          "a": "The best deals today include \"\udecd️Gold Bow Earrings for Women,Hypoallergenic Christmas Jewel...\" and 9 other hand-picked discounts. Deals span Fashion, Grocery & Food, Other and are updated daily."
+          "a": "The best deals today include \"HydroJug Traveler 40oz, Insulated Water Bottle with Handle, ...\" and 9 other hand-picked discounts. Deals span Fashion, Grocery & Food, Other and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-29T13:40:03.193Z",
-      "updatedAt": "2026-12-29T13:40:03.193Z"
+      "generatedAt": "2026-12-29T13:50:02.435Z",
+      "updatedAt": "2026-12-29T13:50:02.436Z"
     },
     {
       "date": "2026-12-28",
@@ -16360,5 +16360,5 @@
       "updatedAt": "2026-11-01T03:50:02.585Z"
     }
   ],
-  "generatedAt": "2026-12-29T13:40:03.211Z"
+  "generatedAt": "2026-12-29T13:50:02.452Z"
 }
