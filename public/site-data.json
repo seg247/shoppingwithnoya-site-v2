@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T14:40:02.255Z",
+  "generatedAt": "2026-12-29T14:50:01.653Z",
   "rolloverRiskSlugs": [],
   "total": 500,
   "activeTotal": 495,
@@ -1128,6 +1128,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0gg8ydmfg-nautica-straight-fit-stretch-performance-pant",
+      "asin": "B0GG8YDMFG",
+      "title": "\udecd️Nautica Straight Fit Stretch Performance Pant",
+      "url": "https://www.amazon.com/dp/B0GG8YDMFG?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Other",
+      "ts": "2026-12-29T14:40:20.412Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/7123ltvCb+L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8134,22 +8154,6 @@
       "ts": "2026-12-22T13:00:21.662Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51Z40+lfY6L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b00flywnyq-instant-pot-duo-6-qt-7-in-1-electric-pressure-cooker-stainle",
-      "asin": "B00FLYWNYQ",
-      "title": "Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel | Slow cooks, makes rice and yogurt, steams, sautés, warms and sterilizes, with an app featuring 800+ recipes.: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B00FLYWNYQ?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-22T12:40:40.747Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71Z401LjFFL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -38805,6 +38809,16 @@
       "category": "Electronics",
       "ts": "2026-12-22T12:20:40.289Z",
       "archivedAt": "2026-12-29T14:10:01.791Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b00flywnyq-instant-pot-duo-6-qt-7-in-1-electric-pressure-cooker-stainle",
+      "asin": "B00FLYWNYQ",
+      "title": "Instant Pot Duo 6 Qt 7-in-1 Electric Pressure Cooker, Stainless Steel | Slow cooks, makes rice and yogurt, steams, sautés, warms and sterilizes, with an app featuring 800+ recipes.: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B00FLYWNYQ?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-22T12:40:40.747Z",
+      "archivedAt": "2026-12-29T14:50:01.653Z",
       "status": "archived"
     }
   ]
