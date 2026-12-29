@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T21:20:01.798Z",
+  "generatedAt": "2026-12-29T21:30:01.929Z",
   "rolloverRiskSlugs": [
     "ekster-trackercard-3pk-20261229-ekster-tracker-card-three-pack"
   ],
@@ -1130,6 +1130,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0092k7c1o-gillette-mach3-razor-for-men-1-razor-handle-1-blade-refill",
+      "asin": "B0092K7C1O",
+      "title": "Gillette Mach3 Razor for Men (1 Razor Handle + 1 Blade Refill)",
+      "url": "https://www.amazon.com/dp/B0092K7C1O?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Beauty",
+      "ts": "2026-12-29T21:20:56.387Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71rNy46qL9L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8125,22 +8145,6 @@
       "ts": "2026-12-22T18:40:27.425Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51N2qVDsS8L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b00c7wr4oe-kitchenaid-ksm150pswm-artisan-series-5-qt-stand-mixer-with-p",
-      "asin": "B00C7WR4OE",
-      "title": "KitchenAid KSM150PSWM Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Watermelon: Electric Stand Mixers: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B00C7WR4OE?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gold Box Deal",
-      "ts": "2026-12-22T18:20:48.875Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71wIToDspvL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -38956,6 +38960,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-12-22T18:00:19.958Z",
       "archivedAt": "2026-12-29T20:30:01.865Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b00c7wr4oe-kitchenaid-ksm150pswm-artisan-series-5-qt-stand-mixer-with-p",
+      "asin": "B00C7WR4OE",
+      "title": "KitchenAid KSM150PSWM Artisan Series 5-Qt. Stand Mixer with Pouring Shield - Watermelon: Electric Stand Mixers: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B00C7WR4OE?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-12-22T18:20:48.875Z",
+      "archivedAt": "2026-12-29T21:30:01.929Z",
       "status": "archived"
     }
   ]
