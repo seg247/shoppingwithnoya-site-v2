@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T00:00:02.030Z",
+  "generatedAt": "2026-12-29T00:10:02.172Z",
   "rolloverRiskSlugs": [],
   "total": 500,
   "activeTotal": 495,
@@ -1131,6 +1131,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b08w2hs5tp-hp-new-everyday-slim-laptop-2027-edition-microsoft-office-36",
+      "asin": "B08W2HS5TP",
+      "title": "HP New Everyday Slim Laptop • 2027 Edition • Microsoft Office 365 • Intel N150 CPU • 128GB SSD + 1TB Cloud Storage • Copilot AI • Windows 11",
+      "url": "https://www.amazon.com/dp/B08W2HS5TP?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2026-12-29T00:00:43.279Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61AGb56rUBL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b0c5j3mc76-amazon-com-upsimples-18x24-picture-frame-wall-decor-poster-f",
       "asin": "B0C5J3MC76",
       "title": "Amazon.com - upsimples 18x24 Picture Frame, Wall Decor Poster Frames, Black 1 Pack | 18 x 24 Frame, 16x20 Frame with Mat for Gallery Wall, Family, Baby, Dog, Dorm, Christmas",
@@ -1423,11 +1443,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71+3ukkuLSL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8134,22 +8150,6 @@
       "ts": "2026-12-21T23:21:02.598Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61TbJTQPO2L.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0drw88qg9-lego-christmas-table-decoration-40743-building-toy-for-girls",
-      "asin": "B0DRW88QG9",
-      "title": "\udecd️LEGO Christmas Table Decoration 40743 | Building Toy for Girls & Boys, Ages 12+, 433 Pieces, Christmas Craft & Decor, ",
-      "url": "https://www.amazon.com/dp/B0DRW88QG9?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-21T23:00:42.314Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/81Qh++ychUL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -38545,6 +38545,16 @@
       "category": "Other",
       "ts": "2026-12-21T22:40:45.818Z",
       "archivedAt": "2026-12-28T22:30:01.973Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0drw88qg9-lego-christmas-table-decoration-40743-building-toy-for-girls",
+      "asin": "B0DRW88QG9",
+      "title": "\udecd️LEGO Christmas Table Decoration 40743 | Building Toy for Girls & Boys, Ages 12+, 433 Pieces, Christmas Craft & Decor, ",
+      "url": "https://www.amazon.com/dp/B0DRW88QG9?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-21T23:00:42.314Z",
+      "archivedAt": "2026-12-29T00:10:02.172Z",
       "status": "archived"
     }
   ]
