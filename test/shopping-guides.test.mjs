@@ -27,8 +27,9 @@ test('home and shared layout expose a static Shopping Guides link; hub links to 
   assert.ok(existsSync(new URL('guides/index.html', root)), 'Guide hub must be built');
   const d = doc('guides/index.html');
   assert.ok(d.querySelector('main a[href="/guides/amazon-coupons-subscribe-save/"]'));
-  assert.equal(d.querySelectorAll('main a[href^="/guides/"]').length, 2);
+  assert.equal(d.querySelectorAll('main a[href^="/guides/"]').length, 3);
   assert.ok(d.querySelector('main a[href="/guides/compare-beauty-deals/"]'));
+  assert.ok(d.querySelector('main a[href="/guides/seint-makeup-for-beginners/"]'));
 });
 
 test('both permanent guide URLs appear in the sitemap', () => {

@@ -1,0 +1,27 @@
+---
+import ShoppingGuide from '../../layouts/ShoppingGuide.astro';
+import guide from '../../data/seint-makeup-for-beginners.html?raw';
+const frontmatter = {
+  "seo_title": "Seint Makeup for Beginners: Shades, Starter Kit & Steps",
+  "meta_description": "Learn how to build a four-tin Seint starter palette, find your Main Highlight shade, and apply IIID cream makeup with Sarah’s step-by-step brontour tips.",
+  "article_headline": "Seint makeup for beginners: What to buy, where it goes, and how to blend it",
+  "article_image": "https://deals.shoppingwithnoya.com/images/guides/seint-makeup-for-beginners/starter-palette.jpg",
+  "published_label": "December 29, 2026",
+  "sources_checked_label": "December 29, 2026"
+};
+---
+<ShoppingGuide frontmatter={frontmatter}>
+  <div class="seint-guide" set:html={guide}></div>
+</ShoppingGuide>
+<style>
+.seint-guide :global(figure) { margin: 24px auto; max-width: 520px; }
+.seint-guide :global(figure img) { height:auto; width:100%; display:block; border-radius: 6px; }
+.seint-guide :global(figcaption) { font-size:.9rem; color:#cbd5e1; margin-top: 8px; }
+.seint-guide :global(.shade-examples) { max-width: 650px; }
+.seint-guide :global(.shade-grid) { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:10px; }
+.seint-guide :global(.shade-item) { text-align:center; font-size:.85rem; }
+.seint-guide :global(nav ul) { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); column-gap:16px; }
+.seint-guide :global(nav a) { display:inline-flex; min-height:44px; align-items:center; }
+.seint-guide :global(h2[id]) { scroll-margin-top: 24px; }
+@media (max-width:600px) { .seint-guide :global(.shade-grid) { grid-template-columns:repeat(4,minmax(0,1fr)); } }
+</style>

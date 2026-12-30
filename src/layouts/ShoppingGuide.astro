@@ -16,7 +16,8 @@ const dateModified = parseLabelDate(frontmatter.sources_checked_label ?? frontma
 const articleLd = serializeStructuredData({
   '@context': 'https://schema.org',
   '@type': 'Article',
-  headline: frontmatter.seo_title,
+  headline: frontmatter.article_headline ?? frontmatter.seo_title,
+  ...(frontmatter.article_image ? { image: [frontmatter.article_image] } : {}),
   description: frontmatter.meta_description,
   url: canonicalUrl,
   mainEntityOfPage: canonicalUrl,
@@ -39,7 +40,7 @@ const articleLd = serializeStructuredData({
   },
 });
 ---
-<Base title={frontmatter.seo_title} description={frontmatter.meta_description} url={canonicalUrl} type="article" structuredData={articleLd}>
+<Base title={frontmatter.seo_title} description={frontmatter.meta_description} url={canonicalUrl} type="article" image={frontmatter.article_image} structuredData={articleLd}>
   <article class="shopping-guide">
     <a class="back-link" href="/guides/">← Shopping Guides</a>
     <p class="review-date">Published {frontmatter.published_label ?? 'September 14, 2026'} · Sources checked {frontmatter.sources_checked_label ?? 'September 14, 2026'}</p>

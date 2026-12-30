@@ -28,8 +28,8 @@ test('beauty guide is discoverable in hub and framework sitemap without publishi
   try {
     const d=dom.window.document;
     assert.ok(d.querySelector('main a.guide-card[href="/guides/compare-beauty-deals/"]'));
-    assert.equal(d.querySelectorAll('main a[href^="/guides/"]').length,2);
-    for (const a of d.querySelectorAll('main a')) assert.ok(!/compare-unit-prices|seint/i.test(a.href));
+    assert.equal(d.querySelectorAll('main a[href^="/guides/"]').length,3);
+    for (const a of d.querySelectorAll('main a')) assert.ok(!/compare-unit-prices/i.test(a.href));
   } finally { dom.window.close(); }
   assert.ok(readFileSync(new URL('../dist/sitemap-0.xml',import.meta.url),'utf8').includes(url+'</loc>'));
 });
