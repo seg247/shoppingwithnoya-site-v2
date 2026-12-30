@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:20:02.182Z",
+  "generatedAt": "2026-12-30T13:30:02.149Z",
   "rolloverRiskSlugs": [
     "ekster-trackercard-3pk-20261229-ekster-tracker-card-three-pack"
   ],
@@ -1147,6 +1147,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0g3xkkqnr-convenience-kits-international-women-s-10pc-kit-featuring-do",
+      "asin": "B0G3XKKQNR",
+      "title": "\udecd️Convenience Kits International Women’s 10pc Kit featuring Dove",
+      "url": "https://www.amazon.com/dp/B0G3XKKQNR?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Other",
+      "ts": "2026-12-30T13:20:17.234Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/81+iFhabPFL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8126,22 +8146,6 @@
       "ts": "2026-12-23T09:41:09.547Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/81JXO99WYuL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0c5jdknqt-coofandy-men-s-casual-shirt-button-down-basic-linen-business",
-      "asin": "B0C5JDKNQT",
-      "title": "COOFANDY Men's Casual Shirt Button Down Basic Linen Business Shirts : Clothing, Shoes & Jewelry",
-      "url": "https://www.amazon.com/dp/B0C5JDKNQT?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Fashion",
-      "ts": "2026-12-23T09:00:51.006Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71edlIU4H9L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -39237,6 +39241,16 @@
       "category": "Fashion",
       "ts": "2026-12-23T09:00:44.363Z",
       "archivedAt": "2026-12-30T13:10:00.726Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0c5jdknqt-coofandy-men-s-casual-shirt-button-down-basic-linen-business",
+      "asin": "B0C5JDKNQT",
+      "title": "COOFANDY Men's Casual Shirt Button Down Basic Linen Business Shirts : Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B0C5JDKNQT?tag=noya0b-20",
+      "category": "Fashion",
+      "ts": "2026-12-23T09:00:51.006Z",
+      "archivedAt": "2026-12-30T13:30:02.149Z",
       "status": "archived"
     }
   ]
