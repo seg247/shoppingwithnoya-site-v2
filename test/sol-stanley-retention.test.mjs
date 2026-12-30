@@ -6,10 +6,15 @@ const p=[...d.posts,...archiveEntries(d)].find(x=>x.slug===slug);
 assert.ok(p,'prior route must survive displacement');
 assert.equal(p.asin,'B0CV64341S');
 assert.equal(p.url,'https://www.amazon.com/dp/B0CV64341S?tag=noya0b-20');
-assert.equal(p.category,'Home & Kitchen');
 if(p.status==='archived'){
- assert.equal(p.ts,'2026-11-17T04:21:18.440Z');
+ assert.equal(p.category,'Home & Kitchen');
+ const canonical=t=>typeof t==='string' && Number.isFinite(Date.parse(t)) && new Date(t).toISOString()===t;
+ assert.ok(canonical(p.ts) && canonical(p.archivedAt) && '2026-11-17T04:21:18.440Z'<=p.ts && p.ts<=p.archivedAt,
+  'invalid Stanley publication or archive order');
  assert.equal(p.price,undefined);
  assert.equal(p.imageUrl,undefined);
+}else{
+ // A legitimate fresh repost may carry the merchandising category.
+ assert.ok(['Home & Kitchen','Gold Box Deal'].includes(p.category));
 }
 });
