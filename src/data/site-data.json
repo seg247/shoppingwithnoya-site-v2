@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T07:00:01.340Z",
+  "generatedAt": "2026-12-30T07:10:01.926Z",
   "rolloverRiskSlugs": [
     "ekster-trackercard-3pk-20261229-ekster-tracker-card-three-pack"
   ],
@@ -1154,6 +1154,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b01lzk411l-acwell-licorice-ph-5-5-balancing-cleansing-toner-5-07-fl-oz-",
+      "asin": "B01LZK411L",
+      "title": "ACWELL Licorice pH 5.5 Balancing Cleansing Toner, 5.07 fl oz | Gentle pH-Balancing Toner for Dull & Uneven Skin Tone - Licorice Root Extract for Brightening, Hydrating & Radiant Glow : Beauty & Personal Care",
+      "url": "https://www.amazon.com/dp/B01LZK411L?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-30T07:00:55.221Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51cGwvnlcUL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b0cv64341s-stanley-quencher-h2-0-flow-state-tumbler-30-oz-nectarine-han",
       "asin": "B0CV64341S",
       "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Nectarine | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
@@ -1446,11 +1466,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71FMjq7ClqL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8138,22 +8154,6 @@
       "ts": "2026-12-23T03:21:01.119Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/612gDW2boKL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b06y2nm6y6-kitchenaid-artisan-stand-mixers-5-quart-pearl-metallic-home-",
-      "asin": "B06Y2NM6Y6",
-      "title": "KitchenAid Artisan Stand Mixers, 5 quart, Pearl Metallic: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B06Y2NM6Y6?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-23T03:00:46.039Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71kDcN-kUcS.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -39139,6 +39139,16 @@
       "category": "Appliances",
       "ts": "2026-12-23T02:20:45.020Z",
       "archivedAt": "2026-12-30T06:50:01.809Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b06y2nm6y6-kitchenaid-artisan-stand-mixers-5-quart-pearl-metallic-home-",
+      "asin": "B06Y2NM6Y6",
+      "title": "KitchenAid Artisan Stand Mixers, 5 quart, Pearl Metallic: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B06Y2NM6Y6?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-23T03:00:46.039Z",
+      "archivedAt": "2026-12-30T07:10:01.926Z",
       "status": "archived"
     }
   ]
