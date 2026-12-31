@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T04:40:01.702Z",
+  "generatedAt": "2026-12-31T04:50:02.242Z",
   "rolloverRiskSlugs": [
     "ulta-mac-2649996-20261230-mac-hyper-real-skincanvas-waterlight-cream-moisturizer-1-7-o",
     "ekster-trackercard-3pk-20261229-ekster-tracker-card-three-pack"
@@ -1151,6 +1151,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b0876wxy8d-redken-extreme-length-shampoo-for-longer-hair-33-8-fl-oz-eve",
+      "asin": "B0876WXY8D",
+      "title": "Redken Extreme Length Shampoo – For Longer Hair, 33.8 Fl Oz : Everything Else",
+      "url": "https://www.amazon.com/dp/B0876WXY8D?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-31T04:40:46.946Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/51caFNCZ6QL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b0g1sg5t2b-miracase-for-iphone-13-case-6-1-built-in-glass-screen-protec",
       "asin": "B0G1SG5T2B",
       "title": "Miracase for iPhone 13 Case 6.1\",Built-in Glass Screen Protector,Orange | Full-Body Protection,Magnetic with MagSafe,Military-Grade Drop Protection Outdoor Cover Bumper for iPhone 13 : Cell Phones & Accessories",
@@ -1423,11 +1443,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71MPAxc9nhL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8131,22 +8147,6 @@
       "ts": "2026-12-24T01:20:49.283Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61ZlS7A9jAL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0dgxtbqty-edifier-mr3-powered-studio-monitor-speaker-hi-res-active-blu",
-      "asin": "B0DGXTBQTY",
-      "title": "Edifier MR3 Powered Studio Monitor, Speaker Hi-Res Active Bluetooth Speaker",
-      "url": "https://www.amazon.com/dp/B0DGXTBQTY?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Gold Box Deal",
-      "ts": "2026-12-24T00:40:59.020Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61hwPvlkEzL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -39622,6 +39622,16 @@
       "category": "Beauty",
       "ts": "2026-12-24T00:20:52.980Z",
       "archivedAt": "2026-12-31T04:30:01.490Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0dgxtbqty-edifier-mr3-powered-studio-monitor-speaker-hi-res-active-blu",
+      "asin": "B0DGXTBQTY",
+      "title": "Edifier MR3 Powered Studio Monitor, Speaker Hi-Res Active Bluetooth Speaker",
+      "url": "https://www.amazon.com/dp/B0DGXTBQTY?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-12-24T00:40:59.020Z",
+      "archivedAt": "2026-12-31T04:50:02.242Z",
       "status": "archived"
     }
   ]
