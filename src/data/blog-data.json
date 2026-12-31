@@ -4,16 +4,29 @@
       "date": "2026-12-31",
       "slug": "2026-12-31",
       "title": "🔥 Best Deals Today — December 31, 2026",
-      "intro": "Today's best online deals for Thursday, December 31, 2026 — 10 hand-picked discounts across Other, Grocery & Food, Home & Kitchen and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Thursday, December 31, 2026 — 10 hand-picked discounts across Other, Grocery & Food, Beauty and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Other",
         "Grocery & Food",
+        "Beauty",
         "Home & Kitchen",
         "Toys & Kids",
-        "Electronics",
-        "Fashion"
+        "Electronics"
       ],
       "byCategory": {
+        "Beauty": [
+          {
+            "asin": "B094NWLKKZ",
+            "slug": "eucerin-hydrating-cleansing-gel-with-hyaluronic-acid-68-fl-o",
+            "title": "\udecd️Eucerin Hydrating Cleansing Gel with Hyaluronic Acid, 6.8 FL OZ | Daily Face Wash and Makeup Remover with Hyaluronic A",
+            "price": "$8.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/61aGcpsxXoL.jpg",
+            "url": "https://www.amazon.com/dp/B094NWLKKZ?tag=noya0b-20"
+          }
+        ],
         "Other": [
           {
             "asin": "B003OB2DM0",
@@ -122,22 +135,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71Y-LDJhu9L.jpg",
             "url": "https://www.amazon.com/dp/B000R30KSW?tag=noya0b-20"
           }
-        ],
-        "Fashion": [
-          {
-            "asin": "B0GSF7ZG2W",
-            "slug": "four-leaf-clover-gold-flower-earrings-for-women-floral-stud",
-            "title": "\udecd️Four Leaf Clover Gold Flower Earrings for Women Floral Stud - Hypoallergenic & Non-Tarnish Burgundy Boho Earrings 24mm",
-            "price": "$9.97",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61+4qJdAfvL.jpg",
-            "url": "https://www.amazon.com/dp/B0GSF7ZG2W?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B094NWLKKZ",
+          "slug": "eucerin-hydrating-cleansing-gel-with-hyaluronic-acid-68-fl-o",
+          "title": "\udecd️Eucerin Hydrating Cleansing Gel with Hyaluronic Acid, 6.8 FL OZ | Daily Face Wash and Makeup Remover with Hyaluronic A",
+          "price": "$8.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Beauty",
+          "imageUrl": "https://m.media-amazon.com/images/I/61aGcpsxXoL.jpg",
+          "url": "https://www.amazon.com/dp/B094NWLKKZ?tag=noya0b-20"
+        },
         {
           "asin": "B003OB2DM0",
           "slug": "maruchan-instant-lunch-ramen-noodles-hot-spicy-shrimp-flavor",
@@ -236,23 +247,12 @@
           "category": "Other",
           "imageUrl": "https://m.media-amazon.com/images/I/71r5le-34sL.jpg",
           "url": "https://www.amazon.com/dp/B0BCR476ZM?tag=noya0b-20"
-        },
-        {
-          "asin": "B0GSF7ZG2W",
-          "slug": "four-leaf-clover-gold-flower-earrings-for-women-floral-stud",
-          "title": "\udecd️Four Leaf Clover Gold Flower Earrings for Women Floral Stud - Hypoallergenic & Non-Tarnish Burgundy Boho Earrings 24mm",
-          "price": "$9.97",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/61+4qJdAfvL.jpg",
-          "url": "https://www.amazon.com/dp/B0GSF7ZG2W?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 31, 2026?",
-          "a": "The best deals today include \"Maruchan Instant Lunch Ramen Noodles, Hot & Spicy Shrimp Fla...\" and 9 other hand-picked discounts. Deals span Other, Grocery & Food, Home & Kitchen and are updated daily."
+          "a": "The best deals today include \"\udecd️Eucerin Hydrating Cleansing Gel with Hyaluronic Acid, 6.8 ...\" and 9 other hand-picked discounts. Deals span Other, Grocery & Food, Beauty and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-31T21:20:02.389Z",
-      "updatedAt": "2026-12-31T21:20:02.389Z"
+      "generatedAt": "2026-12-31T21:30:01.546Z",
+      "updatedAt": "2026-12-31T21:30:01.546Z"
     },
     {
       "date": "2026-12-30",
@@ -16360,5 +16360,5 @@
       "updatedAt": "2026-11-03T04:50:02.379Z"
     }
   ],
-  "generatedAt": "2026-12-31T21:20:02.394Z"
+  "generatedAt": "2026-12-31T21:30:01.552Z"
 }
