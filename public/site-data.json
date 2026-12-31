@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T18:40:02.081Z",
+  "generatedAt": "2026-12-31T18:50:01.604Z",
   "rolloverRiskSlugs": [
     "ulta-saturday-77001041-20261231-saturday-skin-rub-a-dub-refining-peel-gel-exfoliator-2-5-oz",
     "ulta-mac-2649996-20261230-mac-hyper-real-skincanvas-waterlight-cream-moisturizer-1-7-o",
@@ -1152,6 +1152,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b0gfxfb91y-amazon-grocery-white-wine-vinegar-16-fl-oz",
+      "asin": "B0GFXFB91Y",
+      "title": "\udecd️Amazon Grocery, White Wine Vinegar, 16 Fl Oz",
+      "url": "https://www.amazon.com/dp/B0GFXFB91Y?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Grocery & Food",
+      "ts": "2026-12-31T18:40:25.714Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61VAP4sBL4L.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b000r30ksw-prego-traditional-pasta-sauce-24-oz-jar",
       "asin": "B000R30KSW",
       "title": "\udecd️Prego Traditional Pasta Sauce, 24 oz Jar",
@@ -1465,11 +1485,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/515mIIdESuL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8137,22 +8153,6 @@
       "ts": "2026-12-24T13:00:39.342Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/61VdYYm7hOS.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b000qxh4pk-listerine-pocketpaks-breath-strips-cool-mint-24-strip-pack-3",
-      "asin": "B000QXH4PK",
-      "title": "\udecd️Listerine PocketPaks Breath Strips, Cool Mint, 24-Strip Pack, 3 Pack | Breath Freshener, Dissolves Instantly, Kills 99",
-      "url": "https://www.amazon.com/dp/B000QXH4PK?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-12-24T12:40:17.546Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/711DwRCax+L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -39918,6 +39918,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-12-24T11:40:48.718Z",
       "archivedAt": "2026-12-31T18:30:02.249Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b000qxh4pk-listerine-pocketpaks-breath-strips-cool-mint-24-strip-pack-3",
+      "asin": "B000QXH4PK",
+      "title": "\udecd️Listerine PocketPaks Breath Strips, Cool Mint, 24-Strip Pack, 3 Pack | Breath Freshener, Dissolves Instantly, Kills 99",
+      "url": "https://www.amazon.com/dp/B000QXH4PK?tag=noya0b-20",
+      "category": "Other",
+      "ts": "2026-12-24T12:40:17.546Z",
+      "archivedAt": "2026-12-31T18:50:01.604Z",
       "status": "archived"
     }
   ]
