@@ -4,16 +4,51 @@
       "date": "2026-12-31",
       "slug": "2026-12-31",
       "title": "🔥 Best Deals Today — December 31, 2026",
-      "intro": "Today's best online deals for Thursday, December 31, 2026 — 10 hand-picked discounts across Other, Electronics, Gold Box Deal and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Thursday, December 31, 2026 — 10 hand-picked discounts across Gold Box Deal, Other, Electronics and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
+        "Gold Box Deal",
         "Other",
         "Electronics",
-        "Gold Box Deal",
         "Beauty",
         "Home & Kitchen",
         "Toys & Kids"
       ],
       "byCategory": {
+        "Gold Box Deal": [
+          {
+            "asin": "B0DQY9HM3B",
+            "slug": "stanley-quencher-h20-flow-state-tumbler-14-oz-azure-handle-a",
+            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Azure | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/61mpaVVZafL.jpg",
+            "url": "https://www.amazon.com/dp/B0DQY9HM3B?tag=noya0b-20"
+          },
+          {
+            "asin": "B0CQZLT7JB",
+            "slug": "miracase-iphone-se-case-2020-2022-iphone-8-case-with-built-i",
+            "title": "Miracase iPhone SE Case 2020 2022/ iPhone 8 Case with Built-in Glass Screen Protector, iPhone SE Phone Case 3rd Generation/ 2nd Gen Slim, Full-Body Protective Cover for SE/8, Plum : Cell Phones & Accessories",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/61F4omPv4YS.jpg",
+            "url": "https://www.amazon.com/dp/B0CQZLT7JB?tag=noya0b-20"
+          },
+          {
+            "asin": "B0CWYC85ZR",
+            "slug": "miracase-for-iphone-15-pro-case-full-body-clear-bumper-phone",
+            "title": "Miracase for iPhone 15 Pro Case Full-Body Clear Bumper Phone case with Built-in Glass Screen Protector& Camera Protector, Military Drop Proof 15 Pro Clear Case Cover 6.1 inch,Clear Pink : Cell Phones & Accessories",
+            "price": "$24.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Gold Box Deal",
+            "imageUrl": "https://m.media-amazon.com/images/I/71vE19siqsL.jpg",
+            "url": "https://www.amazon.com/dp/B0CWYC85ZR?tag=noya0b-20"
+          }
+        ],
         "Other": [
           {
             "asin": "B0H1YHN1ZY",
@@ -36,17 +71,6 @@
             "category": "Other",
             "imageUrl": "https://m.media-amazon.com/images/I/61RHKk2iNOL.jpg",
             "url": "https://www.amazon.com/dp/B003OB2DM0?th=1&linkCode=sl2&tag=noya0b-20&linkId=cfef1cbcfceb86c2828934688676d89b&language=en_US&gaOptInStatus=true"
-          },
-          {
-            "asin": "B0H1YZFD69",
-            "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
-            "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug,Slip Resistant Front Door Mat,Indoor Mats for Entryway,Machine Washable Pet Rug, Atlantic Blue 2ft x 4ft",
-            "price": "$42.40",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71XxnKt4yVL.jpg",
-            "url": "https://www.amazon.com/dp/B0H1YZFD69?tag=noya0b-20"
           }
         ],
         "Electronics": [
@@ -71,30 +95,6 @@
             "category": "Electronics",
             "imageUrl": "https://m.media-amazon.com/images/I/815Qli0AKJL.jpg",
             "url": "https://www.amazon.com/dp/B0DW9JZKWK?tag=noya0b-20"
-          }
-        ],
-        "Gold Box Deal": [
-          {
-            "asin": "B0CQZLT7JB",
-            "slug": "miracase-iphone-se-case-2020-2022-iphone-8-case-with-built-i",
-            "title": "Miracase iPhone SE Case 2020 2022/ iPhone 8 Case with Built-in Glass Screen Protector, iPhone SE Phone Case 3rd Generation/ 2nd Gen Slim, Full-Body Protective Cover for SE/8, Plum : Cell Phones & Accessories",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/61F4omPv4YS.jpg",
-            "url": "https://www.amazon.com/dp/B0CQZLT7JB?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CWYC85ZR",
-            "slug": "miracase-for-iphone-15-pro-case-full-body-clear-bumper-phone",
-            "title": "Miracase for iPhone 15 Pro Case Full-Body Clear Bumper Phone case with Built-in Glass Screen Protector& Camera Protector, Military Drop Proof 15 Pro Clear Case Cover 6.1 inch,Clear Pink : Cell Phones & Accessories",
-            "price": "$24.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/71vE19siqsL.jpg",
-            "url": "https://www.amazon.com/dp/B0CWYC85ZR?tag=noya0b-20"
           }
         ],
         "Beauty": [
@@ -138,6 +138,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0DQY9HM3B",
+          "slug": "stanley-quencher-h20-flow-state-tumbler-14-oz-azure-handle-a",
+          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Azure | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
+          "price": null,
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Gold Box Deal",
+          "imageUrl": "https://m.media-amazon.com/images/I/61mpaVVZafL.jpg",
+          "url": "https://www.amazon.com/dp/B0DQY9HM3B?tag=noya0b-20"
+        },
         {
           "asin": "B0H1YHN1ZY",
           "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
@@ -236,27 +247,16 @@
           "category": "Electronics",
           "imageUrl": "https://m.media-amazon.com/images/I/815Qli0AKJL.jpg",
           "url": "https://www.amazon.com/dp/B0DW9JZKWK?tag=noya0b-20"
-        },
-        {
-          "asin": "B0H1YZFD69",
-          "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
-          "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug,Slip Resistant Front Door Mat,Indoor Mats for Entryway,Machine Washable Pet Rug, Atlantic Blue 2ft x 4ft",
-          "price": "$42.40",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/71XxnKt4yVL.jpg",
-          "url": "https://www.amazon.com/dp/B0H1YZFD69?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 31, 2026?",
-          "a": "The best deals today include \"Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfib...\" and 9 other hand-picked discounts. Deals span Other, Electronics, Gold Box Deal and are updated daily."
+          "a": "The best deals today include \"STANLEY Quencher H2.0 Flow State Tumbler, 14 oz, Azure | Han...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Other, Electronics and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
-          "a": "Today's deals include special prices across Other and more categories. All deals are hand-curated and updated daily."
+          "a": "Today's deals include special prices across Gold Box Deal and more categories. All deals are hand-curated and updated daily."
         },
         {
           "q": "Where can I find the best daily deals online?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-31T23:20:01.506Z",
-      "updatedAt": "2026-12-31T23:20:01.507Z"
+      "generatedAt": "2026-12-31T23:30:02.675Z",
+      "updatedAt": "2026-12-31T23:30:02.676Z"
     },
     {
       "date": "2026-12-30",
@@ -16360,5 +16360,5 @@
       "updatedAt": "2026-11-03T04:50:02.379Z"
     }
   ],
-  "generatedAt": "2026-12-31T23:20:01.511Z"
+  "generatedAt": "2026-12-31T23:30:02.681Z"
 }
