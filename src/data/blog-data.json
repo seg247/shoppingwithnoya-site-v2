@@ -9,9 +9,23 @@
         "Other",
         "Grocery & Food",
         "Fashion",
+        "Electronics",
         "Beauty"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B0DW9JZKWK",
+            "slug": "insignia-fire-tv-55-qf-series-4k-smart-tv",
+            "title": "Insignia Fire TV 55\" QF Series 4K smart TV",
+            "price": "$199.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/815Qli0AKJL.jpg",
+            "url": "https://www.amazon.com/dp/B0DW9JZKWK?tag=noya0b-20"
+          }
+        ],
         "Other": [
           {
             "asin": "B0H1YZFD69",
@@ -104,17 +118,6 @@
             "category": "Fashion",
             "imageUrl": "https://m.media-amazon.com/images/I/71+g13mhYSL.jpg",
             "url": "https://www.amazon.com/dp/B0C65N92DL?tag=noya0b-20"
-          },
-          {
-            "asin": "B0G4R3KWFP",
-            "slug": "alegend-14k-gold-plated-stackable-multilayer-bracelets-titan",
-            "title": "\udecd️Alegend 14K Gold Plated Stackable Multilayer Bracelets + Titanium Steel(Not Rust, Resist Corruption, Easily Clean) 18K",
-            "price": "$9.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/71YZVGCbRwL.jpg",
-            "url": "https://www.amazon.com/dp/B0G4R3KWFP?tag=noya0b-20"
           }
         ],
         "Beauty": [
@@ -132,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0DW9JZKWK",
+          "slug": "insignia-fire-tv-55-qf-series-4k-smart-tv",
+          "title": "Insignia Fire TV 55\" QF Series 4K smart TV",
+          "price": "$199.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/815Qli0AKJL.jpg",
+          "url": "https://www.amazon.com/dp/B0DW9JZKWK?tag=noya0b-20"
+        },
         {
           "asin": "B0H1YZFD69",
           "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
@@ -230,23 +244,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/71+g13mhYSL.jpg",
           "url": "https://www.amazon.com/dp/B0C65N92DL?tag=noya0b-20"
-        },
-        {
-          "asin": "B0G4R3KWFP",
-          "slug": "alegend-14k-gold-plated-stackable-multilayer-bracelets-titan",
-          "title": "\udecd️Alegend 14K Gold Plated Stackable Multilayer Bracelets + Titanium Steel(Not Rust, Resist Corruption, Easily Clean) 18K",
-          "price": "$9.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/71YZVGCbRwL.jpg",
-          "url": "https://www.amazon.com/dp/B0G4R3KWFP?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 31, 2026?",
-          "a": "The best deals today include \"Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfib...\" and 9 other hand-picked discounts. Deals span Other, Grocery & Food, Fashion and are updated daily."
+          "a": "The best deals today include \"Insignia Fire TV 55\" QF Series 4K smart TV...\" and 9 other hand-picked discounts. Deals span Other, Grocery & Food, Fashion and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -265,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-31T20:00:03.232Z",
-      "updatedAt": "2026-12-31T20:00:03.232Z"
+      "generatedAt": "2026-12-31T20:10:03.116Z",
+      "updatedAt": "2026-12-31T20:10:03.116Z"
     },
     {
       "date": "2026-12-30",
@@ -16354,5 +16357,5 @@
       "updatedAt": "2026-11-03T04:50:02.379Z"
     }
   ],
-  "generatedAt": "2026-12-31T20:00:03.237Z"
+  "generatedAt": "2026-12-31T20:10:03.122Z"
 }
