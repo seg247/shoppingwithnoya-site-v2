@@ -11,10 +11,55 @@
         "Home & Kitchen",
         "Toys & Kids",
         "Electronics",
-        "Fashion",
-        "Beauty"
+        "Fashion"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B003OB2DM0",
+            "slug": "maruchan-instant-lunch-ramen-noodles-hot-spicy-shrimp-flavor",
+            "title": "Maruchan Instant Lunch Ramen Noodles, Hot & Spicy Shrimp Flavor – Japanese-Style Instant Noodle Soup, Easy Meal Ready in",
+            "price": "$6",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/61RHKk2iNOL.jpg",
+            "url": "https://www.amazon.com/dp/B003OB2DM0?th=1&linkCode=sl2&tag=noya0b-20&linkId=cfef1cbcfceb86c2828934688676d89b&language=en_US&gaOptInStatus=true"
+          },
+          {
+            "asin": "B0H1YZFD69",
+            "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
+            "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug,Slip Resistant Front Door Mat,Indoor Mats for Entryway,Machine Washable Pet Rug, Atlantic Blue 2ft x 4ft",
+            "price": "$42.40",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71XxnKt4yVL.jpg",
+            "url": "https://www.amazon.com/dp/B0H1YZFD69?tag=noya0b-20"
+          },
+          {
+            "asin": "B0CLH1VCLC",
+            "slug": "amazon-basics-disposable-clear-assorted-cutlery-set-premium",
+            "title": "Amazon Basics Disposable Clear Assorted Cutlery Set, Premium Quality, 192 Count, Large Combo Pack Forks, Spoon and Knives, Packaging May Vary : Health & Household",
+            "price": "$7.02",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/717Vyle3-QL.jpg",
+            "url": "https://www.amazon.com/dp/B0CLH1VCLC?tag=noya0b-20"
+          },
+          {
+            "asin": "B0BCR476ZM",
+            "slug": "loreal-paris-elvive-hyaluron-plump-flash-hydration-wonder-wa",
+            "title": "\udecd️L'Oreal Paris Elvive Hyaluron Plump Flash Hydration Wonder Water Hair Rinse, 8 Second Hydrating Hair Care Treatment fo",
+            "price": "$11.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71r5le-34sL.jpg",
+            "url": "https://www.amazon.com/dp/B0BCR476ZM?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0H5C1PSJM",
@@ -54,41 +99,6 @@
             "url": "https://www.amazon.com/dp/B0DW9JZKWK?tag=noya0b-20"
           }
         ],
-        "Other": [
-          {
-            "asin": "B0H1YZFD69",
-            "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
-            "title": "Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfiber Quick Dry Chenille Entryway Rug,Slip Resistant Front Door Mat,Indoor Mats for Entryway,Machine Washable Pet Rug, Atlantic Blue 2ft x 4ft",
-            "price": "$42.40",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71XxnKt4yVL.jpg",
-            "url": "https://www.amazon.com/dp/B0H1YZFD69?tag=noya0b-20"
-          },
-          {
-            "asin": "B0CLH1VCLC",
-            "slug": "amazon-basics-disposable-clear-assorted-cutlery-set-premium",
-            "title": "Amazon Basics Disposable Clear Assorted Cutlery Set, Premium Quality, 192 Count, Large Combo Pack Forks, Spoon and Knives, Packaging May Vary : Health & Household",
-            "price": "$7.02",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/717Vyle3-QL.jpg",
-            "url": "https://www.amazon.com/dp/B0CLH1VCLC?tag=noya0b-20"
-          },
-          {
-            "asin": "B0BCR476ZM",
-            "slug": "loreal-paris-elvive-hyaluron-plump-flash-hydration-wonder-wa",
-            "title": "\udecd️L'Oreal Paris Elvive Hyaluron Plump Flash Hydration Wonder Water Hair Rinse, 8 Second Hydrating Hair Care Treatment fo",
-            "price": "$11.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71r5le-34sL.jpg",
-            "url": "https://www.amazon.com/dp/B0BCR476ZM?tag=noya0b-20"
-          }
-        ],
         "Grocery & Food": [
           {
             "asin": "B0GFXFB91Y",
@@ -125,22 +135,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/61+4qJdAfvL.jpg",
             "url": "https://www.amazon.com/dp/B0GSF7ZG2W?tag=noya0b-20"
           }
-        ],
-        "Beauty": [
-          {
-            "asin": "B07T5BN3P2",
-            "slug": "skin1004-madagascar-centella-light-cleansing-oil-for-face-67",
-            "title": "\udecd️SKIN1004 Madagascar Centella Light Cleansing Oil for Face, 6.76 fl.oz | Daily Makeup Remover for Face, Gentle Facial O",
-            "price": "$20.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/61ZG5xWuA+L.jpg",
-            "url": "https://www.amazon.com/dp/B07T5BN3P2?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B003OB2DM0",
+          "slug": "maruchan-instant-lunch-ramen-noodles-hot-spicy-shrimp-flavor",
+          "title": "Maruchan Instant Lunch Ramen Noodles, Hot & Spicy Shrimp Flavor – Japanese-Style Instant Noodle Soup, Easy Meal Ready in",
+          "price": "$6",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/61RHKk2iNOL.jpg",
+          "url": "https://www.amazon.com/dp/B003OB2DM0?th=1&linkCode=sl2&tag=noya0b-20&linkId=cfef1cbcfceb86c2828934688676d89b&language=en_US&gaOptInStatus=true"
+        },
         {
           "asin": "B0H5C1PSJM",
           "slug": "zsqy-3-tier-solid-wood-wall-shelf-rustic-wall-mounted-displa",
@@ -239,23 +247,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/61+4qJdAfvL.jpg",
           "url": "https://www.amazon.com/dp/B0GSF7ZG2W?tag=noya0b-20"
-        },
-        {
-          "asin": "B07T5BN3P2",
-          "slug": "skin1004-madagascar-centella-light-cleansing-oil-for-face-67",
-          "title": "\udecd️SKIN1004 Madagascar Centella Light Cleansing Oil for Face, 6.76 fl.oz | Daily Makeup Remover for Face, Gentle Facial O",
-          "price": "$20.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Beauty",
-          "imageUrl": "https://m.media-amazon.com/images/I/61ZG5xWuA+L.jpg",
-          "url": "https://www.amazon.com/dp/B07T5BN3P2?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 31, 2026?",
-          "a": "The best deals today include \"\udecd️ZSQY 3-Tier Solid Wood Wall Shelf, Rustic Wall Mounted Dis...\" and 9 other hand-picked discounts. Deals span Other, Grocery & Food, Home & Kitchen and are updated daily."
+          "a": "The best deals today include \"Maruchan Instant Lunch Ramen Noodles, Hot & Spicy Shrimp Fla...\" and 9 other hand-picked discounts. Deals span Other, Grocery & Food, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -274,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2026-12-31T21:00:03.942Z",
-      "updatedAt": "2026-12-31T21:00:03.942Z"
+      "generatedAt": "2026-12-31T21:10:02.862Z",
+      "updatedAt": "2026-12-31T21:10:02.862Z"
     },
     {
       "date": "2026-12-30",
@@ -16363,5 +16360,5 @@
       "updatedAt": "2026-11-03T04:50:02.379Z"
     }
   ],
-  "generatedAt": "2026-12-31T21:00:03.948Z"
+  "generatedAt": "2026-12-31T21:10:02.867Z"
 }
