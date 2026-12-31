@@ -1,5 +1,6 @@
 ---
 import GuideNavigation from './GuideNavigation.astro';
+const { telegramLabel = 'Telegram' } = Astro.props;
 ---
 <nav class="compact-header" aria-label="Primary navigation">
   <a href="/" class="compact-brand">Shopping With <span>Noya</span></a>
@@ -13,7 +14,7 @@ import GuideNavigation from './GuideNavigation.astro';
       <a href="/category/home-kitchen/">🏠 Home</a>
       <GuideNavigation />
       <a href="https://www.facebook.com/groups/1224964507605101" class="nav-tg nav-fb" target="_blank" rel="noopener">Facebook Group</a>
-      <a href="https://t.me/shoppingwithnoya" class="nav-tg" target="_blank" rel="noopener">Telegram</a>
+      <a href="https://t.me/shoppingwithnoya" class="nav-tg" target="_blank" rel="noopener">{telegramLabel}</a>
       <a href="https://poshmark.com/closet/noyascloset" target="_blank" rel="noopener noreferrer">Poshmark Closet ↗</a>
       <a href="/about/">About</a>
       <a href="/contact">Contact</a>
