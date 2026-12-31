@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T00:00:01.700Z",
+  "generatedAt": "2026-12-31T00:10:01.885Z",
   "rolloverRiskSlugs": [
     "ulta-mac-2649996-20261230-mac-hyper-real-skincanvas-waterlight-cream-moisturizer-1-7-o",
     "ekster-trackercard-3pk-20261229-ekster-tracker-card-three-pack"
@@ -1151,6 +1151,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b000jcct9y-energizer-max-d-batteries-premium-alkaline-d-cell-batteries-",
+      "asin": "B000JCCT9Y",
+      "title": "Energizer Max D Batteries, Premium Alkaline D Cell Batteries (8 Battery Count) - Packaging May Vary",
+      "url": "https://www.amazon.com/dp/B000JCCT9Y?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Personal Care",
+      "ts": "2026-12-31T00:00:57.788Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71ljpL+UNTL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b000p9gmhq-lady-speed-stick-invisible-dry-antiperspirant-deodorant-show",
       "asin": "B000P9GMHQ",
       "title": "\udecd️Lady Speed Stick Invisible Dry Antiperspirant & Deodorant, Shower Fresh - Purple 2.3 oz",
@@ -1503,11 +1523,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71MQX42kNkL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8147,22 +8163,6 @@
       "ts": "2026-12-23T21:00:25.845Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/813ZuycJTbL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0f9dq68xw-fancybean-2-pack-portable-charger-with-built-in-cables-10000",
-      "asin": "B0F9DQ68XW",
-      "title": "\udecd️FancyBean 2-Pack Portable Charger with Built-in Cables, 10000mAh Power Bank | Family Travel Essential — One for You, O",
-      "url": "https://www.amazon.com/dp/B0F9DQ68XW?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-12-23T20:40:23.890Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61JyoKvd30L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -39411,16 +39411,6 @@
       "status": "archived"
     },
     {
-      "slug": "b000jcct9y-energizer-max-d-batteries-premium-alkaline-d-cell-batteries-",
-      "asin": "B000JCCT9Y",
-      "title": "Energizer Max D Batteries, Premium Alkaline D Cell Batteries (8 Battery Count) - Packaging May Vary",
-      "url": "https://www.amazon.com/dp/B000JCCT9Y?tag=noya0b-20",
-      "category": "Other",
-      "ts": "2026-12-23T15:21:02.589Z",
-      "archivedAt": "2026-12-30T19:50:02.084Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0b4pqdfcl-instant-pot-rio-6-qt-7-in-1-electric-pressure-cooker-black-s",
       "asin": "B0B4PQDFCL",
       "title": "Instant Pot Rio 6 Qt 7-in-1 Electric Pressure Cooker, Black | Slow cooks, makes rice, steams, sautés, makes yogurt and keeps food warm.: Home & Kitchen",
@@ -39538,6 +39528,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-12-23T20:20:16.101Z",
       "archivedAt": "2026-12-30T23:30:02.033Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0f9dq68xw-fancybean-2-pack-portable-charger-with-built-in-cables-10000",
+      "asin": "B0F9DQ68XW",
+      "title": "\udecd️FancyBean 2-Pack Portable Charger with Built-in Cables, 10000mAh Power Bank | Family Travel Essential — One for You, O",
+      "url": "https://www.amazon.com/dp/B0F9DQ68XW?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-12-23T20:40:23.890Z",
+      "archivedAt": "2026-12-31T00:10:01.885Z",
       "status": "archived"
     }
   ]
