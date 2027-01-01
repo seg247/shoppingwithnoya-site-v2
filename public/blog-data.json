@@ -4,19 +4,32 @@
       "date": "2027-01-01",
       "slug": "2027-01-01",
       "title": "🔥 Best Deals Today — January 1, 2027",
-      "intro": "Today's best online deals for Friday, January 1, 2027 — 10 hand-picked discounts across Gold Box Deal, Home & Kitchen, Pet Supplies and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Friday, January 1, 2027 — 10 hand-picked discounts across Gold Box Deal, Automotive, Home & Kitchen and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Gold Box Deal",
+        "Automotive",
         "Home & Kitchen",
         "Pet Supplies",
         "Garden & Outdoor",
         "Sports",
         "Other",
         "Grocery & Food",
-        "Fashion",
-        "Beauty"
+        "Fashion"
       ],
       "byCategory": {
+        "Automotive": [
+          {
+            "asin": "B015TKUPIC",
+            "slug": "noco-boost-gb40-12v-1000a-ultrasafe-portable-lithium-jump-st",
+            "title": "NOCO Boost GB40 12V 1000A UltraSafe Portable Lithium Jump Starter | Spark-Proof & Reverse Polarity Protection, For Car, Truck, Motorcycle, SUV, Boat, ATV, RV, up to 6.0L Gas & 3.0L Diesel",
+            "price": "$99.95",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Automotive",
+            "imageUrl": "https://m.media-amazon.com/images/I/71hJgp07X1L.jpg",
+            "url": "https://www.amazon.com/dp/B015TKUPIC?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0F8Q7VQFP",
@@ -131,22 +144,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71qzF-8ChRL.jpg",
             "url": "https://www.amazon.com/dp/B07VLFN7KY?tag=noya0b-20"
           }
-        ],
-        "Beauty": [
-          {
-            "asin": "B0GG9C9THF",
-            "slug": "portable-air-conditioner-fan-4-in-1-mini-air-cooler-with-450",
-            "title": "Portable Air Conditioner Fan, 4-in-1 Mini Air Cooler with 450ML Water Tank, 3 Speeds Portable Fan 7 Colors LED Ambient Light, Mini Evaporative Cooler Desktop Humidifier Fan for Bedroom Office Travel : Home & Kitchen",
-            "price": "$32.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/61zES0Uxo+L.jpg",
-            "url": "https://www.amazon.com/dp/B0GG9C9THF?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B015TKUPIC",
+          "slug": "noco-boost-gb40-12v-1000a-ultrasafe-portable-lithium-jump-st",
+          "title": "NOCO Boost GB40 12V 1000A UltraSafe Portable Lithium Jump Starter | Spark-Proof & Reverse Polarity Protection, For Car, Truck, Motorcycle, SUV, Boat, ATV, RV, up to 6.0L Gas & 3.0L Diesel",
+          "price": "$99.95",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Automotive",
+          "imageUrl": "https://m.media-amazon.com/images/I/71hJgp07X1L.jpg",
+          "url": "https://www.amazon.com/dp/B015TKUPIC?tag=noya0b-20"
+        },
         {
           "asin": "B0F8Q7VQFP",
           "slug": "bedelite-fleece-twintwin-xl-comforter-set-fluffy-bed-set-dar",
@@ -245,23 +256,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/71qzF-8ChRL.jpg",
           "url": "https://www.amazon.com/dp/B07VLFN7KY?tag=noya0b-20"
-        },
-        {
-          "asin": "B0GG9C9THF",
-          "slug": "portable-air-conditioner-fan-4-in-1-mini-air-cooler-with-450",
-          "title": "Portable Air Conditioner Fan, 4-in-1 Mini Air Cooler with 450ML Water Tank, 3 Speeds Portable Fan 7 Colors LED Ambient Light, Mini Evaporative Cooler Desktop Humidifier Fan for Bedroom Office Travel : Home & Kitchen",
-          "price": "$32.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Beauty",
-          "imageUrl": "https://m.media-amazon.com/images/I/61zES0Uxo+L.jpg",
-          "url": "https://www.amazon.com/dp/B0GG9C9THF?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on January 1, 2027?",
-          "a": "The best deals today include \"BEDELITE Fleece Twin/Twin XL Comforter Set, Fluffy Bed Set, ...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Home & Kitchen, Pet Supplies and are updated daily."
+          "a": "The best deals today include \"NOCO Boost GB40 12V 1000A UltraSafe Portable Lithium Jump St...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Automotive, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -280,8 +280,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2027-01-01T11:20:02.501Z",
-      "updatedAt": "2027-01-01T11:20:02.501Z"
+      "generatedAt": "2027-01-01T11:30:03.066Z",
+      "updatedAt": "2027-01-01T11:30:03.066Z"
     },
     {
       "date": "2026-12-31",
@@ -16369,5 +16369,5 @@
       "updatedAt": "2026-11-04T04:50:02.270Z"
     }
   ],
-  "generatedAt": "2027-01-01T11:20:02.506Z"
+  "generatedAt": "2027-01-01T11:30:03.071Z"
 }
