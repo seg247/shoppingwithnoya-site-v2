@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2027-01-01T19:40:01.901Z",
+  "generatedAt": "2027-01-01T19:50:01.679Z",
   "rolloverRiskSlugs": [
     "ulta-saturday-77001041-20261231-saturday-skin-rub-a-dub-refining-peel-gel-exfoliator-2-5-oz",
     "ulta-mac-2649996-20261230-mac-hyper-real-skincanvas-waterlight-cream-moisturizer-1-7-o",
     "ekster-trackercard-3pk-20261229-ekster-tracker-card-three-pack"
   ],
   "total": 500,
-  "activeTotal": 494,
+  "activeTotal": 495,
   "posts": [
     {
       "slug": "b0ddl1fc2j-tosy-flying-ring-rgb-1-ring",
@@ -1166,6 +1166,26 @@
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
+      "feedStatus": "active"
+    },
+    {
+      "slug": "b0cx83zcmj-smart-cutting-board-and-knife-set-self-cleaning-cutting-boar",
+      "asin": "B0CX83ZCMJ",
+      "title": "Smart Cutting Board and Knife Set,Self Cleaning Cutting Board and Knife Set with 4 Stainless Steel Knives,3 Color Coded Cutting Boards,10 Pairs of Chopsticks and 1 Pair of Scissors: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B0CX83ZCMJ?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Home & Kitchen",
+      "ts": "2027-01-01T19:40:43.767Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61MukvlWbPL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
       "feedStatus": "active"
     },
     {
@@ -8128,27 +8148,6 @@
       "promoCode": null,
       "badge": null,
       "feedStatus": "active"
-    },
-    {
-      "slug": "gfc-wayfair-lastway-20261225-wayfair-100-dollar-digital-gift-card",
-      "asin": "GFC-WAYFAIR-LASTWAY-20261225",
-      "title": "Wayfair 100 Dollar Digital Gift Card",
-      "description": "🏡 A Wayfair eGift deal for your next home refresh!\n\n🎁 Digital delivery, with U.S. redemption at Wayfair and its sister sites.\n\n🏷️ Select the $100 card at Giftcards.com and enter LASTWAY at checkout for the current offer.\n\nLimit three cards per customer in one qualifying purchase. Code valid once and cannot be combined with other promotions.\n\n📅 Listed through December 25, while supplies last. End time and timezone are not stated.\n\nA Wayfair account is required to redeem. Cannot be used to buy other gift cards.\n\n#ad | As an affiliate, I earn from qualifying purchases.",
-      "url": "https://mavely.app.link/BQGSofFZ98b",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Other",
-      "ts": "2026-12-25T15:07:29.812Z",
-      "type": "deal",
-      "imageUrl": "https://www.giftcards.com/content/dam/bhn/live/nam/us/en/catalog-assets/product-images/07675017390/07675017390_82807_master.png/_jcr_content/renditions/webp-zoom-2048-2048.webp",
-      "expiresAt": "2026-12-25",
-      "promoCode": "LASTWAY",
-      "badge": {
-        "key": "coupon",
-        "label": "🎟️ Coupon",
-        "tone": "coupon"
-      },
-      "feedStatus": "expired"
     }
   ],
   "archivedPosts": [
@@ -37983,16 +37982,6 @@
       "status": "archived"
     },
     {
-      "slug": "b0cx83zcmj-smart-cutting-board-and-knife-set-self-cleaning-cutting-boar",
-      "asin": "B0CX83ZCMJ",
-      "title": "Smart Cutting Board and Knife Set,Self Cleaning Cutting Board and Knife Set with 4 Stainless Steel Knives,3 Color Coded Cutting Boards,10 Pairs of Chopsticks and 1 Pair of Scissors: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B0CX83ZCMJ?tag=noya0b-20",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-21T17:20:43.235Z",
-      "archivedAt": "2026-12-28T19:40:01.912Z",
-      "status": "archived"
-    },
-    {
       "slug": "b0clsf18pl-columbia-men-s-watertight-ii-jacket-2024-stone-green-2x-tall",
       "asin": "B0CLSF18PL",
       "title": "\udecd️Columbia Men's Watertight II Jacket, 2024 Stone Green, 2X Tall",
@@ -40370,6 +40359,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-12-25T14:40:40.052Z",
       "archivedAt": "2027-01-01T19:30:02.001Z",
+      "status": "archived"
+    },
+    {
+      "slug": "gfc-wayfair-lastway-20261225-wayfair-100-dollar-digital-gift-card",
+      "asin": "GFC-WAYFAIR-LASTWAY-20261225",
+      "title": "Wayfair 100 Dollar Digital Gift Card",
+      "url": "https://mavely.app.link/BQGSofFZ98b",
+      "category": "Other",
+      "ts": "2026-12-25T15:07:29.812Z",
+      "archivedAt": "2027-01-01T19:50:01.679Z",
       "status": "archived"
     }
   ]
