@@ -4,17 +4,30 @@
       "date": "2027-01-01",
       "slug": "2027-01-01",
       "title": "🔥 Best Deals Today — January 1, 2027",
-      "intro": "Today's best online deals for Friday, January 1, 2027 — 10 hand-picked discounts across Gold Box Deal, Fashion, Grocery and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Friday, January 1, 2027 — 10 hand-picked discounts across Gold Box Deal, Fashion, Beauty and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Gold Box Deal",
         "Fashion",
+        "Beauty",
         "Grocery",
         "Grocery & Food",
         "Health",
-        "Automotive",
-        "Home & Kitchen"
+        "Automotive"
       ],
       "byCategory": {
+        "Beauty": [
+          {
+            "asin": "B09541P9WH",
+            "slug": "amazon-essentials-cotton-swabs-500-count-previously-amazon-b",
+            "title": "Amazon Essentials Cotton Swabs, 500 Count (Previously Amazon Basics) : Beauty & Personal Care",
+            "price": "$2.57",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/61oqFXQSJIL.jpg",
+            "url": "https://www.amazon.com/dp/B09541P9WH?tag=noya0b-20"
+          }
+        ],
         "Fashion": [
           {
             "asin": "B07FRRDYH2",
@@ -125,22 +138,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71hJgp07X1L.jpg",
             "url": "https://www.amazon.com/dp/B015TKUPIC?tag=noya0b-20"
           }
-        ],
-        "Home & Kitchen": [
-          {
-            "asin": "B0F8Q7VQFP",
-            "slug": "bedelite-fleece-twintwin-xl-comforter-set-fluffy-bed-set-dar",
-            "title": "BEDELITE Fleece Twin/Twin XL Comforter Set, Fluffy Bed Set, Dark Citron | Super Soft & Warm Bedding, Luxury Fuzzy Faux Fur Comforter for Winter, Heavy Plush Bedding, with 1 Pillowcase : Home & Kitchen",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/81kEsuDxpnL.jpg",
-            "url": "https://www.amazon.com/dp/B0F8Q7VQFP?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B09541P9WH",
+          "slug": "amazon-essentials-cotton-swabs-500-count-previously-amazon-b",
+          "title": "Amazon Essentials Cotton Swabs, 500 Count (Previously Amazon Basics) : Beauty & Personal Care",
+          "price": "$2.57",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Beauty",
+          "imageUrl": "https://m.media-amazon.com/images/I/61oqFXQSJIL.jpg",
+          "url": "https://www.amazon.com/dp/B09541P9WH?tag=noya0b-20"
+        },
         {
           "asin": "B07FRRDYH2",
           "slug": "nortiv-8-mens-zip-winter-snow-boots-slip-onbrownblack13-mens",
@@ -239,23 +250,12 @@
           "category": "Automotive",
           "imageUrl": "https://m.media-amazon.com/images/I/71hJgp07X1L.jpg",
           "url": "https://www.amazon.com/dp/B015TKUPIC?tag=noya0b-20"
-        },
-        {
-          "asin": "B0F8Q7VQFP",
-          "slug": "bedelite-fleece-twintwin-xl-comforter-set-fluffy-bed-set-dar",
-          "title": "BEDELITE Fleece Twin/Twin XL Comforter Set, Fluffy Bed Set, Dark Citron | Super Soft & Warm Bedding, Luxury Fuzzy Faux Fur Comforter for Winter, Heavy Plush Bedding, with 1 Pillowcase : Home & Kitchen",
-          "price": null,
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/81kEsuDxpnL.jpg",
-          "url": "https://www.amazon.com/dp/B0F8Q7VQFP?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on January 1, 2027?",
-          "a": "The best deals today include \"NORTIV 8 Men's Zip Winter Snow Boots Slip on,Brown/Black,13 ...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Fashion, Grocery and are updated daily."
+          "a": "The best deals today include \"Amazon Essentials Cotton Swabs, 500 Count (Previously Amazon...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Fashion, Beauty and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -274,8 +274,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2027-01-01T15:40:03.114Z",
-      "updatedAt": "2027-01-01T15:40:03.114Z"
+      "generatedAt": "2027-01-01T15:50:03.150Z",
+      "updatedAt": "2027-01-01T15:50:03.150Z"
     },
     {
       "date": "2026-12-31",
@@ -16363,5 +16363,5 @@
       "updatedAt": "2026-11-04T04:50:02.270Z"
     }
   ],
-  "generatedAt": "2027-01-01T15:40:03.121Z"
+  "generatedAt": "2027-01-01T15:50:03.156Z"
 }
