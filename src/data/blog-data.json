@@ -4,18 +4,28 @@
       "date": "2027-01-01",
       "slug": "2027-01-01",
       "title": "🔥 Best Deals Today — January 1, 2027",
-      "intro": "Today's best online deals for Friday, January 1, 2027 — 10 hand-picked discounts across Gold Box Deal, Fashion, Beauty and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Friday, January 1, 2027 — 10 hand-picked discounts across Gold Box Deal, Beauty, Fashion and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Gold Box Deal",
-        "Fashion",
         "Beauty",
+        "Fashion",
         "Grocery",
         "Grocery & Food",
-        "Health",
-        "Automotive"
+        "Health"
       ],
       "byCategory": {
         "Beauty": [
+          {
+            "asin": "B0G24BYT1B",
+            "slug": "2-pack-large-hair-detangling-comb-for-curls-thick-hair-beaut",
+            "title": "2 Pack Large Hair Detangling Comb for Curls & Thick Hair : Beauty & Personal Care",
+            "price": "$8.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/71ydLQFfdzL.jpg",
+            "url": "https://www.amazon.com/dp/B0G24BYT1B?tag=noya0b-20"
+          },
           {
             "asin": "B09541P9WH",
             "slug": "amazon-essentials-cotton-swabs-500-count-previously-amazon-b",
@@ -125,22 +135,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/61zNAqRyQ5L.jpg",
             "url": "https://www.amazon.com/dp/B07DX89ZHN?tag=noya0b-20"
           }
-        ],
-        "Automotive": [
-          {
-            "asin": "B015TKUPIC",
-            "slug": "noco-boost-gb40-12v-1000a-ultrasafe-portable-lithium-jump-st",
-            "title": "NOCO Boost GB40 12V 1000A UltraSafe Portable Lithium Jump Starter | Spark-Proof & Reverse Polarity Protection, For Car, Truck, Motorcycle, SUV, Boat, ATV, RV, up to 6.0L Gas & 3.0L Diesel",
-            "price": "$99.95",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Automotive",
-            "imageUrl": "https://m.media-amazon.com/images/I/71hJgp07X1L.jpg",
-            "url": "https://www.amazon.com/dp/B015TKUPIC?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0G24BYT1B",
+          "slug": "2-pack-large-hair-detangling-comb-for-curls-thick-hair-beaut",
+          "title": "2 Pack Large Hair Detangling Comb for Curls & Thick Hair : Beauty & Personal Care",
+          "price": "$8.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Beauty",
+          "imageUrl": "https://m.media-amazon.com/images/I/71ydLQFfdzL.jpg",
+          "url": "https://www.amazon.com/dp/B0G24BYT1B?tag=noya0b-20"
+        },
         {
           "asin": "B09541P9WH",
           "slug": "amazon-essentials-cotton-swabs-500-count-previously-amazon-b",
@@ -239,23 +247,12 @@
           "category": "Health",
           "imageUrl": "https://m.media-amazon.com/images/I/61zNAqRyQ5L.jpg",
           "url": "https://www.amazon.com/dp/B07DX89ZHN?tag=noya0b-20"
-        },
-        {
-          "asin": "B015TKUPIC",
-          "slug": "noco-boost-gb40-12v-1000a-ultrasafe-portable-lithium-jump-st",
-          "title": "NOCO Boost GB40 12V 1000A UltraSafe Portable Lithium Jump Starter | Spark-Proof & Reverse Polarity Protection, For Car, Truck, Motorcycle, SUV, Boat, ATV, RV, up to 6.0L Gas & 3.0L Diesel",
-          "price": "$99.95",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Automotive",
-          "imageUrl": "https://m.media-amazon.com/images/I/71hJgp07X1L.jpg",
-          "url": "https://www.amazon.com/dp/B015TKUPIC?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on January 1, 2027?",
-          "a": "The best deals today include \"Amazon Essentials Cotton Swabs, 500 Count (Previously Amazon...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Fashion, Beauty and are updated daily."
+          "a": "The best deals today include \"2 Pack Large Hair Detangling Comb for Curls & Thick Hair : B...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Beauty, Fashion and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -274,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2027-01-01T16:00:02.243Z",
-      "updatedAt": "2027-01-01T16:00:02.243Z"
+      "generatedAt": "2027-01-01T16:10:02.415Z",
+      "updatedAt": "2027-01-01T16:10:02.416Z"
     },
     {
       "date": "2026-12-31",
@@ -16363,5 +16360,5 @@
       "updatedAt": "2026-11-04T04:50:02.270Z"
     }
   ],
-  "generatedAt": "2027-01-01T16:00:02.248Z"
+  "generatedAt": "2027-01-01T16:10:02.421Z"
 }
