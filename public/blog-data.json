@@ -9,10 +9,24 @@
         "Gold Box Deal",
         "Fashion",
         "Home & Kitchen",
+        "Other",
         "Grocery & Food",
         "Beauty"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B0CYV4FCJS",
+            "slug": "serene-herbs-soursop-bitters-herbal-liquid-with-soursop-leaf",
+            "title": "Serene Herbs Soursop Bitters, Herbal Liquid with Soursop Leaf, 16 fl oz : Health & Household",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/71WLkU4cOSL.jpg",
+            "url": "https://www.amazon.com/dp/B0CYV4FCJS?tag=noya0b-20"
+          }
+        ],
         "Grocery & Food": [
           {
             "asin": "B09GL5VWG2",
@@ -83,17 +97,6 @@
             "category": "Fashion",
             "imageUrl": "https://m.media-amazon.com/images/I/61GpT8+nFXL.jpg",
             "url": "https://www.amazon.com/dp/B07CLVHB9V?tag=noya0b-20"
-          },
-          {
-            "asin": "B007MXUZ6M",
-            "slug": "jewelili-sterling-silver-110-ctw-diamond-double-heart-mom-pe",
-            "title": "Jewelili Sterling Silver 1/10 CTW Diamond Double Heart Mom Pendant Necklace | Heart Design, 18” Rolo Chain with lobster claw clasp, Fine Jewelry with gift box : Clothing, Shoes & Jewelry",
-            "price": "$85.31",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61Cn18lxHYL.jpg",
-            "url": "https://www.amazon.com/dp/B007MXUZ6M?tag=noya0b-20"
           }
         ],
         "Beauty": [
@@ -135,6 +138,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B0CYV4FCJS",
+          "slug": "serene-herbs-soursop-bitters-herbal-liquid-with-soursop-leaf",
+          "title": "Serene Herbs Soursop Bitters, Herbal Liquid with Soursop Leaf, 16 fl oz : Health & Household",
+          "price": null,
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/71WLkU4cOSL.jpg",
+          "url": "https://www.amazon.com/dp/B0CYV4FCJS?tag=noya0b-20"
+        },
         {
           "asin": "B09GL5VWG2",
           "slug": "2-gallon-proven-winners-spirea-double-play-candy-corn-shrub",
@@ -233,23 +247,12 @@
           "category": "Gold Box Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/5113StdKEYL.jpg",
           "url": "https://www.amazon.com/dp/B0BYWFHZCC?tag=noya0b-20"
-        },
-        {
-          "asin": "B007MXUZ6M",
-          "slug": "jewelili-sterling-silver-110-ctw-diamond-double-heart-mom-pe",
-          "title": "Jewelili Sterling Silver 1/10 CTW Diamond Double Heart Mom Pendant Necklace | Heart Design, 18” Rolo Chain with lobster claw clasp, Fine Jewelry with gift box : Clothing, Shoes & Jewelry",
-          "price": "$85.31",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/61Cn18lxHYL.jpg",
-          "url": "https://www.amazon.com/dp/B007MXUZ6M?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on January 1, 2027?",
-          "a": "The best deals today include \"2-Gallon Proven Winners Spirea Double Play Candy Corn Shrub...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Fashion, Home & Kitchen and are updated daily."
+          "a": "The best deals today include \"Serene Herbs Soursop Bitters, Herbal Liquid with Soursop Lea...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Fashion, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2027-01-01T09:00:02.818Z",
-      "updatedAt": "2027-01-01T09:00:02.818Z"
+      "generatedAt": "2027-01-01T09:10:02.294Z",
+      "updatedAt": "2027-01-01T09:10:02.294Z"
     },
     {
       "date": "2026-12-31",
@@ -16357,5 +16360,5 @@
       "updatedAt": "2026-11-04T04:50:02.270Z"
     }
   ],
-  "generatedAt": "2027-01-01T09:00:02.824Z"
+  "generatedAt": "2027-01-01T09:10:02.300Z"
 }
