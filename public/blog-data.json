@@ -4,15 +4,28 @@
       "date": "2027-01-01",
       "slug": "2027-01-01",
       "title": "🔥 Best Deals Today — January 1, 2027",
-      "intro": "Today's best online deals for Friday, January 1, 2027 — 10 hand-picked discounts across Gold Box Deal, Home & Kitchen, Fashion and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Friday, January 1, 2027 — 10 hand-picked discounts across Gold Box Deal, Home & Kitchen, Beauty and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Gold Box Deal",
         "Home & Kitchen",
+        "Beauty",
         "Fashion",
-        "Watches",
-        "Other"
+        "Watches"
       ],
       "byCategory": {
+        "Beauty": [
+          {
+            "asin": "B0D54G6811",
+            "slug": "anua-rice-ceramide-7-hydrating-barrier-serum-169-fl-oz-moist",
+            "title": "Anua Rice Ceramide 7 Hydrating Barrier Serum, 1.69 fl oz | Moisturizing Face Serum, Non-comedogenic, Hyaluronic Acid, Niacinamide, Lightweight, Fragrance Free, Sensitive Dry Skin : Beauty & Personal Care",
+            "price": "$16.50",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Beauty",
+            "imageUrl": "https://m.media-amazon.com/images/I/41b3XamFfoL.jpg",
+            "url": "https://www.amazon.com/dp/B0D54G6811?tag=noya0b-20"
+          }
+        ],
         "Fashion": [
           {
             "asin": "B09G6G9WT8",
@@ -119,22 +132,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71ZZw3QEpbL.jpg",
             "url": "https://www.amazon.com/dp/B0H1YZZ47M?tag=noya0b-20"
           }
-        ],
-        "Other": [
-          {
-            "asin": "B0DFQ6SQ88",
-            "slug": "vev-deepcalm-15-in-1-magnesium-complex-for-women-men-120-cap",
-            "title": "VEV DeepCalm 15-in-1 Magnesium Complex for Women & Men, 120 Caps | 15-in-1 Magnesium Supplement, Sleep, Glycinate & Citrate Vegan Capsules with Ashwagandha & L-Theanine : Everything Else",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71ZtUQwQU5L.jpg",
-            "url": "https://www.amazon.com/dp/B0DFQ6SQ88?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0D54G6811",
+          "slug": "anua-rice-ceramide-7-hydrating-barrier-serum-169-fl-oz-moist",
+          "title": "Anua Rice Ceramide 7 Hydrating Barrier Serum, 1.69 fl oz | Moisturizing Face Serum, Non-comedogenic, Hyaluronic Acid, Niacinamide, Lightweight, Fragrance Free, Sensitive Dry Skin : Beauty & Personal Care",
+          "price": "$16.50",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Beauty",
+          "imageUrl": "https://m.media-amazon.com/images/I/41b3XamFfoL.jpg",
+          "url": "https://www.amazon.com/dp/B0D54G6811?tag=noya0b-20"
+        },
         {
           "asin": "B09G6G9WT8",
           "slug": "pealwel-women-shoulder-handbag-roomy-multiple-pockets-bag-la",
@@ -233,23 +244,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/61MukvlWbPL.jpg",
           "url": "https://www.amazon.com/dp/B0CX83ZCMJ?tag=noya0b-20"
-        },
-        {
-          "asin": "B0DFQ6SQ88",
-          "slug": "vev-deepcalm-15-in-1-magnesium-complex-for-women-men-120-cap",
-          "title": "VEV DeepCalm 15-in-1 Magnesium Complex for Women & Men, 120 Caps | 15-in-1 Magnesium Supplement, Sleep, Glycinate & Citrate Vegan Capsules with Ashwagandha & L-Theanine : Everything Else",
-          "price": null,
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/71ZtUQwQU5L.jpg",
-          "url": "https://www.amazon.com/dp/B0DFQ6SQ88?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on January 1, 2027?",
-          "a": "The best deals today include \"Pealwel Women Shoulder Handbag Roomy Multiple Pockets Bag La...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Home & Kitchen, Fashion and are updated daily."
+          "a": "The best deals today include \"Anua Rice Ceramide 7 Hydrating Barrier Serum, 1.69 fl oz | M...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Home & Kitchen, Beauty and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2027-01-01T22:40:03.811Z",
-      "updatedAt": "2027-01-01T22:40:03.811Z"
+      "generatedAt": "2027-01-01T22:50:03.182Z",
+      "updatedAt": "2027-01-01T22:50:03.182Z"
     },
     {
       "date": "2026-12-31",
@@ -16357,5 +16357,5 @@
       "updatedAt": "2026-11-04T04:50:02.270Z"
     }
   ],
-  "generatedAt": "2027-01-01T22:40:03.818Z"
+  "generatedAt": "2027-01-01T22:50:03.190Z"
 }
