@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T03:20:02.193Z",
+  "generatedAt": "2027-01-01T03:30:00.839Z",
   "rolloverRiskSlugs": [
     "ulta-saturday-77001041-20261231-saturday-skin-rub-a-dub-refining-peel-gel-exfoliator-2-5-oz",
     "ulta-mac-2649996-20261230-mac-hyper-real-skincanvas-waterlight-cream-moisturizer-1-7-o",
@@ -1169,6 +1169,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b0bp9snvh9-amazon-fire-tv-stick-4k-max-streaming-device",
+      "asin": "B0BP9SNVH9",
+      "title": "Amazon Fire TV Stick 4K Max streaming device",
+      "url": "https://www.amazon.com/dp/B0BP9SNVH9?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Electronics",
+      "ts": "2027-01-01T03:20:49.106Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71qHLUUfbOL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b0bzycjk89-owala-freesip-stainless-steel-water-bottle-24-oz-denim-2-in-",
       "asin": "B0BZYCJK89",
       "title": "Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-in-1 Sip or Swig Spout | Leakproof when Locked | Cup Holder Friendly | Push-Button Lid | Carry Loop | Triple-Wall Insulated : Sports & Outdoors",
@@ -1521,11 +1541,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/61aGcpsxXoL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8149,22 +8165,6 @@
       "ts": "2026-12-24T23:40:59.464Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/51gfNsXzcWL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b001aqctpc-kitchenaid-ksm150pscy-stand-mixers-bing-cherry-electric-stan",
-      "asin": "B001AQCTPC",
-      "title": "KitchenAid KSM150PSCY Stand Mixers, Bing Cherry: Electric Stand Mixers: Home & Kitchen",
-      "url": "https://www.amazon.com/dp/B001AQCTPC?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Home & Kitchen",
-      "ts": "2026-12-24T23:20:37.907Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/71jHGvF19nL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -40120,6 +40120,16 @@
       "category": "Other",
       "ts": "2026-12-24T22:40:52.112Z",
       "archivedAt": "2027-01-01T03:10:01.540Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b001aqctpc-kitchenaid-ksm150pscy-stand-mixers-bing-cherry-electric-stan",
+      "asin": "B001AQCTPC",
+      "title": "KitchenAid KSM150PSCY Stand Mixers, Bing Cherry: Electric Stand Mixers: Home & Kitchen",
+      "url": "https://www.amazon.com/dp/B001AQCTPC?tag=noya0b-20",
+      "category": "Home & Kitchen",
+      "ts": "2026-12-24T23:20:37.907Z",
+      "archivedAt": "2027-01-01T03:30:00.839Z",
       "status": "archived"
     }
   ]

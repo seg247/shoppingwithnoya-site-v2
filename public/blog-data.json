@@ -4,14 +4,27 @@
       "date": "2026-12-31",
       "slug": "2026-12-31",
       "title": "🔥 Best Deals Today — December 31, 2026",
-      "intro": "Today's best online deals for Thursday, December 31, 2026 — 10 hand-picked discounts across Home & Kitchen, Fashion, Beauty and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Thursday, December 31, 2026 — 10 hand-picked discounts across Home & Kitchen, Fashion, Electronics and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Home & Kitchen",
         "Fashion",
-        "Beauty",
-        "Gold Box Deal"
+        "Electronics",
+        "Beauty"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B0BP9SNVH9",
+            "slug": "amazon-fire-tv-stick-4k-max-streaming-device",
+            "title": "Amazon Fire TV Stick 4K Max streaming device",
+            "price": "$49.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/71qHLUUfbOL.jpg",
+            "url": "https://www.amazon.com/dp/B0BP9SNVH9?tag=noya0b-20"
+          }
+        ],
         "Home & Kitchen": [
           {
             "asin": "B0BZYCJK89",
@@ -116,22 +129,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/61ECjWRyHtL.jpg",
             "url": "https://www.amazon.com/dp/B017Y3WBKW?tag=noya0b-20"
           }
-        ],
-        "Gold Box Deal": [
-          {
-            "asin": "B0HJB37NZM",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-rouge-bows-han",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Rouge Bows | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$40.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Gold Box Deal",
-            "imageUrl": "https://m.media-amazon.com/images/I/51DYsFCs7AL.jpg",
-            "url": "https://www.amazon.com/dp/B0HJB37NZM?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0BP9SNVH9",
+          "slug": "amazon-fire-tv-stick-4k-max-streaming-device",
+          "title": "Amazon Fire TV Stick 4K Max streaming device",
+          "price": "$49.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/71qHLUUfbOL.jpg",
+          "url": "https://www.amazon.com/dp/B0BP9SNVH9?tag=noya0b-20"
+        },
         {
           "asin": "B0BZYCJK89",
           "slug": "owala-freesip-stainless-steel-water-bottle-24-oz-denim-2-in",
@@ -230,23 +241,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/610OWI+XG7L.jpg",
           "url": "https://www.amazon.com/dp/B0F98WXTD8?tag=noya0b-20"
-        },
-        {
-          "asin": "B0HJB37NZM",
-          "slug": "stanley-quencher-h20-flow-state-tumbler-20-oz-rouge-bows-han",
-          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 20 oz, Rouge Bows | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-          "price": "$40.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Gold Box Deal",
-          "imageUrl": "https://m.media-amazon.com/images/I/51DYsFCs7AL.jpg",
-          "url": "https://www.amazon.com/dp/B0HJB37NZM?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 31, 2026?",
-          "a": "The best deals today include \"Owala FreeSip Stainless Steel Water Bottle 24 oz Denim | 2-i...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Fashion, Beauty and are updated daily."
+          "a": "The best deals today include \"Amazon Fire TV Stick 4K Max streaming device...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Fashion, Electronics and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -265,8 +265,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2027-01-01T03:20:03.102Z",
-      "updatedAt": "2027-01-01T03:20:03.102Z"
+      "generatedAt": "2027-01-01T03:30:00.351Z",
+      "updatedAt": "2027-01-01T03:30:00.351Z"
     },
     {
       "date": "2026-12-30",
@@ -16354,5 +16354,5 @@
       "updatedAt": "2026-11-03T04:50:02.379Z"
     }
   ],
-  "generatedAt": "2027-01-01T03:20:03.107Z"
+  "generatedAt": "2027-01-01T03:30:00.358Z"
 }
