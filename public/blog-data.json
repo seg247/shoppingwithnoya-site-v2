@@ -4,19 +4,32 @@
       "date": "2027-01-01",
       "slug": "2027-01-01",
       "title": "🔥 Best Deals Today — January 1, 2027",
-      "intro": "Today's best online deals for Friday, January 1, 2027 — 10 hand-picked discounts across Gold Box Deal, Health, Automotive and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Friday, January 1, 2027 — 10 hand-picked discounts across Gold Box Deal, Grocery & Food, Health and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Gold Box Deal",
+        "Grocery & Food",
         "Health",
         "Automotive",
         "Home & Kitchen",
         "Pet Supplies",
         "Garden & Outdoor",
         "Sports",
-        "Other",
-        "Grocery & Food"
+        "Other"
       ],
       "byCategory": {
+        "Grocery & Food": [
+          {
+            "asin": "B0GQD69YBC",
+            "slug": "bloom-nutrition-zero-sugar-energy-drink-shirley-temple-12oz",
+            "title": "Bloom Nutrition Zero Sugar Energy Drink, Shirley Temple, 12oz 12pk | 180mg natural caffeine with prebiotics, green tea extract & lychee for energy, focus and feel-good refreshment. : Grocery & Gourmet Food",
+            "price": "$19.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Grocery & Food",
+            "imageUrl": "https://m.media-amazon.com/images/I/81l2iA0Rv-L.jpg",
+            "url": "https://www.amazon.com/dp/B0GQD69YBC?tag=noya0b-20"
+          }
+        ],
         "Gold Box Deal": [
           {
             "asin": "B07Q6G9B4K",
@@ -131,22 +144,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/71WLkU4cOSL.jpg",
             "url": "https://www.amazon.com/dp/B0CYV4FCJS?tag=noya0b-20"
           }
-        ],
-        "Grocery & Food": [
-          {
-            "asin": "B09GL5VWG2",
-            "slug": "2-gallon-proven-winners-spirea-double-play-candy-corn-shrub",
-            "title": "2-Gallon Proven Winners Spirea Double Play Candy Corn Shrub",
-            "price": "$15",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Grocery & Food",
-            "imageUrl": "https://m.media-amazon.com/images/I/81TvCAnKTUL.jpg",
-            "url": "https://www.amazon.com/dp/B09GL5VWG2?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0GQD69YBC",
+          "slug": "bloom-nutrition-zero-sugar-energy-drink-shirley-temple-12oz",
+          "title": "Bloom Nutrition Zero Sugar Energy Drink, Shirley Temple, 12oz 12pk | 180mg natural caffeine with prebiotics, green tea extract & lychee for energy, focus and feel-good refreshment. : Grocery & Gourmet Food",
+          "price": "$19.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Grocery & Food",
+          "imageUrl": "https://m.media-amazon.com/images/I/81l2iA0Rv-L.jpg",
+          "url": "https://www.amazon.com/dp/B0GQD69YBC?tag=noya0b-20"
+        },
         {
           "asin": "B07Q6G9B4K",
           "slug": "ihealth-neo-wireless-blood-pressure-monitor-upper-arm-bp-mac",
@@ -245,23 +256,12 @@
           "category": "Other",
           "imageUrl": "https://m.media-amazon.com/images/I/71WLkU4cOSL.jpg",
           "url": "https://www.amazon.com/dp/B0CYV4FCJS?tag=noya0b-20"
-        },
-        {
-          "asin": "B09GL5VWG2",
-          "slug": "2-gallon-proven-winners-spirea-double-play-candy-corn-shrub",
-          "title": "2-Gallon Proven Winners Spirea Double Play Candy Corn Shrub",
-          "price": "$15",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Grocery & Food",
-          "imageUrl": "https://m.media-amazon.com/images/I/81TvCAnKTUL.jpg",
-          "url": "https://www.amazon.com/dp/B09GL5VWG2?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on January 1, 2027?",
-          "a": "The best deals today include \"iHealth Neo Wireless Blood Pressure Monitor, Upper Arm BP Ma...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Health, Automotive and are updated daily."
+          "a": "The best deals today include \"Bloom Nutrition Zero Sugar Energy Drink, Shirley Temple, 12o...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Grocery & Food, Health and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -280,8 +280,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2027-01-01T12:40:02.295Z",
-      "updatedAt": "2027-01-01T12:40:02.296Z"
+      "generatedAt": "2027-01-01T12:50:02.960Z",
+      "updatedAt": "2027-01-01T12:50:02.961Z"
     },
     {
       "date": "2026-12-31",
@@ -16369,5 +16369,5 @@
       "updatedAt": "2026-11-04T04:50:02.270Z"
     }
   ],
-  "generatedAt": "2027-01-01T12:40:02.301Z"
+  "generatedAt": "2027-01-01T12:50:02.966Z"
 }
