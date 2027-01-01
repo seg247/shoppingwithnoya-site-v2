@@ -13,6 +13,41 @@
         "Beauty"
       ],
       "byCategory": {
+        "Fashion": [
+          {
+            "asin": "B079SGJ48P",
+            "slug": "fossil-womens-rose-gold-tone-stud-earrings-color-rose-gold-m",
+            "title": "Fossil Women's Rose Gold-Tone Stud Earrings, Color: Rose Gold (Model: JF02906791): Clothing, Shoes & Jewelry",
+            "price": "$55.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/71tyCetSSoL.jpg",
+            "url": "https://www.amazon.com/dp/B079SGJ48P?tag=noya0b-20"
+          },
+          {
+            "asin": "B0H27GM8B9",
+            "slug": "betsey-johnson-womens-tessa-dress-heel-light-gold-65-heeled",
+            "title": "Betsey Johnson Women's Tessa Dress Heel, Light Gold, 6.5 | Heeled Sandals",
+            "price": "$129.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/81HUoCszaNL.jpg",
+            "url": "https://www.amazon.com/dp/B0H27GM8B9?tag=noya0b-20"
+          },
+          {
+            "asin": "B0DRW9GT69",
+            "slug": "kate-spade-new-york-molten-statement-bracelet-clothing-shoes",
+            "title": "kate spade new york Molten Statement Bracelet: Clothing, Shoes & Jewelry",
+            "price": "$126.00",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/61rE3iRtVDL.jpg",
+            "url": "https://www.amazon.com/dp/B0DRW9GT69?tag=noya0b-20"
+          }
+        ],
         "Gold Box Deal": [
           {
             "asin": "B0H1Z2LQLP",
@@ -70,17 +105,6 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/71Z401LjFFL.jpg",
             "url": "https://www.amazon.com/dp/B01B1VC13K?tag=noya0b-20"
-          },
-          {
-            "asin": "B0BS1WF9H8",
-            "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-fog-handle-and",
-            "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Fog | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-            "price": "$40.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/51I3oWkBXNL.jpg",
-            "url": "https://www.amazon.com/dp/B0BS1WF9H8?tag=noya0b-20"
           }
         ],
         "Electronics": [
@@ -94,30 +118,6 @@
             "category": "Electronics",
             "imageUrl": "https://m.media-amazon.com/images/I/71qHLUUfbOL.jpg",
             "url": "https://www.amazon.com/dp/B0BP9SNVH9?tag=noya0b-20"
-          }
-        ],
-        "Fashion": [
-          {
-            "asin": "B0H27GM8B9",
-            "slug": "betsey-johnson-womens-tessa-dress-heel-light-gold-65-heeled",
-            "title": "Betsey Johnson Women's Tessa Dress Heel, Light Gold, 6.5 | Heeled Sandals",
-            "price": "$129.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/81HUoCszaNL.jpg",
-            "url": "https://www.amazon.com/dp/B0H27GM8B9?tag=noya0b-20"
-          },
-          {
-            "asin": "B0DRW9GT69",
-            "slug": "kate-spade-new-york-molten-statement-bracelet-clothing-shoes",
-            "title": "kate spade new york Molten Statement Bracelet: Clothing, Shoes & Jewelry",
-            "price": "$126.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/61rE3iRtVDL.jpg",
-            "url": "https://www.amazon.com/dp/B0DRW9GT69?tag=noya0b-20"
           }
         ],
         "Beauty": [
@@ -135,6 +135,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B079SGJ48P",
+          "slug": "fossil-womens-rose-gold-tone-stud-earrings-color-rose-gold-m",
+          "title": "Fossil Women's Rose Gold-Tone Stud Earrings, Color: Rose Gold (Model: JF02906791): Clothing, Shoes & Jewelry",
+          "price": "$55.00",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/71tyCetSSoL.jpg",
+          "url": "https://www.amazon.com/dp/B079SGJ48P?tag=noya0b-20"
+        },
         {
           "asin": "B0H1Z2LQLP",
           "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
@@ -233,23 +244,12 @@
           "category": "Home & Kitchen",
           "imageUrl": "https://m.media-amazon.com/images/I/71Z401LjFFL.jpg",
           "url": "https://www.amazon.com/dp/B01B1VC13K?tag=noya0b-20"
-        },
-        {
-          "asin": "B0BS1WF9H8",
-          "slug": "stanley-quencher-h20-flow-state-tumbler-30-oz-fog-handle-and",
-          "title": "STANLEY Quencher H2.0 Flow State Tumbler, 30 oz, Fog | Handle and Straw | 3-Position Lid | Cup Holder Compatible for Travel | Insulated Stainless Steel Cup | BPA-Free : Home & Kitchen",
-          "price": "$40.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/51I3oWkBXNL.jpg",
-          "url": "https://www.amazon.com/dp/B0BS1WF9H8?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on December 31, 2026?",
-          "a": "The best deals today include \"Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfib...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Fashion, Gold Box Deal and are updated daily."
+          "a": "The best deals today include \"Fossil Women's Rose Gold-Tone Stud Earrings, Color: Rose Gol...\" and 9 other hand-picked discounts. Deals span Home & Kitchen, Fashion, Gold Box Deal and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +268,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2027-01-01T04:40:03.052Z",
-      "updatedAt": "2027-01-01T04:40:03.052Z"
+      "generatedAt": "2027-01-01T04:50:02.408Z",
+      "updatedAt": "2027-01-01T04:50:02.408Z"
     },
     {
       "date": "2026-12-30",
@@ -16357,5 +16357,5 @@
       "updatedAt": "2026-11-03T04:50:02.379Z"
     }
   ],
-  "generatedAt": "2027-01-01T04:40:03.057Z"
+  "generatedAt": "2027-01-01T04:50:02.414Z"
 }
