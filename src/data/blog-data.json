@@ -4,19 +4,32 @@
       "date": "2027-01-01",
       "slug": "2027-01-01",
       "title": "🔥 Best Deals Today — January 1, 2027",
-      "intro": "Today's best online deals for Friday, January 1, 2027 — 10 hand-picked discounts across Gold Box Deal, Grocery & Food, Health and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Friday, January 1, 2027 — 10 hand-picked discounts across Gold Box Deal, Grocery, Grocery & Food and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Gold Box Deal",
+        "Grocery",
         "Grocery & Food",
         "Health",
         "Automotive",
         "Home & Kitchen",
         "Pet Supplies",
         "Garden & Outdoor",
-        "Sports",
-        "Other"
+        "Sports"
       ],
       "byCategory": {
+        "Grocery": [
+          {
+            "asin": "B01L8JJY08",
+            "slug": "hanes-mens-pullover-ecosmart-hooded-sweatshirt-hoody-charcoa",
+            "title": "Hanes mens Pullover Ecosmart Hooded Sweatshirt Hoody, Charcoal Heather, X-Large US at Amazon Men’s Clothing store",
+            "price": "$18.86",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Grocery",
+            "imageUrl": "https://m.media-amazon.com/images/I/81woIr6YLqL.jpg",
+            "url": "https://www.amazon.com/dp/B01L8JJY08?tag=noya0b-20"
+          }
+        ],
         "Grocery & Food": [
           {
             "asin": "B0GQD69YBC",
@@ -131,22 +144,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/91+3Tot9ZuL.jpg",
             "url": "https://www.amazon.com/dp/b09mwjktms?tag=noya0b-20"
           }
-        ],
-        "Other": [
-          {
-            "asin": "B0CYV4FCJS",
-            "slug": "serene-herbs-soursop-bitters-herbal-liquid-with-soursop-leaf",
-            "title": "Serene Herbs Soursop Bitters, Herbal Liquid with Soursop Leaf, 16 fl oz : Health & Household",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Other",
-            "imageUrl": "https://m.media-amazon.com/images/I/71WLkU4cOSL.jpg",
-            "url": "https://www.amazon.com/dp/B0CYV4FCJS?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B01L8JJY08",
+          "slug": "hanes-mens-pullover-ecosmart-hooded-sweatshirt-hoody-charcoa",
+          "title": "Hanes mens Pullover Ecosmart Hooded Sweatshirt Hoody, Charcoal Heather, X-Large US at Amazon Men’s Clothing store",
+          "price": "$18.86",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Grocery",
+          "imageUrl": "https://m.media-amazon.com/images/I/81woIr6YLqL.jpg",
+          "url": "https://www.amazon.com/dp/B01L8JJY08?tag=noya0b-20"
+        },
         {
           "asin": "B0GQD69YBC",
           "slug": "bloom-nutrition-zero-sugar-energy-drink-shirley-temple-12oz",
@@ -245,23 +256,12 @@
           "category": "Sports",
           "imageUrl": "https://m.media-amazon.com/images/I/91+3Tot9ZuL.jpg",
           "url": "https://www.amazon.com/dp/b09mwjktms?tag=noya0b-20"
-        },
-        {
-          "asin": "B0CYV4FCJS",
-          "slug": "serene-herbs-soursop-bitters-herbal-liquid-with-soursop-leaf",
-          "title": "Serene Herbs Soursop Bitters, Herbal Liquid with Soursop Leaf, 16 fl oz : Health & Household",
-          "price": null,
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Other",
-          "imageUrl": "https://m.media-amazon.com/images/I/71WLkU4cOSL.jpg",
-          "url": "https://www.amazon.com/dp/B0CYV4FCJS?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on January 1, 2027?",
-          "a": "The best deals today include \"Bloom Nutrition Zero Sugar Energy Drink, Shirley Temple, 12o...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Grocery & Food, Health and are updated daily."
+          "a": "The best deals today include \"Hanes mens Pullover Ecosmart Hooded Sweatshirt Hoody, Charco...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Grocery, Grocery & Food and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -280,8 +280,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2027-01-01T13:00:03.308Z",
-      "updatedAt": "2027-01-01T13:00:03.308Z"
+      "generatedAt": "2027-01-01T13:10:03.099Z",
+      "updatedAt": "2027-01-01T13:10:03.099Z"
     },
     {
       "date": "2026-12-31",
@@ -16369,5 +16369,5 @@
       "updatedAt": "2026-11-04T04:50:02.270Z"
     }
   ],
-  "generatedAt": "2027-01-01T13:00:03.314Z"
+  "generatedAt": "2027-01-01T13:10:03.108Z"
 }
