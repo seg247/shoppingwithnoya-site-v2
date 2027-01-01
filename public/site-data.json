@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-01T02:20:02.029Z",
+  "generatedAt": "2027-01-01T02:30:01.284Z",
   "rolloverRiskSlugs": [
     "ulta-saturday-77001041-20261231-saturday-skin-rub-a-dub-refining-peel-gel-exfoliator-2-5-oz",
     "ulta-mac-2649996-20261230-mac-hyper-real-skincanvas-waterlight-cream-moisturizer-1-7-o",
@@ -1169,6 +1169,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b0drw9gt69-kate-spade-new-york-molten-statement-bracelet-clothing-shoes",
+      "asin": "B0DRW9GT69",
+      "title": "kate spade new york Molten Statement Bracelet: Clothing, Shoes & Jewelry",
+      "url": "https://www.amazon.com/dp/B0DRW9GT69?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Fashion",
+      "ts": "2027-01-01T02:20:42.925Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/61rE3iRtVDL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b0cn672yqh-nonstick-pots-and-pans-set-5-piece-cookware-set-with-detacha",
       "asin": "B0CN672YQH",
       "title": "Nonstick Pots and Pans Set, 5 Piece Cookware Set with Detachable Handle，Ceramic Non Stick Pot 5-Piece Set, Frying Pan, Soup Pot Set, Stove Universal: Home & Kitchen",
@@ -1521,11 +1541,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71NOB1nAY4L.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8149,22 +8165,6 @@
       "ts": "2026-12-24T22:20:46.891Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/712S9qQHaLL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b07ylbfqj9-365-by-whole-foods-market-organic-powdered-matcha-finely-gro",
-      "asin": "B07YLBFQJ9",
-      "title": "365 by Whole Foods Market, Organic Powdered Matcha, Finely Ground Whole Leaf Green Tea, 5 Ounce : Grocery & Gourmet Food",
-      "url": "https://www.amazon.com/dp/B07YLBFQJ9?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Grocery & Food",
-      "ts": "2026-12-24T22:00:56.586Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61ayXnUx65L.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -40090,6 +40090,16 @@
       "category": "Electronics",
       "ts": "2026-12-24T21:41:01.390Z",
       "archivedAt": "2027-01-01T02:10:01.892Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b07ylbfqj9-365-by-whole-foods-market-organic-powdered-matcha-finely-gro",
+      "asin": "B07YLBFQJ9",
+      "title": "365 by Whole Foods Market, Organic Powdered Matcha, Finely Ground Whole Leaf Green Tea, 5 Ounce : Grocery & Gourmet Food",
+      "url": "https://www.amazon.com/dp/B07YLBFQJ9?tag=noya0b-20",
+      "category": "Grocery & Food",
+      "ts": "2026-12-24T22:00:56.586Z",
+      "archivedAt": "2027-01-01T02:30:01.284Z",
       "status": "archived"
     }
   ]
