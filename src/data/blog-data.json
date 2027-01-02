@@ -15,33 +15,18 @@
         "Gold Box Deal"
       ],
       "byCategory": {
-        "Garden & Outdoor": [
-          {
-            "asin": "B09Y5G4283",
-            "slug": "ygyqz-desk-shelf-organizer-2-tier-desktop-bookshelf-black-wh",
-            "title": "YGYQZ Desk Shelf Organizer, 2-Tier Desktop Bookshelf, Black & White | Detachable Design, 2-Tier Storage, Multi-Use Desktop Shelf, Compact Organization, Ideal for Office, Dorm & Home : Office Products",
-            "price": "$24.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Garden & Outdoor",
-            "imageUrl": "https://m.media-amazon.com/images/I/619PDYUzn9L.jpg",
-            "url": "https://www.amazon.com/dp/B09Y5G4283?tag=noya0b-20"
-          }
-        ],
-        "Kitchen & Dining": [
-          {
-            "asin": "WOOT-LC-MONCOEUR-8OZ-20270102",
-            "slug": "le-creuset-mon-coeur-mini-cocotte-white-with-hearts-8-oz",
-            "title": "Le Creuset Mon Coeur Mini Cocotte White with Hearts 8 oz",
-            "price": null,
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Kitchen & Dining",
-            "imageUrl": "https://d3gqasl9vmjfd8.cloudfront.net/d13ee5a7-92c0-40a4-9c11-d021e97d97c6.png",
-            "url": "https://mavely.app.link/2AOAutUgn9b"
-          }
-        ],
         "Fashion": [
+          {
+            "asin": "B00HHOXQXU",
+            "slug": "orolay-womens-thickened-down-jacket-beige-xx-large-clothing",
+            "title": "Orolay Women's Thickened Down Jacket Beige XX-Large : Clothing, Shoes & Jewelry",
+            "price": "$99.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/71dw8hrKYTL.jpg",
+            "url": "https://www.amazon.com/dp/B00HHOXQXU?tag=noya0b-20"
+          },
           {
             "asin": "B0D7LVDW7N",
             "slug": "pinspark-high-waisted-sweat-pants-for-women-lounge-wide-leg",
@@ -74,17 +59,32 @@
             "category": "Fashion",
             "imageUrl": "https://m.media-amazon.com/images/I/71nXi9EagDL.jpg",
             "url": "https://www.amazon.com/dp/B0CD1XV7QT?tag=noya0b-20"
-          },
+          }
+        ],
+        "Garden & Outdoor": [
           {
-            "asin": "B0GJTXVN9Z",
-            "slug": "apple-airtag-2nd-generation-4-pack-tracker-for-keychain-wall",
-            "title": "Apple AirTag (2nd Generation) - 4 Pack: Tracker for Keychain, Wallet & More | Locator with Sound; Simple One-Tap Setup with iPhone or iPad; Key Finder with up to 1.5X Precision Finding Range",
-            "price": "$79.00",
+            "asin": "B09Y5G4283",
+            "slug": "ygyqz-desk-shelf-organizer-2-tier-desktop-bookshelf-black-wh",
+            "title": "YGYQZ Desk Shelf Organizer, 2-Tier Desktop Bookshelf, Black & White | Detachable Design, 2-Tier Storage, Multi-Use Desktop Shelf, Compact Organization, Ideal for Office, Dorm & Home : Office Products",
+            "price": "$24.99",
             "discount": 0,
             "rating": "WORTH A LOOK",
-            "category": "Fashion",
-            "imageUrl": "https://m.media-amazon.com/images/I/611DjYhflAL.jpg",
-            "url": "https://www.amazon.com/dp/B0GJTXVN9Z?tag=noya0b-20"
+            "category": "Garden & Outdoor",
+            "imageUrl": "https://m.media-amazon.com/images/I/619PDYUzn9L.jpg",
+            "url": "https://www.amazon.com/dp/B09Y5G4283?tag=noya0b-20"
+          }
+        ],
+        "Kitchen & Dining": [
+          {
+            "asin": "WOOT-LC-MONCOEUR-8OZ-20270102",
+            "slug": "le-creuset-mon-coeur-mini-cocotte-white-with-hearts-8-oz",
+            "title": "Le Creuset Mon Coeur Mini Cocotte White with Hearts 8 oz",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Kitchen & Dining",
+            "imageUrl": "https://d3gqasl9vmjfd8.cloudfront.net/d13ee5a7-92c0-40a4-9c11-d021e97d97c6.png",
+            "url": "https://mavely.app.link/2AOAutUgn9b"
           }
         ],
         "Watches": [
@@ -141,6 +141,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B00HHOXQXU",
+          "slug": "orolay-womens-thickened-down-jacket-beige-xx-large-clothing",
+          "title": "Orolay Women's Thickened Down Jacket Beige XX-Large : Clothing, Shoes & Jewelry",
+          "price": "$99.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/71dw8hrKYTL.jpg",
+          "url": "https://www.amazon.com/dp/B00HHOXQXU?tag=noya0b-20"
+        },
         {
           "asin": "B09Y5G4283",
           "slug": "ygyqz-desk-shelf-organizer-2-tier-desktop-bookshelf-black-wh",
@@ -239,23 +250,12 @@
           "category": "Gold Box Deal",
           "imageUrl": "https://m.media-amazon.com/images/I/81GcAGZjSBL.jpg",
           "url": "https://www.amazon.com/dp/B0GSZGXPN8?tag=noya0b-20"
-        },
-        {
-          "asin": "B0GJTXVN9Z",
-          "slug": "apple-airtag-2nd-generation-4-pack-tracker-for-keychain-wall",
-          "title": "Apple AirTag (2nd Generation) - 4 Pack: Tracker for Keychain, Wallet & More | Locator with Sound; Simple One-Tap Setup with iPhone or iPad; Key Finder with up to 1.5X Precision Finding Range",
-          "price": "$79.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Fashion",
-          "imageUrl": "https://m.media-amazon.com/images/I/611DjYhflAL.jpg",
-          "url": "https://www.amazon.com/dp/B0GJTXVN9Z?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on January 2, 2027?",
-          "a": "The best deals today include \"YGYQZ Desk Shelf Organizer, 2-Tier Desktop Bookshelf, Black ...\" and 9 other hand-picked discounts. Deals span Fashion, Garden & Outdoor, Kitchen & Dining and are updated daily."
+          "a": "The best deals today include \"Orolay Women's Thickened Down Jacket Beige XX-Large : Clothi...\" and 9 other hand-picked discounts. Deals span Fashion, Garden & Outdoor, Kitchen & Dining and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -274,8 +274,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2027-01-02T15:40:03.526Z",
-      "updatedAt": "2027-01-02T15:40:03.526Z"
+      "generatedAt": "2027-01-02T15:50:01.509Z",
+      "updatedAt": "2027-01-02T15:50:01.509Z"
     },
     {
       "date": "2027-01-01",
@@ -16360,5 +16360,5 @@
       "updatedAt": "2026-11-05T04:50:01.209Z"
     }
   ],
-  "generatedAt": "2027-01-02T15:40:03.534Z"
+  "generatedAt": "2027-01-02T15:50:01.516Z"
 }
