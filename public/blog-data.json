@@ -4,17 +4,41 @@
       "date": "2027-01-02",
       "slug": "2027-01-02",
       "title": "🔥 Best Deals Today — January 2, 2027",
-      "intro": "Today's best online deals for Saturday, January 2, 2027 — 10 hand-picked discounts across Fashion, Home & Kitchen, Watches and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Saturday, January 2, 2027 — 10 hand-picked discounts across Fashion, Kitchen & Dining, Watches and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Fashion",
-        "Home & Kitchen",
+        "Kitchen & Dining",
         "Watches",
+        "Home & Kitchen",
         "Other",
-        "Gold Box Deal",
-        "Beauty"
+        "Gold Box Deal"
       ],
       "byCategory": {
+        "Kitchen & Dining": [
+          {
+            "asin": "WOOT-LC-MONCOEUR-8OZ-20270102",
+            "slug": "le-creuset-mon-coeur-mini-cocotte-white-with-hearts-8-oz",
+            "title": "Le Creuset Mon Coeur Mini Cocotte White with Hearts 8 oz",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Kitchen & Dining",
+            "imageUrl": "https://d3gqasl9vmjfd8.cloudfront.net/d13ee5a7-92c0-40a4-9c11-d021e97d97c6.png",
+            "url": "https://mavely.app.link/2AOAutUgn9b"
+          }
+        ],
         "Fashion": [
+          {
+            "asin": "B0D7LVDW7N",
+            "slug": "pinspark-high-waisted-sweat-pants-for-women-lounge-wide-leg",
+            "title": "PINSPARK High Waisted Sweat Pants for Women Lounge Wide-Leg Sweatpants Lightweight Drawstring Sweatpant with Side Pockets Large, Heather Dark Grey : Clothing, Shoes & Jewelry",
+            "price": "$19.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Fashion",
+            "imageUrl": "https://m.media-amazon.com/images/I/71M5xxQeAHL.jpg",
+            "url": "https://www.amazon.com/dp/B0D7LVDW7N?tag=noya0b-20"
+          },
           {
             "asin": "B085S7W87S",
             "slug": "mintegra-women-shoulder-handbag-roomy-multiple-pockets-bag-l",
@@ -84,17 +108,6 @@
             "category": "Home & Kitchen",
             "imageUrl": "https://m.media-amazon.com/images/I/71GhDHqOwNL.jpg",
             "url": "https://www.amazon.com/dp/B0C1NJDTTX?tag=noya0b-20"
-          },
-          {
-            "asin": "B06X9PS779",
-            "slug": "amazon-basics-lightweight-super-soft-easy-care-breathable-mi",
-            "title": "Amazon Basics Lightweight Super Soft Easy Care Breathable Microfiber 4 Piece Cozy Comfortable Bed Sheet Set, Wrinkle Resistant with 14-Inch Deep Pockets, Queen, Black, Solid : Amazon Basics: Home & Kitchen",
-            "price": "$17.52",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Home & Kitchen",
-            "imageUrl": "https://m.media-amazon.com/images/I/71t45pSxVkL.jpg",
-            "url": "https://www.amazon.com/dp/B06X9PS779?tag=noya0b-20"
           }
         ],
         "Other": [
@@ -122,22 +135,31 @@
             "imageUrl": "https://m.media-amazon.com/images/I/81GcAGZjSBL.jpg",
             "url": "https://www.amazon.com/dp/B0GSZGXPN8?tag=noya0b-20"
           }
-        ],
-        "Beauty": [
-          {
-            "asin": "B0DG1DQ2S7",
-            "slug": "anua-azelaic-acid-10-hyaluron-redness-soothing-serum-101-fl",
-            "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, 1.01 fl oz | Facial Serum for Blemish-Prone & Oily-Prone Skin, Lightweight & Hydrating Care, Hyaluronic Acid, Korean Skincare : Beauty & Personal Care",
-            "price": "$18.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/61sSYnrc1zL.jpg",
-            "url": "https://www.amazon.com/dp/B0DG1DQ2S7?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "WOOT-LC-MONCOEUR-8OZ-20270102",
+          "slug": "le-creuset-mon-coeur-mini-cocotte-white-with-hearts-8-oz",
+          "title": "Le Creuset Mon Coeur Mini Cocotte White with Hearts 8 oz",
+          "price": null,
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Kitchen & Dining",
+          "imageUrl": "https://d3gqasl9vmjfd8.cloudfront.net/d13ee5a7-92c0-40a4-9c11-d021e97d97c6.png",
+          "url": "https://mavely.app.link/2AOAutUgn9b"
+        },
+        {
+          "asin": "B0D7LVDW7N",
+          "slug": "pinspark-high-waisted-sweat-pants-for-women-lounge-wide-leg",
+          "title": "PINSPARK High Waisted Sweat Pants for Women Lounge Wide-Leg Sweatpants Lightweight Drawstring Sweatpant with Side Pockets Large, Heather Dark Grey : Clothing, Shoes & Jewelry",
+          "price": "$19.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Fashion",
+          "imageUrl": "https://m.media-amazon.com/images/I/71M5xxQeAHL.jpg",
+          "url": "https://www.amazon.com/dp/B0D7LVDW7N?tag=noya0b-20"
+        },
         {
           "asin": "B085S7W87S",
           "slug": "mintegra-women-shoulder-handbag-roomy-multiple-pockets-bag-l",
@@ -225,34 +247,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/61Le3r1vNRL.jpg",
           "url": "https://www.amazon.com/dp/B0DBVQNDJW?tag=noya0b-20"
-        },
-        {
-          "asin": "B06X9PS779",
-          "slug": "amazon-basics-lightweight-super-soft-easy-care-breathable-mi",
-          "title": "Amazon Basics Lightweight Super Soft Easy Care Breathable Microfiber 4 Piece Cozy Comfortable Bed Sheet Set, Wrinkle Resistant with 14-Inch Deep Pockets, Queen, Black, Solid : Amazon Basics: Home & Kitchen",
-          "price": "$17.52",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Home & Kitchen",
-          "imageUrl": "https://m.media-amazon.com/images/I/71t45pSxVkL.jpg",
-          "url": "https://www.amazon.com/dp/B06X9PS779?tag=noya0b-20"
-        },
-        {
-          "asin": "B0DG1DQ2S7",
-          "slug": "anua-azelaic-acid-10-hyaluron-redness-soothing-serum-101-fl",
-          "title": "Anua Azelaic Acid 10 Hyaluron Redness Soothing Serum, 1.01 fl oz | Facial Serum for Blemish-Prone & Oily-Prone Skin, Lightweight & Hydrating Care, Hyaluronic Acid, Korean Skincare : Beauty & Personal Care",
-          "price": "$18.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Beauty",
-          "imageUrl": "https://m.media-amazon.com/images/I/61sSYnrc1zL.jpg",
-          "url": "https://www.amazon.com/dp/B0DG1DQ2S7?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on January 2, 2027?",
-          "a": "The best deals today include \"MINTEGRA Women Shoulder Handbag Roomy Multiple Pockets Bag L...\" and 9 other hand-picked discounts. Deals span Fashion, Home & Kitchen, Watches and are updated daily."
+          "a": "The best deals today include \"Le Creuset Mon Coeur Mini Cocotte White with Hearts 8 oz...\" and 9 other hand-picked discounts. Deals span Fashion, Kitchen & Dining, Watches and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -271,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2027-01-02T15:00:03.425Z",
-      "updatedAt": "2027-01-02T15:00:03.426Z"
+      "generatedAt": "2027-01-02T15:08:34.930Z",
+      "updatedAt": "2027-01-02T15:08:34.930Z"
     },
     {
       "date": "2027-01-01",
@@ -16357,5 +16357,5 @@
       "updatedAt": "2026-11-05T04:50:01.209Z"
     }
   ],
-  "generatedAt": "2027-01-02T15:00:03.445Z"
+  "generatedAt": "2027-01-02T15:08:34.943Z"
 }
