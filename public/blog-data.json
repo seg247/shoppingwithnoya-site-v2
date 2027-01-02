@@ -9,10 +9,24 @@
         "Beauty",
         "Fashion",
         "Home & Kitchen",
+        "Other",
         "Gold Box Deal",
         "Grocery & Food"
       ],
       "byCategory": {
+        "Other": [
+          {
+            "asin": "B093WS3YGV",
+            "slug": "amazon-basics-aluminum-foil-for-everyday-use-cooking-and-wra",
+            "title": "Amazon Basics Aluminum Foil for Everyday Use, Cooking and Wrapping, 250 Sq Ft, Pack of 1 (Previously Solimo) : Health & Household",
+            "price": null,
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Other",
+            "imageUrl": "https://m.media-amazon.com/images/I/51LAEwChy-L.jpg",
+            "url": "https://www.amazon.com/dp/B093WS3YGV?tag=noya0b-20"
+          }
+        ],
         "Gold Box Deal": [
           {
             "asin": "B0GSZGXPN8",
@@ -107,17 +121,6 @@
             "category": "Beauty",
             "imageUrl": "https://m.media-amazon.com/images/I/81CtXhDOXSL.jpg",
             "url": "https://www.amazon.com/dp/B08V3JGB1F?tag=noya0b-20"
-          },
-          {
-            "asin": "B0FH2K6CFJ",
-            "slug": "makeup-sponges-bs-mall10-pcs-premium-for-foundation-makeup-b",
-            "title": "Makeup Sponges BS-MALL10 Pcs Premium For Foundation - Makeup Blending Sponge Set With Finger & Triangle Puffs For Multi-purpose Use, Travel Essential & Daily Makeup with Case : Beauty & Personal Care",
-            "price": "$6.99",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Beauty",
-            "imageUrl": "https://m.media-amazon.com/images/I/7125b8gGGTL.jpg",
-            "url": "https://www.amazon.com/dp/B0FH2K6CFJ?tag=noya0b-20"
           }
         ],
         "Grocery & Food": [
@@ -135,6 +138,17 @@
         ]
       },
       "deals": [
+        {
+          "asin": "B093WS3YGV",
+          "slug": "amazon-basics-aluminum-foil-for-everyday-use-cooking-and-wra",
+          "title": "Amazon Basics Aluminum Foil for Everyday Use, Cooking and Wrapping, 250 Sq Ft, Pack of 1 (Previously Solimo) : Health & Household",
+          "price": null,
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Other",
+          "imageUrl": "https://m.media-amazon.com/images/I/51LAEwChy-L.jpg",
+          "url": "https://www.amazon.com/dp/B093WS3YGV?tag=noya0b-20"
+        },
         {
           "asin": "B0GSZGXPN8",
           "slug": "smiry-waffle-bath-mat-30x20-soft-absorbent-bathroom-rug-sage",
@@ -233,23 +247,12 @@
           "category": "Beauty",
           "imageUrl": "https://m.media-amazon.com/images/I/81CtXhDOXSL.jpg",
           "url": "https://www.amazon.com/dp/B08V3JGB1F?tag=noya0b-20"
-        },
-        {
-          "asin": "B0FH2K6CFJ",
-          "slug": "makeup-sponges-bs-mall10-pcs-premium-for-foundation-makeup-b",
-          "title": "Makeup Sponges BS-MALL10 Pcs Premium For Foundation - Makeup Blending Sponge Set With Finger & Triangle Puffs For Multi-purpose Use, Travel Essential & Daily Makeup with Case : Beauty & Personal Care",
-          "price": "$6.99",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Beauty",
-          "imageUrl": "https://m.media-amazon.com/images/I/7125b8gGGTL.jpg",
-          "url": "https://www.amazon.com/dp/B0FH2K6CFJ?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on January 2, 2027?",
-          "a": "The best deals today include \"Smiry Waffle Bath Mat 30X20, Soft Absorbent Bathroom Rug, Sa...\" and 9 other hand-picked discounts. Deals span Beauty, Fashion, Home & Kitchen and are updated daily."
+          "a": "The best deals today include \"Amazon Basics Aluminum Foil for Everyday Use, Cooking and Wr...\" and 9 other hand-picked discounts. Deals span Beauty, Fashion, Home & Kitchen and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -268,8 +271,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2027-01-02T13:00:04.461Z",
-      "updatedAt": "2027-01-02T13:00:04.461Z"
+      "generatedAt": "2027-01-02T13:10:03.706Z",
+      "updatedAt": "2027-01-02T13:10:03.706Z"
     },
     {
       "date": "2027-01-01",
@@ -16354,5 +16357,5 @@
       "updatedAt": "2026-11-05T04:50:01.209Z"
     }
   ],
-  "generatedAt": "2027-01-02T13:00:04.470Z"
+  "generatedAt": "2027-01-02T13:10:03.713Z"
 }
