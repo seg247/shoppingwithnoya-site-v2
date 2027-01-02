@@ -4,17 +4,30 @@
       "date": "2027-01-01",
       "slug": "2027-01-01",
       "title": "🔥 Best Deals Today — January 1, 2027",
-      "intro": "Today's best online deals for Friday, January 1, 2027 — 10 hand-picked discounts across Gold Box Deal, Other, Garden & Outdoor and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
+      "intro": "Today's best online deals for Friday, January 1, 2027 — 10 hand-picked discounts across Gold Box Deal, Other, Electronics and more. All deals are updated in real time and include affiliate links. Shop the top deals below before they expire.",
       "categories": [
         "Gold Box Deal",
         "Other",
+        "Electronics",
         "Garden & Outdoor",
         "Home & Kitchen",
         "Beauty",
-        "Fashion",
-        "Watches"
+        "Fashion"
       ],
       "byCategory": {
+        "Electronics": [
+          {
+            "asin": "B0DJGDC3BD",
+            "slug": "fire-tv-stick-hd-thin-portable",
+            "title": "Fire TV Stick HD | Thin & Portable",
+            "price": "$39.99",
+            "discount": 0,
+            "rating": "WORTH A LOOK",
+            "category": "Electronics",
+            "imageUrl": "https://m.media-amazon.com/images/I/61LP1QmRroL.jpg",
+            "url": "https://www.amazon.com/dp/B0DJGDC3BD?tag=noya0b-20"
+          }
+        ],
         "Other": [
           {
             "asin": "B0H1YZLCXG",
@@ -125,22 +138,20 @@
             "imageUrl": "https://m.media-amazon.com/images/I/81TFE34Bk9L.jpg",
             "url": "https://www.amazon.com/dp/B09G6G9WT8?tag=noya0b-20"
           }
-        ],
-        "Watches": [
-          {
-            "asin": "B0002E4Z8M",
-            "slug": "shure-sm7b-dynamic-vocal-microphone-for-podcasting-streaming",
-            "title": "Shure SM7B Dynamic Vocal Microphone for Podcasting & Streaming | XLR studio dynamic mic for broadcast, podcast, recording, gaming and streaming; smooth warm vocals, rugged build : Musical Instruments",
-            "price": "$369.00",
-            "discount": 0,
-            "rating": "WORTH A LOOK",
-            "category": "Watches",
-            "imageUrl": "https://m.media-amazon.com/images/I/71LYHO3+wnL.jpg",
-            "url": "https://www.amazon.com/dp/B0002E4Z8M?tag=noya0b-20"
-          }
         ]
       },
       "deals": [
+        {
+          "asin": "B0DJGDC3BD",
+          "slug": "fire-tv-stick-hd-thin-portable",
+          "title": "Fire TV Stick HD | Thin & Portable",
+          "price": "$39.99",
+          "discount": 0,
+          "rating": "WORTH A LOOK",
+          "category": "Electronics",
+          "imageUrl": "https://m.media-amazon.com/images/I/61LP1QmRroL.jpg",
+          "url": "https://www.amazon.com/dp/B0DJGDC3BD?tag=noya0b-20"
+        },
         {
           "asin": "B0H1YZLCXG",
           "slug": "muddy-mat-super-water-absorbent-door-mat-indoor-microfiber-q",
@@ -239,23 +250,12 @@
           "category": "Fashion",
           "imageUrl": "https://m.media-amazon.com/images/I/81TFE34Bk9L.jpg",
           "url": "https://www.amazon.com/dp/B09G6G9WT8?tag=noya0b-20"
-        },
-        {
-          "asin": "B0002E4Z8M",
-          "slug": "shure-sm7b-dynamic-vocal-microphone-for-podcasting-streaming",
-          "title": "Shure SM7B Dynamic Vocal Microphone for Podcasting & Streaming | XLR studio dynamic mic for broadcast, podcast, recording, gaming and streaming; smooth warm vocals, rugged build : Musical Instruments",
-          "price": "$369.00",
-          "discount": 0,
-          "rating": "WORTH A LOOK",
-          "category": "Watches",
-          "imageUrl": "https://m.media-amazon.com/images/I/71LYHO3+wnL.jpg",
-          "url": "https://www.amazon.com/dp/B0002E4Z8M?tag=noya0b-20"
         }
       ],
       "faq": [
         {
           "q": "What are the best deals today on January 1, 2027?",
-          "a": "The best deals today include \"Muddy Mat® | Super Water Absorbent Door Mat Indoor, Microfib...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Other, Garden & Outdoor and are updated daily."
+          "a": "The best deals today include \"Fire TV Stick HD | Thin & Portable...\" and 9 other hand-picked discounts. Deals span Gold Box Deal, Other, Electronics and are updated daily."
         },
         {
           "q": "What is the biggest discount available today?",
@@ -274,8 +274,8 @@
           "a": "Deals are updated automatically every 2 minutes from multiple deal sources. A daily blog roundup is published each morning featuring the top 10 deals of the day."
         }
       ],
-      "generatedAt": "2027-01-02T01:40:02.888Z",
-      "updatedAt": "2027-01-02T01:40:02.888Z"
+      "generatedAt": "2027-01-02T01:50:02.720Z",
+      "updatedAt": "2027-01-02T01:50:02.720Z"
     },
     {
       "date": "2026-12-31",
@@ -16363,5 +16363,5 @@
       "updatedAt": "2026-11-04T04:50:02.270Z"
     }
   ],
-  "generatedAt": "2027-01-02T01:40:02.894Z"
+  "generatedAt": "2027-01-02T01:50:02.725Z"
 }
