@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T05:20:01.141Z",
+  "generatedAt": "2027-01-02T05:30:00.504Z",
   "rolloverRiskSlugs": [
     "ulta-saturday-77001041-20261231-saturday-skin-rub-a-dub-refining-peel-gel-exfoliator-2-5-oz",
     "ulta-mac-2649996-20261230-mac-hyper-real-skincanvas-waterlight-cream-moisturizer-1-7-o",
@@ -1169,6 +1169,26 @@
       "feedStatus": "active"
     },
     {
+      "slug": "b07mjl8nxr-premier-protein-30g-high-protein-shake-chocolate-12-pack-160",
+      "asin": "B07MJL8NXR",
+      "title": "Premier Protein 30g High Protein Shake, Chocolate, 12 Pack | 160 Calories, 24 Vitamins & Minerals, No Added Sugar, Supports Muscle Health, Gluten-Free, 11.5 oz : Grocery & Gourmet Food",
+      "url": "https://www.amazon.com/dp/B07MJL8NXR?tag=noya0b-20",
+      "discount": 0,
+      "rating": "WORTH A LOOK",
+      "category": "Gold Box Deal",
+      "ts": "2027-01-02T05:21:10.129Z",
+      "type": "deal",
+      "imageUrl": "https://m.media-amazon.com/images/I/71Y8GT3GYvL.jpg",
+      "expiresAt": null,
+      "promoCode": null,
+      "badge": {
+        "key": "new",
+        "label": "✨ Just added",
+        "tone": "new"
+      },
+      "feedStatus": "active"
+    },
+    {
       "slug": "b0061vzqwo-biokleen-bac-out-enzyme-cleaner-stain-pet-odor-eliminator-li",
       "asin": "B0061VZQWO",
       "title": "Biokleen Bac Out Enzyme Cleaner, Stain & Pet Odor Eliminator, Lime Scent | Pet Stain Remover for Carpet, Enzymatic Cleaner for Dog Urine, Cat Urine Enzyme Cleaner Destroyer, Eco-Friendly, Non-Toxic : Health & Household",
@@ -1461,11 +1481,7 @@
       "imageUrl": "https://m.media-amazon.com/images/I/71nfd5AzOxL.jpg",
       "expiresAt": null,
       "promoCode": null,
-      "badge": {
-        "key": "new",
-        "label": "✨ Just added",
-        "tone": "new"
-      },
+      "badge": null,
       "feedStatus": "active"
     },
     {
@@ -8128,22 +8144,6 @@
       "ts": "2026-12-26T00:40:46.285Z",
       "type": "deal",
       "imageUrl": "https://m.media-amazon.com/images/I/71nWM7lYvoL.jpg",
-      "expiresAt": null,
-      "promoCode": null,
-      "badge": null,
-      "feedStatus": "active"
-    },
-    {
-      "slug": "b0ccz26b5v-bose-quietcomfort-headphones-black-wireless-bluetooth-active",
-      "asin": "B0CCZ26B5V",
-      "title": "Bose QuietComfort Headphones, Black | Wireless Bluetooth, Active Over Ear Noise Cancelling, With Mic, USB-C Charging, Deep Bass, Up to 24 Hours of Playtime",
-      "url": "https://www.amazon.com/dp/B0CCZ26B5V?tag=noya0b-20",
-      "discount": 0,
-      "rating": "WORTH A LOOK",
-      "category": "Electronics",
-      "ts": "2026-12-26T00:20:47.549Z",
-      "type": "deal",
-      "imageUrl": "https://m.media-amazon.com/images/I/61windvlNZL.jpg",
       "expiresAt": null,
       "promoCode": null,
       "badge": null,
@@ -40539,6 +40539,16 @@
       "category": "Home & Kitchen",
       "ts": "2026-12-26T00:00:53.685Z",
       "archivedAt": "2027-01-02T05:10:00.707Z",
+      "status": "archived"
+    },
+    {
+      "slug": "b0ccz26b5v-bose-quietcomfort-headphones-black-wireless-bluetooth-active",
+      "asin": "B0CCZ26B5V",
+      "title": "Bose QuietComfort Headphones, Black | Wireless Bluetooth, Active Over Ear Noise Cancelling, With Mic, USB-C Charging, Deep Bass, Up to 24 Hours of Playtime",
+      "url": "https://www.amazon.com/dp/B0CCZ26B5V?tag=noya0b-20",
+      "category": "Electronics",
+      "ts": "2026-12-26T00:20:47.549Z",
+      "archivedAt": "2027-01-02T05:30:00.504Z",
       "status": "archived"
     }
   ]
